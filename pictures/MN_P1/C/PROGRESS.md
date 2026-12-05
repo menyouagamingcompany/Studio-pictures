@@ -19,3 +19,7 @@ MP1-202 DONE MP1-202_r2.jpg (corrected single-moment framing)
 MP1-203 DONE MP1-203.jpg
 MP1-204 DONE MP1-204.jpg
 MP1-205 DONE MP1-205.jpg
+MP1-206 DONE MP1-206.jpg MP1-206_k1.jpg MP1-206_k2.jpg MP1-206_k3.jpg
+MP1-203 DONE MP1-203_r2.jpg
+MP1-204 DONE MP1-204_r2.jpg
+MP1-206 DONE MP1-206_r2.jpg MP1-206_k1_r2.jpg MP1-206_k2_r2.jpg MP1-206_k3_r2.jpg
