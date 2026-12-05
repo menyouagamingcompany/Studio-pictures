@@ -22,3 +22,8 @@ MP1-115 DONE MP1-115.jpg
 MP1-116 DONE MP1-116.jpg
 MP1-117 DONE MP1-117.jpg
 MP1-118 DONE MP1-118.jpg
+MP1-114 DONE MP1-114_r2.jpg (FIX: nighttime continuity)
+MP1-115 DONE MP1-115_r2.jpg (FIX: nighttime continuity)
+MP1-116 DONE MP1-116_r2.jpg (FIX: nighttime continuity)
+MP1-117 DONE MP1-117_r2.jpg (FIX: nighttime continuity)
+MP1-118 DONE MP1-118_r2.jpg (FIX: nighttime continuity)
