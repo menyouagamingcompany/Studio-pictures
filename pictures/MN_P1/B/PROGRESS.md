@@ -135,3 +135,6 @@ MP1-184 DONE MP1-184.jpg
 MP1-185 DONE MP1-185.jpg
 MP1-186 DONE MP1-186.jpg
 MP1-187 DONE MP1-187.jpg
+MP1-182 DONE MP1-182_r2.jpg (FIX: three-pronged kunai, morning continuity)
+MP1-184 DONE MP1-184_r2.jpg (FIX: three-pronged kunai, morning continuity)
+MP1-186 DONE MP1-186_r2.jpg (FIX: physical three-pronged kunai, morning continuity)
