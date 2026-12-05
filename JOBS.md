@@ -24,7 +24,7 @@ Push everything already drawn, then add one line under Log: `STOPPED <time UTC> 
 ## Jobs (in order)
 | # | Job | File | Save folder | State |
 |---|-----|------|-------------|-------|
-| 1 | MN_P1 lane C (MP1-191 to MP1-289, 135 drawings) | `lanes/MN_P1/LANE_C.md` | `pictures/MN_P1/C/` | WORKING |
+| 1 | MN_P1 lane C (MP1-191 to MP1-289, 135 drawings) | `lanes/MN_P1/LANE_C.md` | `pictures/MN_P1/C/` | DONE |
 | 2 | MN_P1 lane B, rows not yet drawn (up to MP1-190) | `lanes/MN_P1/LANE_B.md` | `pictures/MN_P1/B/` | DONE |
 | 3 | MN_P1 fix MP1-398 (crest removed) | `lanes/MN_P1/FIX_MP1-398.md` | `pictures/MN_P1/E/` | DONE |
 
