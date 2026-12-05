@@ -7,3 +7,6 @@ MP1-196 DONE MP1-196.jpg
 MP1-197 DONE MP1-197.jpg
 MP1-198 DONE MP1-198.jpg MP1-198_k1.jpg MP1-198_k2.jpg MP1-198_k3.jpg
 MP1-199 DONE MP1-199.jpg
+
+MP1-197 DONE MP1-197_r2.jpg (alternate preserved after concurrent push)
+MP1-198 DONE MP1-198_r2.jpg (alternate preserved after concurrent push)
