@@ -14,3 +14,6 @@ MP1-200 DONE MP1-200.jpg
 MP1-201 DONE MP1-201.jpg
 MP1-202 DONE MP1-202.jpg
 FIX MP1-201 (STORY): YAMANAKA is drawn twice. Redraw as MP1-201_r2.jpg with only ONE YAMANAKA (young masked Root man, long pale-blond ponytail, white Root mask) leaning in to study LEAD's gold face while LEAD sits on the cauldron rim. Keep the rest. Log it as `MP1-201 DONE MP1-201_r2.jpg (FIX: one Yamanaka)`.
+MP1-201 DONE MP1-201_r2.jpg (FIX: one Yamanaka)
+MP1-203 DONE MP1-203.jpg
+MP1-204 DONE MP1-204.jpg
