@@ -59,3 +59,5 @@ MP1-134 DONE MP1-134.jpg
 MP1-135 DONE MP1-135.jpg
 MP1-136 DONE MP1-136.jpg
 MP1-137 DONE MP1-137.jpg
+MP1-135 DONE MP1-135_r2.jpg (FIX: exact row action)
+MP1-136 DONE MP1-136_r2.jpg (FIX: exact row action)
