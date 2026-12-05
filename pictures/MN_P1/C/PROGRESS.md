@@ -106,3 +106,6 @@ MP1-286 DONE MP1-286.jpg
 MP1-287 DONE MP1-287.jpg
 MP1-288 DONE MP1-288.jpg
 MP1-289 DONE MP1-289.jpg
+MP1-210 DONE MP1-210_r2.jpg (scene correction)
+MP1-211 DONE MP1-211_r2.jpg (scene correction)
+MP1-212 DONE MP1-212_r2.jpg (scene correction)
