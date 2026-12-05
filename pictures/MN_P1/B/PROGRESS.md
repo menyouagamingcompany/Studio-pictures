@@ -30,3 +30,7 @@ MP1-118 DONE MP1-118_r2.jpg (FIX: nighttime continuity)
 MP1-108 DONE MP1-108.jpg
 MP1-109 DONE MP1-109.jpg
 MP1-110 DONE MP1-110.jpg
+
+MP1-108 DONE MP1-108.jpg (preferred original)
+MP1-109 DONE MP1-109_r2.jpg (FIX: Cloud headband)
+MP1-110 DONE MP1-110.jpg (preferred original)
