@@ -141,3 +141,5 @@ MP1-186 DONE MP1-186_r2.jpg (FIX: physical three-pronged kunai, morning continui
 
 MP1-188 DONE MP1-188.jpg
 MP1-189 DONE MP1-189.jpg
+
+MP1-189 DONE MP1-189_k1.jpg MP1-189_k2.jpg MP1-189_k3.jpg
