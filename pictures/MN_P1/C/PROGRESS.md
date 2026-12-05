@@ -132,3 +132,6 @@ MP1-285 DONE MP1-285_r2.jpg MP1-285_k1_r2.jpg MP1-285_k2_r2.jpg MP1-285_k3_r2.jp
 MP1-208 DONE MP1-208_k3_r2.jpg (cel continuity correction)
 MP1-255 DONE MP1-255_k1_r2.jpg (cel continuity correction)
 MP1-255 DONE MP1-255_k2_r2.jpg (cel continuity correction)
+MP1-224 DONE MP1-224_r3.jpg (cel continuity correction)
+MP1-257 DONE MP1-257_r3.jpg (cel continuity correction)
+MP1-284 DONE MP1-284_r3.jpg (cel continuity correction)
