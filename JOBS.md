@@ -31,3 +31,4 @@ Push everything already drawn, then add one line under Log: `STOPPED <time UTC> 
 Job 2 sits after lane C on purpose: an older chat was still drawing lane B on 5 Dec. By the time this chat reaches job 2, only rows that chat left undrawn remain, and step 3 skips the rest.
 
 ## Log
+STOPPED 2026-12-05 17:09:41 UTC at MN_P1 lane C MP1-198 (this chat; MP1-197_r2 and MP1-198_r2 preserved). Another chat is actively completing lane C; ownership question is pending to prevent duplicate drawings. Lane B and MP1-398 fix are DONE and pushed.
