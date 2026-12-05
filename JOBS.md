@@ -25,7 +25,7 @@ Push everything already drawn, then add one line under Log: `STOPPED <time UTC> 
 | # | Job | File | Save folder | State |
 |---|-----|------|-------------|-------|
 | 1 | MN_P1 lane C (MP1-191 to MP1-289, 135 drawings) | `lanes/MN_P1/LANE_C.md` | `pictures/MN_P1/C/` | WORKING |
-| 2 | MN_P1 lane B, rows not yet drawn (up to MP1-190) | `lanes/MN_P1/LANE_B.md` | `pictures/MN_P1/B/` | PENDING |
+| 2 | MN_P1 lane B, rows not yet drawn (up to MP1-190) | `lanes/MN_P1/LANE_B.md` | `pictures/MN_P1/B/` | DONE |
 | 3 | MN_P1 fix MP1-398 (crest removed) | `lanes/MN_P1/FIX_MP1-398.md` | `pictures/MN_P1/E/` | DONE |
 
 Job 2 sits after lane C on purpose: an older chat was still drawing lane B on 5 Dec. By the time this chat reaches job 2, only rows that chat left undrawn remain, and step 3 skips the rest.
