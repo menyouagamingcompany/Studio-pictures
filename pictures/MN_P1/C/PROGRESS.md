@@ -136,3 +136,6 @@ MP1-224 DONE MP1-224_r3.jpg (cel continuity correction)
 MP1-257 DONE MP1-257_r3.jpg (cel continuity correction)
 MP1-284 DONE MP1-284_r3.jpg (cel continuity correction)
 MP1-284 DONE MP1-284_k3_r3.jpg (cel continuity correction)
+
+Completed 132 requested new drawings (96 scene pictures and 36 action cels); MP1-191, MP1-192, and MP1-193 skipped as instructed. Redraws preserved.
+LANE C FINISHED 135
