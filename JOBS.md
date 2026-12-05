@@ -1,0 +1,33 @@
+# Job board: one Codex chat does every job
+
+KJ, 5 Dec 2026: "One cloud codex chat needs to do all jobs from now on."
+This is the only entry point. KJ pastes one line into one Codex cloud chat:
+
+> Open JOBS.md in this repo and do exactly what it says.
+
+## START HERE (for the Codex chat)
+1. Pull the latest `main`. Read this file again from the top.
+2. Take the first job in the table below whose state is `PENDING` or `WORKING`. Change its state to `WORKING`, commit and push (`JOBS: start <job>`).
+3. Open that job's file and do exactly what it says. Its rows, looks, references, save folder and commit rules all apply. Skip any row that already has a `DONE` line in that lane's `PROGRESS.md` or a picture in its folder: never draw a row twice.
+4. Keep committing as the job file says (every three pictures). Before each push, pull `main` first so you never overwrite someone else's work.
+5. When the job is finished, set its state to `DONE`, commit and push (`JOBS: done <job>`). Then go back to step 1 and take the next job. Do not stop to report or ask in between.
+6. When no `PENDING` or `WORKING` job is left, add `ALL JOBS DONE <time UTC>` under Log, commit, push, and stop.
+
+## If you have to stop (limit, error, chat ending)
+Push everything already drawn, then add one line under Log: `STOPPED <time UTC> at <job> <last ID done>`. Commit and push. The next chat KJ opens reads this file and carries on from there, so nothing is lost.
+
+## Rules for every job
+- Drawing jobs: draw only with this chat's built-in image tool. No scripts, runners or code-made pictures, no paid services, API keys, downloads or installs. If this chat cannot make images, draw nothing and tell KJ in one sentence.
+- Nothing private in this repo: no passwords, keys or personal details.
+- Only Codex Implement adds or reorders jobs. You only change the State column and the Log.
+
+## Jobs (in order)
+| # | Job | File | Save folder | State |
+|---|-----|------|-------------|-------|
+| 1 | MN_P1 lane C (MP1-191 to MP1-289, 135 drawings) | `lanes/MN_P1/LANE_C.md` | `pictures/MN_P1/C/` | PENDING |
+| 2 | MN_P1 lane B, rows not yet drawn (up to MP1-190) | `lanes/MN_P1/LANE_B.md` | `pictures/MN_P1/B/` | PENDING |
+| 3 | MN_P1 fix MP1-398 (crest removed) | `lanes/MN_P1/FIX_MP1-398.md` | `pictures/MN_P1/E/` | DONE |
+
+Job 2 sits after lane C on purpose: an older chat was still drawing lane B on 5 Dec. By the time this chat reaches job 2, only rows that chat left undrawn remain, and step 3 skips the rest.
+
+## Log
