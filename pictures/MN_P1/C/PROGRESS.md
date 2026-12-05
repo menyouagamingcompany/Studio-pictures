@@ -17,3 +17,6 @@ FIX MP1-201 (STORY): YAMANAKA is drawn twice. Redraw as MP1-201_r2.jpg with only
 MP1-201 DONE MP1-201_r2.jpg (FIX: one Yamanaka)
 MP1-203 DONE MP1-203.jpg
 MP1-204 DONE MP1-204.jpg
+MP1-205 DONE MP1-205.jpg
+MP1-206 DONE MP1-206.jpg MP1-206_k1.jpg MP1-206_k2.jpg MP1-206_k3.jpg
+MP1-207 DONE MP1-207.jpg MP1-207_k1.jpg MP1-207_k2.jpg MP1-207_k3.jpg
