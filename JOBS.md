@@ -29,6 +29,7 @@ Push everything already drawn, then add one line under Log: `STOPPED <time UTC> 
 | 3 | MN_P1 fix MP1-398 (crest removed) | `lanes/MN_P1/FIX_MP1-398.md` | `pictures/MN_P1/E/` | DONE |
 | 4 | MN_P1 fix MP1-395 (new line: hand closes on the ball) | `lanes/MN_P1/FIX_MP1-395.md` | `pictures/MN_P1/E/` | DONE |
 | 5 | MN_P1 thumbnails, 3 versions (Sage Mode Minato, unhappy Kurama) | `lanes/MN_P1/THUMBS_MN_P1.md` | `pictures/MN_P1/THUMBS/` | DONE |
+| 6 | MN_P1 thumbnail V2 redraw (V2R: standing, grinning, angry Kurama) | `lanes/MN_P1/THUMB_V2R.md` | `pictures/MN_P1/THUMBS/` | PENDING |
 
 Job 2 sits after lane C on purpose: an older chat was still drawing lane B on 5 Dec. By the time this chat reaches job 2, only rows that chat left undrawn remain, and step 3 skips the rest.
 
