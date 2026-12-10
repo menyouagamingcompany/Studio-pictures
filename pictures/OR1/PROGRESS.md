@@ -439,3 +439,6 @@ OR1-223-n5_ex DONE OR1-223-n5_ex.jpg
 OR1-223-n4_ex DONE OR1-223-n4_ex.jpg
 OR1-223-n3_ex DONE OR1-223-n3_ex.jpg
 OR1 EXACT v2 FINISHED 6
+OR1-008b_ex DONE OR1-008b_ex.jpg
+OR1-002b_ex DONE OR1-002b_ex.jpg OR1-002b_k1_ex.jpg OR1-002b_k2_ex.jpg OR1-002b_k3_ex.jpg
+OR1-001c_ex DONE OR1-001c_ex.jpg OR1-001c_k1_ex.jpg OR1-001c_k2_ex.jpg OR1-001c_k3_ex.jpg
