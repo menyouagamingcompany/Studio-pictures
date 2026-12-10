@@ -1,5 +1,7 @@
 # Obito Regressor E001 pictures: everything the episode still needs (OR1 parts 2 and 3)
 
+EXACT SERIES (KJ 10 Dec): Obito Regressor pictures must be 100% exact. Draw exactly what each row says (who, what, where, looks), nothing added, swapped or invented. Rows that miss come back as redraw rows in this same job.
+
 SEVERAL CHATS AT ONCE: follow the "Several chats at once" rules in JOBS.md (claim 12 rows in `pictures/OR1/CLAIMS/` before drawing, pull before each row, keep both sides on conflicts). `FINISHED` lines and DONE only when every row of that part has its file on `main`.
 
 ## START HERE: this is a drawing job

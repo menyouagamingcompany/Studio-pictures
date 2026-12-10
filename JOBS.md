@@ -20,6 +20,7 @@ Push everything already drawn, then add one line under Log: `STOPPED <time UTC> 
 - Drawing jobs: draw only with this chat's built-in image tool. No scripts, runners or code-made pictures, no paid services, API keys, downloads or installs. If this chat cannot make images, draw nothing and tell KJ in one sentence.
 - Nothing private in this repo: no passwords, keys or personal details.
 - Only Codex Implement adds or reorders jobs. You only change the State column and the Log.
+- Picture bar (KJ, 10 Dec 2026: "Obito regressor is the sole series other than Harley Superman that we need to have 100% exact pictures all else can have some surprises it makes it more funny"). OR1 Obito Regressor and Harley Superman (HSV) jobs are EXACT: draw exactly what each row says (who, what, where, looks), nothing added or changed; rows that miss get redraw rows in the same job. Every other series (including RP2) is LOOSE: follow the row and the looks, but small surprises in the picture are fine.
 - One job = one episode's whole picture collection (KJ, 10 Dec 2026: "We need to do the whole collection not packages"). Never stop part-way through a job to report; draw every row in it.
 
 ## Several chats at once (KJ may run more than one chat on the same job)

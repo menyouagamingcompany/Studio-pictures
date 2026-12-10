@@ -5,3 +5,4 @@ Order: 1) every reference sheet listed in the list's header into refs/RP2/ (use 
 Save: pictures/RP2/<row ID>.jpg (JPG q90, 1920x1080), cels <row ID>_k1.jpg.._k3.jpg, PROGRESS.md in pictures/RP2/, push every few pictures.
 Safe to rerun: skip any row whose file already exists. Before marking the job DONE, pull main and re-read this lane file and the list.
 Rules: the list's HOW TO DRAW and STORY GUARD RAILS, every row. No text on screen.
+Picture bar: LOOSE (KJ 10 Dec: only Obito Regressor and Harley Superman need 100% exact pictures). Follow each row, the looks and the STORY GUARD RAILS; small surprises in staging are fine, but the guard rails still hold.
