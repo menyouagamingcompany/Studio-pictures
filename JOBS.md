@@ -25,7 +25,7 @@ Push everything already drawn, then add one line under Log: `STOPPED <time UTC> 
 
 ## Several chats at once (KJ may run more than one chat on the same job)
 - Claim before you draw. Pull `main`, pick the next 12 rows (in the job's order) that have no picture file yet and no claim, and create one claim file `pictures/<folder>/CLAIMS/<first ID>_<last ID>.txt` with one line `<chat start time UTC> <first ID>-<last ID>`. Commit and push it at once (`CLAIM <first ID>-<last ID>`), before you draw anything.
-- A row is taken if its picture file exists, or if any claim file covers it. A claim file older than 3 hours with none of its rows drawn is free again: add your own claim for those rows.
+- A row is taken if its picture file exists, or if any live claim file covers it. A claim is dead (its undrawn rows are free again) when the Log has a `STOPPED` line written after that claim, or when nothing has been pushed to the job's picture folder for 2 hours. Then claim the undrawn rows yourself in a new claim file; never edit or delete the dead one. Resume from any checkpoint the STOPPED line names.
 - If your claim push is refused, pull with rebase. If another chat's claim now covers any of your rows, delete your own claim file (only yours), push, and claim the next free block.
 - Before each row, pull `main` and skip it if its picture file now exists.
 - Push every three pictures as the job file says. Always `git pull --rebase` before you push. On a conflict keep both sides: in `PROGRESS.md` keep every line from both chats; for any picture file that already exists on `main`, keep the one on `main` and drop yours. Never overwrite or delete another chat's file or claim.
