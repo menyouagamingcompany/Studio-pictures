@@ -22,6 +22,15 @@ Push everything already drawn, then add one line under Log: `STOPPED <time UTC> 
 - Only Codex Implement adds or reorders jobs. You only change the State column and the Log.
 - One job = one episode's whole picture collection (KJ, 10 Dec 2026: "We need to do the whole collection not packages"). Never stop part-way through a job to report; draw every row in it.
 
+## Several chats at once (KJ may run more than one chat on the same job)
+- Claim before you draw. Pull `main`, pick the next 12 rows (in the job's order) that have no picture file yet and no claim, and create one claim file `pictures/<folder>/CLAIMS/<first ID>_<last ID>.txt` with one line `<chat start time UTC> <first ID>-<last ID>`. Commit and push it at once (`CLAIM <first ID>-<last ID>`), before you draw anything.
+- A row is taken if its picture file exists, or if any claim file covers it. A claim file older than 3 hours with none of its rows drawn is free again: add your own claim for those rows.
+- If your claim push is refused, pull with rebase. If another chat's claim now covers any of your rows, delete your own claim file (only yours), push, and claim the next free block.
+- Before each row, pull `main` and skip it if its picture file now exists.
+- Push every three pictures as the job file says. Always `git pull --rebase` before you push. On a conflict keep both sides: in `PROGRESS.md` keep every line from both chats; for any picture file that already exists on `main`, keep the one on `main` and drop yours. Never overwrite or delete another chat's file or claim.
+- Row IDs, file names and the play order in the job's files never change.
+- A part or job is finished only when every row in its list has its picture file on `main` (check after pulling), not just your own blocks. Leave unfinished rows to the chat that claimed them; if their claim has gone stale, claim and draw them.
+
 ## Jobs (in order)
 | # | Job | File | Save folder | State |
 |---|-----|------|-------------|-------|

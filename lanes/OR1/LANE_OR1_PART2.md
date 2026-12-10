@@ -1,5 +1,7 @@
 # Obito Regressor E001 pictures: everything the episode still needs (OR1 parts 2 and 3)
 
+SEVERAL CHATS AT ONCE: follow the "Several chats at once" rules in JOBS.md (claim 12 rows in `pictures/OR1/CLAIMS/` before drawing, pull before each row, keep both sides on conflicts). `FINISHED` lines and DONE only when every row of that part has its file on `main`.
+
 ## START HERE: this is a drawing job
 Draw with the image generation built into this Codex chat. Your first action is the two REDRAWS, then the new rows three at a time, without stopping to report or ask, until every row is drawn.
 - No scripts, runners or code-made pictures (no Pillow, SVG, canvas or shapes). No paid image services, API keys, downloads or installs.
