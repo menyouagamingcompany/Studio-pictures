@@ -445,3 +445,6 @@ OR1-001c_ex DONE OR1-001c_ex.jpg OR1-001c_k1_ex.jpg OR1-001c_k2_ex.jpg OR1-001c_
 OR1-246_ex DONE OR1-246_ex.jpg
 OR1-222_ex DONE OR1-222_ex.jpg
 OR1-198_ex DONE OR1-198_ex.jpg
+OR1-193_ex DONE OR1-193_ex.jpg
+OR1-190_ex DONE OR1-190_ex.jpg
+OR1-189_ex DONE OR1-189_ex.jpg
