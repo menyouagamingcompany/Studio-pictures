@@ -5,7 +5,7 @@ EXACT SERIES (KJ 10 Dec): Obito Regressor pictures must be 100% exact. Draw exac
 SEVERAL CHATS AT ONCE: follow the "Several chats at once" rules in JOBS.md (claim 12 rows in `pictures/OR1/CLAIMS/` before drawing, pull before each row, keep both sides on conflicts). `FINISHED` lines and DONE only when every row of that part has its file on `main`.
 
 ## START HERE: this is a drawing job
-Draw with the image generation built into this Codex chat. Your first action is the 29 EXACT redraws (section below), then the two STORY redraws, then the new rows three at a time, without stopping to report or ask, until every row is drawn.
+Draw with the image generation built into this Codex chat. Your first action is every EXACT redraw (section below: v1 29 rows, v2 6 rows), then the two STORY redraws, then the new rows three at a time, without stopping to report or ask, until every row is drawn.
 - KJ wants Obito pictures 100% exact: before saving, check the picture against the row's who, where, look and action, and redraw it yourself if anything is off.
 - No scripts, runners or code-made pictures (no Pillow, SVG, canvas or shapes). No paid image services, API keys, downloads or installs.
 - If this chat cannot generate images, draw nothing, do not look for another way, and tell KJ in one sentence that picture making is not switched on in this chat.
@@ -14,6 +14,8 @@ Draw with the image generation built into this Codex chat. Your first action is 
 `lanes/OR1/OR1_E001_EXACT_REDRAWS_v1.md`: 29 rows already drawn that do not match their line (plus cels on the mask rows). Do these before anything else in this job. Read its HOW and looks (Kakashi's Sharingan and wound always his LEFT eye; Obito's war mask white with a ripple pattern and two eye holes, never the one-hole spiral mask).
 - Redraw each from its row in `OR1_E001_PICTURE_LIST_v1.md` or `_PART2.md`, fixing exactly the named problem. Save as `pictures/OR1/<ID>_ex.jpg` (cels `<ID>_k1_ex.jpg` etc.). Never delete or overwrite the old file. Skip any row whose `_ex` file already exists.
 - PROGRESS lines `<ID>_ex DONE <files>`; push every three (`OR1 exact: <first ID>-<last ID>`). When all are done add `OR1 EXACT v1 FINISHED <count>`, then go on to the story redraws and part 2.
+- `lanes/OR1/OR1_E001_EXACT_REDRAWS_v2.md`: 6 more rows (part 3), same rules; finish with `OR1 EXACT v2 FINISHED <count>`.
+- For exact redraws a row is taken when its `_ex` file exists or a claim covers `<ID>_ex`.
 - More redraw lists may be added here later (v2, v3...): do any listed exact redraws before the next new rows.
 
 ## The list
