@@ -465,3 +465,6 @@ OR1-066_ex DONE OR1-066_ex.jpg OR1-066_k1_ex.jpg
 OR1-063_ex DONE OR1-063_ex.jpg OR1-063_k1_ex.jpg
 OR1-062_ex DONE OR1-062_ex.jpg
 OR1-058_ex DONE OR1-058_ex.jpg
+OR1-029_ex DONE OR1-029_ex.jpg OR1-029_k1_ex.jpg
+OR1-028_ex DONE OR1-028_ex.jpg OR1-028_k1_ex.jpg
+OR1-026_ex DONE OR1-026_ex.jpg
