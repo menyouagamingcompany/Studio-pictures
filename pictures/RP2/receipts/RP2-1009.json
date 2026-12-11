@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1009",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1009.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a129a55d64ad73ec0c77e511c554ac3c542a7e888650094ec93d453023dcf1d1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2bcc1a5f-08bf-4d25-88dc-3087dc544fc8",
+  "source_generation_receipt": {
+    "id": "exec-2bcc1a5f-08bf-4d25-88dc-3087dc544fc8",
+    "source": "/workspace/generated_images/exec-2bcc1a5f-08bf-4d25-88dc-3087dc544fc8.png",
+    "sha256": "687b4b91c8514a906cd9cef1e58a18d8ea9cb27c2b9e7a39e37267accc39f005",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:57:19.438871+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Visual pass: four approved characters after shared fish meal, distinct overhead composition, left hand hidden, no print."
+}
