@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0993",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0993.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b6ca542f7b0af98224849b48eae9c22c129ba234e9ec9d15ddbec3b670ff491e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-31712b4d-a0e2-483f-88b1-4b4f92590bae",
+  "source_generation_receipt": {
+    "id": "exec-31712b4d-a0e2-483f-88b1-4b4f92590bae",
+    "source": "/workspace/generated_images/exec-31712b4d-a0e2-483f-88b1-4b4f92590bae.png",
+    "sha256": "5b902f488a1cfe60181d362fe46dfd5d839d40be09fbac1183a03680c25daca5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:42:59.534759+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 127,
+  "verification": "Visual pass: single rim contact at0991, instruction then both eyes closed at0993, practice without changed choice, print-free."
+}
