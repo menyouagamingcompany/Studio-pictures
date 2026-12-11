@@ -350,3 +350,5 @@ DONE RP2-0243_k1 | scope B | receipt receipts/RP2-0243_k1.json | JPEG q90 1920x1
 DONE RP2-0243_k2 | scope B | receipt receipts/RP2-0243_k2.json | JPEG q90 1920x1080 verified | included ImageGen generation 145
 DONE RP2-0244 | scope B | receipt receipts/RP2-0244.json | JPEG q90 1920x1080 verified | included ImageGen generation 146
 DONE RP2-0245 | scope B | receipt receipts/RP2-0245.json | JPEG q90 1920x1080 verified | included ImageGen generation 147
+
+B COMPLETE 2026-12-11T18:43:40.462889+00:00: RP2-0119–0245, 127 bases + 9 cels = 136 remote images decoded/dimension/SHA verified; audit receipts/B_SCOPE_VERIFICATION_20261211.json; 147 included generations, no paid fallback/credits. Next required slot NONE in B; C continuity anchor RP2-0245.
