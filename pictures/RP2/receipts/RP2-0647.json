@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0647",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0647.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e3f0c0d1cc7724e1645cc290ec8378fdc37e2694ca473027017e99e12a358426",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d53e9d25-2231-43ce-be39-a7bbc6fccbc0",
+  "source_generation_receipt": {
+    "id": "exec-d53e9d25-2231-43ce-be39-a7bbc6fccbc0",
+    "source": "/workspace/generated_images/exec-d53e9d25-2231-43ce-be39-a7bbc6fccbc0.png",
+    "sha256": "f28e5d0a24f4ca9d404fd401c1933c0564a590d13e24c25cccf7d3d026527889",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:30:30.761306+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 10,
+  "verification": "Visually reviewed: quiet instruction, boy lids shut, single candle stable, no print."
+}

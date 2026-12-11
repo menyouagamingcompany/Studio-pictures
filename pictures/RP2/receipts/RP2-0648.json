@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0648",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0648.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f7d25ed082f3af1064b2c618156f53a224504a8b5e1759aa6388312ff353597a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-696642fe-9683-40ce-bf1c-d8773a171c6b",
+  "source_generation_receipt": {
+    "id": "exec-696642fe-9683-40ce-bf1c-d8773a171c6b",
+    "source": "/workspace/generated_images/exec-696642fe-9683-40ce-bf1c-d8773a171c6b.png",
+    "sha256": "8953e8595ba936363a1a9226d1ab0c35464fb85ee8ea6c6cf9e67cd361a3bcc5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:31:14.579524+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Visually reviewed: both eyelids fully shut, strain in brow and hands at knees, single candle no print."
+}

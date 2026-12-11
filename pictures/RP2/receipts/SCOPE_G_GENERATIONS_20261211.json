@@ -1,0 +1,10 @@
+{
+  "rejected": [
+    {
+      "generation": 8,
+      "source": "/workspace/generated_images/exec-dfd3d1be-931d-47a9-b378-e783e8510458.png",
+      "reason": "red eye wrong anatomical side in profile",
+      "replaced_by_generation": 9
+    }
+  ]
+}

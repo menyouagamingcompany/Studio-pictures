@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0646",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0646.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "078e7a7a8f11cdf6904d50c53c35795be3e8426bcf6c59abe7bca35db6e2e116",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3129befd-2391-4dfb-aef5-266644485ff9",
+  "source_generation_receipt": {
+    "id": "exec-3129befd-2391-4dfb-aef5-266644485ff9",
+    "source": "/workspace/generated_images/exec-3129befd-2391-4dfb-aef5-266644485ff9.png",
+    "sha256": "9adfec3418f4c7ea03b900b1d1137aa6757cd480a323f934f410e238c1da7447",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:29:38.433288+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Visually reviewed: corrected right red single tomoe and left pale blue, identifies cat, blank tags."
+}
