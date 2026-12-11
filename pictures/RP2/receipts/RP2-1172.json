@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1172",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1172.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "47a46632dd510b3598c5b7ad79054410acbd06f1f5c42fa520cc38f7364355b9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a1be3a0d-9fc2-4199-b2a5-c7799dbcd103",
+  "source_generation_receipt": {
+    "id": "exec-a1be3a0d-9fc2-4199-b2a5-c7799dbcd103",
+    "source": "/workspace/generated_images/exec-a1be3a0d-9fc2-4199-b2a5-c7799dbcd103.png",
+    "sha256": "029027234c93acecfef45a850eedb6b28d39f3447ccbe446bac080f90c2d5bb2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:46:16.892254+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Visual pass: one completely blank pale blue gold glass window beside boy, officers continue outside lane, handhold and bundle retained, no print."
+}

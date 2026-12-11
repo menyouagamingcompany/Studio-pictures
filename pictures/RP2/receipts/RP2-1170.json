@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1170",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1170.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "33c7f28c0398c9b8ecac586217172085fe5a45c1b0c420a68f32e1b11e9ebd18",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e661a919-ccba-497d-b9db-0eeea0dd2192",
+  "source_generation_receipt": {
+    "id": "exec-e661a919-ccba-497d-b9db-0eeea0dd2192",
+    "source": "/workspace/generated_images/exec-e661a919-ccba-497d-b9db-0eeea0dd2192.png",
+    "sha256": "dc7ff176d09e6cb5a0ae7f9273ca27c888a28d36268d203fbff9996e16f499f6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:45:32.544417+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 63,
+  "verification": "Visual pass: boy half-step ahead gently leads Kiyo within lane, natural front bundle hold handhold retained, print free."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1171",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1171.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cd9520a3464dec018901c46edefb363c6ac615ad20c9e44ccb022b6cb1231b3d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-848776f2-9a8f-4b90-a96c-f36b8e150c77",
+  "source_generation_receipt": {
+    "id": "exec-848776f2-9a8f-4b90-a96c-f36b8e150c77",
+    "source": "/workspace/generated_images/exec-848776f2-9a8f-4b90-a96c-f36b8e150c77.png",
+    "sha256": "cd4dda7918589a667a5f192814da01198c4b317295907f145b69668b5d36f40b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:45:32.817715+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 64,
+  "verification": "Visual pass: delicate old spotted hand in child hand, same sleeves and lane light, no injury no print."
+}
