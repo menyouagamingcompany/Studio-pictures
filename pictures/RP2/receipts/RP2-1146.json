@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1146",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1146.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0934359dde58499c75fddd26fd83fe3e19156db889f387b729150b7bd2c92ea2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8acbe83e-0cd8-443d-8279-177abaacffbb",
+  "source_generation_receipt": {
+    "id": "exec-8acbe83e-0cd8-443d-8279-177abaacffbb",
+    "source": "/workspace/generated_images/exec-8acbe83e-0cd8-443d-8279-177abaacffbb.png",
+    "sha256": "8302a37a4118e141f0af51d4b44d94dbf6370620e09832c476a537e9faf412a3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:21:06.831201+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Visual pass: empty gate guard posts, child arrival, ordinary distant civilians, blank ledger, approved gate evening, no print."
+}

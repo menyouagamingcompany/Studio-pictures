@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1147",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1147.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "23fc996decc3908186b393dda3968252a0e6adc12905e97c0588f885f11a37ad",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-83d459ef-6188-4804-a6bb-58e72767b769",
+  "source_generation_receipt": {
+    "id": "exec-83d459ef-6188-4804-a6bb-58e72767b769",
+    "source": "/workspace/generated_images/exec-83d459ef-6188-4804-a6bb-58e72767b769.png",
+    "sha256": "2b8afeabeb2c067bc255b5e19689246a11fe351a1106165dd9e71d53bc753bd8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:21:51.428724+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 37,
+  "verification": "Visual pass: police heading up approved road toward shrine, no gate guards, early evening, no print."
+}

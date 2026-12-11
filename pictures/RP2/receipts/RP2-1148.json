@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1148",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1148.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "98272e37a472aa2fb8a9673a4671bf0ec809be702e1edc04d96935f2329a9b82",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6824c4cf-238c-4ec8-bd43-009edd7013d5",
+  "source_generation_receipt": {
+    "id": "exec-6824c4cf-238c-4ec8-bd43-009edd7013d5",
+    "source": "/workspace/generated_images/exec-6824c4cf-238c-4ec8-bd43-009edd7013d5.png",
+    "sha256": "4924247b48c09116d48bb4aa28cfb2097e85952d0c7ee2b175c17ac1ffcdbadb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:21:51.699282+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Visual pass: Rimuru both eyes fully closed counting street, no HUD or hidden watchers, approved gate evening, no print."
+}
