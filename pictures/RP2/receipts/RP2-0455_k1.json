@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0455",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0455_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f6fae546b1631e06650da0b2763b93a54dca3ffcfd9bfb51dbf7ff35b6bd233a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e673211c-f833-4452-add1-037ff9d445f9",
+  "source_generation_receipt": {
+    "id": "exec-e673211c-f833-4452-add1-037ff9d445f9",
+    "source": "/workspace/generated_images/exec-e673211c-f833-4452-add1-037ff9d445f9.png",
+    "sha256": "f4f5c05b41405e848298e4f0b4d86e71e8b2d0f25e01a4cf20fa230a8c63d90e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:14:18.193944+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Decoded and dimensions verified; visually reviewed: Corrected normal dark irises no tomoe; locked camera grip background. Original call27 and corrections30-31 rejected residual markings."
+}

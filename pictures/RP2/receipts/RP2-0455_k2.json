@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0455",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0455_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "92408c3e914c3e79cef3409b54f7f005878bfdec6c224cd189bae24acda58bbd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d4b8361b-0035-4005-ab8c-a32504f38dec",
+  "source_generation_receipt": {
+    "id": "exec-d4b8361b-0035-4005-ab8c-a32504f38dec",
+    "source": "/workspace/generated_images/exec-d4b8361b-0035-4005-ab8c-a32504f38dec.png",
+    "sha256": "afe53952f742371d15b3958565f4948211269f69a7e3ede6890861e9828791d6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:14:18.453481+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Decoded and dimensions verified; visually reviewed: Muted red irises tomoe emerging same locked camera grip."
+}

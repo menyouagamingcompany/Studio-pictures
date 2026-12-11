@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0455",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-0455_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d2c23a55a3af9d31868545c4bb4889abfe8b7da5dfe0d4392ffaf228e22eac8b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f9f29276-89c5-4822-a1f0-bd6ce6f5bdf4",
+  "source_generation_receipt": {
+    "id": "exec-f9f29276-89c5-4822-a1f0-bd6ce6f5bdf4",
+    "source": "/workspace/generated_images/exec-f9f29276-89c5-4822-a1f0-bd6ce6f5bdf4.png",
+    "sha256": "92b60cef901db018da2c768204e5b1aa82f1fe377eb767312c5d616e858b3d61",
+    "native_dimensions": [
+      1671,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:14:18.618726+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Decoded and dimensions verified; visually reviewed: Full red three tomoe rotation same locked camera and chin grip."
+}

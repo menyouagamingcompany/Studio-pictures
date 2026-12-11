@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0455",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0455.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d9c235e65ebbffe8fff14950af97eccbbc1d086addf053e3195891d82ef466af",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6f1a8d82-e768-4fe7-850a-c6c385077e07",
+  "source_generation_receipt": {
+    "id": "exec-6f1a8d82-e768-4fe7-850a-c6c385077e07",
+    "source": "/workspace/generated_images/exec-6f1a8d82-e768-4fe7-850a-c6c385077e07.png",
+    "sha256": "6a32c9dc94b5db735e88f586119d7aeb8c9e250dc43c613bd210db17c428ee43",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:14:17.978940+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Decoded and dimensions verified; visually reviewed: Red three-tomoe Tekka both eyes child blue same chin contact."
+}
