@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__AKIYAMA_KITCHEN.jpg",
+  "aliases": [
+    "AKIYAMA_KITCHEN"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-e6964804-ace2-4ffd-90da-176a946a724c.png",
+  "saved_utc": "2026-12-11T13:50:55.331233+00:00",
+  "sha256": "0ae0a0fd9796408154c0a863fffbf49f1db435404f2ee73acdfaf5e1679eae16",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: Part1 architectural palette, low table cushions stove sink window left, old lantern shelf/drawer, hall door right. No text/people.",
+  "paid_fallback": false
+}

@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__AKIYAMA_HALL.jpg",
+  "aliases": [
+    "AKIYAMA_HALL"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-9aa438db-f962-47a7-9636-4023f5844b91.png",
+  "saved_utc": "2026-12-11T13:50:55.419578+00:00",
+  "sha256": "b812e16c6df25707d10b7f23030ee1220d04f64000e8e98ca080cbd81d5d80f4",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: short night hall kitchen left spare tatami futon room right garden end; same materials. No text/people.",
+  "paid_fallback": false
+}

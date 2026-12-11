@@ -37,3 +37,6 @@ VERIFIED LOOK__UCHIHA_SEVEN.jpg | included image tool | receipt receipts/LOOK__U
 VERIFIED LOOK__PAST_LIFE.jpg | included image tool | receipt receipts/LOOK__PAST_LIFE.json
 VERIFIED LOOK__OTSUTSUKI_SHADOW.jpg | included image tool | receipt receipts/LOOK__OTSUTSUKI_SHADOW.json
 VERIFIED PLACE__AKIYAMA_EXT.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_EXT.json
+VERIFIED PLACE__AKIYAMA_ROAD.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_ROAD.json
+VERIFIED PLACE__AKIYAMA_KITCHEN.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_KITCHEN.json
+VERIFIED PLACE__AKIYAMA_HALL.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_HALL.json

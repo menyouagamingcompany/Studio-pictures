@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__AKIYAMA_ROAD.jpg",
+  "aliases": [
+    "AKIYAMA_ROAD"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-78bc3b76-8cfa-4922-9078-2bfe644c6935.png",
+  "saved_utc": "2026-12-11T13:50:55.221556+00:00",
+  "sha256": "c1cf4cfbe596e82d2282fb17687d4b506101001dde93af833911a1c2b1d61c8c",
+  "size": [
+    1774,
+    887
+  ],
+  "verification": "Visually reviewed: same house and right road-facing workshop, ordinary houses dusk, road toward single corner lamp. No text/people.",
+  "paid_fallback": false
+}
