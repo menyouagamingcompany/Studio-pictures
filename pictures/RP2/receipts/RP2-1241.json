@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1241",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1241.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e0a25b1449af6e2fb6f632d6f0ce0051708f7fcebde250925b285ad18d6fa30e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-eea7d81f-127f-43a5-8953-6c9b6874401f",
+  "source_generation_receipt": {
+    "id": "exec-eea7d81f-127f-43a5-8953-6c9b6874401f",
+    "source": "/workspace/generated_images/exec-eea7d81f-127f-43a5-8953-6c9b6874401f.png",
+    "sha256": "7eb831be5d24230171d92a94ca5b8818d7f888ea5f490baa78cb00caf1675977",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:18:18.105767+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 35,
+  "verification": "Visual pass: direct vulnerable Kiyo pardon request, same face no smile, night lamp, no print."
+}

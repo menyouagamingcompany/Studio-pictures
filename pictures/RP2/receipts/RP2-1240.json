@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1240",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1240.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cd9007ded761f849c11c0dbfea8834ea2d14a6d3cf1b0ad7715de8fdcc08effc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-84e9263c-d62b-4cd3-8e20-0feaf38fa901",
+  "source_generation_receipt": {
+    "id": "exec-84e9263c-d62b-4cd3-8e20-0feaf38fa901",
+    "source": "/workspace/generated_images/exec-84e9263c-d62b-4cd3-8e20-0feaf38fa901.png",
+    "sha256": "7c718d9b333d7abcdf02b0b8ede0844f0d6392afb9733970ee5faafced231bb6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:17:44.997205+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 34,
+  "verification": "Visual pass: Kiyo proud yet humbled speaking posture, spotted hand and cup, stable night kitchen, no print."
+}

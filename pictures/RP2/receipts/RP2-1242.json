@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1242",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1242.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6793dc6e2c6270453be55aa24bd2b9db5d6c6234a0cd81742e1c05865b9e8db4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a8ccb66b-0401-4dec-af81-e24bc093e2a3",
+  "source_generation_receipt": {
+    "id": "exec-a8ccb66b-0401-4dec-af81-e24bc093e2a3",
+    "source": "/workspace/generated_images/exec-a8ccb66b-0401-4dec-af81-e24bc093e2a3.png",
+    "sha256": "a3538df97209b6986d9efa95d96dfcd2d06686b8ad5571acb666d381eefc9839",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:19:02.962012+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Visual pass: Daisuke stopped washing to listen, grey shirt no apron, left hand three visible digits around bowl, night sink, no print."
+}
