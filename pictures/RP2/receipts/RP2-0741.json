@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0741",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0741.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "43a321ea04acf3c9cb8bfa96fda168bf4d48b1ee444d0b06ab0472b3f6275cd5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-638562bf-9cb1-4ec7-b06f-c3d0604e293d",
+  "source_generation_receipt": {
+    "id": "exec-638562bf-9cb1-4ec7-b06f-c3d0604e293d",
+    "source": "/workspace/generated_images/exec-638562bf-9cb1-4ec7-b06f-c3d0604e293d.png",
+    "sha256": "b3474a08af4e4a61dc19d8835a34441ec1f975be29214fa9ab03393b09386178",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:46:16.476076+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 105,
+  "verification": "Visually reviewed: ordinary counting instruction, wet collar closed eyes and single lap cat retained, cup candle consistent."
+}

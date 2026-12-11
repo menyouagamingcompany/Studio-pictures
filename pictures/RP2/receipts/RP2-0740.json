@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0740",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0740.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "77fa589a76b1fb91944a05e47bf62e41927039c2a6f7f2ab45d85f577a6ed1af",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-511b27b1-ddbd-44dd-980c-3869343914b7",
+  "source_generation_receipt": {
+    "id": "exec-511b27b1-ddbd-44dd-980c-3869343914b7",
+    "source": "/workspace/generated_images/exec-511b27b1-ddbd-44dd-980c-3869343914b7.png",
+    "sha256": "3f513efd5ff3e10d8343837ce91568a3ebf1e941543e328aacb921c14b0484d1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:45:30.714840+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 104,
+  "verification": "Visually reviewed: same damp boy both lids closed, single lap cat, Kiyo ordinary again instruction, candle cup stable."
+}
