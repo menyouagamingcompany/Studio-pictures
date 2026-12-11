@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0773",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0773.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "81678bb83dcebc7ca09c0f6eccf68e4ad1a917889f9820fc4871cd8bcc961629",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5870adb4-3df8-4406-92ab-baf899e145f1",
+  "source_generation_receipt": {
+    "id": "exec-5870adb4-3df8-4406-92ab-baf899e145f1",
+    "source": "/workspace/generated_images/exec-5870adb4-3df8-4406-92ab-baf899e145f1.png",
+    "sha256": "603e98366bf62d5fee586eb4a19ecf0932f52fda86eadfb8c9dcd39fd04da8fd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:53:52.292650+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Visual pass: reverse south-facing partition east pass left, Kiyo points, cat west shelf right, no visitor/text."
+}

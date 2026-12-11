@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0774",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0774.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d10da76e850988028d8bbbfea043d74fa434d2f6ac9069901033cb105b5bc15a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8d252d50-f2e7-4001-a31e-bf285923b22f",
+  "source_generation_receipt": {
+    "id": "exec-8d252d50-f2e7-4001-a31e-bf285923b22f",
+    "source": "/workspace/generated_images/exec-8d252d50-f2e7-4001-a31e-bf285923b22f.png",
+    "sha256": "ce72907f6ad8e115f74b6e2285bc027c6c6d1399f11f70e1273eebbc31dd3411",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:54:42.871237+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Visual pass: boy carrying exactly one gray cat into sheltered jar-side position behind opaque partition, blank labels."
+}

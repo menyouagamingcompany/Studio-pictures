@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0775",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0775.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5eb1f9ffc81a32897cc6a94dcc8f46f5f2482b638e1e339c20375536c3932b23",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d2ff8d37-4741-4622-a0a2-fadfec76b279",
+  "source_generation_receipt": {
+    "id": "exec-d2ff8d37-4741-4622-a0a2-fadfec76b279",
+    "source": "/workspace/generated_images/exec-d2ff8d37-4741-4622-a0a2-fadfec76b279.png",
+    "sha256": "065cc7b2a823ce559e559750304c99bb07cf1885703681e9a7ba4c8b8a2920de",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:55:18.959657+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 27,
+  "verification": "Visual pass: closed-eye seated child among jars with one cat beside knee, partition opaque, no print. Shirt shows minor diagonal fold drift."
+}

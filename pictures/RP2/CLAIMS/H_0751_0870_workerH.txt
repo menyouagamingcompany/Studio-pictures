@@ -2,6 +2,6 @@ Scope H: RP2-0751–RP2-0870 inclusive; 120 bases + RP2-0756_k1–k2 and RP2-083
 Worker: Codex scope H / environment 3b44520c0d388191ac31db95890fbc0a
 Start: 2026-12-11T20:34:23.395198+00:00
 Status: active
-Next required slot: RP2-0773
-Generation count: 24
+Next required slot: RP2-0776
+Generation count: 27
 Included ImageGen only; no paid fallback or credits.
