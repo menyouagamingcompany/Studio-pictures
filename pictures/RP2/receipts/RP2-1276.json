@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1276",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1276.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f43af7b1b1ea7fc5fd1c85dd6adc2a2dd36834fc48a3a6e49a7a670cc90d28fb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f4661c96-6217-4fe5-9480-c0825b5ea9cf",
+  "source_generation_receipt": {
+    "id": "exec-f4661c96-6217-4fe5-9480-c0825b5ea9cf",
+    "source": "/workspace/generated_images/exec-f4661c96-6217-4fe5-9480-c0825b5ea9cf.png",
+    "sha256": "9fd62fd2ef3e10d5f868a15e36d5fe72fdfd952773581686c4cbcecba5ab2c37",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:50:18.921600+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 76,
+  "verification": "Visual pass: Kiyo restrained finality over neat quilt, no literal letter, stable bedroom sleepwear no print."
+}

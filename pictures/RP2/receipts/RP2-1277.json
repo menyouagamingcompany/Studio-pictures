@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1277",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1277.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9ef73f3b6e49917b7cf74e782877a9c276b3704c25778f44fc348d6e50038930",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c58e2d43-4983-4eb6-8b22-e5f3e6504033",
+  "source_generation_receipt": {
+    "id": "exec-c58e2d43-4983-4eb6-8b22-e5f3e6504033",
+    "source": "/workspace/generated_images/exec-c58e2d43-4983-4eb6-8b22-e5f3e6504033.png",
+    "sha256": "7c2fe41648dadd2aaa0d7af1510403eb6c7535f6c66377a5846963d65f6e941f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:51:10.518431+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 77,
+  "verification": "Visual pass: boy asks Kiyo stay, pale blue eyes pale grey sleep top quilt pillow anchored, no print."
+}

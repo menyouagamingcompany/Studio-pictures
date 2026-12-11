@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1278",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1278.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "196bb1e3e824354e85520c956144b2ceec861d6dcf9f4cd2383bf3d8f10faa3a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dae510e3-0bbb-4101-aef7-101069801277",
+  "source_generation_receipt": {
+    "id": "exec-dae510e3-0bbb-4101-aef7-101069801277",
+    "source": "/workspace/generated_images/exec-dae510e3-0bbb-4101-aef7-101069801277.png",
+    "sha256": "bc49c61a38bdec8c9788c001ef9ad1aefc66d00751f54bb66fd5b30887b5c056",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:51:56.701037+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 78,
+  "verification": "Visual pass: Kiyo dry gentle bedside answer, no smile, correct face dim room no print."
+}
