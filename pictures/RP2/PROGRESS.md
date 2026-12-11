@@ -1,3 +1,6 @@
 DONE RP2-0001 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0001.json | included ImageGen only | scope A
 DONE RP2-0119 base | scope B | 2026-12-11 | receipt receipts/RP2-0119.json | included ImageGen only; generation 1; JPEG q90 1920x1080 verified
 DONE RP2-0246 base; verified JPEG 1920x1080 q90 and receipt; scope C; included ImageGen only.
+DONE RP2-0002 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0002.json | included ImageGen only | scope A
+DONE RP2-0003 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0003.json | included ImageGen only | scope A
+DONE RP2-0004 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0004.json | included ImageGen only | scope A
