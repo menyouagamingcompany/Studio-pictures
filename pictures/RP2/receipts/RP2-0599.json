@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0599",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0599.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "942b26879d3dfafb0c10f2164fc68cffed3af4a06132ada2273a841790f4c645",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0b02df01-54ba-462d-b493-9fead6077604",
+  "source_generation_receipt": {
+    "id": "exec-0b02df01-54ba-462d-b493-9fead6077604",
+    "source": "/workspace/generated_images/exec-0b02df01-54ba-462d-b493-9fead6077604.png",
+    "sha256": "87dd1528962d91bcd2267e3079ca5674854d30ac44781fd55346dbf670031c3b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:18:20.481661+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 80,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru sands joint at back in shavings."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0600",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0600.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "28cf6e3f722cfcc18a5bdb52cca816208297f4c161f1d6ae05ad3b19305d5701",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7527a666-5b04-4bb3-b1eb-475594336822",
+  "source_generation_receipt": {
+    "id": "exec-7527a666-5b04-4bb3-b1eb-475594336822",
+    "source": "/workspace/generated_images/exec-7527a666-5b04-4bb3-b1eb-475594336822.png",
+    "sha256": "8c40796ea4048bbe38a9f576a3cb1c5f0df2748906266d6e9e36788a036890ad",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:18:20.866590+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 81,
+  "verification": "Decoded and dimensions verified; visually reviewed: Recognizable vest at threshold, hands in pockets."
+}
