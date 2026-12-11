@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0986",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0986.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "845f83b512c300e6bde68e488ae313e9e626adb23c790d21eb7d0c355a7a7c98",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8411796c-44e0-4b93-a689-ff2f9a4f3537",
+  "source_generation_receipt": {
+    "id": "exec-8411796c-44e0-4b93-a689-ff2f9a4f3537",
+    "source": "/workspace/generated_images/exec-8411796c-44e0-4b93-a689-ff2f9a4f3537.png",
+    "sha256": "6fc7327e56fd5e349d7439a6d96b9c6bb8118a7c7aa143cb34e3fc920b128a0d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:38:11.991475+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 120,
+  "verification": "Visual pass: her own reasons and house, boy protected not escape agreed; same working tool/candle, print-free."
+}
