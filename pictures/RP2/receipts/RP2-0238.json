@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0238",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0238.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7815a5ff00de38d4aa32b1018b1ecbba31422ee4a4b54cb06257f0dd04fe71a9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-eb94c021-869c-4b80-ac6d-eb4741c660a2",
+  "source_generation_receipt": {
+    "id": "exec-eb94c021-869c-4b80-ac6d-eb4741c660a2",
+    "source": "/workspace/generated_images/exec-eb94c021-869c-4b80-ac6d-eb4741c660a2.png",
+    "sha256": "ec1a0605deb5d2a1a7dd04f851840119f9a62df4a990cd7c44cbaebd56614fb6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:35:19.097082+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 137,
+  "verification": "Decoded and dimensions verified; visually reviewed: Calming palm and own sleeve gesture single candle no seal shown no text."
+}

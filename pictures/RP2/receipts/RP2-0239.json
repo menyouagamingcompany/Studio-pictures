@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0239",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0239.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "835a4cb8fafe50ea976114d607e6783a002cafb8a5db692325587096f2eda24c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e57b6e32-3880-4e8b-a282-e165d04aa15d",
+  "source_generation_receipt": {
+    "id": "exec-e57b6e32-3880-4e8b-a282-e165d04aa15d",
+    "source": "/workspace/generated_images/exec-e57b6e32-3880-4e8b-a282-e165d04aa15d.png",
+    "sha256": "8419973c244c85dedf7f4d5264a515c05944788872265ef75931bb0c668de9a7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:35:54.673249+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 138,
+  "verification": "Decoded and dimensions verified; visually reviewed: Both eyes blue closed short placket hand on covered chest no visible seal no text."
+}

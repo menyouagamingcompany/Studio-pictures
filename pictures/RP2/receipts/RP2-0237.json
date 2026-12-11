@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0237",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0237.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bb4d4b561abe1760dea4bd3baa7f90e9283fd33ca31453c40f10161aea54ff5a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d8a1aaff-dd2a-4ddb-8014-d7337011e91f",
+  "source_generation_receipt": {
+    "id": "exec-d8a1aaff-dd2a-4ddb-8014-d7337011e91f",
+    "source": "/workspace/generated_images/exec-d8a1aaff-dd2a-4ddb-8014-d7337011e91f.png",
+    "sha256": "cf2761eaa8ac9d08486fe2e91169ae201488cfdb582053dc6fc6121ae23e4381",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:34:36.514873+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 136,
+  "verification": "Decoded and dimensions verified; visually reviewed: Open resting hands either side single flame no touch no text."
+}
