@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0797",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0797.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "eb9a6c0967a7036c823fd2165a4b6bc81e97414d5755464fecb07f6f44e50b3b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b8939db1-27c3-4432-9275-4f8952d78d6b",
+  "source_generation_receipt": {
+    "id": "exec-b8939db1-27c3-4432-9275-4f8952d78d6b",
+    "source": "/workspace/generated_images/exec-b8939db1-27c3-4432-9275-4f8952d78d6b.png",
+    "sha256": "ce696b3a95d375ede5cc7b4fcf460c14146def2b0e1391240c177ebc5bc178d8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:13:21.679930+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 49,
+  "verification": "Visual pass: considered alternative as still hands insert, bowl dropper held cloth tray and brazier, no actual plan demonstration."
+}
