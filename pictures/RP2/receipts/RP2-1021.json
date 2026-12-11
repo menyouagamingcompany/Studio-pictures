@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1021",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1021.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "91a0aef508f8c20e3887fe11b4e2736f4d6eed3d600a65551d03ccb4cdd4aad1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6fbaacc0-a0a7-4410-b624-e11c2a2eb2ea",
+  "source_generation_receipt": {
+    "id": "exec-6fbaacc0-a0a7-4410-b624-e11c2a2eb2ea",
+    "source": "/workspace/generated_images/exec-6fbaacc0-a0a7-4410-b624-e11c2a2eb2ea.png",
+    "sha256": "aecd92b1a97557d2c2f851893d07b9158b8c6368541194bb83b8f05091ba88df",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:07:59.420106+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 20,
+  "verification": "Visual pass after correction: wooden lunchbox anchored to 1018 and extra tree removed, pale blue eyes, no literal burning house, no print."
+}

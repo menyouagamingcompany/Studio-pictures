@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1019",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1019.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "65a44fea63b2901d1f800406636e278573501b7d2c7b0512cc4ee1d5dc83a44f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fde91b5c-5f5b-46cc-9aec-5fd23d5e2569",
+  "source_generation_receipt": {
+    "id": "exec-fde91b5c-5f5b-46cc-9aec-5fd23d5e2569",
+    "source": "/workspace/generated_images/exec-fde91b5c-5f5b-46cc-9aec-5fd23d5e2569.png",
+    "sha256": "93cba0cedbcf81b882ea900952f1e0fc381e5109f4c8d91db99552d7bc0a3be8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:05:39.721933+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 17,
+  "verification": "Visual pass: restrained guilty recognition, both eyes pale blue, no print."
+}
