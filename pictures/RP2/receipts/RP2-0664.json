@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0664",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0664.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "175f608d929aa5aced49b72f880a358a9a963984226c927d6c4669dafd345fc1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d805de2b-670e-4ba1-89a7-25becf66161f",
+  "source_generation_receipt": {
+    "id": "exec-d805de2b-670e-4ba1-89a7-25becf66161f",
+    "source": "/workspace/generated_images/exec-d805de2b-670e-4ba1-89a7-25becf66161f.png",
+    "sha256": "d478d21c6e12623a4282d6658020e581c1638a5dc4d9463f16f0541f598aa753",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:44:00.322248+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 27,
+  "verification": "Visually reviewed: arrival instruction remains present table lesson, closed eyes stable, no text."
+}

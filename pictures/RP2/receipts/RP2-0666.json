@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0666",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0666.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3358e213a7413b3a14d53689856033cd29b67efd2e22c9c9ad1e9f531bfc27e5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2877fcd3-3f98-47e4-b3e0-c494ab27f9fb",
+  "source_generation_receipt": {
+    "id": "exec-2877fcd3-3f98-47e4-b3e0-c494ab27f9fb",
+    "source": "/workspace/generated_images/exec-2877fcd3-3f98-47e4-b3e0-c494ab27f9fb.png",
+    "sha256": "54f0a16a62b0cc999347872211a2d0ff67067259908704dc9c305ff98d0482b3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:45:24.795979+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Visually reviewed: Kiyo ordinary dark eyes firm, no Sharingan or print."
+}
