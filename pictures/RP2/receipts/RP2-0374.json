@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0374",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0374.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "cc2734fcd228539c9ecbe18aede318d92c45e9983771822ff9e906cc780974a3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-68bcaae6-8811-4ece-934f-6b330ae8dbe0",
+  "source_generation_receipt": {
+    "id": "exec-68bcaae6-8811-4ece-934f-6b330ae8dbe0",
+    "path": "/workspace/generated_images/exec-68bcaae6-8811-4ece-934f-6b330ae8dbe0.png",
+    "sha256": "6dfeb54bac21c47a1d18648a4fbf491b7ce82878f61f86ad11c9bcb69f55eb0b"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 29,
+  "verified_utc": "2026-12-11T19:07:15.023422+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Ordinary goat eye examination closeup, horizontal pupil and candle reflection only.",
+    "print_free": true
+  }
+}

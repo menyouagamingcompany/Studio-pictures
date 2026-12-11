@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0376",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0376.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "1e56475fff0104835048248da7f03a3e4847fa78b88908975dbe7f5fce501240",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-112c200f-ff3b-49ef-bfd2-9eb7f9668090",
+  "source_generation_receipt": {
+    "id": "exec-112c200f-ff3b-49ef-bfd2-9eb7f9668090",
+    "path": "/workspace/generated_images/exec-112c200f-ff3b-49ef-bfd2-9eb7f9668090.png",
+    "sha256": "5ab557015b8ac4222faea8d4043a73296381d57779132ed19fba6542595fe28e"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 31,
+  "verified_utc": "2026-12-11T19:08:34.134163+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Unreactive face after cold tea sip; same cup and day identity.",
+    "print_free": true
+  }
+}

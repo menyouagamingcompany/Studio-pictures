@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0375",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0375.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "27a87faca9b9654ebb073b112471a80930500c595a7acd8fc50b9fa9c0657f71",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0f486d22-6222-485d-833e-9f376b50f3df",
+  "source_generation_receipt": {
+    "id": "exec-0f486d22-6222-485d-833e-9f376b50f3df",
+    "path": "/workspace/generated_images/exec-0f486d22-6222-485d-833e-9f376b50f3df.png",
+    "sha256": "822037544b342eb7708b168a587d966b5f8c8c259d3609a4c49a7728fd429b8a"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 30,
+  "verified_utc": "2026-12-11T19:07:45.070604+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo drinks same cold tea after examination, no steam.",
+    "print_free": true
+  }
+}
