@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0435",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0435.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "16284d976a38ab4a200cb0be952e5b1297ffe61a8bed9e0a5f7c7c6d83c7378f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a308bb4c-42b3-4347-b1f8-3936be8efc3f",
+  "source_generation_receipt": {
+    "id": "exec-a308bb4c-42b3-4347-b1f8-3936be8efc3f",
+    "source": "/workspace/generated_images/exec-a308bb4c-42b3-4347-b1f8-3936be8efc3f.png",
+    "sha256": "e2bd1738c90a6e31dcc647fefa67e3fba3e72812c7d19f5fcc6e23016f233368",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:51:33.444831+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 4,
+  "verification": "Decoded and dimensions verified; visually reviewed: Long jaw collar fan close-up dark eye no print."
+}

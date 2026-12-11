@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0434",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0434.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c5fdca0de5b4010ada137bbd25cac3fba0843a1951af06fc8c4d418730da01b8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3ac8d6f5-8f07-4b3e-ad71-0f302f78f0f6",
+  "source_generation_receipt": {
+    "id": "exec-3ac8d6f5-8f07-4b3e-ad71-0f302f78f0f6",
+    "source": "/workspace/generated_images/exec-3ac8d6f5-8f07-4b3e-ad71-0f302f78f0f6.png",
+    "sha256": "2b4987d2d09df20fb867921243e51a523cc2c7c48b80cc0e252bbb3b6e35c885",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:51:33.277853+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 3,
+  "verification": "Decoded and dimensions verified; visually reviewed: Young attentive Tekka dark eyes at same gate no contact."
+}

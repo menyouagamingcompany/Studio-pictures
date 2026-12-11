@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0433",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0433.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a62a05b4aff262821df2e2e2529fbe6f87737786c9b27f8d55b02d3452aad81b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a513950e-a6b7-4470-b258-a21a7330fb86",
+  "source_generation_receipt": {
+    "id": "exec-a513950e-a6b7-4470-b258-a21a7330fb86",
+    "source": "/workspace/generated_images/exec-a513950e-a6b7-4470-b258-a21a7330fb86.png",
+    "sha256": "ab0c7e6b441742cad41aa1ec416e3d2a91d01e6174938885f21b6c88803e3c6b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:51:33.110077+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 2,
+  "verification": "Decoded and dimensions verified; visually reviewed: Empty basket insert same costume grey gate no print."
+}
