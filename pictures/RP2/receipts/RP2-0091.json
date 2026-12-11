@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0091",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0091.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "05d7d434b5db5b5e1d628e9eb4f78c64d88ff10cd8cbd505a2f3556e4638eeca",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d275ca09-22ad-4991-a41d-313e4dd882d3",
+  "source": "/workspace/generated_images/exec-d275ca09-22ad-4991-a41d-313e4dd882d3.png",
+  "source_sha256": "36c27b8c73a1e56c9a9c16e8523b69d4349c4b8c583a71e8e929ff9c2b3a5fe9",
+  "saved_utc": "2026-12-11T18:29:17.952858+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Single entirely blank pale blue gold Sage answer glass boy listening ordinary eye.",
+  "paid_fallback": false
+}
