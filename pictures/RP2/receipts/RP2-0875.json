@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0875",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0875.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7a7d51c266d122ac8f841213a05c55c23e8053c980b8fc4a794e47480b37b6ad",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1fb0d0b2-c379-4ac7-9198-d05301b10307",
+  "source_generation_receipt": {
+    "id": "exec-1fb0d0b2-c379-4ac7-9198-d05301b10307",
+    "source": "/workspace/generated_images/exec-1fb0d0b2-c379-4ac7-9198-d05301b10307.png",
+    "sha256": "df4e2fdbe2bbfb3469841047172127003e2749be9513eec1114880279360c893",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:15:02.621057+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visual pass: voice-matched present conversation, hands/face distinct framing, print-free."
+}
