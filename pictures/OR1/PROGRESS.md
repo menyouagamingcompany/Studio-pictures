@@ -1347,3 +1347,6 @@ OR1-001-n2 DONE OR1-001-n2.jpg
 OR1-001-n1 DONE OR1-001-n1.jpg
 
 OR1 PART3 FINISHED 843
+OR1-104-n1_ex DONE pictures/OR1/OR1-104-n1_ex.jpg
+OR1-106-n2_ex DONE pictures/OR1/OR1-106-n2_ex.jpg
+OR1-106-n3_ex DONE pictures/OR1/OR1-106-n3_ex.jpg
