@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0060",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0060.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "35856b3b81d83f63f12c60dda17f5a17904caef5171f25536898161c1708c1bd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-27977c48-3f1a-4341-97aa-3cbca6fe955f",
+  "source": "/workspace/generated_images/exec-27977c48-3f1a-4341-97aa-3cbca6fe955f.png",
+  "source_sha256": "b3679936b3087373b4289193cff1b7ab9b475b4c164723d013a727535fd5732f",
+  "saved_utc": "2026-12-11T18:00:22.650405+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: After surge normal blue eyes boy aside, Hinata cup fill lunchbox no lookback speech or text, matched pump basin bucket.",
+  "paid_fallback": false
+}
