@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0428",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0428.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "d547f11756b29f742a57d4a0947a9c9e63db56a5ab8931061d6d0504a882a087",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b38e2215-4c4b-47b2-bb31-2e43eefbc07b",
+  "source_generation_receipt": {
+    "id": "exec-b38e2215-4c4b-47b2-bb31-2e43eefbc07b",
+    "path": "/workspace/generated_images/exec-b38e2215-4c4b-47b2-bb31-2e43eefbc07b.png",
+    "sha256": "6a9d627b1e17c947fbbf86678da7183e9162f1274d3162d416fe11f05ae75702"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 98,
+  "verified_utc": "2026-12-11T20:11:24.015249+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy scans empty roofs without locating anyone, blue eyes hidden pendant.",
+    "print_free": true
+  }
+}

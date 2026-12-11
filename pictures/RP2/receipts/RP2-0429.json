@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0429",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0429.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "21de486c2ec73b0519477878f0cd3970c0be5ff6a71ddc40413f3adac9add3ea",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-17a0b312-9e63-421e-b686-d5e9b7f03c26",
+  "source_generation_receipt": {
+    "id": "exec-17a0b312-9e63-421e-b686-d5e9b7f03c26",
+    "path": "/workspace/generated_images/exec-17a0b312-9e63-421e-b686-d5e9b7f03c26.png",
+    "sha256": "a9de94d6c47e71a055e3947b6afc3fad7228ce2e9382fe1994c1d00dbf8e0983"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 100,
+  "verified_utc": "2026-12-11T20:13:00.195674+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Ordinary police watch traffic; corrected background boy navy grey sandals hand basket.",
+    "print_free": true
+  }
+}

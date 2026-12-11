@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0430",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0430.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "9a87c5c88baea2312c63ea8b218d65e18cba1ef0a35842bac0bd03faa4b6fe21",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-99260b7d-05d6-4bfc-8c9d-2ebd9ee567a9",
+  "source_generation_receipt": {
+    "id": "exec-99260b7d-05d6-4bfc-8c9d-2ebd9ee567a9",
+    "path": "/workspace/generated_images/exec-99260b7d-05d6-4bfc-8c9d-2ebd9ee567a9.png",
+    "sha256": "80d63752f8bbe36f9e3d17de26ddc90a60ca448d3f6fbd8fd83a087f7a27a2ee"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 101,
+  "verified_utc": "2026-12-11T20:14:00.888434+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Ordinary gate screening of basket and parcel visitors, exactly three officers.",
+    "print_free": true
+  }
+}
