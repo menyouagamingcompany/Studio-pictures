@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1359",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1359.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f4e9236dd49150cc033520e51afd79ba4fadc781d887f731d2b1d7de888fd9d6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4a42e70f-a0a9-49cc-b1eb-cc14b21d635f",
+  "source_generation_receipt": {
+    "id": "exec-4a42e70f-a0a9-49cc-b1eb-cc14b21d635f",
+    "source": "/workspace/generated_images/exec-4a42e70f-a0a9-49cc-b1eb-cc14b21d635f.png",
+    "sha256": "9f9c8126e1d90dd3cb9348a4d56c1bcff32653419b228faf490786de8e1ff5ab",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:33:27.068617+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 54,
+  "verification": "Visual pass: tense fist and labored stride detail damp grey sleep clothes, no power effect or print."
+}

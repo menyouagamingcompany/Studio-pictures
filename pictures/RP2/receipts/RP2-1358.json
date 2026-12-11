@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1358",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1358.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fe13b0a69b58b181963b12fdf19ce9fcfaeb7999387fda43c3365016e72720c6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7633b176-82dd-4621-8b4d-e3471ede2993",
+  "source_generation_receipt": {
+    "id": "exec-7633b176-82dd-4621-8b4d-e3471ede2993",
+    "source": "/workspace/generated_images/exec-7633b176-82dd-4621-8b4d-e3471ede2993.png",
+    "sha256": "219e0aebdbf7517419813740cfaae7e1896f97de894abdde9a452c7bda31cea1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:32:55.824663+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Visual pass: quiet yes while exhausted running, blue eyes white hair damp grey collar, no aura or print."
+}

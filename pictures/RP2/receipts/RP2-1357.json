@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1357",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1357.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "df936ea1a877641ef0b0cd25a73aa16f24e4d3e579411f1c392f0487c4b03945",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-df8e716a-7b8e-4eb5-a193-f8433afcb2a5",
+  "source_generation_receipt": {
+    "id": "exec-df8e716a-7b8e-4eb5-a193-f8433afcb2a5",
+    "source": "/workspace/generated_images/exec-df8e716a-7b8e-4eb5-a193-f8433afcb2a5.png",
+    "sha256": "693ec3b074b3ae1c538c530bb81978dfb0a6e5f853074660e6651d5f10ba6caf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:32:22.508465+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 52,
+  "verification": "Visual pass: tired boy running listens to single empty Sage glass window, ordinary pace correct costume blue eyes, print-free."
+}
