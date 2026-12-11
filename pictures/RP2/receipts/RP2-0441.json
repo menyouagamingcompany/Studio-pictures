@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0441",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0441.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "301c850fec17edfa41db579dc8cb1d87f948ec0e149f12de432312d8b7c78268",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c1d1a97b-d57b-40f6-b284-482664cd9807",
+  "source_generation_receipt": {
+    "id": "exec-c1d1a97b-d57b-40f6-b284-482664cd9807",
+    "source": "/workspace/generated_images/exec-c1d1a97b-d57b-40f6-b284-482664cd9807.png",
+    "sha256": "5a5e52ed5150a573383512130ebb719c1a65039d11aefb3d6e5b76964aa20624",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:56:50.473036+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 10,
+  "verification": "Decoded and dimensions verified; visually reviewed: Crouched pleasant questioning hands on knees dark eyes no contact."
+}

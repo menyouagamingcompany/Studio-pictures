@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0439",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0439.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d5857f5958402c0d988ef3744ce1ffd98af6439d167729cc894e889301f90dff",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-eff08b3d-2894-451e-b2d1-ad6a30a66a78",
+  "source_generation_receipt": {
+    "id": "exec-eff08b3d-2894-451e-b2d1-ad6a30a66a78",
+    "source": "/workspace/generated_images/exec-eff08b3d-2894-451e-b2d1-ad6a30a66a78.png",
+    "sha256": "5b392962cd31ab935628cb587b95a9264f66532a0d05f1799ff54685cd12535f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:56:08.031576+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 8,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy reply close-up both eyes blue no contact."
+}

@@ -372,3 +372,6 @@ DONE RP2-0116 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-011
 DONE RP2-0117 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0117.json | included ImageGen only | scope A
 DONE RP2-0118 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0118.json | included ImageGen only | scope A
 SCOPE A COMPLETE | RP2-0001–0118: 118 bases + 19 required cels = 137 exact slots. Full remote reconciliation PASS at 5857334eebf1ef101257b212ed2a7776e45e589a: JPEG decode, 1920x1080, exact receipt SHA-256, local original source PNG SHA-256. Audit: A_SCOPE_VERIFICATION_20261211.json. 143 included ImageGen calls total (137 accepted + 5 corrections + 1 output moderation block); no paid fallback or credits. Stop at assigned scope boundary; no pending scope-A slot.
+DONE RP2-0439 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 8
+DONE RP2-0440 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 9
+DONE RP2-0441 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 10

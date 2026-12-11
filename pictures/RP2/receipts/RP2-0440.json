@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0440",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0440.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "946f51ff82f674cc00227298e513c07c6d0842787373a6c207849f4ae9868a5d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-863f15b8-98a1-4a47-bd92-7439d1c36b81",
+  "source_generation_receipt": {
+    "id": "exec-863f15b8-98a1-4a47-bd92-7439d1c36b81",
+    "source": "/workspace/generated_images/exec-863f15b8-98a1-4a47-bd92-7439d1c36b81.png",
+    "sha256": "7218569564447d0be066c121a823f14f6be0b0ae28502e19fef37e196c39becd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:56:08.270393+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Decoded and dimensions verified; visually reviewed: Crouch at child height hands on own knees basket empty spear parked by right post."
+}
