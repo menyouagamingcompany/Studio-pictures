@@ -1,0 +1,14 @@
+{
+  "id": "OR1-110-n2_ex",
+  "tool": "included image_gen.imagegen",
+  "generation": "c63854f6-1e89-4298-983b-af112f9f21f4",
+  "original_preserved": true,
+  "verification": "Same shot, pose and light; rural fields, fence, trees, low hills consistent with OR1-106-n2_ex; no settlement or carved cliff.",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "0e2cd2f5e2857a029626ea91f1c25056a0360b4dfaad6917a2d3744a99cc6f49"
+}
