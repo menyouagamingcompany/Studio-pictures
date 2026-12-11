@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0137",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0137.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4068e65e998bfe6df2643f42159cc1d6cff1d955d2559b32da393baceefc56db",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-193f1bd9-0e82-4b22-ac8e-3bb84b48b15e",
+  "source_generation_receipt": {
+    "id": "exec-193f1bd9-0e82-4b22-ac8e-3bb84b48b15e",
+    "source": "/workspace/generated_images/exec-193f1bd9-0e82-4b22-ac8e-3bb84b48b15e.png",
+    "sha256": "010c2023b56c5ea7148856c12bcbab6b1bf16f8104b3175eaa7b8e9876915f56",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:57:54.934383+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 20,
+  "verification": "Decoded and dimensions verified; visually reviewed: Silent Sachi and Rimuru with packed basket, same stall/costumes, no print."
+}

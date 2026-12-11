@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0136",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0136.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "079acf44efe71d428bfb1d899a7dccc2e976ab6e677b13161e3280022d4b4cc2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0491e846-54b0-4f2c-8266-4668b7899b94",
+  "source_generation_receipt": {
+    "id": "exec-0491e846-54b0-4f2c-8266-4668b7899b94",
+    "source": "/workspace/generated_images/exec-0491e846-54b0-4f2c-8266-4668b7899b94.png",
+    "sha256": "ed7b40ca6f76460f22dc4ea5b7465aa4ea3fe27f0036f431c44a07018265f3b9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:57:00.416487+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Decoded and dimensions verified; visually reviewed: Close packing detail tense Sachi hands over herbs in basket; correct sleeves natural fingers blank parcels."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0135",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0135.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e41c429999ea764cb9c08e00921cf5a39c5dca9ccdad592a97f2b04b9a9a4779",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-62c10cf3-76ac-4886-a488-fe73ee826e08",
+  "source_generation_receipt": {
+    "id": "exec-62c10cf3-76ac-4886-a488-fe73ee826e08",
+    "source": "/workspace/generated_images/exec-62c10cf3-76ac-4886-a488-fe73ee826e08.png",
+    "sha256": "a64ca2974b1dcf12f5a8415858bab4f4fd014a1036124eee6a55ad7f4ee1f30c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:56:23.290298+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Decoded and dimensions verified; visually reviewed: Big empty basket insert; Rimuru reaches, Sachi sleeve, blank folded order, print-free."
+}
