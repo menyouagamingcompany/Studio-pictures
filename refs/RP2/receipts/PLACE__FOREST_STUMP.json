@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__FOREST_STUMP.jpg",
+  "aliases": [
+    "FOREST_STUMP"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-f457d25d-f7b2-4373-823c-80d260d19812.png",
+  "saved_utc": "2026-12-11T14:10:46.175303+00:00",
+  "sha256": "1033d3ee7ee6fb3c3658115f7ac46f40fae4528c38d9bf2a34a66ea3bbbd0eb9",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: winter snow bare forest behind lumber yard stump adjacent icy puddle. No text or human figures.",
+  "paid_fallback": false
+}

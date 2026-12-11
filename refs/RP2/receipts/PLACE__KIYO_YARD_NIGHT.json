@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__KIYO_YARD_NIGHT.jpg",
+  "aliases": [
+    "KIYO_YARD_NIGHT"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-11af844d-0980-4d86-a3ac-b0ff5044bf82.png",
+  "saved_utc": "2026-12-11T14:10:46.096386+00:00",
+  "sha256": "061a823e4d89a62e27e64498a6ad1ad3f604198b2bdd433ab2188468f613ff2c",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: same empty stone yard north door east eye sign west step lamp south gate west pine; reverse pine/lamp right. No text or human figures.",
+  "paid_fallback": false
+}

@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__KIYO_BACK.jpg",
+  "aliases": [
+    "KIYO_BACK"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-33c6df72-45ad-4bf9-bc46-029b54f52c44.png",
+  "saved_utc": "2026-12-11T14:10:45.998717+00:00",
+  "sha256": "89eb2b78af4293d738188bb87bf446410bcb504e428357ddaa212f7595b0b43d",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: windowless jar shelves north east west, blank labels, center table/candle, cat west bottom shelf, south screen east opening matches front. No text or human figures.",
+  "paid_fallback": false
+}

@@ -52,3 +52,6 @@ VERIFIED PLACE__UCHIHA_WALL_ROAD.jpg | included image tool | receipt receipts/PL
 VERIFIED PLACE__ROAD_CORNER.jpg | included image tool | receipt receipts/PLACE__ROAD_CORNER.json
 VERIFIED PLACE__KIYO_EXT.jpg | included image tool | receipt receipts/PLACE__KIYO_EXT.json
 VERIFIED PLACE__KIYO_FRONT.jpg | included image tool | receipt receipts/PLACE__KIYO_FRONT.json
+VERIFIED PLACE__KIYO_BACK.jpg | included image tool | receipt receipts/PLACE__KIYO_BACK.json
+VERIFIED PLACE__KIYO_YARD_NIGHT.jpg | included image tool | receipt receipts/PLACE__KIYO_YARD_NIGHT.json
+VERIFIED PLACE__FOREST_STUMP.jpg | included image tool | receipt receipts/PLACE__FOREST_STUMP.json
