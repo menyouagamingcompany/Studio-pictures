@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0718",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0718.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "379d40add324f2d429673c1bc7b59dc78889918779f6193ccab7055d5ba29b9f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-309745f7-0935-4b45-8222-c1a0401f9397",
+  "source_generation_receipt": {
+    "id": "exec-309745f7-0935-4b45-8222-c1a0401f9397",
+    "source": "/workspace/generated_images/exec-309745f7-0935-4b45-8222-c1a0401f9397.png",
+    "sha256": "80e31340c79ae431496887212a93ea1d6ba72fc8ed4c42188a6edc8b865a4a32",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:26:03.734363+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 81,
+  "verification": "Visually reviewed: even-voiced Kiyo explains judgment, no angry action, ordinary dark eyes no print."
+}

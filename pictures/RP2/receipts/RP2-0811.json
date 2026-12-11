@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0811",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0811.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8d5f47dabbff7989bb97ace92d6faa459fdd6c5248a0f39902eaafceed67ff31",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-74e973d6-5bc6-472a-9da6-c69e8c49a9ce",
+  "source_generation_receipt": {
+    "id": "exec-74e973d6-5bc6-472a-9da6-c69e8c49a9ce",
+    "source": "/workspace/generated_images/exec-74e973d6-5bc6-472a-9da6-c69e8c49a9ce.png",
+    "sha256": "ea6b3abd06e6f4b32d73bc123d6c015a3e3a6d7d577709a816d40b1a46dfcd55",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:24:16.687737+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 64,
+  "verification": "Visual pass: subjective unaware anonymous silhouette and faint eye concept, no literal demonstration or premature motifs."
+}
