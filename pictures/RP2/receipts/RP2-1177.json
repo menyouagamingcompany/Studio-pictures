@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1177",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1177.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7db99e1fe6a79d79cdc89688faf711d7001084b3ee2a9e59dafeaef06df68614",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b24a4feb-2093-44ca-83ca-6c8dc418b295",
+  "source_generation_receipt": {
+    "id": "exec-b24a4feb-2093-44ca-83ca-6c8dc418b295",
+    "source": "/workspace/generated_images/exec-b24a4feb-2093-44ca-83ca-6c8dc418b295.png",
+    "sha256": "8a7fffab20368f65808a4c566a746ed24804142a3cbce9d98be6ed8cd72eed72",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:51:11.636518+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 70,
+  "verification": "Visual pass: warm memory-tinted shrine steps and wedding-detail cups, no invented faces or print."
+}

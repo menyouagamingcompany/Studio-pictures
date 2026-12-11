@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1176",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1176.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "848ac6509d039f4b4760b0ea81ef1f2eeb13bda1e2710cc778e7c7a8322fb1f5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-285422d3-c4b4-4821-9774-47190c44fa5b",
+  "source_generation_receipt": {
+    "id": "exec-285422d3-c4b4-4821-9774-47190c44fa5b",
+    "source": "/workspace/generated_images/exec-285422d3-c4b4-4821-9774-47190c44fa5b.png",
+    "sha256": "d1e019cdea38b00bc82b03e7599ce250462ae25d00d8f5f57a40d182f41f002f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:50:39.605250+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 69,
+  "verification": "Visual pass: present Kiyo speaking lifelong-home line, exact face shawl gate dusk, no print."
+}

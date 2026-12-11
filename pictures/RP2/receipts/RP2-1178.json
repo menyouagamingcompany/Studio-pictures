@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1178",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1178.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4396e7889b8caf303bff3d2564642f98367e2b2714718941536d5e5f5cc01b44",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5481204d-0dc7-433a-9a00-5748b4d8dc10",
+  "source_generation_receipt": {
+    "id": "exec-5481204d-0dc7-433a-9a00-5748b4d8dc10",
+    "source": "/workspace/generated_images/exec-5481204d-0dc7-433a-9a00-5748b4d8dc10.png",
+    "sha256": "7f5d0224714718cc0075e9313f2eaf1b8166531e7030d12af21036adf3b0476b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:51:11.903102+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 71,
+  "verification": "Visual pass: present old hands expressing remembered loss, no funeral body or invented husband face, no print."
+}
