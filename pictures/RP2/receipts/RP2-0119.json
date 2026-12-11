@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0119",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0119.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "720a8c2a382f41259c8c4572b0e3a847757dc3a22ba0df88978cacab2e50ec3b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4607a861-2dd6-4a89-ada2-5df1a98562db",
+  "source_generation_receipt": {
+    "id": "exec-4607a861-2dd6-4a89-ada2-5df1a98562db",
+    "source": "/workspace/generated_images/exec-4607a861-2dd6-4a89-ada2-5df1a98562db.png",
+    "sha256": "263fc062edc89a58bfb98254abe0d6876442e61f60d8e0dfab1f86e2a209e5ff",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:40:52.245454+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Decoded and dimensions verified. Visually reviewed: day-seven morning; bored ten-year-old cadet extends new blank order to Sachi behind reference herb counter; six-year-old white-haired Rimuru at her side, pale blue eyes. Same green awning and herb/spool geography. Three characters; no visible text; natural hands."
+}
