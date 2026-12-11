@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0906",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0906.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7bf6c1ea334f06861704698ebd095b1831eddd52cfc8ac676841db29f1e92175",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0051584e-574c-4edf-9827-c5dff21be806",
+  "source_generation_receipt": {
+    "id": "exec-0051584e-574c-4edf-9827-c5dff21be806",
+    "source": "/workspace/generated_images/exec-0051584e-574c-4edf-9827-c5dff21be806.png",
+    "sha256": "74eedf51bc7009ce06aca68e986a1d10b95866316b3c6ec0e3fbeef32d311a6b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:35:11.996646+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Visual pass: imagined basement faceless; current bedroom returns at0906, boy alone, no print."
+}
