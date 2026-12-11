@@ -29,3 +29,6 @@ DONE RP2-0255 base | scope C | receipt receipts/RP2-0255.json | verified JPEG q9
 DONE RP2-0008 base + k1 + k2 + k3 | four matched head-turn steps; each slot verified JPEG 1920x1080 q90 with exact receipts | included ImageGen only | scope A
 DONE RP2-0009 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0009.json | included ImageGen only | scope A
 DONE RP2-0010 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0010.json | included ImageGen only | scope A
+DONE RP2-0129 | scope B | receipt receipts/RP2-0129.json | JPEG q90 1920x1080 verified | included ImageGen generation 11
+DONE RP2-0130 | scope B | receipt receipts/RP2-0130.json | JPEG q90 1920x1080 verified | included ImageGen generation 13
+DONE RP2-0131 | scope B | receipt receipts/RP2-0131.json | JPEG q90 1920x1080 verified | included ImageGen generation 14

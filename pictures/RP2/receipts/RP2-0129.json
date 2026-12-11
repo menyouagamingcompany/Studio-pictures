@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0129",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0129.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a363f33b3e942b04b322f50cccb04a22c5a6a91e3f2bfe120c5c1242c6101ffd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-12406fac-32fd-403a-b846-fe68c2b55a8e",
+  "source_generation_receipt": {
+    "id": "exec-12406fac-32fd-403a-b846-fe68c2b55a8e",
+    "source": "/workspace/generated_images/exec-12406fac-32fd-403a-b846-fe68c2b55a8e.png",
+    "sha256": "9a52585bb7daf4090c8a24e4ed223b1f6b41e7c2540d73bfe75c73f2c83070ab",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:49:59.845291+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Decoded and dimensions verified; visually reviewed: Soft-tinted remembered eyebright purchase: Kiyo spotted hands only; no face revealed, Sachi matched, no print."
+}

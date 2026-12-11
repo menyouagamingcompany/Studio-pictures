@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0130",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0130.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1e0bbe940cf8d8e1149f4216e0cc3132e39af51275155321cf3d5c5825ca1b7c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f6835c67-2859-4c6d-bef3-cfa3d315b272",
+  "source_generation_receipt": {
+    "id": "exec-f6835c67-2859-4c6d-bef3-cfa3d315b272",
+    "source": "/workspace/generated_images/exec-f6835c67-2859-4c6d-bef3-cfa3d315b272.png",
+    "sha256": "e418ac6843e682875ae07199fd1d2be1f568d721bce5429b3b8475681844252e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:51:38.695434+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 13,
+  "verification": "Decoded and dimensions verified; visually reviewed: Memory Kiyo turns away without looking at boy, face unseen; pendant corrected tucked. Includes original generation 12 exec-f021484a-f157-4add-be4d-007bc50c85ca and correction generation 13; no text."
+}

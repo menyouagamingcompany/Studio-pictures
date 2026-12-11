@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0131",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0131.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f6056a333d67ba6ce6c77e1c706a9247542934feae9db87784c36ef52f6653d0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8f2dd450-84d4-4ac8-8f20-199388acee8d",
+  "source_generation_receipt": {
+    "id": "exec-8f2dd450-84d4-4ac8-8f20-199388acee8d",
+    "source": "/workspace/generated_images/exec-8f2dd450-84d4-4ac8-8f20-199388acee8d.png",
+    "sha256": "4909124b971295101aea9770dca260a28b31cfcc6a5258724b884872695409fb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:52:31.084108+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Decoded and dimensions verified; visually reviewed: Return present: Sachi deliberately looks down while setting order aside and reaching for basket, no text."
+}
