@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0983",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0983.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "333b08467ef4fe1729b856521d6aa5fb944187d7d1ebaba50c79775f624dae24",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1f644918-58a1-4c86-9e1a-56908b2cef9c",
+  "source_generation_receipt": {
+    "id": "exec-1f644918-58a1-4c86-9e1a-56908b2cef9c",
+    "source": "/workspace/generated_images/exec-1f644918-58a1-4c86-9e1a-56908b2cef9c.png",
+    "sha256": "22eda5b9b9336374fec50834b10cced0f977fca8713dc38463c50dc86b77d0ee",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:35:54.331480+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 117,
+  "verification": "Visual pass: earned grave/tree place cutaways without bodies or names, current Kiyo continuing ordinary work, print-free."
+}
