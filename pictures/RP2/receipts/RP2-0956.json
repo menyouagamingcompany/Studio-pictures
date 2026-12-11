@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0956",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0956.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ae798bc4f32f4b78c91ded44686f8a04f5343c821ba49dd5e3158bb369f30157",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a4676d72-4ec8-4ada-ae08-ff313b5dd9d9",
+  "source_generation_receipt": {
+    "id": "exec-a4676d72-4ec8-4ada-ae08-ff313b5dd9d9",
+    "source": "/workspace/generated_images/exec-a4676d72-4ec8-4ada-ae08-ff313b5dd9d9.png",
+    "sha256": "4b89b4847c0768920380b2503d3ce90bc95fdee36ec5ef799a04cc0c76d2ad7e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:14:48.754054+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 88,
+  "verification": "Visual pass: train memory and unspoken current knowledge; violet hypothetical Kiyo approach distinct, print-free."
+}
