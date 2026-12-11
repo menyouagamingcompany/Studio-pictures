@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0942",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0942.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "612badc6a10a9bd1e89a498820e039f9c6d77c15b0c996284b9df37db0d47ebe",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6d2677c1-6585-446a-a938-4feb787cdc01",
+  "source_generation_receipt": {
+    "id": "exec-6d2677c1-6585-446a-a938-4feb787cdc01",
+    "source": "/workspace/generated_images/exec-6d2677c1-6585-446a-a938-4feb787cdc01.png",
+    "sha256": "7e10750dfa91d99b8ed90e59eaaf4cc832db2434d11392364229b1bb57005e81",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:03:01.000633+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 73,
+  "verification": "Visual pass: Kiyo attentive not agreeing, varied room/hand/face coverage, pestle down, no print."
+}
