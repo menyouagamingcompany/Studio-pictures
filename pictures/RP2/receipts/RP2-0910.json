@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0910",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0910.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c95aec11bb87cd7f68088983e6e07ef0980b7c1c03eacdab097f7a7cc35b33e9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4edf2e67-d8bc-456b-b5be-6eb7314c567f",
+  "source_generation_receipt": {
+    "id": "exec-4edf2e67-d8bc-456b-b5be-6eb7314c567f",
+    "source": "/workspace/generated_images/exec-4edf2e67-d8bc-456b-b5be-6eb7314c567f.png",
+    "sha256": "f46d64672890fb4eaa9b6bf9f1117fb6ca53077dde58f97fb9c9e45ea2c66144",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:37:07.646643+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 40,
+  "verification": "Visual pass: present boy and grey past-life memory separated, matched identities, no print."
+}
