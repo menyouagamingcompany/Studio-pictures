@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0669",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0669.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "303b5b0afed48a5bdaec25bf30bdefad5b1341369933774d8758a4ba55388293",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-22da1dfb-7228-4725-9e18-51a97398a45c",
+  "source_generation_receipt": {
+    "id": "exec-22da1dfb-7228-4725-9e18-51a97398a45c",
+    "source": "/workspace/generated_images/exec-22da1dfb-7228-4725-9e18-51a97398a45c.png",
+    "sha256": "803039b7e4050bf7f810568ca9faf36dccb3bec31acc313a7852d967bfc2cfad",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:47:44.486982+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Visually reviewed: telling begins in present room, boy both blue eyes awake naturally, Kiyo lowered gaze, no premature memory."
+}

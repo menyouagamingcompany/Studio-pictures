@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0668",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0668.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "26d824efa5a1a59db29f534da044ab45006a8c23690901a0b5b172999764e6d0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4b75be0d-8f20-4867-a276-72a002591c84",
+  "source_generation_receipt": {
+    "id": "exec-4b75be0d-8f20-4867-a276-72a002591c84",
+    "source": "/workspace/generated_images/exec-4b75be0d-8f20-4867-a276-72a002591c84.png",
+    "sha256": "e336714daa38fa7b0327b988f8a04ee51d842c98e2e4172c05a005a0463f8b26",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:46:57.010729+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 31,
+  "verification": "Visually reviewed: Kiyo ends warning across candle, no arrivals, closed-eyed boy, print-free."
+}

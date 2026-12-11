@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0667",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0667.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "33f7d6a24cc8449af9c87fa1ac704fd7b4bbf0315b569fbbb7144ef9c92a7098",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a2c03163-428e-4d81-8843-3c3e850e5fcc",
+  "source_generation_receipt": {
+    "id": "exec-a2c03163-428e-4d81-8843-3c3e850e5fcc",
+    "source": "/workspace/generated_images/exec-a2c03163-428e-4d81-8843-3c3e850e5fcc.png",
+    "sha256": "8f6972788173e114a552ab818824ba4bd80e0cd8712a898dc974c9cf20318a66",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:46:12.173323+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Visually reviewed: candle and still hands carry warning, no invented literal watcher, boy closed eyes."
+}
