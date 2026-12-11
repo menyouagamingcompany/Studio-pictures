@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0244",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0244.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "239a536288e987cf83f1e39deda100b496f013351867c97a72f808218b20c4fa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c613894f-517b-4a80-b178-d85af4ea480f",
+  "source_generation_receipt": {
+    "id": "exec-c613894f-517b-4a80-b178-d85af4ea480f",
+    "source": "/workspace/generated_images/exec-c613894f-517b-4a80-b178-d85af4ea480f.png",
+    "sha256": "3a287f454b4f80a7af56be53b4c5800ba2220d450a37d55da958b1edbb860dd4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:42:18.429653+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 146,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo long downward look hands remain folded ordinary black eyes no text."
+}

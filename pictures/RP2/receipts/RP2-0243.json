@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0243",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0243.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8140ea0e9388c0a6db5f6c5574c1eac8498509113fed665b14b226e9b72ffdd0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4ec2511b-9098-44ff-9995-f8768da015d5",
+  "source_generation_receipt": {
+    "id": "exec-4ec2511b-9098-44ff-9995-f8768da015d5",
+    "source": "/workspace/generated_images/exec-4ec2511b-9098-44ff-9995-f8768da015d5.png",
+    "sha256": "7cb3063ef2cea2cda5c2c3b9d9fa6bf4a872f03f94c36bc78d9304e3ea63f10b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:38:41.367607+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 143,
+  "verification": "Decoded and dimensions verified; visually reviewed: Upper left heart edge black arcs under opened short placket two natural hands no text."
+}

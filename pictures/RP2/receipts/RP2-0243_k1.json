@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0243",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0243_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "def22ea3160596c618bef8c1bfc93ffd054a7cb8e804dd485cf03e97672c7c38",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b9a54655-05dd-4985-a6e4-b5edff4e2ea7",
+  "source_generation_receipt": {
+    "id": "exec-b9a54655-05dd-4985-a6e4-b5edff4e2ea7",
+    "source": "/workspace/generated_images/exec-b9a54655-05dd-4985-a6e4-b5edff4e2ea7.png",
+    "sha256": "d2796699db6dc6590277ccab6358c8640552594b8f592c7ab629e3cd76ab1669",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:39:10.509439+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 144,
+  "verification": "Decoded and dimensions verified; visually reviewed: Anchored initial cel fingers at closed button no seal visible no text."
+}

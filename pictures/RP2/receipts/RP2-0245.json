@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0245",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0245.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "da69974efe84fe3492f42b2501c70c5ff0bfa3ed5db25a36ad8769f9602f56b1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-48456042-1062-45ec-81e5-0792831b6ee8",
+  "source_generation_receipt": {
+    "id": "exec-48456042-1062-45ec-81e5-0792831b6ee8",
+    "source": "/workspace/generated_images/exec-48456042-1062-45ec-81e5-0792831b6ee8.png",
+    "sha256": "b2019651d7ce35929e3188344537d40cf954442352ecc3112cdf47f1e64e6b34",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:43:03.093335+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 147,
+  "verification": "Decoded and dimensions verified; visually reviewed: Held continuity table boy south left seal edge Kiyo north right hands folded no reach single candle no text."
+}
