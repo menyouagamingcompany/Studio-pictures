@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0202",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0202.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "72b55734cdc3d2079637901370e144559abd3a3f639c90a834070fb42a8ea12a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-92daf42e-7daf-433c-8a4e-671e8a7ff96e",
+  "source_generation_receipt": {
+    "id": "exec-92daf42e-7daf-433c-8a4e-671e8a7ff96e",
+    "source": "/workspace/generated_images/exec-92daf42e-7daf-433c-8a4e-671e8a7ff96e.png",
+    "sha256": "dda806875c39cda776f936fa2af8a4ac593e753bf7b1d6a63f04ce280bda539a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:58:01.092695+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 92,
+  "verification": "Decoded and dimensions verified; visually reviewed: SAGE empty blue gold pane beside silent kneeling boy south screen interior correct no symbols text."
+}

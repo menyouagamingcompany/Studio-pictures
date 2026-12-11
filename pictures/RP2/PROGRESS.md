@@ -210,3 +210,6 @@ DONE RP2-0200 | scope B | receipt receipts/RP2-0200.json | JPEG q90 1920x1080 ve
 DONE RP2-0056 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0056.json | included ImageGen only | scope A
 DONE RP2-0057 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0057.json | included ImageGen only | scope A
 DONE RP2-0058 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0058.json | included ImageGen only | scope A
+DONE RP2-0201 | scope B | receipt receipts/RP2-0201.json | JPEG q90 1920x1080 verified | included ImageGen generation 91
+DONE RP2-0202 | scope B | receipt receipts/RP2-0202.json | JPEG q90 1920x1080 verified | included ImageGen generation 92
+DONE RP2-0203 | scope B | receipt receipts/RP2-0203.json | JPEG q90 1920x1080 verified | included ImageGen generation 93

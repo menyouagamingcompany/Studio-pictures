@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0201",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0201.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0fecf8385721e3b661a74d03cb6e0659f088af8377c5330a0734fcf6b6370a09",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-17e14108-24f0-4c21-95b8-363891bb4d72",
+  "source_generation_receipt": {
+    "id": "exec-17e14108-24f0-4c21-95b8-363891bb4d72",
+    "source": "/workspace/generated_images/exec-17e14108-24f0-4c21-95b8-363891bb4d72.png",
+    "sha256": "f69f1e26e21d5176fac2512148a875287b6586334b6eef3bd694967e3cd9100d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:57:19.426706+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 91,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo finishes unnoticed furniture lesson boy thinks at compact table tatami stable seats no text."
+}
