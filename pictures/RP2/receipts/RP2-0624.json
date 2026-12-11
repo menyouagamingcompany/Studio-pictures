@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0624",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0624.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "21e05f5c330d4f08ea751d59d99e9e4760025fd1690a765c3c5352d4ce06a4dd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a777252e-4fd6-43eb-879c-36bf70dd24d3",
+  "source_generation_receipt": {
+    "id": "exec-a777252e-4fd6-43eb-879c-36bf70dd24d3",
+    "source": "/workspace/generated_images/exec-a777252e-4fd6-43eb-879c-36bf70dd24d3.png",
+    "sha256": "6ea6d43225f5d0c3c970af8307df52f28b930824ff271e4a49fcaefd59445b89",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:48:17.946965+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 105,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke finishes second choice, plane held ready, boy at back."
+}
