@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0777",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0777.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6d9c3eef364e5d554942c382e12887c565ae47318e75d0e3027eb55274e06bc5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fb5d5b2c-00e5-406b-b73c-f4bb28430f0d",
+  "source_generation_receipt": {
+    "id": "exec-fb5d5b2c-00e5-406b-b73c-f4bb28430f0d",
+    "source": "/workspace/generated_images/exec-fb5d5b2c-00e5-406b-b73c-f4bb28430f0d.png",
+    "sha256": "4ead2ff2e4daed9223c08656885c43e598d42b315b7cdf7124bea0628e66b31b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:56:32.834981+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Visual pass: hidden seated closed-eye child, exactly one blank SAGE window and one partial cat, no visitor reveal/text."
+}

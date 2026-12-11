@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0778",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0778.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ba15200b77a89f9aaab1b69cf84f444c3621f24b16046fd387d988fb9933f02c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4de1e1e0-6106-4545-9210-8ab317828f6d",
+  "source_generation_receipt": {
+    "id": "exec-4de1e1e0-6106-4545-9210-8ab317828f6d",
+    "source": "/workspace/generated_images/exec-4de1e1e0-6106-4545-9210-8ab317828f6d.png",
+    "sha256": "408b8edc6531fa70b9bdf4ceca288affcba4f8991a77fa58d79346c3a620ee4a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:57:23.737722+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Visual pass: Kiyo slides outer door, visitor still cropped, front brazier east box west cloth shelf anchored, no print."
+}

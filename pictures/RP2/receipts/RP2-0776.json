@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0776",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0776.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b46f260e7c80f1acb9f01a07668c108afe48c921196722ae200fd652ee8084cf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d21105d3-d937-4961-b820-d5142d4e7876",
+  "source_generation_receipt": {
+    "id": "exec-d21105d3-d937-4961-b820-d5142d4e7876",
+    "source": "/workspace/generated_images/exec-d21105d3-d937-4961-b820-d5142d4e7876.png",
+    "sha256": "1cc385d0103cafe74953d690a7ca1f48675902732b7c40de5a1236c3e8553fb7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:55:57.188021+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Visual pass: subjective cool sensing rim brighter on one cat, boy eyes closed aura suppressed, paper opaque and no print."
+}
