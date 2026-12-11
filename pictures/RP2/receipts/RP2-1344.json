@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1344",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1344.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a1d8da2f3c24c1bd80d4c10894d9563c2816c05a43ba3a901d828802fc19242f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3d9065b6-d4ea-4dd6-9dd9-bc670980c8a6",
+  "source_generation_receipt": {
+    "id": "exec-3d9065b6-d4ea-4dd6-9dd9-bc670980c8a6",
+    "source": "/workspace/generated_images/exec-3d9065b6-d4ea-4dd6-9dd9-bc670980c8a6.png",
+    "sha256": "40476444b7282da4c648125d984445f4e695371aa96b7581ac8f5d3f5875b7d8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:19:19.966340+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 34,
+  "verification": "Visual pass: determined quiet reply close-up, pale blue eyes grey shirt, same open raised garden window; no print."
+}

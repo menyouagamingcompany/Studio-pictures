@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1343",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1343.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1eccbede2655f160eb282b8246c6100c32094c4e9644dca3d281223118ca958e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-30a2064a-59cd-4de6-9cca-6c8ab2c4d26f",
+  "source_generation_receipt": {
+    "id": "exec-30a2064a-59cd-4de6-9cca-6c8ab2c4d26f",
+    "source": "/workspace/generated_images/exec-30a2064a-59cd-4de6-9cca-6c8ab2c4d26f.png",
+    "sha256": "db4da31ef9aaf936ac30e09c4fa456582b81139c321063e045ed2624d517a89d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:18:40.610140+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 33,
+  "verification": "Visual pass: boy listens at raised open sill, one empty Sage window, blue eyes and grey pajamas, no print."
+}
