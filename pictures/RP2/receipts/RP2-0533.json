@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0533",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0533.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9453ad05bd2916e22ee975b11e1382e56b31769bcd9e1aa4db96cca2385d5811",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a08d08f6-0c5f-459e-b07d-a9cc4edc36bc",
+  "source_generation_receipt": {
+    "id": "exec-a08d08f6-0c5f-459e-b07d-a9cc4edc36bc",
+    "source": "/workspace/generated_images/exec-a08d08f6-0c5f-459e-b07d-a9cc4edc36bc.png",
+    "sha256": "cf61c2d0fe3db9160151c957c59f4d93077b0bc7b13db78581b2f3f4085e683f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:28:36.908209+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 123,
+  "verification": "Decoded and dimensions verified; visually reviewed: You said four quiet hands on thighs no counting gesture."
+}

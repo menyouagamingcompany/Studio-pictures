@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0534",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0534.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f8d465795a738b2ea5ac73191a86851e26969c75273716b79a5ccfe1896e291a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-37b9d411-ccb1-4b6d-aa95-e6d40910e633",
+  "source_generation_receipt": {
+    "id": "exec-37b9d411-ccb1-4b6d-aa95-e6d40910e633",
+    "source": "/workspace/generated_images/exec-37b9d411-ccb1-4b6d-aa95-e6d40910e633.png",
+    "sha256": "604b2949ec6c4d232e702c2afb34bebca4fb4a02517b034e4b27b0cb9063c519",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:28:37.053357+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 124,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo long pause closed mouth downcast normal eyes no reveal."
+}
