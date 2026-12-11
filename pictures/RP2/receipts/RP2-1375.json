@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1375",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1375.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bb5af03d1a0e4afe8eca16a93fd19d1fdfc87bb3445626232cc345001b060704",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e77a808c-a2cf-4419-9aee-6d39af991087",
+  "source_generation_receipt": {
+    "id": "exec-e77a808c-a2cf-4419-9aee-6d39af991087",
+    "source": "/workspace/generated_images/exec-e77a808c-a2cf-4419-9aee-6d39af991087.png",
+    "sha256": "426e4a61caeab316e310292878dbfbbe2cf271ecdf4c92aece0a248eccc070a8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:48:26.505981+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 74,
+  "verification": "Visual pass: Kenji speaks brief permission to departing single cat, same night lamp and clothes; no print."
+}

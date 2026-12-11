@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1376",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1376.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "10aaef9cfa6421dbffc6e196abe7636d343dc0d900dee48566cff36f45fa5643",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7376b0f4-d898-42ee-bece-4b1bf7f053b9",
+  "source_generation_receipt": {
+    "id": "exec-7376b0f4-d898-42ee-bece-4b1bf7f053b9",
+    "source": "/workspace/generated_images/exec-7376b0f4-d898-42ee-bece-4b1bf7f053b9.png",
+    "sha256": "4fec8b8a3ee789c741363fcb9d74dcc05bd8fedc56662456d06fd32559195f83",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:49:13.925933+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 75,
+  "verification": "Visual pass: Kenji states road closed toward empty junction, same folded arms lamp and costume, no print."
+}

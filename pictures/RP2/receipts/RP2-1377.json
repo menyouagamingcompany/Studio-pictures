@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1377",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1377.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5ef2b601ca3a2038f14fbf6f24046bf89987acf8046892b47ade4656ec01e150",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-343341be-4933-4715-bdee-3b74a57c401d",
+  "source_generation_receipt": {
+    "id": "exec-343341be-4933-4715-bdee-3b74a57c401d",
+    "source": "/workspace/generated_images/exec-343341be-4933-4715-bdee-3b74a57c401d.png",
+    "sha256": "1d22e864defebf4422935207303c93b5a8f4dccc93d9dc561beb222ca4373722",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:49:48.401275+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 76,
+  "verification": "Visual pass: human boy resumes running past next house, faint smoke behind no cat or Kenji line of sight, print-free."
+}
