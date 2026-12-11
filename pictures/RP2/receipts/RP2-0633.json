@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0633",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0633.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ea96bcee887f609d30d6de94f6d6652b41935ea73501f0d9ad00f72b661a5e2a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0e4793d9-3a51-4d5c-9a24-e4c8d196354c",
+  "source_generation_receipt": {
+    "id": "exec-0e4793d9-3a51-4d5c-9a24-e4c8d196354c",
+    "source": "/workspace/generated_images/exec-0e4793d9-3a51-4d5c-9a24-e4c8d196354c.png",
+    "sha256": "c1d342a8833756e58960f53d5bd0e3eda008d0d714af9f423a2114c5c03471c1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:59:25.034573+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 116,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke says nobody could prove it, never turning."
+}

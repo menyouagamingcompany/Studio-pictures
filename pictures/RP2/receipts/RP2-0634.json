@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0634",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0634.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "22bdd366d27152f1aff5d097e247e1e7bb73170b802c26e2a92229fc9951b42b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-68d9e9d0-d8e2-4310-939d-06a63f0f41d0",
+  "source_generation_receipt": {
+    "id": "exec-68d9e9d0-d8e2-4310-939d-06a63f0f41d0",
+    "source": "/workspace/generated_images/exec-68d9e9d0-d8e2-4310-939d-06a63f0f41d0.png",
+    "sha256": "3592d7445f1e0fdd64193d655ff355cd69e28936839b933bf8a8ba2bcb217346",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:59:25.481627+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 117,
+  "verification": "Decoded and dimensions verified; visually reviewed: Three-digit left hand still flat beside stopped plane."
+}
