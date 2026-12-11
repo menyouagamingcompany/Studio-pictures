@@ -76,3 +76,7 @@
 {"attempt": 76, "slot": "RP2-1276", "source": "/workspace/generated_images/exec-f4661c96-6217-4fe5-9480-c0825b5ea9cf.png", "status": "accepted", "included_imagegen_only": true}
 {"attempt": 77, "slot": "RP2-1277", "source": "/workspace/generated_images/exec-c58e2d43-4983-4eb6-8b22-e5f3e6504033.png", "status": "accepted", "included_imagegen_only": true}
 {"attempt": 78, "slot": "RP2-1278", "source": "/workspace/generated_images/exec-dae510e3-0bbb-4101-aef7-101069801277.png", "status": "accepted", "included_imagegen_only": true}
+{"attempt": 79, "slot": "RP2-1279", "source": "/workspace/generated_images/exec-30300fd7-2a58-4b83-8357-8d902a8587e0.png", "status": "superseded", "reason": "Generated empty visible pillow; tighter knees-only composition needed to keep boy off crop", "included_imagegen_only": true}
+{"attempt": 80, "slot": "RP2-1279", "source": "/workspace/generated_images/exec-9b4b43c3-13d8-411b-abb8-761564365028.png", "status": "accepted", "included_imagegen_only": true}
+{"attempt": 81, "slot": "RP2-1280", "source": "/workspace/generated_images/exec-8b450987-9a9c-4ccd-9519-ed8d2ef5ef7f.png", "status": "accepted", "included_imagegen_only": true}
+{"attempt": 82, "slot": "RP2-1281", "source": "/workspace/generated_images/exec-f486acd6-e597-4878-87da-f04e5c12719c.png", "status": "accepted", "included_imagegen_only": true}

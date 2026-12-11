@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1280",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1280.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0011eb829eb71bfe529d8ab82a0c09d16b79629f9bd6bb624fbeaac8e8dccac9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8b450987-9a9c-4ccd-9519-ed8d2ef5ef7f",
+  "source_generation_receipt": {
+    "id": "exec-8b450987-9a9c-4ccd-9519-ed8d2ef5ef7f",
+    "source": "/workspace/generated_images/exec-8b450987-9a9c-4ccd-9519-ed8d2ef5ef7f.png",
+    "sha256": "aa2dd10a006eceb632422251db3fad698e268e58ce5ec73671e9ef62cd7c09fb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:54:21.511370+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 81,
+  "verification": "Visual pass: boy dry corrective reply from pillow, pale blue eyes grey sleepwear tucked sparrow quilt consistent, no print."
+}

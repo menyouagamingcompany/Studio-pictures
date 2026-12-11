@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1281",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1281.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c48734d5bbe2591f5d93f366215cedb03e9e3c97a4ff3212fdb232445a031866",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f486acd6-e597-4878-87da-f04e5c12719c",
+  "source_generation_receipt": {
+    "id": "exec-f486acd6-e597-4878-87da-f04e5c12719c",
+    "source": "/workspace/generated_images/exec-f486acd6-e597-4878-87da-f04e5c12719c.png",
+    "sha256": "548227b1c29aec658b2f4283cd7e735bd6818c46e8c6057428c2845d18c8bbe2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:55:14.869227+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 82,
+  "verification": "Visual pass: Kiyo dry acknowledgement to boy, unsmiling correct faces sleepwear quilt no glow print."
+}

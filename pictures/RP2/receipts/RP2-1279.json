@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1279",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1279.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4986690d60389857ba6834f72b66c26d428ec0e3a25aec986928f1d0a78bd763",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9b4b43c3-13d8-411b-abb8-761564365028",
+  "source_generation_receipt": {
+    "id": "exec-9b4b43c3-13d8-411b-abb8-761564365028",
+    "source": "/workspace/generated_images/exec-9b4b43c3-13d8-411b-abb8-761564365028.png",
+    "sha256": "04cdfc44edbb444748492f10896acc7254ed2f8b88131cafd9bf59ab2cc9ce5e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:53:35.815331+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 80,
+  "verification": "Visual pass: perfectly steady kneeling knees and spotted hands tight insert, no empty bed or actual injury, no print."
+}
