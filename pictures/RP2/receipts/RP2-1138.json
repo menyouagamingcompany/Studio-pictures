@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1138",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1138.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "25bbf7f9c598dfc17c13e55de68f41d928ebb62a04ea0095598356db60c40b83",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bc8509f7-4da2-4791-8008-9d3c745eb18a",
+  "source_generation_receipt": {
+    "id": "exec-bc8509f7-4da2-4791-8008-9d3c745eb18a",
+    "source": "/workspace/generated_images/exec-bc8509f7-4da2-4791-8008-9d3c745eb18a.png",
+    "sha256": "56cd3df892c000832001336a1feda70dd3b43b0e4aec25bedcee15a54a2711ec",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:13:16.365822+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Visual pass: Daisuke naming former unit mate, grey shirt no apron, present workshop no Kenji added, print free."
+}

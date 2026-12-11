@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1139",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1139.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a9b4d5898c1e66e9079faad1712513a5db98033c6c0c1040d8b65a50d75f751b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-293cbfb5-a3ce-4832-9d91-cb3feba5662f",
+  "source_generation_receipt": {
+    "id": "exec-293cbfb5-a3ce-4832-9d91-cb3feba5662f",
+    "source": "/workspace/generated_images/exec-293cbfb5-a3ce-4832-9d91-cb3feba5662f.png",
+    "sha256": "2a537740598a48d7c14382624af7c69a559e9c49c5b65f8d8e59b88e1f52078c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:13:16.612463+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Visual pass: Daisuke door remark with workshop frame prop, apron folded and not worn, no print."
+}

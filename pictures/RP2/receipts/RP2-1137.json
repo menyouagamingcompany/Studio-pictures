@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1137",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1137.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4d5fb78ac39a2deab5f902296b67cddf37186c266fb749b3b5a393edc32db0af",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-51f3ea0c-8b71-40e1-a67d-67e4a37498de",
+  "source_generation_receipt": {
+    "id": "exec-51f3ea0c-8b71-40e1-a67d-67e4a37498de",
+    "source": "/workspace/generated_images/exec-51f3ea0c-8b71-40e1-a67d-67e4a37498de.png",
+    "sha256": "46057a2cfc69899db08ba184b9ed44aaa981154f96ff63343806f0f899ecc20a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:12:27.301701+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 27,
+  "verification": "Visual pass: child mentions corner from workshop, father grey shirt apron folded, no actual Kenji, print free."
+}
