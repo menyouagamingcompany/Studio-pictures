@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1144",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1144.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d5e54799924903a6d865017e76e877f7b32bd1b60b3b121c43d96b4fb2de1e1c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5042c4c5-8236-40c2-8274-7a7861c08c55",
+  "source_generation_receipt": {
+    "id": "exec-5042c4c5-8236-40c2-8274-7a7861c08c55",
+    "source": "/workspace/generated_images/exec-5042c4c5-8236-40c2-8274-7a7861c08c55.png",
+    "sha256": "af4139c102a1b5ebd02d16116f35af63ae40f63f839f71ab646ff01432e5e5c4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:18:52.195216+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 34,
+  "verification": "Visual pass: Daisuke acknowledges boundary, jacket over grey no apron, print free."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1145",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1145.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1787b3455f6ac38ddb367d3eeb07a3524dd8665f3dbb0ac365403087bae2d32f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-de758cc3-ab19-4021-aac8-25d9a5b35d63",
+  "source_generation_receipt": {
+    "id": "exec-de758cc3-ab19-4021-aac8-25d9a5b35d63",
+    "source": "/workspace/generated_images/exec-de758cc3-ab19-4021-aac8-25d9a5b35d63.png",
+    "sha256": "e10e07290cfb12bd091f5639f751728347c1acbd453293a8b8ed030f3c35b8b5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:18:52.481795+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 35,
+  "verification": "Visual pass: closing workshop two-shot with apron on bench and jacket worn, no early street meeting, no print."
+}
