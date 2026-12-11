@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0800",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0800.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "891942132dabf4b82e90c9e576a6efafbb38c9df9a3ea076a55704ccff0151b7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-33ef1978-fe35-4a04-a506-1862caf42ca0",
+  "source_generation_receipt": {
+    "id": "exec-33ef1978-fe35-4a04-a506-1862caf42ca0",
+    "source": "/workspace/generated_images/exec-33ef1978-fe35-4a04-a506-1862caf42ca0.png",
+    "sha256": "c98a9ded315d229fbbf943a9e3d4664c690fc4c3938874a5e2218e73d8ccd001",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:15:51.660156+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 52,
+  "verification": "Visual pass: remembered care anchored to held wash tools, no literal changed eye or technique, print-free."
+}
