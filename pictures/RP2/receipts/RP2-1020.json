@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1020",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1020.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a59069a34cc3217115f7aa14871281eb49ec963926e3634b4534e52d14e45990",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2bb1b9ef-0b4e-4805-a89b-f95d24935641",
+  "source_generation_receipt": {
+    "id": "exec-2bb1b9ef-0b4e-4805-a89b-f95d24935641",
+    "source": "/workspace/generated_images/exec-2bb1b9ef-0b4e-4805-a89b-f95d24935641.png",
+    "sha256": "a4b2921e637c1c0b57f065956512d9d24a2b870ff41aaf31bbc0c0c5bb65dc60",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:06:28.134391+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Visual pass: cool memory child behind opaque screen and Shisui only silhouette, single cat, no print."
+}
