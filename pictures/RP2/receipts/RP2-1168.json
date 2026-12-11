@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1168",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1168.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3152a485857ce8e47bbdbbde5dbd9185df47cfcfbe41d13bd949b412ed4d939a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7ad56df7-8a03-4e76-a4c6-77e658973cba",
+  "source_generation_receipt": {
+    "id": "exec-7ad56df7-8a03-4e76-a4c6-77e658973cba",
+    "source": "/workspace/generated_images/exec-7ad56df7-8a03-4e76-a4c6-77e658973cba.png",
+    "sha256": "f80c808b6a1b7ab0549c164932cc6d649580f6bd029523be3ea143fe060b7321",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:39:41.204048+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Visual pass: exactly two police approaching distantly on main road no pursuit, approved uniforms evening, no print."
+}

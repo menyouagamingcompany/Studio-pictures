@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1169",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1169_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5f073f6c2ede9bdd511fe8e316d0829a7e2b5d0e79a294c2dae069889580a611",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d7179a97-0d29-4c19-a25d-dbe3750660b6",
+  "source_generation_receipt": {
+    "id": "exec-d7179a97-0d29-4c19-a25d-dbe3750660b6",
+    "source": "/workspace/generated_images/exec-d7179a97-0d29-4c19-a25d-dbe3750660b6.png",
+    "sha256": "697fe3f5e85376b062fb28244504d1a9c079867b4b7270dab39f5f63ddd3d0f0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:43:57.430003+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 61,
+  "verification": "Visual pass: two officers coming straight, boy turns with held hand and bundle, fixed junction camera cast scale, no print."
+}

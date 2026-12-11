@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1169",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1169.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "847f4b9ada1493c2092ba5759ad58fa31a88f8fa53b494131dc850c7ea3cfade",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-98bcd804-c0b2-4b61-a17c-d27727e34908",
+  "source_generation_receipt": {
+    "id": "exec-98bcd804-c0b2-4b61-a17c-d27727e34908",
+    "source": "/workspace/generated_images/exec-98bcd804-c0b2-4b61-a17c-d27727e34908.png",
+    "sha256": "3569c800b3b371ed6ab91f0eff353ba781f6dd5344efa3d41ec2559422349733",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:43:09.166601+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 60,
+  "verification": "Visual pass: hand taken at lane mouth, bundle left arm, two police behind from gate direction, corrected road geography locked, no print."
+}

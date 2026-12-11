@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1169",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1169_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bd00193bd60bfae97ce6c91902aafab0b9a48f7ab0595f08da90ba8290f636bf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9eb8a85a-d4cd-4054-9cf2-ce6e799c8e07",
+  "source_generation_receipt": {
+    "id": "exec-9eb8a85a-d4cd-4054-9cf2-ce6e799c8e07",
+    "source": "/workspace/generated_images/exec-9eb8a85a-d4cd-4054-9cf2-ce6e799c8e07.png",
+    "sha256": "8b93839eda2f3648783f0a4d381393be795d63fffaef3937c70fda90d8dc5c38",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:43:57.721673+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 62,
+  "verification": "Visual pass: pair entering same right lane handhold and bundle retained, officers stay on main road, camera background anchored, no print."
+}

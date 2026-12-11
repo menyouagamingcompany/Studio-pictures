@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1167",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1167.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7f0074f6182c481c5dfddd77ee63a2b7369851ceec41bfc8af6e0f15862ae9c9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2cf5a3af-1592-4d61-88d0-0cca7bbcb804",
+  "source_generation_receipt": {
+    "id": "exec-2cf5a3af-1592-4d61-88d0-0cca7bbcb804",
+    "source": "/workspace/generated_images/exec-2cf5a3af-1592-4d61-88d0-0cca7bbcb804.png",
+    "sha256": "b27287eacbb3abce070e5cbf1acd6527ee2f93f9a5d29fec76d2046f1a46a1f6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:39:40.920970+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 57,
+  "verification": "Visual pass: feet stopped at corner same bundle and shawl, no officers or premature turn, print free."
+}
