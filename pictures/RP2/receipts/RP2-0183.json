@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0183",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0183.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "062c7b69562d2d9ca0b9a8fd6983cbc7f20b3f5c414be4e2d84d79994b5b2c68",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8525c232-b8f1-416d-809a-1cf8fc7edf1f",
+  "source_generation_receipt": {
+    "id": "exec-8525c232-b8f1-416d-809a-1cf8fc7edf1f",
+    "source": "/workspace/generated_images/exec-8525c232-b8f1-416d-809a-1cf8fc7edf1f.png",
+    "sha256": "fef0cdb92f5801d6143509b087dc5ad052ede84dc889c353b4f04714728269a0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:40:14.718817+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 69,
+  "verification": "Decoded and dimensions verified; visually reviewed: Present lateral table two-shot Kiyo warns why, stable north/south seats candle and models no text."
+}

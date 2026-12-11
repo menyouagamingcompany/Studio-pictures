@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0184",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0184.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fbd6a98c282a6bae188d6cb23293e6bc9a58d14e779eecd6db6999544c69ae69",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-838bad73-978c-4c59-a1e8-4ebea9763814",
+  "source_generation_receipt": {
+    "id": "exec-838bad73-978c-4c59-a1e8-4ebea9763814",
+    "source": "/workspace/generated_images/exec-838bad73-978c-4c59-a1e8-4ebea9763814.png",
+    "sha256": "c6942195a3b63bc96244b285399c46fe8a0d2a82e78967e76e9ba82eb51a98df",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:40:47.019411+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 70,
+  "verification": "Decoded and dimensions verified; visually reviewed: Quiet listening boy mouth closed chastened, south screen correct blue eyes white hair, no text."
+}

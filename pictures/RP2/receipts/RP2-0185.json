@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0185",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0185.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "943b16aebfe28ad7e0f0a060fd4ab05e438fa7f2158f6d33373cf1d7b5a582e4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2a20e6df-dfef-4921-b8a0-b3e82a945d97",
+  "source_generation_receipt": {
+    "id": "exec-2a20e6df-dfef-4921-b8a0-b3e82a945d97",
+    "source": "/workspace/generated_images/exec-2a20e6df-dfef-4921-b8a0-b3e82a945d97.png",
+    "sha256": "d83f9506c09e74f22cbd36547cc377c4f2cdf9a6d7da54bc2f26f846525bf62f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:41:25.346220+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 71,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo quietly warns someone reads everything, same north seat folded spotted hands ordinary eyes no text."
+}
