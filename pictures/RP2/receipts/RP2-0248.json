@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0248",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0248.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "e6267521b6d6ae8f843176bf07cd32f75463ae772ce07ca187e32631b9262f0c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-da3f487b-41c8-4038-b2ff-04a230b76a8a",
+  "source_generation_receipt": {
+    "id": "exec-da3f487b-41c8-4038-b2ff-04a230b76a8a",
+    "path": "/workspace/generated_images/exec-da3f487b-41c8-4038-b2ff-04a230b76a8a.png",
+    "sha256": "bdf1d3483a94d6d2a4f3ca12d3fe8bf5ef79d49ca97332f21926fdd5a06c9ede"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 3,
+  "verified_utc": "2026-12-11T16:44:58.129188+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Terse questioning close-up of Kiyo; correct grey bun, lined face and black kimono; blank jar tags; no text.",
+    "print_free": true
+  }
+}

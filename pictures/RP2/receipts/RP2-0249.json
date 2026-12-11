@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0249",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0249.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "c52889411d47c8f33d70190a06fb12ee44a3eaae06404b48a331d6657433ca68",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-df565694-ccf8-486c-8681-16f786056cd5",
+  "source_generation_receipt": {
+    "id": "exec-df565694-ccf8-486c-8681-16f786056cd5",
+    "path": "/workspace/generated_images/exec-df565694-ccf8-486c-8681-16f786056cd5.png",
+    "sha256": "d1d11b22e85280a019c067b9933eabebde7fa1bef6417468d248952b9ecdf388"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 4,
+  "verified_utc": "2026-12-11T16:44:58.299882+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Sepia memory insert of old manual and ink with small white-haired child; no readable text.",
+    "print_free": true
+  }
+}

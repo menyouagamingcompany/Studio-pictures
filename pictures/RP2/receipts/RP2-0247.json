@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0247",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0247.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "06ed7420306bce3a8cfa5628e209b9020ed554523888770b3dcb2ad49fbba10b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c6b35664-0c9f-4331-91fb-ac57f7e63d5e",
+  "source_generation_receipt": {
+    "id": "exec-c6b35664-0c9f-4331-91fb-ac57f7e63d5e",
+    "path": "/workspace/generated_images/exec-c6b35664-0c9f-4331-91fb-ac57f7e63d5e.png",
+    "sha256": "8aafeddbbd966903be22089cd9efd2ffc1a82e45e118360ed664016386a6e9ce"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 2,
+  "verified_utc": "2026-12-11T16:44:57.976662+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Rimuru answers with calm pale blue eyes; Kiyo shoulder foreground, collar open seal edge; no text.",
+    "print_free": true
+  }
+}
