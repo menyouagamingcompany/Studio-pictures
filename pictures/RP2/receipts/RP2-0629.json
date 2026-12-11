@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0629",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0629.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4537c410764e41153a2ab7d4f5467bc6554f3cb48df729efeec8c8d1a141b94e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-63f1ca9e-03a5-4fcb-b348-a891535e3109",
+  "source_generation_receipt": {
+    "id": "exec-63f1ca9e-03a5-4fcb-b348-a891535e3109",
+    "source": "/workspace/generated_images/exec-63f1ca9e-03a5-4fcb-b348-a891535e3109.png",
+    "sha256": "36ca5c5fabe00eae4986ee86970b10e87c4b8347da5cfca7cc919154e1057acb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:55:57.144534+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 112,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke continues last planing stroke, road now empty."
+}

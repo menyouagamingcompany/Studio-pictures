@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0630",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0630.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "769e62a32a89828dc5d45b2ad8cad1956be909ea375e9e95db86a8ec8e59feb6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d9acb99e-fdf5-4b53-9bb5-fbc36e45b0fc",
+  "source_generation_receipt": {
+    "id": "exec-d9acb99e-fdf5-4b53-9bb5-fbc36e45b0fc",
+    "source": "/workspace/generated_images/exec-d9acb99e-fdf5-4b53-9bb5-fbc36e45b0fc.png",
+    "sha256": "63d44286fa101bf1a3fc6a4d04bada0e49069985856218e9194c44e8dc03b12f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:55:57.499947+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 113,
+  "verification": "Decoded and dimensions verified; visually reviewed: Second stop; both hands flat, left exactly three digits."
+}
