@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0295",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0295.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "de0c58192d431a8759c025a27f1dfe4137f45cb1e2f0568aac7f8885f9727018",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2c92d6fe-d092-4978-addd-d79d994ff3ea",
+  "source_generation_receipt": {
+    "id": "exec-2c92d6fe-d092-4978-addd-d79d994ff3ea",
+    "path": "/workspace/generated_images/exec-2c92d6fe-d092-4978-addd-d79d994ff3ea.png",
+    "sha256": "2f3e898f7645d0d41c1b6515e9d9b0ff030befffa79758464545e330e113b287"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 54,
+  "verified_utc": "2026-12-11T17:34:30.158223+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Close insert of Kiyo spotted wrist grinding herbs with wooden pestle and grey mortar, boy watching, no text.",
+    "print_free": true
+  }
+}

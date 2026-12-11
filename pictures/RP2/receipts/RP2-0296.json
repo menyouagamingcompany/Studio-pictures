@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0296",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0296.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "2d8b4ff6a5c07388faf3586538bd5f79a05e6c30c9d8c18aa67e816744fb7ef6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ae3b710d-2e5e-41b8-b9ad-ff1e59b45c9a",
+  "source_generation_receipt": {
+    "id": "exec-ae3b710d-2e5e-41b8-b9ad-ff1e59b45c9a",
+    "path": "/workspace/generated_images/exec-ae3b710d-2e5e-41b8-b9ad-ff1e59b45c9a.png",
+    "sha256": "94f2a6224d3d3fad3f8ddb890590e039462de4112dca1566973bd40b94bd704b"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 55,
+  "verified_utc": "2026-12-11T17:34:30.447599+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy gaze follows grinding wrist, right red with single tomoe left blue, same props and room; no text.",
+    "print_free": true
+  }
+}

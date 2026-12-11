@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0297",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0297.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "6b1a1ab15d355bfb8bb0aa054fab4e3a8eb49dba03a2b76a86c5d582973225de",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-86ef57f8-1e8b-440f-85f3-e736df451617",
+  "source_generation_receipt": {
+    "id": "exec-86ef57f8-1e8b-440f-85f3-e736df451617",
+    "path": "/workspace/generated_images/exec-86ef57f8-1e8b-440f-85f3-e736df451617.png",
+    "sha256": "ee7ef89b5d38efefcbca1248ab8821b14ce5cae81f0b211aa2a24c55e0a9b144"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 56,
+  "verified_utc": "2026-12-11T17:35:26.838711+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Night memory overlay of Kiyo wrist angle at pestle, boy real and eyes closed, no text.",
+    "print_free": true
+  }
+}
