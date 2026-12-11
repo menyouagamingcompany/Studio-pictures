@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0462",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0462.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3dad3c45fce64c02bee46d9bed04d73fcd353029465b7a4d03e983634a209345",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7c539795-049f-4dec-a530-bef99203c31a",
+  "source_generation_receipt": {
+    "id": "exec-7c539795-049f-4dec-a530-bef99203c31a",
+    "source": "/workspace/generated_images/exec-7c539795-049f-4dec-a530-bef99203c31a.png",
+    "sha256": "c35097076b3ccc89beb4a09989959b11ecd75ba212fedbc8c68117389e6c8476",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:20:12.379163+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Decoded and dimensions verified; visually reviewed: Aware blue eyes extreme close no activation."
+}

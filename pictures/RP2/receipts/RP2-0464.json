@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0464",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0464.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "787db98139d80aa8faa0c4311f86fcc1e8c61918127aec29ce21e4517fa30b1c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-76e43524-36ca-4162-9b34-755bef986013",
+  "source_generation_receipt": {
+    "id": "exec-76e43524-36ca-4162-9b34-755bef986013",
+    "source": "/workspace/generated_images/exec-76e43524-36ca-4162-9b34-755bef986013.png",
+    "sha256": "91650c906e13a2d0946a91f113d10f056ef0c37cd16b85e44aa3715babaf3f35",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:20:12.776723+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 41,
+  "verification": "Decoded and dimensions verified; visually reviewed: Tense pale blue eye inner heat not activated no red."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0463",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0463.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6ae9db0cb88d20334cada5ab071776589964a56cf7fa2cb7e94664ba192c243f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0cc01297-5f56-441c-8963-3bedddb43491",
+  "source_generation_receipt": {
+    "id": "exec-0cc01297-5f56-441c-8963-3bedddb43491",
+    "source": "/workspace/generated_images/exec-0cc01297-5f56-441c-8963-3bedddb43491.png",
+    "sha256": "464238c1e8b4fc677be7274f308c08bb70b06941798b51a4cf19c43ccd65d5e9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:20:12.620251+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 40,
+  "verification": "Decoded and dimensions verified; visually reviewed: Tempted reply same chin contact blue eyes; minor collar opening continuity note for review."
+}
