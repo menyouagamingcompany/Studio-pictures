@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1249",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1249.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a5ff4c7f25e24815b517a80aaa996f6fc55f94d6e9185e51849cd1bd646afd14",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-68310c96-01df-4ade-819a-bd522bf4951c",
+  "source_generation_receipt": {
+    "id": "exec-68310c96-01df-4ade-819a-bd522bf4951c",
+    "source": "/workspace/generated_images/exec-68310c96-01df-4ade-819a-bd522bf4951c.png",
+    "sha256": "876c766055b706aca407ff5471b6db596272531286c5a58c0ca255707cd2c45b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:24:55.179502+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 43,
+  "verification": "Visual pass: father and boy return clean bowls, correct scale and costume, no apron or straps, hidden sparrow, no print."
+}

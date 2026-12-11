@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1250",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1250.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "95d8f9b804a3c44c86a9a1db701d899d1a76cdaf7a86c674ada4541e64d46f68",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a265b7c8-3356-4036-bc45-1e135e846215",
+  "source_generation_receipt": {
+    "id": "exec-a265b7c8-3356-4036-bc45-1e135e846215",
+    "source": "/workspace/generated_images/exec-a265b7c8-3356-4036-bc45-1e135e846215.png",
+    "sha256": "8569526a8ec297db88f0b2e7f53c5d6fc6f6084a39a37e561b03ae8a6bbaa4e2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:25:41.159588+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 44,
+  "verification": "Visual pass: folded woven cloth with clipped top corner next to Kiyo cup, spotted hand and black sleeve, no print."
+}

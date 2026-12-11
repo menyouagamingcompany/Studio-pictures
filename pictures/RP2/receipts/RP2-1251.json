@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1251",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1251.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3dbf26dd5ca144927990fc66274fb0c52fc0fd7e54f2246f02109321a2bd87b5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-19e68da1-dec8-4081-9623-02c6b081b250",
+  "source_generation_receipt": {
+    "id": "exec-19e68da1-dec8-4081-9623-02c6b081b250",
+    "source": "/workspace/generated_images/exec-19e68da1-dec8-4081-9623-02c6b081b250.png",
+    "sha256": "dc2078f77bd0b31ff596beb0abff1be3bbf5f4e4652c123bd97ad5febbc99fd9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:26:34.028212+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Visual pass: neither woman looks toward boy, both gaze down by folded cloth, clean bowls foreground, no print. Minor cloth edge prop continuity for editorial review."
+}
