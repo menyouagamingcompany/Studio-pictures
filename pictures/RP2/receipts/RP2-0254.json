@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0254",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0254.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "4aa5a8f62efe9f864e57e711574d574b555f62f3f16209b9f0c487cd7738f9af",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ec353e63-cde5-48fe-9936-d204d0f22223",
+  "source_generation_receipt": {
+    "id": "exec-ec353e63-cde5-48fe-9936-d204d0f22223",
+    "path": "/workspace/generated_images/exec-ec353e63-cde5-48fe-9936-d204d0f22223.png",
+    "sha256": "28cb67bce8bfd5bee68377888ade660ad409fb9e065d07d456b393d0d9cfce64"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 9,
+  "verified_utc": "2026-12-11T16:51:23.204518+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo eyes reopen and speaks evenly in profile; black eyes, correct identity; no text.",
+    "print_free": true
+  }
+}

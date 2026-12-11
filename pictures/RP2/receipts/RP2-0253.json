@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0253",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0253.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "cfb712fb0ab9ac8591f1a54c465058ce853b902fe580f53849ce6476bee4dab9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-32c9fd0e-9d74-46ab-8dff-acff6c37ffc5",
+  "source_generation_receipt": {
+    "id": "exec-32c9fd0e-9d74-46ab-8dff-acff6c37ffc5",
+    "path": "/workspace/generated_images/exec-32c9fd0e-9d74-46ab-8dff-acff6c37ffc5.png",
+    "sha256": "bf51489a9a4752da2c24c8b2c56fb19dad6f7eedd19687428869a277435cf130"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 8,
+  "verified_utc": "2026-12-11T16:51:22.971006+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy watches Kiyo with eyes closed; ambiguous expression, same table blocking, no text.",
+    "print_free": true
+  }
+}

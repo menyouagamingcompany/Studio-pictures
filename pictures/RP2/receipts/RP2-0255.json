@@ -1,0 +1,36 @@
+{
+  "row": "RP2-0255",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0255.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "b42b17ffda48648784954296e1370a57854523f8271f276498d3cc6d81bfd6be",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f389614d-1dae-4bee-acbd-9587388afb6f",
+  "source_generation_receipt": {
+    "id": "exec-f389614d-1dae-4bee-acbd-9587388afb6f",
+    "path": "/workspace/generated_images/exec-f389614d-1dae-4bee-acbd-9587388afb6f.png",
+    "sha256": "0b18a06238f4810ed896be67588c59a85539d636ea4f05df8a9bd42fc927d4f2"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 11,
+  "verified_utc": "2026-12-11T16:51:23.429993+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo begins instruction; boy visible anatomical left eye pale blue, activated right hidden by profile; same table; no text.",
+    "print_free": true
+  },
+  "corrections": [
+    {
+      "generation_receipt_id": "exec-86a5a2c4-ca43-4ff4-89fa-94d5dcfe54c7",
+      "reason": "Visible anatomical left iris red; corrected with included ImageGen",
+      "counted_toward_worker_cap": true
+    }
+  ]
+}
