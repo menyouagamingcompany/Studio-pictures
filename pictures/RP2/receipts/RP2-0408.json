@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0408",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0408.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "80710e7cd694e6338ebb1c7aa3a720b58507579b85f573b96dca47b136a55449",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ca9b62b0-02cc-4d75-800a-51e3d550f2b0",
+  "source_generation_receipt": {
+    "id": "exec-ca9b62b0-02cc-4d75-800a-51e3d550f2b0",
+    "path": "/workspace/generated_images/exec-ca9b62b0-02cc-4d75-800a-51e3d550f2b0.png",
+    "sha256": "3cde9218f08891ccb1c60ce3533f22289f6313cb98cc5a7d2771352c8b75b5fc"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 75,
+  "verified_utc": "2026-12-11T19:52:37.610788+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Second completely empty Sage pane, blue eyes and damp collar, Kiyo unaware.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0407",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0407.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "ea4a0027f73bdc2e962070fc5d3ff759efe7f3adf4e023ea774dc6a7d7130f18",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8da41274-dbd1-49a4-9443-df0cd5a5f369",
+  "source_generation_receipt": {
+    "id": "exec-8da41274-dbd1-49a4-9443-df0cd5a5f369",
+    "path": "/workspace/generated_images/exec-8da41274-dbd1-49a4-9443-df0cd5a5f369.png",
+    "sha256": "f3c9c8e098b5ce77c498b0b3efab90c6474be4427a2b05aef590bbffd287d7e6"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 74,
+  "verified_utc": "2026-12-11T19:52:02.286365+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Straight private-thought face both blue eyes damp collar, no new action.",
+    "print_free": true
+  }
+}

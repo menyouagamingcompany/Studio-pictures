@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0409",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0409.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "7118fdbf6f45fcae5e5a9d56df4fa426e8188774fcbf216823a625168257dc68",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cf7bcd27-029e-45ba-93ff-3f3a5abb747f",
+  "source_generation_receipt": {
+    "id": "exec-cf7bcd27-029e-45ba-93ff-3f3a5abb747f",
+    "path": "/workspace/generated_images/exec-cf7bcd27-029e-45ba-93ff-3f3a5abb747f.png",
+    "sha256": "bc2c5ef0f39ff691484843638db8407531372e27d1976e9df415b9ef9e4c941b"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 77,
+  "verified_utc": "2026-12-11T19:54:33.103017+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Midwinter grey district road, paired officers, empty rooftops, tucked pendant.",
+    "print_free": true
+  }
+}
