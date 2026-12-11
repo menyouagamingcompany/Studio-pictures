@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0146",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0146.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "69ec80da2f48239bf2a57b2685148613ed83420508c6fa6f7b96a9116c57f93e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d78fd740-b4e0-4a4b-81fa-1a329ebd5264",
+  "source_generation_receipt": {
+    "id": "exec-d78fd740-b4e0-4a4b-81fa-1a329ebd5264",
+    "source": "/workspace/generated_images/exec-d78fd740-b4e0-4a4b-81fa-1a329ebd5264.png",
+    "sha256": "97f053ad0142d13f75200f6ea6721d3e6d0cea28649a7d2917ae73813f2e4b51",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:08:15.074847+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer brush to blank ledger insert, order and basket continuity; natural hand no writing visible."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0145",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0145.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "eaff9a6da0bf344e01331f62994d3befd191b14a7d9b0455ca6249c62c2ee6b8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e3926c9f-e2b6-4d9c-bc35-a112a71a734a",
+  "source_generation_receipt": {
+    "id": "exec-e3926c9f-e2b6-4d9c-bc35-a112a71a734a",
+    "source": "/workspace/generated_images/exec-e3926c9f-e2b6-4d9c-bc35-a112a71a734a.png",
+    "sha256": "f896b2530de714e83abc84b1156c5a7ed620e42091c29865a83185086255e650",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:07:24.729817+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer checks order basket boy at right gate stand, correct model and blank papers, no text."
+}

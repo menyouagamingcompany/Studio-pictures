@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0144",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0144.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b46364e976c6086f2e715380ed4cbf07756fe7d9596f5bbb73ea2ee0a2474428",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d9c9aa55-a537-432f-9ed9-c1da7290b108",
+  "source_generation_receipt": {
+    "id": "exec-d9c9aa55-a537-432f-9ed9-c1da7290b108",
+    "source": "/workspace/generated_images/exec-d9c9aa55-a537-432f-9ed9-c1da7290b108.png",
+    "sha256": "10315630e9b9023fdd9f1295bc457cd044f11230a1a5436a651c04aa7a6d445b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:05:30.250561+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 27,
+  "verification": "Decoded and dimensions verified; visually reviewed: Memory fan embroidery burning off blanket corner over small lantern flame, hands only no mother face, no text."
+}
