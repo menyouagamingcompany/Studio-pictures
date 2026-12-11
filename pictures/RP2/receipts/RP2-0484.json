@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0484",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0484.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4605d5ad30383661a96e3aeec783c4da300fee77cd3f6c2c96ff89ef2e336878",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8d57ac65-1d6c-47ed-8b45-cd46680a5b31",
+  "source_generation_receipt": {
+    "id": "exec-8d57ac65-1d6c-47ed-8b45-cd46680a5b31",
+    "source": "/workspace/generated_images/exec-8d57ac65-1d6c-47ed-8b45-cd46680a5b31.png",
+    "sha256": "4b6ce33f01240b1af3ed5fe947a75ce7eca14df57916eb1fa45a8957b3e6b9cc",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:37:10.339820+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 63,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer watching subsequent tension same contact; warm rim stronger review note."
+}

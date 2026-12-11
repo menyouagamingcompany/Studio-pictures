@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0485",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0485.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "68bae0c2fcf9c194be5e59c3a1b3bec0435bd39c8c14c106d614801f1a94da02",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2fd19b91-8ef7-4aee-a3c0-e9c58c2cdc24",
+  "source_generation_receipt": {
+    "id": "exec-2fd19b91-8ef7-4aee-a3c0-e9c58c2cdc24",
+    "source": "/workspace/generated_images/exec-2fd19b91-8ef7-4aee-a3c0-e9c58c2cdc24.png",
+    "sha256": "216cfb623d895c763d28289dbf9408d659c8ce719a174161f951a31a51d370cb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:37:10.495267+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 64,
+  "verification": "Decoded and dimensions verified; visually reviewed: Silent four tense blue eye and sweat same contact."
+}

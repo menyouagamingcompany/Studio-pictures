@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0483",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0483.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c0fec2df0c243423fdce2a753a66017c178db7e64a1aa0faa9e7a7ecd4ceec53",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-83cd5474-5c94-4c2f-b3ed-01a57ad2459d",
+  "source_generation_receipt": {
+    "id": "exec-83cd5474-5c94-4c2f-b3ed-01a57ad2459d",
+    "source": "/workspace/generated_images/exec-83cd5474-5c94-4c2f-b3ed-01a57ad2459d.png",
+    "sha256": "441cc284dd6d8dbc75ffad811f37530ae89efad9c10e4117284a8bb5f0c8cc94",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:37:10.072685+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 62,
+  "verification": "Decoded and dimensions verified; visually reviewed: Natural tension shoulder jump foreshadow blue eyes same grip."
+}
