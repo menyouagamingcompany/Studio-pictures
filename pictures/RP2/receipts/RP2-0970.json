@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0970",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0970.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "448048077172d15f6af1eca4c7b85479e28203eb54eea22d1f4fa6f5f127789d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e262d387-83ae-49f5-99f3-e9f30fb804bd",
+  "source_generation_receipt": {
+    "id": "exec-e262d387-83ae-49f5-99f3-e9f30fb804bd",
+    "source": "/workspace/generated_images/exec-e262d387-83ae-49f5-99f3-e9f30fb804bd.png",
+    "sha256": "fb886c6570371f4de72f6bb1eb45b332879d9333918cca71d2a2d922dbdbcfc1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:25:12.588466+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 103,
+  "verification": "Visual pass: boy guarded uncertain expression in actual room, pestle down, print-free."
+}
