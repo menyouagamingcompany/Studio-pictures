@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0708",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0708.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2074b2b5f14554288010dac6158895a60244fd183dd36614f63480c5a4df5339",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e3634cce-f1e5-4d1d-b91b-240feb07acf7",
+  "source_generation_receipt": {
+    "id": "exec-e3634cce-f1e5-4d1d-b91b-240feb07acf7",
+    "source": "/workspace/generated_images/exec-e3634cce-f1e5-4d1d-b91b-240feb07acf7.png",
+    "sha256": "e0bf8649121b08b054347edca531c28f82b6ebbe396f0b7b66bb6b3843b4e339",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:18:38.341997+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 71,
+  "verification": "Visually reviewed: thoughtful present reaction to clan blame, no new observers or text."
+}

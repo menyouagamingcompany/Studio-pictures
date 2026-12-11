@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0710",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0710.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "632a982a2a921be8d6895512c0f35d5bb08c50817b4a5357ffceeb11994184b4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e2c11dec-9e7a-47e4-9cc8-a977a1a6d751",
+  "source_generation_receipt": {
+    "id": "exec-e2c11dec-9e7a-47e4-9cc8-a977a1a6d751",
+    "source": "/workspace/generated_images/exec-e2c11dec-9e7a-47e4-9cc8-a977a1a6d751.png",
+    "sha256": "edd57a91f4d3fa49c932ede1554ccdfa246df2be790a6e5261440c01b501de32",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:19:53.722705+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 73,
+  "verification": "Visually reviewed: anonymous shadow shrine meeting thought insert, no named future cast or violence, print-free."
+}
