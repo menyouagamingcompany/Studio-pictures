@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0779",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0779.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c0170ac3e4dbbcfab3f47af2515f8078e11336d77b9a1cf6b1f0a74550130931",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-eec41635-b78f-4ce1-8b93-8b4d34f75b7e",
+  "source_generation_receipt": {
+    "id": "exec-eec41635-b78f-4ce1-8b93-8b4d34f75b7e",
+    "source": "/workspace/generated_images/exec-eec41635-b78f-4ce1-8b93-8b4d34f75b7e.png",
+    "sha256": "93e0ab77c41fe98c4ab4f0a8cf6da4888bbba5f344234c56ee32466363865e64",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:58:15.213845+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 31,
+  "verification": "Visual pass: Shisui first clear named arrival viewed from Kiyo side, one visitor, pine west correctly in reverse, child hidden."
+}

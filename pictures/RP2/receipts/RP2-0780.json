@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0780",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0780.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bc8e7d335f6f4a940911dd291d7d18f76560fd7df32873c8446635add24496fa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-87565879-3a84-4db0-969f-c19b704a5bab",
+  "source_generation_receipt": {
+    "id": "exec-87565879-3a84-4db0-969f-c19b704a5bab",
+    "source": "/workspace/generated_images/exec-87565879-3a84-4db0-969f-c19b704a5bab.png",
+    "sha256": "1f0203fd728c91ef22479d320184b8dead4a4673e5646c5ba26e7da0d06e6476",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:59:03.385913+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Visual pass: polite light greeting at threshold, curly hair headband dark eyes, no premature wash or lettering."
+}
