@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1341",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1341.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a1bd8741de7daf1f06b0a84bb5264e57c2f5e16988e13635936e7f1c21c30cb7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7377c024-839e-4f6e-9c6e-ec2468bbcb81",
+  "source_generation_receipt": {
+    "id": "exec-7377c024-839e-4f6e-9c6e-ec2468bbcb81",
+    "source": "/workspace/generated_images/exec-7377c024-839e-4f6e-9c6e-ec2468bbcb81.png",
+    "sha256": "1de7be758905e76a441870a0ee45194fb28e8e17f547f90b7a0627bd8c03e0e4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:17:17.459236+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 31,
+  "verification": "Visual pass: boy at kitchen exit regards unchanged sleeping parents; right key fist retained left hidden, no print."
+}

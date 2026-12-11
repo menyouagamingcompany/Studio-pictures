@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1340",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1340.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "06b4d70dbefc83ea5f2529a049fd53cc1fcfd709daf971ac7f808049443f5127",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ea8a9de2-673e-44ae-afac-d039293f0896",
+  "source_generation_receipt": {
+    "id": "exec-ea8a9de2-673e-44ae-afac-d039293f0896",
+    "source": "/workspace/generated_images/exec-ea8a9de2-673e-44ae-afac-d039293f0896.png",
+    "sha256": "5bc2fc3141b7f3ccdf621da8960cca3b8f72975515d136d3114a1f86b79b2f63",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:16:37.409942+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Visual pass: regretful boy close-up both blue eyes, sleeping parents and key in soft background; no print."
+}

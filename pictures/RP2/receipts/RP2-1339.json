@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1339",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1339.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cd3c5ad944904738ba5a5d386cf079b06e807339b97e6f59d1298fb045980ca7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-55ea22d0-c8a3-463e-9b7e-ff343dee4fed",
+  "source_generation_receipt": {
+    "id": "exec-55ea22d0-c8a3-463e-9b7e-ff343dee4fed",
+    "source": "/workspace/generated_images/exec-55ea22d0-c8a3-463e-9b7e-ff343dee4fed.png",
+    "sha256": "0794375048d543f7ce7bd1d2d5a2ffa320640c601b7151e50a6b65e6d0978044",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:15:53.977765+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Visual pass: boy regards sleeping father key fist, left hidden, Sachi asleep, present-room reflection no flashback, no print."
+}
