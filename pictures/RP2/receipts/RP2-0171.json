@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0171",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0171.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7b88bec4f2d00686e532e6ef689debbcc0d7031a09b15a5822817fbcb90dd1f8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e3428f65-7c43-4148-b4ec-8f7211fa1327",
+  "source_generation_receipt": {
+    "id": "exec-e3428f65-7c43-4148-b4ec-8f7211fa1327",
+    "source": "/workspace/generated_images/exec-e3428f65-7c43-4148-b4ec-8f7211fa1327.png",
+    "sha256": "976e24e06958f2f54fe02625115c328feb9af2882de4be574faad26f5f127a37",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:29:38.596847+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 56,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru looks back calmly across candle table, correct blue eyes white hair south screen no text."
+}

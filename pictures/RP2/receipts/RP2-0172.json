@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0172",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0172.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "67d152b4fa640701ed4d8dfac74bf47b3579f9d2415fa531441234c3bf1f3efd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8e07b11f-8816-41d4-8787-e25835b517ce",
+  "source_generation_receipt": {
+    "id": "exec-8e07b11f-8816-41d4-8787-e25835b517ce",
+    "source": "/workspace/generated_images/exec-8e07b11f-8816-41d4-8787-e25835b517ce.png",
+    "sha256": "968add777555dc915142f6e7837091e61a54f38aa50ac53e941336997cd8d790",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:30:13.624721+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 57,
+  "verification": "Decoded and dimensions verified; visually reviewed: Narrow bony lined Kiyo face close-up anchored identity, black eyes grey hair no text."
+}

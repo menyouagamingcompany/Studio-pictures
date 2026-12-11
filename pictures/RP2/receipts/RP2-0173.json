@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0173",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0173.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e121ef3affd8a132e00c4bb51894c7d90794e554b82bd3875d1c0f12fe440052",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4da4e38d-23ea-4c8e-9c56-6111ce21e5a8",
+  "source_generation_receipt": {
+    "id": "exec-4da4e38d-23ea-4c8e-9c56-6111ce21e5a8",
+    "source": "/workspace/generated_images/exec-4da4e38d-23ea-4c8e-9c56-6111ce21e5a8.png",
+    "sha256": "f2f930ef47eca1024b240b7eea9e7dd2efd1fb6dcc454de5e22d2e8898580290",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:30:55.156249+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Decoded and dimensions verified; visually reviewed: Tight grey low bun hair detail identity retained, no text."
+}
