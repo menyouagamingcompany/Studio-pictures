@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0564",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0564.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9d052df94cbb3739d39e3757d98090aac9e3b557644bfa855c0809e0b9a48c01",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-044f1744-6570-4205-a9ac-405134843771",
+  "source_generation_receipt": {
+    "id": "exec-044f1744-6570-4205-a9ac-405134843771",
+    "source": "/workspace/generated_images/exec-044f1744-6570-4205-a9ac-405134843771.png",
+    "sha256": "2e3e4098d99eb0fd1109a1c2e8a20e327af71130b742ba59b229fa2d3d79351a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:33:40.688935+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru quietly realizes Sachi already knew."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0563",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0563.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "55dcfbcd8b0cc928e7aba4eb562bc7e1cb036f93aaf0394850a6b0007a39f93e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cbf913a3-58a0-4a24-88e2-e99747014425",
+  "source_generation_receipt": {
+    "id": "exec-cbf913a3-58a0-4a24-88e2-e99747014425",
+    "source": "/workspace/generated_images/exec-cbf913a3-58a0-4a24-88e2-e99747014425.png",
+    "sha256": "418da677a6d7184aed10cf2c25b4f232053f5f48eaf10392285302dde60f337f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:33:40.271628+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru looks at Sachi's departing back."
+}
