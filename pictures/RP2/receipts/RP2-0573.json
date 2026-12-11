@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0573",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0573.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "31ba83b88ecea2c0be4bc346205ba3a7b103f9dc6a399a4119e1c32d857fe5f6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ba6bba91-460d-49ad-afde-51213be7ec63",
+  "source_generation_receipt": {
+    "id": "exec-ba6bba91-460d-49ad-afde-51213be7ec63",
+    "source": "/workspace/generated_images/exec-ba6bba91-460d-49ad-afde-51213be7ec63.png",
+    "sha256": "4152be4ce0337b5197544e4f0f56aa6f0d9e7b81440237cc04639f7f98c5e3a2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:50:02.181878+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 51,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke invites Naruto to sit with right-hand gesture."
+}
