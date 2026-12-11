@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0760",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0760.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1fdae3ca71c1ac006c4adae7096fc62be2014a5107a4b99e6728d264f063ce35",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-58ba84cc-5404-4f60-982e-37a9eb6e1925",
+  "source_generation_receipt": {
+    "id": "exec-58ba84cc-5404-4f60-982e-37a9eb6e1925",
+    "source": "/workspace/generated_images/exec-58ba84cc-5404-4f60-982e-37a9eb6e1925.png",
+    "sha256": "6ccb4ecdfba8df4e6b5cae748a9fd511dba481599eeb83b3c154116e25c0c280",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:44:30.136489+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 12,
+  "verification": "Visual pass: conspicuous pure white hair, pale blue eyes, watchful present boy, print-free."
+}

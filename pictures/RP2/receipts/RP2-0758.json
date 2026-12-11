@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0758",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0758.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "08a1041cb2494ae166f3d5a1cc75352b9a64448789855c16b55b54147675e870",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c7e7b064-2e6e-4df9-95d1-1a8fea471c93",
+  "source_generation_receipt": {
+    "id": "exec-c7e7b064-2e6e-4df9-95d1-1a8fea471c93",
+    "source": "/workspace/generated_images/exec-c7e7b064-2e6e-4df9-95d1-1a8fea471c93.png",
+    "sha256": "397bd7e9ba5731acde01bd28a9917379de210078ca717efbabeef3cda8bf63b0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:42:45.318888+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 10,
+  "verification": "Visual pass: Sasuke hands lowered and shoulders squared in proud stance, same gate morning, no text."
+}

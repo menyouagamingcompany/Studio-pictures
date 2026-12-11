@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0759",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0759.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "93aa19bb9ba21e1991748d1f9a04fb4ee70a8d0fbf0a789e1b186c5be4719adb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-95935da8-f5a6-46dc-bdd2-9daa0df30528",
+  "source_generation_receipt": {
+    "id": "exec-95935da8-f5a6-46dc-bdd2-9daa0df30528",
+    "source": "/workspace/generated_images/exec-95935da8-f5a6-46dc-bdd2-9daa0df30528.png",
+    "sha256": "fc6d20909e391fbadeeef136e1f8cde3ddfd609bcb705e6e28a8a083a70c167c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:43:40.651324+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Visual pass: brief ordinary dark-eyed glance at white-haired child, no power effect/text. Editorial note: yard tree side varies in reverse coverage."
+}
