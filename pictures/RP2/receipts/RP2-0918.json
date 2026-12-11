@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0918",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0918.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "84b1d993ec383a807ac38dc315dea874ea38c438aa0ce42b21913b820a971eac",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3339d4d1-407c-43a7-978f-cca04a3a656b",
+  "source_generation_receipt": {
+    "id": "exec-3339d4d1-407c-43a7-978f-cca04a3a656b",
+    "source": "/workspace/generated_images/exec-3339d4d1-407c-43a7-978f-cca04a3a656b.png",
+    "sha256": "28be0f552e8ec43ba99fdc75750ada5505b76a6c9c81882dc85703f61413379d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:44:18.046015+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 48,
+  "verification": "Visual pass: question/reply alternating framing, actual proposal only, pestle held through0919, print-free."
+}
