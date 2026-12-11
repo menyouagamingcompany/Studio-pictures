@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0377",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0377.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "4589d2b134be6e1f24d8b8267ff0f3fc1180f92408c22a2c853341587bd626ad",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-087329ae-53f3-4e18-96c3-942200da3aa5",
+  "source_generation_receipt": {
+    "id": "exec-087329ae-53f3-4e18-96c3-942200da3aa5",
+    "path": "/workspace/generated_images/exec-087329ae-53f3-4e18-96c3-942200da3aa5.png",
+    "sha256": "1b31c2c32436db5375f89ceff56ad72fbd79254759394931cce8d628876b32a0"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 32,
+  "verified_utc": "2026-12-11T19:09:38.098623+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Routine winter dusk gate exit, empty basket, familiar officer and second guard.",
+    "print_free": true
+  }
+}

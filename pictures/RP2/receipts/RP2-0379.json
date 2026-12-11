@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0379",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0379.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "f1e2a6c70d3bb4de3db3557c66038214f1528624e3b95170bc911f618da8d2e8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-87ddabee-c247-4275-ac38-57a10687b20c",
+  "source_generation_receipt": {
+    "id": "exec-87ddabee-c247-4275-ac38-57a10687b20c",
+    "path": "/workspace/generated_images/exec-87ddabee-c247-4275-ac38-57a10687b20c.png",
+    "sha256": "b0ea79e99ddeb4a0874284f911e54a0b1384fe65c1d443ced0fda33167f30653"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 34,
+  "verified_utc": "2026-12-11T19:11:14.484010+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Familiar officer small nod, ordinary eyes and relaxed posture.",
+    "print_free": true
+  }
+}

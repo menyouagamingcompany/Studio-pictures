@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0378",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0378.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "2a1f1c876bf5e4cc482c8013de93610bb144f394636265405088c2e983c4fe80",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f8769190-2cd0-4ffe-8869-0575b026a7dd",
+  "source_generation_receipt": {
+    "id": "exec-f8769190-2cd0-4ffe-8869-0575b026a7dd",
+    "path": "/workspace/generated_images/exec-f8769190-2cd0-4ffe-8869-0575b026a7dd.png",
+    "sha256": "537042123993627e122046c0c2e9652a53223e8ab297827825092575645fee6a"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 33,
+  "verified_utc": "2026-12-11T19:10:26.369114+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Familiar bored gate officer notices weekly boy, empty basket and blank ledger.",
+    "print_free": true
+  }
+}
