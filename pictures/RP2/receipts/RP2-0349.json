@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0349",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0349.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "62dfbf4d83bb8b24934f01369f09e889d75d5bec6644f7d7f30b13863675ef35",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e99ce6be-3071-49ba-ac1f-71abb71b0d70",
+  "source_generation_receipt": {
+    "id": "exec-e99ce6be-3071-49ba-ac1f-71abb71b0d70",
+    "path": "/workspace/generated_images/exec-e99ce6be-3071-49ba-ac1f-71abb71b0d70.png",
+    "sha256": "8a47d900a84c6d14d253c7b3dbf6aa805c7321cba520c16f9f4eada1f650b86b"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 128,
+  "verified_utc": "2026-12-11T18:39:42.799646+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Quiet satisfied goat side-rest portrait, asymmetric two horns, established winter location.",
+    "print_free": true
+  }
+}

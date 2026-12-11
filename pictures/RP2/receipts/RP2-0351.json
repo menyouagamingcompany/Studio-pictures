@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0351",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0351.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "272227247d234e01f42f0bade55b5e2394f5ed2dedb2792f9e65aa46779a2103",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f658a399-8c77-458a-9697-1fc0d732bc4d",
+  "source_generation_receipt": {
+    "id": "exec-f658a399-8c77-458a-9697-1fc0d732bc4d",
+    "path": "/workspace/generated_images/exec-f658a399-8c77-458a-9697-1fc0d732bc4d.png",
+    "sha256": "8f79a3d2fe04c862ccb4b0c45a5fd71819d98a4ec4bd23e340f41fa0f520fe51"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 130,
+  "verified_utc": "2026-12-11T18:39:43.472618+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Goat lying on side laughs as bleat, four legs two horns; same snow stump and puddle.",
+    "print_free": true
+  }
+}

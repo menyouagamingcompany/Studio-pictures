@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0350",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0350.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "21fca7b135d60c0bb58fd3f02d86a5fcf35ed241c54661ae3a0956deb8f8058e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-59baafeb-4d33-4fac-8f5d-dbf2a903ac51",
+  "source_generation_receipt": {
+    "id": "exec-59baafeb-4d33-4fac-8f5d-dbf2a903ac51",
+    "path": "/workspace/generated_images/exec-59baafeb-4d33-4fac-8f5d-dbf2a903ac51.png",
+    "sha256": "64f6a946070616448c97c2654a112f5c99ff9fefe5cbcbe3e199375bc1d1fe21"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 129,
+  "verified_utc": "2026-12-11T18:39:43.148360+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Achievement reflected in own cloven forehooves; goat remains transformed, no human overlay.",
+    "print_free": true
+  }
+}
