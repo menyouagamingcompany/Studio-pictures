@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1255",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1255.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d41f1225e7f8160cbc37d080e0bdaae8d2b39dd9a95cf2086da93d985388d8ca",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-62ed39d5-ff7b-4e1b-a3be-12c70ebc5def",
+  "source_generation_receipt": {
+    "id": "exec-62ed39d5-ff7b-4e1b-a3be-12c70ebc5def",
+    "source": "/workspace/generated_images/exec-62ed39d5-ff7b-4e1b-a3be-12c70ebc5def.png",
+    "sha256": "932c3320b526738ac949cd13f15728319c1c15857903b24eafce4b09b14e3e4a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:30:47.063459+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 51,
+  "verification": "Visual pass: Daisuke gaze to Kiyo normal right hand flat, left hidden, Sachi asleep stable kitchen no apron or print. Motion anchor."
+}

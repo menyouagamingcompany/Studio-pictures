@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1255",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1255_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3a3ca98b48a886b71c3576a187455aab9932c028b6611bea6d872b93bb4070ce",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-088c4b5d-3b5e-44db-8c4c-e802e0f232b1",
+  "source_generation_receipt": {
+    "id": "exec-088c4b5d-3b5e-44db-8c4c-e802e0f232b1",
+    "source": "/workspace/generated_images/exec-088c4b5d-3b5e-44db-8c4c-e802e0f232b1.png",
+    "sha256": "6b2d7e2aeeda6342ccb7b0e89c3e036b2eea4e168c09c2be67099f5b606ee743",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:31:22.300982+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 52,
+  "verification": "Visual pass: right hand on cup before lowering, left hidden, camera scale anatomy costume props and background match base, no print."
+}

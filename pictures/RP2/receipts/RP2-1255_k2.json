@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1255",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1255_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f98f9d31576927038d0de964a29669d32fc543ef2caf54f44798052cdf01c1a5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5366557b-3626-4565-be4e-c0c5f11a866d",
+  "source_generation_receipt": {
+    "id": "exec-5366557b-3626-4565-be4e-c0c5f11a866d",
+    "source": "/workspace/generated_images/exec-5366557b-3626-4565-be4e-c0c5f11a866d.png",
+    "sha256": "f8bdf16f566b6902856aab22f6c2b73489350636a7fcc53328eb60f991bf3673",
+    "native_dimensions": [
+      1671,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:32:07.670670+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Visual pass: right palm lowering just above wood, cup fixed, camera anatomy costume scale persistent background anchored to base/k1, no print."
+}

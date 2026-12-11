@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1257",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1257.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "36e17de137d9232d912a1d1ee0f3f46aa41999403cd9229dfdde3134d82bf466",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a98ac269-3336-4e23-ac74-52abc6d450c5",
+  "source_generation_receipt": {
+    "id": "exec-a98ac269-3336-4e23-ac74-52abc6d450c5",
+    "source": "/workspace/generated_images/exec-a98ac269-3336-4e23-ac74-52abc6d450c5.png",
+    "sha256": "0a8739de3a6ad8e1bf663963cbdce4c1af427adb9aef042a0ebbc7795d9e874e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:33:22.792078+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Visual pass: quietly alert Daisuke address, not angry, grey shirt no apron, no print."
+}

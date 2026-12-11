@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1256",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1256.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0ba9a638348bdfe734860b90e96983e9fb3620775ebb9efdef515d9ffe78b9c5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ec7b437d-93a2-4996-8171-87712360edf0",
+  "source_generation_receipt": {
+    "id": "exec-ec7b437d-93a2-4996-8171-87712360edf0",
+    "source": "/workspace/generated_images/exec-ec7b437d-93a2-4996-8171-87712360edf0.png",
+    "sha256": "d7b4f6c0adfde55c71a125c6c927d768398cd361aeac7e31836f14930c79c434",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:32:49.953361+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 54,
+  "verification": "Visual pass: carpenter firm right palm insert, five digits grey cuff, warm table no print. Crack motif represents spoken board comparison."
+}
