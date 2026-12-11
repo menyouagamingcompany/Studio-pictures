@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__UCHIHA_GATE.jpg",
+  "aliases": [
+    "UCHIHA_GATE"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-bd1d2181-4eb1-458e-9c83-f825484d82e3.png",
+  "saved_utc": "2026-12-11T14:00:33.340997+00:00",
+  "sha256": "8aa585a1a064d321679c7ec2fe3478b605da6a294c811874fc8ffd52d6d0cc87",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: district wall timber gate fan lanterns police and blank ledger stand. No text.",
+  "paid_fallback": false
+}

@@ -46,3 +46,6 @@ VERIFIED PLACE__RIMURU_ROOM.jpg | included image tool | receipt receipts/PLACE__
 VERIFIED PLACE__SACHI_STALL.jpg | included image tool | receipt receipts/PLACE__SACHI_STALL.json
 VERIFIED PLACE__ACADEMY_CLASS.jpg | included image tool | receipt receipts/PLACE__ACADEMY_CLASS.json
 VERIFIED PLACE__ACADEMY_YARD.jpg | included image tool | receipt receipts/PLACE__ACADEMY_YARD.json
+VERIFIED PLACE__UCHIHA_GATE.jpg | included image tool | receipt receipts/PLACE__UCHIHA_GATE.json
+VERIFIED PLACE__UCHIHA_MAIN_ROAD.jpg | included image tool | receipt receipts/PLACE__UCHIHA_MAIN_ROAD.json
+VERIFIED PLACE__UCHIHA_WALL_ROAD.jpg | included image tool | receipt receipts/PLACE__UCHIHA_WALL_ROAD.json

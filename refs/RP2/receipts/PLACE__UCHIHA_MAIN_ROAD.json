@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__UCHIHA_MAIN_ROAD.jpg",
+  "aliases": [
+    "UCHIHA_MAIN_ROAD"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-c7c54900-aa2e-4d94-a989-343fed96aead.png",
+  "saved_utc": "2026-12-11T14:00:33.459125+00:00",
+  "sha256": "065b2ef2d7dda35d097a57471b44b397d1b9190d3d09298b7b35736a1e72f24c",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: same gate-road axis fan curtains lanterns tiled roofs shrine steps far end coherent reverse. No text.",
+  "paid_fallback": false
+}

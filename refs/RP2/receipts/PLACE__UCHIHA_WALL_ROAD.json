@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__UCHIHA_WALL_ROAD.jpg",
+  "aliases": [
+    "UCHIHA_WALL_ROAD"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-d68a7598-3375-4cfc-9d77-cecd64ed063e.png",
+  "saved_utc": "2026-12-11T14:00:33.546416+00:00",
+  "sha256": "974a21bdd4b250add1bc85bb27f1e2e9515535671b3df2362bf1a0d048e316c6",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: same rough stone tiled wall exterior road ditch trees and houses reverse. No text.",
+  "paid_fallback": false
+}
