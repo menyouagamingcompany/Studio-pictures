@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__OTSUTSUKI_SHADOW.jpg",
+  "aliases": [
+    "OTSUTSUKI_SHADOW"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-e46a9fad-ab7f-4d2b-bb83-48c6afc2e6c2.png",
+  "saved_utc": "2026-12-11T13:48:07.887576+00:00",
+  "sha256": "2b4470949af434905860c62b4027d34ecf15e77b85061feec895442e344ce0ab",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: tall long-white-haired pale-robed Moon clan silhouettes faces black. No text.",
+  "paid_fallback": false
+}

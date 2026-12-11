@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__AKIYAMA_EXT.jpg",
+  "aliases": [
+    "AKIYAMA_EXT"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-00616091-10ba-47dc-9f1c-363fbe9db61f.png",
+  "saved_utc": "2026-12-11T13:48:07.986167+00:00",
+  "sha256": "1700cdb72f2dd2026b6f1560af320ebc0096e69af97b896cd27978ec1a220185",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: Part1 intersecting gable wooden house, attached road-facing right workshop, stone step lantern, rear garden. No text.",
+  "paid_fallback": false
+}

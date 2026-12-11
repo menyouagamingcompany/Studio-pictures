@@ -34,3 +34,6 @@ VERIFIED LOOK__DANZO_SHADOW.jpg | included image tool | receipt receipts/LOOK__D
 VERIFIED LOOK__HIRUZEN_SHADOW.jpg | included image tool | receipt receipts/LOOK__HIRUZEN_SHADOW.json
 VERIFIED LOOK__MOTHER.jpg | included image tool | receipt receipts/LOOK__MOTHER.json
 VERIFIED LOOK__UCHIHA_SEVEN.jpg | included image tool | receipt receipts/LOOK__UCHIHA_SEVEN.json
+VERIFIED LOOK__PAST_LIFE.jpg | included image tool | receipt receipts/LOOK__PAST_LIFE.json
+VERIFIED LOOK__OTSUTSUKI_SHADOW.jpg | included image tool | receipt receipts/LOOK__OTSUTSUKI_SHADOW.json
+VERIFIED PLACE__AKIYAMA_EXT.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_EXT.json
