@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0619",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0619.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7ee8090b8f5846cc0bf027ef91520fd9204da51fe102383e8b7b5c6429f23e85",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a844a954-696d-472a-89cb-6b69117859bc",
+  "source_generation_receipt": {
+    "id": "exec-a844a954-696d-472a-89cb-6b69117859bc",
+    "source": "/workspace/generated_images/exec-a844a954-696d-472a-89cb-6b69117859bc.png",
+    "sha256": "1610fced0dfb4980cb7398b6329f1408ff91221a5fc78287c5b1355bb99eb8ae",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:43:20.986754+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 100,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke addresses father evenly across stopped plane."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0620",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0620.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "59cb5db46554cd8b5bcf6121f0aab912948d5b265a65d8b75ff32888a10ce3c3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c180b8d8-f60a-45be-8242-864ebcfb724b",
+  "source_generation_receipt": {
+    "id": "exec-c180b8d8-f60a-45be-8242-864ebcfb724b",
+    "source": "/workspace/generated_images/exec-c180b8d8-f60a-45be-8242-864ebcfb724b.png",
+    "sha256": "5bf181af559a478de0cd0501875e5fd0e6d24aa63ec0aa5231b9c7e54286b182",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:43:21.322495+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 101,
+  "verification": "Decoded and dimensions verified; visually reviewed: Small right-hand two-choice gesture, plane stays down."
+}
