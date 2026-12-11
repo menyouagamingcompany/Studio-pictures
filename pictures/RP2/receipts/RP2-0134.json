@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0134",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0134.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2ad2e505659b5a0f5eba3a08ce6f40c1c861b9958c4e8882c6de6c6f47498886",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1060bbcf-42bc-4f5d-aad2-1e9759e2fc5f",
+  "source_generation_receipt": {
+    "id": "exec-1060bbcf-42bc-4f5d-aad2-1e9759e2fc5f",
+    "source": "/workspace/generated_images/exec-1060bbcf-42bc-4f5d-aad2-1e9759e2fc5f.png",
+    "sha256": "22191068dcdff1bddbddbd9197c2c4e4f9d7cb527e04346b417b4c4ec949f89f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:55:41.136565+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 17,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sachi speaks to Rimuru and indicates big empty basket; costume, hair eyes and print-free output verified."
+}

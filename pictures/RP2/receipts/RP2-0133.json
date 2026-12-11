@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0133",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0133.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "216425ceedfbfb435d8a33de79fd74b056aea9db3c3253ed93f505fe0ee2e7ce",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fa3ca7b3-f832-420e-9230-ed22317a5f66",
+  "source_generation_receipt": {
+    "id": "exec-fa3ca7b3-f832-420e-9230-ed22317a5f66",
+    "source": "/workspace/generated_images/exec-fa3ca7b3-f832-420e-9230-ed22317a5f66.png",
+    "sha256": "725820d652676c0344df7753293df453bb5dd35c798002ba672d4cd219b3403d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:54:28.878269+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 16,
+  "verification": "Decoded and dimensions verified; visually reviewed: Hand leaves folded order closed as metaphor, natural fingers and no text."
+}
