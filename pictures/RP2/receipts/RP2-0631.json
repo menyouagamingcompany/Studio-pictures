@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0631",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0631.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5f1deed8df1e03667e0267a7c65fa5bbd0451b210ea4478d6837fea228907339",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0e981884-bb17-410a-87b9-280293e6dd21",
+  "source_generation_receipt": {
+    "id": "exec-0e981884-bb17-410a-87b9-280293e6dd21",
+    "source": "/workspace/generated_images/exec-0e981884-bb17-410a-87b9-280293e6dd21.png",
+    "sha256": "4d5003d99ee8dc83d88a04dc4526cc470a439499a1e746a744361f2d8487a292",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:57:45.807328+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 114,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke calls Rimuru without turning, hands flat."
+}

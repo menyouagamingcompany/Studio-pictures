@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0632",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0632.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f23e8c288faf797e6e5a68a38eb0842ac060b8f95a67dd381b2f2d466da16b7e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-aff2c45c-e42f-48ff-b057-446f8d8e2632",
+  "source_generation_receipt": {
+    "id": "exec-aff2c45c-e42f-48ff-b057-446f8d8e2632",
+    "source": "/workspace/generated_images/exec-aff2c45c-e42f-48ff-b057-446f8d8e2632.png",
+    "sha256": "7f8792c4d9a4ab159cb636b7dba84e57b925a60587e6681d9180e43477956b22",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:57:46.301529+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 115,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru's brief yes while holding joint and sandpaper."
+}
