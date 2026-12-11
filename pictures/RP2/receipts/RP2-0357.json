@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0357",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0357.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "52ae2007b774ad01bcd363403c17f98856b771e3073dce0783b452bbb7ea781e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8a50a396-1455-4e6f-9ddb-f7fade3e0633",
+  "source_generation_receipt": {
+    "id": "exec-8a50a396-1455-4e6f-9ddb-f7fade3e0633",
+    "path": "/workspace/generated_images/exec-8a50a396-1455-4e6f-9ddb-f7fade3e0633.png",
+    "sha256": "fe041582ef638482db535e0a278ef94a2a9eadf14ffa1e0a2dddabfc50a5fade"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 9,
+  "verified_utc": "2026-12-11T18:52:44.804353+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Goat tries to speak; corrected ordinary horizontal pupils, crooked horns and held cup.",
+    "print_free": true
+  }
+}

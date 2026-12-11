@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0356",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0356.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "89fc92f1a782d0c8e67fcc6d7d6bcceb076b213bbdecdf2832fb3d5ab54e46a6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-25fa27dc-2c93-4ab1-8325-f5300559f800",
+  "source_generation_receipt": {
+    "id": "exec-25fa27dc-2c93-4ab1-8325-f5300559f800",
+    "path": "/workspace/generated_images/exec-25fa27dc-2c93-4ab1-8325-f5300559f800.png",
+    "sha256": "3c339dbd735a46a60cbac45bef4cb49162289870abbc7a47b167f47b163c0d7a"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 7,
+  "verified_utc": "2026-12-11T18:51:40.285757+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Dry criticism with cup still held; same day face and crooked horn.",
+    "print_free": true
+  }
+}
