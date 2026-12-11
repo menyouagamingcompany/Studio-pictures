@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1026",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1026.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0bba5b586cc29df59fb2b13f951bbe996a9b60a804e416264327a76dc376f37f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-35312c78-2a0c-42cb-9ba7-2b625a2d1a98",
+  "source_generation_receipt": {
+    "id": "exec-35312c78-2a0c-42cb-9ba7-2b625a2d1a98",
+    "source": "/workspace/generated_images/exec-35312c78-2a0c-42cb-9ba7-2b625a2d1a98.png",
+    "sha256": "466aec60d6d6f13991dbd322afe0931fc4c6bf5c687c1cf2cc0a731b36364a95",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:11:59.392906+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Visual pass: right-only red one-tomoe iris, left pale blue, no blood or print."
+}
