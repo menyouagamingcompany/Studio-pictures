@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0320",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0320.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "073929cc5531bf84515a4f129ee79827355f9a0453fc48ef7f39e5fa773d8453",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8e7d49ae-cd80-423e-9959-13273fab9447",
+  "source_generation_receipt": {
+    "id": "exec-8e7d49ae-cd80-423e-9959-13273fab9447",
+    "path": "/workspace/generated_images/exec-8e7d49ae-cd80-423e-9959-13273fab9447.png",
+    "sha256": "65e5f72b935694b15625feaf5498de4be2ed543445ec0f180c7701b53c2f941a"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 85,
+  "verified_utc": "2026-12-11T18:03:17.289861+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Right eye activates red with one black comma, left pale blue, no blood, same threshold close-up.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0321",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0321.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "92be2c88b6f9d8236131310b758e749797cb15d04d6cf8f3bfe99abe0c849ee3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3f2b3efa-41ac-4832-82f6-0bebc1a96fad",
+  "source_generation_receipt": {
+    "id": "exec-3f2b3efa-41ac-4832-82f6-0bebc1a96fad",
+    "path": "/workspace/generated_images/exec-3f2b3efa-41ac-4832-82f6-0bebc1a96fad.png",
+    "sha256": "e0884d150a1574049869f12e6befc03b18f73fde858654f65e9110473a5aa55c"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 86,
+  "verified_utc": "2026-12-11T18:03:17.550485+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Subjective replay insert of same kitchen second seal, three-digit left thumb/index/middle folded inward, no relocated demo/text.",
+    "print_free": true
+  }
+}

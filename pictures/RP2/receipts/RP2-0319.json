@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0319",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0319.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "9267ec900e7b31029646a7da6e9e893526269bb3275b613a4135f399f4d196eb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e5f45df2-7010-49ca-8c05-cd47b948b8d4",
+  "source_generation_receipt": {
+    "id": "exec-e5f45df2-7010-49ca-8c05-cd47b948b8d4",
+    "path": "/workspace/generated_images/exec-e5f45df2-7010-49ca-8c05-cd47b948b8d4.png",
+    "sha256": "6587ef9f5178263dc6cb66a4816ab0e30d091d8854e372175e084da4a380105a"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 84,
+  "verified_utc": "2026-12-11T18:03:17.029545+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "SAGE empty pale blue gold window beside boy at dark workshop threshold, no outside signatures shown or printed text.",
+    "print_free": true
+  }
+}
