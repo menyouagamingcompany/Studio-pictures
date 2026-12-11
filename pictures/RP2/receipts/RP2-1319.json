@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1319",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1319.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d4ff082ceabcef9fb1a0ac1ff5f2942b993119d308bea38aeb5425e49ea564ed",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bb64992b-9d78-43ef-8eca-749434634911",
+  "source_generation_receipt": {
+    "id": "exec-bb64992b-9d78-43ef-8eca-749434634911",
+    "source": "/workspace/generated_images/exec-bb64992b-9d78-43ef-8eca-749434634911.png",
+    "sha256": "2ecb63526d0512fd55617d6e082cbf22b7eeff7829ed4697fc881a226c4f348c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:58:59.868828+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visual pass: hand over clothed chest, private seal remains covered, moonlit grey sleepwear and white hair, no print."
+}

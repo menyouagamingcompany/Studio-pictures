@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1320",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1320.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d58ade478f90eb30e35d47cfb76c161c4d39c5a917fcedbc216d1c453a90e2cf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-48ac8532-d1eb-4019-8111-31daece955fa",
+  "source_generation_receipt": {
+    "id": "exec-48ac8532-d1eb-4019-8111-31daece955fa",
+    "source": "/workspace/generated_images/exec-48ac8532-d1eb-4019-8111-31daece955fa.png",
+    "sha256": "c0167de097c39f753a13f2e318d1330ac459e1503f87a32e0943b4fe35b9a5fa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:59:28.295440+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 6,
+  "verification": "Visual pass: close thoughtful face; correct one-tomoe right red eye, left blue, white hair, moonlight, no text or blood."
+}
