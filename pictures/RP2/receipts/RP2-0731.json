@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0731",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0731.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7348b1f9be13398bd36c93f8e38b20a975938a841004451feaf6f2a722f4ab00",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8464debe-f24c-4c42-b561-d748615884b4",
+  "source_generation_receipt": {
+    "id": "exec-8464debe-f24c-4c42-b561-d748615884b4",
+    "source": "/workspace/generated_images/exec-8464debe-f24c-4c42-b561-d748615884b4.png",
+    "sha256": "19b56d288b81733d810c0c02979e7e29ea209477f1178532ba833f7abf3da9ee",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:37:10.353129+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 94,
+  "verification": "Visually reviewed: exactly two unhidden police signatures in subjective vignette, boy shut eyes Kiyo standing, roofs unmarked."
+}
