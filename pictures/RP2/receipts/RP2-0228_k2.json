@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0228",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0228_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0739ad221343bc7ab592b4e55544f647ad45a2775e1b1cef5dc80dadc7faf9a8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-05a7d6b8-de20-47a7-bece-81f72ea035b5",
+  "source_generation_receipt": {
+    "id": "exec-05a7d6b8-de20-47a7-bece-81f72ea035b5",
+    "source": "/workspace/generated_images/exec-05a7d6b8-de20-47a7-bece-81f72ea035b5.png",
+    "sha256": "5493e17ea2eb97cc4316bc2a3d9aa048020cf6f0e43402b4984bad054c190aa9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:24:41.076938+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 125,
+  "verification": "Decoded and dimensions verified; visually reviewed: Peak blue glow flare no physical jump, exact same cat anatomy camera shelf jars maintained print-free."
+}

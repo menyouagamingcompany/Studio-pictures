@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0230",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0230.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cb95f093e11fc7f689b145200b852bb6504ccc66b5d23514cc355ee1aae6f74f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9ae02724-2abe-4aee-9d0f-f357138b22ca",
+  "source_generation_receipt": {
+    "id": "exec-9ae02724-2abe-4aee-9d0f-f357138b22ca",
+    "source": "/workspace/generated_images/exec-9ae02724-2abe-4aee-9d0f-f357138b22ca.png",
+    "sha256": "63c1c4edec441c43cb709e24b53c56fff816b92e94843c5545432e7bbd9d3209",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:27:09.491125+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 128,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo asks did see after snap hand returned low table aura same north room no text."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0228",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0228_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b18a239eca0e8d196aedc69cb025a50d3e1aa4380bad453eef3a532677b236dd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1e4308ae-87fb-4eb7-a754-c59adf12b591",
+  "source_generation_receipt": {
+    "id": "exec-1e4308ae-87fb-4eb7-a754-c59adf12b591",
+    "source": "/workspace/generated_images/exec-1e4308ae-87fb-4eb7-a754-c59adf12b591.png",
+    "sha256": "41b541577414c083dc506b6ec4f17149de9738f453fc4fc38241b1c2c516c1fa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:23:55.746242+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 124,
+  "verification": "Decoded and dimensions verified; visually reviewed: Glow jump small lifted ripple, cat body posture face anatomy jar shelf camera all anchored print-free."
+}

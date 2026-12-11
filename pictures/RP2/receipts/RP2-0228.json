@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0228",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0228.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fa1ce3c7f80a366fdfe918a4ad4d2b3aa122a01b94e11b4f5ed752f9455b65f5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ec23d007-bd15-444b-9680-72ec667e4eeb",
+  "source_generation_receipt": {
+    "id": "exec-ec23d007-bd15-444b-9680-72ec667e4eeb",
+    "source": "/workspace/generated_images/exec-ec23d007-bd15-444b-9680-72ec667e4eeb.png",
+    "sha256": "3e03953ce9b148ac4fc33b4962c2b6c05da9b3e7585f3be9e46b3680c09b1799",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:23:18.026538+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 123,
+  "verification": "Decoded and dimensions verified; visually reviewed: Cat glow flare base annoyed eyes hand withdraw, anchored jars shelf cat anatomy, no text."
+}

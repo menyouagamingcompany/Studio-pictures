@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0228",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-0228_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "858207ed57aed1c0e2beba8be872f72b3ed50841f71ebff7f10eb5e3ac2d2a18",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a3aa7532-c49f-4b37-a27a-e3e8e2321035",
+  "source_generation_receipt": {
+    "id": "exec-a3aa7532-c49f-4b37-a27a-e3e8e2321035",
+    "source": "/workspace/generated_images/exec-a3aa7532-c49f-4b37-a27a-e3e8e2321035.png",
+    "sha256": "1d383c7557310337053fc15c5c22bb30001d8fab53cca0bce9940bd9a9025f47",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:25:28.385037+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 126,
+  "verification": "Decoded and dimensions verified; visually reviewed: Glow fully sinks soft blue lower abdomen only external aura removed, exact cat camera jars scale anchored no text."
+}

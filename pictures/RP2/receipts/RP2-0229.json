@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0229",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0229.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6fd1045e12b8345a6e0761bd045da38cc22dc354c86a25288e04c1766e5f559f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ec19f8bf-f101-4e26-8bd0-68483aa3d8b5",
+  "source_generation_receipt": {
+    "id": "exec-ec19f8bf-f101-4e26-8bd0-68483aa3d8b5",
+    "source": "/workspace/generated_images/exec-ec19f8bf-f101-4e26-8bd0-68483aa3d8b5.png",
+    "sha256": "4968b0be0e50ac5d86b59e4d08b3822e182ea37e135f058ee137259601ef5e2b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:26:26.675255+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 127,
+  "verification": "Decoded and dimensions verified; visually reviewed: Cat lowers chin glares with glow only belly, same old cat bottom shelf jars no text."
+}
