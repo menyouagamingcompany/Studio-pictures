@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0197",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0197.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "20398f9c36c5db7537274857bde21ba54903a46f8f1b330b07542e31889ecd20",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6b7a41f3-e2d8-48f6-ac0d-381b52d40fd8",
+  "source_generation_receipt": {
+    "id": "exec-6b7a41f3-e2d8-48f6-ac0d-381b52d40fd8",
+    "source": "/workspace/generated_images/exec-6b7a41f3-e2d8-48f6-ac0d-381b52d40fd8.png",
+    "sha256": "2120088439804f21d94fe1873d078f56c68781b342ebf399f75ecd2f3b5a55a2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:52:45.919988+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 86,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo explains unseen boy is story present table no actual stealth/observers, correct model print-free."
+}

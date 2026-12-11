@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0196",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0196.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bf7f7ab8b08976bba418aa4d6039517f461778969461c4b1cb2221430b100258",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-72852a8a-4dcd-42c4-992d-61a2a50b9d6c",
+  "source_generation_receipt": {
+    "id": "exec-72852a8a-4dcd-42c4-992d-61a2a50b9d6c",
+    "source": "/workspace/generated_images/exec-72852a8a-4dcd-42c4-992d-61a2a50b9d6c.png",
+    "sha256": "99605c6016fb015fc274895fe3393454b113b616d28ebf58fae218c62abbefdc",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:52:07.221327+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 85,
+  "verification": "Decoded and dimensions verified; visually reviewed: Bored officer routine blank book, soft explanatory cutaway correct gate boy basket no text."
+}
