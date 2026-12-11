@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0712",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0712.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bb71510a2168097872c0c89d7d61c575865abe569d5e9b0ddb118d81f1dad343",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-79e0b756-5e61-4e3e-9cba-61fd97b3355d",
+  "source_generation_receipt": {
+    "id": "exec-79e0b756-5e61-4e3e-9cba-61fd97b3355d",
+    "source": "/workspace/generated_images/exec-79e0b756-5e61-4e3e-9cba-61fd97b3355d.png",
+    "sha256": "0ab7654bc12ab201c57811e0a4855f7c60b2ab0d3046cac00bbc16448d210f45",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:21:30.445855+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 75,
+  "verification": "Visually reviewed: boy asks shrine question both blue eyes, hands relaxed, present room no text."
+}
