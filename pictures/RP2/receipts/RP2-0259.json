@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0259",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0259.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "eec931078082d63e9a2fb5f8b1a8d0a27b0e422cacdf9158c64980c8a5ba9030",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-037669c3-2a79-462a-8754-5306202e61fb",
+  "source_generation_receipt": {
+    "id": "exec-037669c3-2a79-462a-8754-5306202e61fb",
+    "path": "/workspace/generated_images/exec-037669c3-2a79-462a-8754-5306202e61fb.png",
+    "sha256": "488cf7ff4d64e6dbb395aab01e61860b562d8a3785ea5607b8bbb719d95521ff"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 15,
+  "verified_utc": "2026-12-11T16:56:15.214265+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Spotted Kiyo hand gestures down beside candle, boy listening, no text.",
+    "print_free": true
+  }
+}

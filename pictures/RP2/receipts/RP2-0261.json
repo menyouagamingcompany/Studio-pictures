@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0261",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0261.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "1968b8fad0d1ff0b98c01ff17c4b9ef8142b53f4c50652600778b868243a3710",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3f1b0ce7-78f3-46a3-9581-226d182a851a",
+  "source_generation_receipt": {
+    "id": "exec-3f1b0ce7-78f3-46a3-9581-226d182a851a",
+    "path": "/workspace/generated_images/exec-3f1b0ce7-78f3-46a3-9581-226d182a851a.png",
+    "sha256": "d23b05484fa47b3045bbbabe155fc357d022c5096b0edb491b998e31e723171a"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 17,
+  "verified_utc": "2026-12-11T16:57:04.976793+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo delivers instruction at table; correct stern identity, folded hands; no text, literal conversation.",
+    "print_free": true
+  }
+}

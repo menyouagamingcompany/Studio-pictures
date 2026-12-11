@@ -1,0 +1,36 @@
+{
+  "row": "RP2-0260",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0260.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "ab9bdc6626bf552a5af6db0c7f84a1632c98598c7ffd78aa5a11cf0e99e22083",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-169295ee-10f2-45b0-85c2-2a0066a184f2",
+  "source_generation_receipt": {
+    "id": "exec-169295ee-10f2-45b0-85c2-2a0066a184f2",
+    "path": "/workspace/generated_images/exec-169295ee-10f2-45b0-85c2-2a0066a184f2.png",
+    "sha256": "bf29eeb2b32fbd6077c0c159a6534e364aaa81e35bb95087d682c44f047ba627"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 18,
+  "verified_utc": "2026-12-11T16:57:49.961897+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Tight collar insert of curved seal edge and hand on fabric under collarbone, no text or glow; face above mouth outside frame.",
+    "print_free": true
+  },
+  "corrections": [
+    {
+      "generation_receipt_id": "exec-2174f266-71aa-4c74-9c68-49d8ef077ecd",
+      "reason": "Reframed with ImageGen to intended collar insert; previous face crop did not clearly show single tomoe",
+      "counted_toward_worker_cap": true
+    }
+  ]
+}
