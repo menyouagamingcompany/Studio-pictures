@@ -1,0 +1,996 @@
+{
+  "scope": "I",
+  "rows": [
+    "RP2-0871",
+    "RP2-1002"
+  ],
+  "fetched_main": "5a4871073e32f29d1628289d9a1df9b34266d096",
+  "verified_utc": "2026-12-11T22:50:53.678809+00:00",
+  "expected_bases": 132,
+  "expected_cels": 0,
+  "images": [
+    {
+      "stem": "RP2-0871",
+      "sha256": "d4f6083c2a8f6cd18962cec3a9354e9839499bd592c0d38ac897f2284e8441dd",
+      "source_id": "exec-5717d4ef-5896-4770-a007-67fb60dff017",
+      "generation_attempt": 1,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0872",
+      "sha256": "41e5fdc9576a71729c498e7d7dbf9f1e74bdc758d835f60f4372189910f3c4c4",
+      "source_id": "exec-dbc01606-87b2-4179-88bc-237edc0dfeb9",
+      "generation_attempt": 2,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0873",
+      "sha256": "816cc0075e981a14cf9ff0bab64560ade9513e9ee8748e528999b1fdafe390f9",
+      "source_id": "exec-3266f25c-f4e5-480f-a3cc-098b928791a1",
+      "generation_attempt": 3,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0874",
+      "sha256": "3156a74223ed3162614700b4fd902c44f4a890ada1c01073c8da73c623c2bd7f",
+      "source_id": "exec-6daaae58-0a1f-413a-9594-e90f79cc64b7",
+      "generation_attempt": 4,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0875",
+      "sha256": "7a7d51c266d122ac8f841213a05c55c23e8053c980b8fc4a794e47480b37b6ad",
+      "source_id": "exec-1fb0d0b2-c379-4ac7-9198-d05301b10307",
+      "generation_attempt": 5,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0876",
+      "sha256": "f99a7ec31176610e18122d3bf0755150ea3f08394e09c2111be343c43405051b",
+      "source_id": "exec-43811c0d-55e2-4c3d-8493-53594eff5b74",
+      "generation_attempt": 6,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0877",
+      "sha256": "af6e44d48082eb8a6f7178d08833f8699de7dcfc232e6ec6b23fd6171d43eda2",
+      "source_id": "exec-dcfbcfea-ba5e-4dfe-8a0e-ecbd83c660d6",
+      "generation_attempt": 7,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0878",
+      "sha256": "580087594338fda469d83e133325a344cf91993d05c905d4db1197dd767e94b5",
+      "source_id": "exec-8dfbab23-dd8f-485d-a76f-ece7781f046c",
+      "generation_attempt": 8,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0879",
+      "sha256": "5832981a8d42f83e57437239f0558e3a6e8976ecdcc05e29d4b8919c35431e46",
+      "source_id": "exec-4ae01665-33f5-4854-a875-f385be30c875",
+      "generation_attempt": 9,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0880",
+      "sha256": "f1b1653b850bfac68e7dcb0e694c2dd576c765a50159b3db4f3e9556290c4a46",
+      "source_id": "exec-390c1025-0f21-4517-bc55-60bbc8f57c43",
+      "generation_attempt": 10,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0881",
+      "sha256": "97e7a5f7e815c5b658fc932e94337dabb0bdca7064c74bae8f448aea2a317744",
+      "source_id": "exec-eae627f9-c34c-4124-bab8-6846b5d53298",
+      "generation_attempt": 11,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0882",
+      "sha256": "18d05de86babfc3793a70f80ba4b8028740fd3cf20bad7141150ae924fd4488c",
+      "source_id": "exec-02f95e0f-9e98-4584-aa0b-61ba27eb28d2",
+      "generation_attempt": 12,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0883",
+      "sha256": "70d3fb2ea91c62d6e61ab314d7ae38708e7b10dad207da4469c1f360436f0696",
+      "source_id": "exec-5324d18a-4db0-41ce-a8f2-04d4a2917e1a",
+      "generation_attempt": 13,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0884",
+      "sha256": "d3d54867c985f103df1415e7c3835e740c807262735b8b8d2763f21ff8bec854",
+      "source_id": "exec-1059e2a9-c4ff-465a-bc95-83d42032c364",
+      "generation_attempt": 14,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0885",
+      "sha256": "bc3fe2ae3077993eacb7ab5c85b12d898e02f18009d59d493f8a94f1e5fff926",
+      "source_id": "exec-359b6f67-254c-4af3-afd4-38f94407c2bc",
+      "generation_attempt": 15,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0886",
+      "sha256": "bb26e8218363493a321c03f3465bc1c7e1938a57e57275264c8fe08fb3cb6191",
+      "source_id": "exec-486fc265-af82-4363-9dd4-add357ea1a48",
+      "generation_attempt": 16,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0887",
+      "sha256": "56189b1954a25e967172457a9ee4d62882eadbf573ee7ebc79a9c15560bbf12a",
+      "source_id": "exec-69ccc087-88d8-452a-9c3d-3cff3ad25cc4",
+      "generation_attempt": 17,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0888",
+      "sha256": "2a6adf3df744de06b12e93f24db8824f7841af7af4b9107b2a5c890909fcc611",
+      "source_id": "exec-edbfab5b-9a2e-4bfa-908d-accc5686c50e",
+      "generation_attempt": 18,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0889",
+      "sha256": "b71fac78738129fc5dea8758c453a94a507244121435bab8a06c190f710d94d5",
+      "source_id": "exec-cbe76758-f7d7-44c8-877a-765e32123f5f",
+      "generation_attempt": 19,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0890",
+      "sha256": "e176bd113fbb09df1e87fccad9fd59965501cb1eebd29ea6abe5c04638409921",
+      "source_id": "exec-35b37467-6953-457b-a530-4f00fb0282ef",
+      "generation_attempt": 20,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0891",
+      "sha256": "5c102b59bd6b7289cc2d6f66bc0dc176ffee189561cce46d14efdaadf8c8cbe3",
+      "source_id": "exec-0448a6de-5765-4cd1-8614-177fb1da9a25",
+      "generation_attempt": 21,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0892",
+      "sha256": "6bc1e9516dd6a088e798ede71a2f7c76d256dad7144fc8d9f4d739cb49d9f03e",
+      "source_id": "exec-4ea4f360-8dff-4a38-8cd0-03a73ca65762",
+      "generation_attempt": 22,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0893",
+      "sha256": "a0986fc2fc2c817a586936910855ce59f9a7fedd6321039486585902d1f71a29",
+      "source_id": "exec-876db84f-f967-4727-9eb7-bac39d566e3c",
+      "generation_attempt": 23,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0894",
+      "sha256": "5c037372eed100f87535c736ebc6d8f8554600ce038abb8f2207e90183384732",
+      "source_id": "exec-4f5b248f-6183-444a-8ce2-873600eba753",
+      "generation_attempt": 24,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0895",
+      "sha256": "7ec4e987ae024256cbfb0fad679a973fc6667e1091f0d62ed516670b5fcdf748",
+      "source_id": "exec-1fc2193f-5489-4fb5-90d3-892640b0dc52",
+      "generation_attempt": 25,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0896",
+      "sha256": "9ad3dcee5d81e4d53d4d25beb516cd00648bf3f6d97a59f1202eac28c05ab276",
+      "source_id": "exec-86b91f9e-fc19-4ba1-903f-0b9e149e724e",
+      "generation_attempt": 26,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0897",
+      "sha256": "2f85de0d120caef3065cc9cc905d20d40bd4e7a0a21519fe454f7d6fff2da80b",
+      "source_id": "exec-c986b357-4307-4440-851a-bff79e03a525",
+      "generation_attempt": 27,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0898",
+      "sha256": "5bbe2f5918107ce4c9bc31b81f3f1266154820a7fd1b626032cffbb528caa8a4",
+      "source_id": "exec-8f166880-53e6-404b-92d6-f3dfb6b7c3eb",
+      "generation_attempt": 28,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0899",
+      "sha256": "3de12fb965dac6edc9bebd0778ab9be64c4bf923bf3a80947b36aae4e7e39ffd",
+      "source_id": "exec-c830b1ab-50ef-4504-8ded-677c21391f8d",
+      "generation_attempt": 29,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0900",
+      "sha256": "ac2b61d1477a907dd4d90670047b8791e8860568e075f7425b17448a3f3a45f7",
+      "source_id": "exec-51c0c474-e02e-4c8e-80d2-c42d422e523a",
+      "generation_attempt": 30,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0901",
+      "sha256": "259e84bf0b15e7a4180960fc3adc6d6286bd8514694af224e26576d3beb2e233",
+      "source_id": "exec-1a4eb51b-da2b-4a7b-b26b-92a2ec1e598c",
+      "generation_attempt": 31,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0902",
+      "sha256": "67b3a5185e7879bb04101e5fe5bfb6d4af9f139f3d1800ddd91ab961e5d434f2",
+      "source_id": "exec-7a68f48b-a651-4f48-add2-f20e3b177ba5",
+      "generation_attempt": 32,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0903",
+      "sha256": "11d86beac115a926c5d133347b9a814a584c81039e0a34d0585f8c2c55e4ce11",
+      "source_id": "exec-2e66547a-3550-4626-b357-a34c8ff8d49a",
+      "generation_attempt": 33,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0904",
+      "sha256": "1f2d31a632c24bd68921d687ad3b0ae8a172bd590c42a8d072651358eb60a514",
+      "source_id": "exec-297be7d7-aaa0-4cd0-b59b-8673e8792383",
+      "generation_attempt": 34,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0905",
+      "sha256": "4505a458e43e5515059ce01fd8fa29e135122addd9b2a67c59434875f7589747",
+      "source_id": "exec-1155e9b5-b439-422e-93e4-86604285bfa1",
+      "generation_attempt": 35,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0906",
+      "sha256": "7bf6c1ea334f06861704698ebd095b1831eddd52cfc8ac676841db29f1e92175",
+      "source_id": "exec-0051584e-574c-4edf-9827-c5dff21be806",
+      "generation_attempt": 36,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0907",
+      "sha256": "b49fc7aab87e905fa28bda97ac07c37c9fd3fe55acfcefa2ba1cf9ed0bd665d0",
+      "source_id": "exec-933d4a41-cb91-473c-921c-fa6e6143c1ab",
+      "generation_attempt": 37,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0908",
+      "sha256": "2d08a6c61bd4f3edb03d28bb2192a18f97582f7aa23dde2f77a0da6cb25cebe3",
+      "source_id": "exec-c6f04591-a809-4089-8c61-e8547cad323c",
+      "generation_attempt": 38,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0909",
+      "sha256": "f99b9623da81db8e5f8b0c0b2645e10c2e31b7f4b515e2141c7f8e33e93474bc",
+      "source_id": "exec-13734160-3e05-4eea-884e-90939db6f00a",
+      "generation_attempt": 39,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0910",
+      "sha256": "c95aec11bb87cd7f68088983e6e07ef0980b7c1c03eacdab097f7a7cc35b33e9",
+      "source_id": "exec-4edf2e67-d8bc-456b-b5be-6eb7314c567f",
+      "generation_attempt": 40,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0911",
+      "sha256": "3442bd400fc1d81b0a8994192f13b8fe8669e16a269db532320ab7b0323010c3",
+      "source_id": "exec-b8c861e9-70ca-4f0a-b074-472941d1bfca",
+      "generation_attempt": 41,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0912",
+      "sha256": "1c9e3af99d43aafa62d6481410c2b94e0bf9defe9c81db9b53fb4b9f11cd9cdb",
+      "source_id": "exec-dabfd6a9-93e5-460c-ac11-6a6484f3cdc0",
+      "generation_attempt": 42,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0913",
+      "sha256": "cba187b18bf970d2e13e77aac8d7830759eed35796fdac4dc9acd62887cfe6a4",
+      "source_id": "exec-af2795d5-a78a-4b87-a256-0775f24599f8",
+      "generation_attempt": 43,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0914",
+      "sha256": "0a3524a8fb4a947adb1cc8a9e28178d733a500209bfa741baedae28a67256268",
+      "source_id": "exec-8769ddf8-2750-4007-bd6c-3d1d406168ef",
+      "generation_attempt": 44,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0915",
+      "sha256": "208ea32b08ec85a0d6a55b6602b60fa45cb4b4b904dc78b6e41b0d3a9f818b2e",
+      "source_id": "exec-4398a62c-46dc-4317-9fb8-70cebbb103cb",
+      "generation_attempt": 45,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0916",
+      "sha256": "67caa04e309329277beb0777fef7f7feec6c6fdeb94ff2d78247213adcf6b74d",
+      "source_id": "exec-31e55ad2-b2df-40eb-a374-62da23721fe3",
+      "generation_attempt": 46,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0917",
+      "sha256": "ac6f62d35a600d81dbb438bc541ad6f136490bd34da230d0af21436ce43d1c06",
+      "source_id": "exec-2c11b511-de35-4f89-ad59-846aff7686c6",
+      "generation_attempt": 47,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0918",
+      "sha256": "84b1d993ec383a807ac38dc315dea874ea38c438aa0ce42b21913b820a971eac",
+      "source_id": "exec-3339d4d1-407c-43a7-978f-cca04a3a656b",
+      "generation_attempt": 48,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0919",
+      "sha256": "c71635b6e8c306aead58d5c4f4ae016bf9d4079d4f342adcad0d6199c7f2e9e9",
+      "source_id": "exec-800bc616-a69b-4833-a76e-9a041706b060",
+      "generation_attempt": 49,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0920",
+      "sha256": "c0d0391745d7ea12b82d2c79c9e37da467076c936d6ebe1c0a9cfc5c99146711",
+      "source_id": "exec-3447ce20-a784-406d-940e-2ab09b98f442",
+      "generation_attempt": 50,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0921",
+      "sha256": "1b6daaf42d3e95ec22fc008a99edc456ecebbc75abd97abecaadf604475ae42d",
+      "source_id": "exec-988af872-8806-479c-a552-04ee719d28bc",
+      "generation_attempt": 51,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0922",
+      "sha256": "33ab6dae18d3e54a62cbcb8e985a6572878969f3b8eed34e0fd68ed3c4aa3de5",
+      "source_id": "exec-ce2cf400-d0fb-4f0b-a2a8-f03cbbcc251e",
+      "generation_attempt": 53,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0923",
+      "sha256": "707a112925d4eee43efa5a82d905afebcd9d2944157067b4fcc315491b689485",
+      "source_id": "exec-4184ffe6-d3c6-40f0-86d9-1e2a27ab4089",
+      "generation_attempt": 54,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0924",
+      "sha256": "6fea772cd38ddbe6002eb4140b3979d0f1a326bd249bb484fc9de70a277994e4",
+      "source_id": "exec-899c025a-4cbc-41df-aba5-fe1482030db1",
+      "generation_attempt": 55,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0925",
+      "sha256": "a7fb563c2b67847998ba40f459af171bd25a8b336360cd8d8c03e0726996be5f",
+      "source_id": "exec-3c7cde0c-465d-4c1e-81df-f906546f6333",
+      "generation_attempt": 56,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0926",
+      "sha256": "5efa1963788fd6f31ac8cb734b0d028df4d9aea173f6ac58870cc1306de28110",
+      "source_id": "exec-b0e4b88b-78b0-4382-9781-f7659a24b707",
+      "generation_attempt": 57,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0927",
+      "sha256": "51f9de6d9ef6af14872adb29f70137d8c30fade0fe23673e97ea06860229a94d",
+      "source_id": "exec-79d8a892-9a56-4ec1-919d-d7eacbf4dbdb",
+      "generation_attempt": 58,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0928",
+      "sha256": "566537a6b0c1020efb934f386ecdd7ad5b281c6e26671dcacc940aa744689ea3",
+      "source_id": "exec-223c5821-397f-4295-96bc-73057fa4437c",
+      "generation_attempt": 59,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0929",
+      "sha256": "ad48a51f987f9e85e3b9f9d891aa317a755a589c98d4f8c1f5a6e2fe1795c0cc",
+      "source_id": "exec-51da04f6-dea8-4f1a-a00f-c31c1bae5ffb",
+      "generation_attempt": 60,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0930",
+      "sha256": "31a953648b38722dd98fdc8945246d9781558ad0d832461658d5fd7564294418",
+      "source_id": "exec-f0e6232b-0f9b-4e12-8a06-69a10e7d8786",
+      "generation_attempt": 61,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0931",
+      "sha256": "c9b64d340f748e45829c7fc67ce0352a852eb61c19f888a862439f6057ae8eb9",
+      "source_id": "exec-dc967c3f-6923-4743-b883-db68d42673c6",
+      "generation_attempt": 62,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0932",
+      "sha256": "d98ccc7240f18c32a130eaccd12ddd158a94c4afeeb7cbe9f9d181b5767234af",
+      "source_id": "exec-331b8bf4-0ce4-4e21-bab7-ed8bdef78b7b",
+      "generation_attempt": 63,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0933",
+      "sha256": "cae01ec2f826f88a69ea6d0ea6c34392056fe78265a3485ac2d8cf5f22c6e0d2",
+      "source_id": "exec-e030c009-efe0-4fb7-afa5-ab390ca8ff5e",
+      "generation_attempt": 64,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0934",
+      "sha256": "885ad63edb787dcf5056e5abf583013de2058d665499b765124008ccc94506d5",
+      "source_id": "exec-f75a002c-06f6-46ae-8683-c061e337c230",
+      "generation_attempt": 65,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0935",
+      "sha256": "aa13f96fa6d0e4c516d11c541d90b4bb536008ecc0ef67a98faa791414bd426f",
+      "source_id": "exec-11e90e3e-8e61-4136-8aee-ec31f737fb75",
+      "generation_attempt": 66,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0936",
+      "sha256": "b9850e48d52d1847313de44f20fc0a901bceaee7d0c340ae42cb2772c4f3476b",
+      "source_id": "exec-39402ed9-30f6-4c55-8ea8-dcd2b8808cef",
+      "generation_attempt": 67,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0937",
+      "sha256": "7a8efccc6ba8c4254b89102e49073ab4376cf9fcb13f3b50586df2a146e1646a",
+      "source_id": "exec-661c59d6-8848-4a84-a78c-b6f0cc57ccbe",
+      "generation_attempt": 68,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0938",
+      "sha256": "82340a10db84d9d956aa3cc15661636187225a0b0202027877d494366f605661",
+      "source_id": "exec-029a5506-5e13-4fda-a866-1bb08858e6e6",
+      "generation_attempt": 69,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0939",
+      "sha256": "3726cb12bc96cac1aaea8013375aa0567bc51e3c8b903edefe28d9ac7ded2d62",
+      "source_id": "exec-0f4104c0-1347-4c8c-a12f-e85c36d2754b",
+      "generation_attempt": 70,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0940",
+      "sha256": "6e022e99b4e3a437dddf5cecfe3a8ee0d5e4deb56d15b07ca2e61565ee26454f",
+      "source_id": "exec-89114e84-b733-44a2-b701-81c52c209f11",
+      "generation_attempt": 71,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0941",
+      "sha256": "ea12bc4e6c138673b4988e7f6216b5738ff7c0bdc7584ba30ca5ecc0b00b3ba1",
+      "source_id": "exec-0e1a3309-5da5-47d3-ab59-99ef7ca0b479",
+      "generation_attempt": 72,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0942",
+      "sha256": "612badc6a10a9bd1e89a498820e039f9c6d77c15b0c996284b9df37db0d47ebe",
+      "source_id": "exec-6d2677c1-6585-446a-a938-4feb787cdc01",
+      "generation_attempt": 73,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0943",
+      "sha256": "bb92ef8bb4c4e3f3f81164c838fd7fde02fcde7af9bab04493af8e639a822995",
+      "source_id": "exec-c8cec807-b1c2-4272-a786-5a9934fef471",
+      "generation_attempt": 74,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0944",
+      "sha256": "30ddb0c94c68318ad5e64406163e16364b33079d9b256f37220e03cc4b17403e",
+      "source_id": "exec-7f1876b3-c22e-438a-8af9-b33f640c3cf9",
+      "generation_attempt": 77,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0945",
+      "sha256": "a3599d71806f9becef70607ebecf7b97360c6f5e092290cda2b5ba66a0102182",
+      "source_id": "exec-352eaec9-4098-45f9-9787-941c283a90ba",
+      "generation_attempt": 76,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0946",
+      "sha256": "0d16efeecf2ef04c556c6c86ada434dbfd107f3a243da6f6ddc81ad7c463c62a",
+      "source_id": "exec-be6bcc0e-7001-4a21-90c1-b276166542dc",
+      "generation_attempt": 78,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0947",
+      "sha256": "a240eaf3e253a3c95fbce3bcb96c136b944caaaa363d91fec0329f1cdbe1be3d",
+      "source_id": "exec-dabbf5b1-1d96-4959-af58-c6dae2f6472a",
+      "generation_attempt": 79,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0948",
+      "sha256": "79f661aad32bfda8df38f50461494b8faae073b141643664808daf778fbc5c0c",
+      "source_id": "exec-1f18ecdc-c22b-4807-abfd-677250e88d7f",
+      "generation_attempt": 80,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0949",
+      "sha256": "1e1f119361535716f0dac2cca785b4bb75a24421cf2275c99dfc81d60cab2cd5",
+      "source_id": "exec-d66fcb2d-c67c-4e6b-a78e-6748b131d798",
+      "generation_attempt": 81,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0950",
+      "sha256": "4057d3b2e98ab7fb665003fc262bdbdf27831386e5d676ddca4e9286982e2608",
+      "source_id": "exec-f82416b0-2f60-4d9b-9b75-18ec470eb080",
+      "generation_attempt": 82,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0951",
+      "sha256": "84abe27e6a303ad042995604292c95aad3ca841eb5c4ff8047e0bd942453a260",
+      "source_id": "exec-24c1daf6-8d50-4c46-bcf9-4edc21719d66",
+      "generation_attempt": 83,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0952",
+      "sha256": "74a0acc41c45f88853d543eef7c11be2dfd72db88aeecfe842792e001770bf60",
+      "source_id": "exec-3955f9ca-5df2-4797-8ecc-13218e18b36f",
+      "generation_attempt": 84,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0953",
+      "sha256": "d805fecfb9f5d7e73201ab95a3bb3406ec39c0cacb75e38a7a8e8efbd4793c50",
+      "source_id": "exec-30b3888f-c6ee-4880-8034-bd2dc7f9b4f6",
+      "generation_attempt": 85,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0954",
+      "sha256": "c7a25e1c4b220025cd0da6b0e6e499804ffcf52f964892f6d15066c1861e0fb7",
+      "source_id": "exec-ab89fe84-87ba-4020-9f3b-0cefb6a28e56",
+      "generation_attempt": 86,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0955",
+      "sha256": "b28bfbd54658d0e07ca9541477a450c4ddf2db8a6cf32299a4b5d0ff6f981713",
+      "source_id": "exec-8aa8200b-044c-41c5-89b2-8cb0c786a6b7",
+      "generation_attempt": 87,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0956",
+      "sha256": "ae798bc4f32f4b78c91ded44686f8a04f5343c821ba49dd5e3158bb369f30157",
+      "source_id": "exec-a4676d72-4ec8-4ada-ae08-ff313b5dd9d9",
+      "generation_attempt": 88,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0957",
+      "sha256": "a1ca7a8268cf654a23806125580a43a308e51ea92164c59c97fda16d1df08111",
+      "source_id": "exec-2c678ad6-3132-4f1b-a886-036723c6bfec",
+      "generation_attempt": 89,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0958",
+      "sha256": "504fad98ba86f45783b50c5ec1c7c35515ee1627be046a3583386fdcbbf9d73f",
+      "source_id": "exec-258f4fc9-8c89-4029-b524-788f729361fd",
+      "generation_attempt": 90,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0959",
+      "sha256": "2560dc9ec25f22ebf14e854b349589f0558bbc57dbaa72d7825426ed6656bc7a",
+      "source_id": "exec-0a832766-5023-40eb-b10c-a3f700a3b41b",
+      "generation_attempt": 93,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0960",
+      "sha256": "ae55e6f01f576e5cbdd78e9c29ba6d4108c1a26d0b25984f1f57cbce63777499",
+      "source_id": "exec-49736411-846f-42e4-9cb1-cb83a5409ad4",
+      "generation_attempt": 92,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0961",
+      "sha256": "2edaeb14201f68a32f4b621662b0fad2ac85400c98b19344247c7653cddba49b",
+      "source_id": "exec-e4321153-bf39-4b47-8e9e-a9ed5a40950d",
+      "generation_attempt": 94,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0962",
+      "sha256": "3c9fa029a0d0c479849fcd74a11043821f1c4a531d0a787a9a63be74888d3129",
+      "source_id": "exec-08ee4c21-f10a-4b84-bb2c-cef5e7763c12",
+      "generation_attempt": 95,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0963",
+      "sha256": "85fe9bbd566f092cb7393cdc5f8cbb2d29d156b040271073ee88ba0e45a6434d",
+      "source_id": "exec-6120cf35-6ef9-426b-8539-b36972693204",
+      "generation_attempt": 96,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0964",
+      "sha256": "80ecc370e836465fcd4af30ab289b258977fc8c22ae2609317f310284ef8e4cb",
+      "source_id": "exec-f749c5a5-2deb-4d51-8648-087a2895589a",
+      "generation_attempt": 97,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0965",
+      "sha256": "6bbdac64c77574038b561da4d958c6105a8308e3b72c2c3fb1ca6e7e49733339",
+      "source_id": "exec-b7ed0e6f-7cc1-4351-a0ea-b4e679e009fb",
+      "generation_attempt": 98,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0966",
+      "sha256": "d14f14bda7e34534df3778acdc54f8151f7dcace56befcdd841fa22eae671cab",
+      "source_id": "exec-b64e11c7-b962-403c-a122-d97d50c64a3d",
+      "generation_attempt": 99,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0967",
+      "sha256": "69785091a84914af22d7934d4419dd21d1cb69e2b685b54932ac9be03ccdb2a6",
+      "source_id": "exec-a308cadc-3a3f-429c-b07a-feb567e463e2",
+      "generation_attempt": 100,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0968",
+      "sha256": "c5d1f3edc37331117078ae37c8e9294fb1b5d0329b0f67bf84f055cb79f569dc",
+      "source_id": "exec-90232e02-29c1-43e4-8633-9f60d44692d6",
+      "generation_attempt": 101,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0969",
+      "sha256": "d0eeab9eaaae4a6ab137c2d06e5fc8c951f37c20809e2ce5dc0f7d05baebd974",
+      "source_id": "exec-347e51c1-53cd-4746-b1d4-667d3b4423bd",
+      "generation_attempt": 102,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0970",
+      "sha256": "448048077172d15f6af1eca4c7b85479e28203eb54eea22d1f4fa6f5f127789d",
+      "source_id": "exec-e262d387-83ae-49f5-99f3-e9f30fb804bd",
+      "generation_attempt": 103,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0971",
+      "sha256": "0858cdab9979c25d3b579408cf826a5d4850ad8b9b666b63d76985cd9b26316e",
+      "source_id": "exec-bad27e1a-7d41-4ec4-a716-eda1ab088d15",
+      "generation_attempt": 106,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0972",
+      "sha256": "7690bc97b028ad02a0b045f4fd78a6f50282e42bdb95f116cd00f7269e75e77b",
+      "source_id": "exec-a9f415ab-ffed-46e8-9772-2f0278ece6ac",
+      "generation_attempt": 105,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0973",
+      "sha256": "eaf7db14037fa77592669a53d5a5827c2a3fd7e2faf670e555ea3fd767f365a0",
+      "source_id": "exec-f14797b2-cafd-4245-b835-98ef19629589",
+      "generation_attempt": 107,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0974",
+      "sha256": "4314c1ddb3384eadc2c026678293a2f9f6fa454a29ff16762fb723ef364a5d67",
+      "source_id": "exec-efc1eba6-6941-45af-867d-449399825017",
+      "generation_attempt": 108,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0975",
+      "sha256": "0937f6addf32d190d629e32afd231182aeefdb3ea54c72c3a6ed55c10e7c7f0f",
+      "source_id": "exec-74d01aa8-f309-471c-bba7-09edbc550bd4",
+      "generation_attempt": 109,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0976",
+      "sha256": "afbf0c4a293ebb902d33ad33938303ccc831d558b69da607cfb82e1495ff8f73",
+      "source_id": "exec-6b4bcba4-a687-4f10-9007-368f15770fc6",
+      "generation_attempt": 110,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0977",
+      "sha256": "a6abba4028f4d8b6ea2a7b861e533c888091a5054bcddae385844328ef74d204",
+      "source_id": "exec-fc9501b5-45a9-4aa9-be7f-a582b03fe799",
+      "generation_attempt": 111,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0978",
+      "sha256": "4aa09ae9e971353cfb915a9a3a8e66e7390eaf0c7b7f4b57e952c7c9c1dfa67c",
+      "source_id": "exec-7c59a67b-f3c8-4c4e-bb32-eecf6c8ab60b",
+      "generation_attempt": 112,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0979",
+      "sha256": "ae9197e318e8e3fa175ab881a0d661cfa03b49a4de6bb1c2ddfaade0779796af",
+      "source_id": "exec-4ad65ed6-0c6e-4c8a-945b-0583ded326bf",
+      "generation_attempt": 113,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0980",
+      "sha256": "aff435902fb7335b1a0a673939ece7b85e6bd22c3fcf4331e7c9935e1aae1092",
+      "source_id": "exec-bec77268-0ee2-4cb8-b18e-c8f49a91bbe5",
+      "generation_attempt": 114,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0981",
+      "sha256": "04198ce28fa8257fd49dbff681d694b11a90104ead7c4191bdf113d31a6ff889",
+      "source_id": "exec-ff19900e-0017-4894-9865-8a48f83366ab",
+      "generation_attempt": 115,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0982",
+      "sha256": "34ef73ced35b5b923d29447254e5be1ca51b8befa37468c7a94f8674ebc3ef4f",
+      "source_id": "exec-2aa126aa-bf81-449e-a1fa-b8523b970ba6",
+      "generation_attempt": 116,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0983",
+      "sha256": "333b08467ef4fe1729b856521d6aa5fb944187d7d1ebaba50c79775f624dae24",
+      "source_id": "exec-1f644918-58a1-4c86-9e1a-56908b2cef9c",
+      "generation_attempt": 117,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0984",
+      "sha256": "2f97082e2c834a1b03d94a41b14240502fb81f0a3f1d5c31ca2ee531d4408931",
+      "source_id": "exec-a0acd19e-293e-49a6-b628-61eb574b3caa",
+      "generation_attempt": 118,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0985",
+      "sha256": "b4d23c6ba5fc1e26f02a58cdb41f1fe32295df7fd2dae07abd87c7481b3635ef",
+      "source_id": "exec-5f7b69f4-de92-404b-b4c8-23e067977429",
+      "generation_attempt": 119,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0986",
+      "sha256": "845f83b512c300e6bde68e488ae313e9e626adb23c790d21eb7d0c355a7a7c98",
+      "source_id": "exec-8411796c-44e0-4b93-a689-ff2f9a4f3537",
+      "generation_attempt": 120,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0987",
+      "sha256": "7f5f277818c9332f3260ad03dc3423a5fb20afd90e37324f38842a80e68a77a2",
+      "source_id": "exec-88ad85f3-7457-431a-9d87-cac844551b89",
+      "generation_attempt": 121,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0988",
+      "sha256": "7b3a83f81c3065e334b41ad530d22ae98508727221f0970a4b6c46de80cb028d",
+      "source_id": "exec-1ffd32dc-074d-4253-9306-e4b780db861a",
+      "generation_attempt": 122,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0989",
+      "sha256": "6962b4b9b7be8a9e6724409d0ac01d67ef8861382ffa96f0133cef4d1222c2b1",
+      "source_id": "exec-cef42b9c-ed93-4064-8c0e-0c5fea1e7e09",
+      "generation_attempt": 123,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0990",
+      "sha256": "2cef9f0f6cbd0bbc65d82c62b10e6b7d8425f2fb144f96a67565e7a9c42364db",
+      "source_id": "exec-e0f4a39c-7b54-4fe6-9ab5-18f7918b0fc0",
+      "generation_attempt": 124,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0991",
+      "sha256": "57c2b3dbb7a8b042b360677e40e5665f1eef7cb55b6d7e7dfb8f26b43156e155",
+      "source_id": "exec-20c0d99f-7cd5-4fed-a860-3cf2bfbe4a2c",
+      "generation_attempt": 125,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0992",
+      "sha256": "24d3a694e011e5ab12444a53adb68dc204edc99efec11e8e997337423f61a0fe",
+      "source_id": "exec-a174d853-dc7a-4345-9c4d-9b9c04dccf96",
+      "generation_attempt": 126,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0993",
+      "sha256": "b6ca542f7b0af98224849b48eae9c22c129ba234e9ec9d15ddbec3b670ff491e",
+      "source_id": "exec-31712b4d-a0e2-483f-88b1-4b4f92590bae",
+      "generation_attempt": 127,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0994",
+      "sha256": "34e8719c8642dd90a4fc18e5ec9296ffcb9a22e730557fc1bce22241ed857bb1",
+      "source_id": "exec-b5c74c13-7e57-49e1-a157-b4ecca1d6e4f",
+      "generation_attempt": 128,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0995",
+      "sha256": "a6fe466a13617e4490b92631afde155deb55d6e9cb8a2eb50ca221c7829ea88d",
+      "source_id": "exec-05fe2e79-2f12-4b0d-b93d-818191f32f23",
+      "generation_attempt": 129,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0996",
+      "sha256": "52addac0f932aaaab66576fe51d8aa90fe609ef06cc6cdb685b90ce090278f2f",
+      "source_id": "exec-71555744-1e55-40f0-a00b-d79598e28dd6",
+      "generation_attempt": 130,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0997",
+      "sha256": "6b12705ec23235776204e22200f21d737bbefe88f45950a3bd8580c663323af0",
+      "source_id": "exec-fd3d5011-a32b-41fe-97df-b859294e2f2c",
+      "generation_attempt": 131,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0998",
+      "sha256": "cd4f12337fd5d03677939f45578da48b84165c2d8714389eb8ca0114e96f602a",
+      "source_id": "exec-ea0ef878-3d92-4045-a099-b6ac6e2384d9",
+      "generation_attempt": 132,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-0999",
+      "sha256": "be6bb92be022dfc41da743cc4feb0a2b58d6d28b8470c2b7a5d45b9974aa4ea3",
+      "source_id": "exec-3b3440a0-96af-4725-b242-adb65656761a",
+      "generation_attempt": 133,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-1000",
+      "sha256": "3ea274fd4cd2d01ae724856d38f0a2c47a32b70ffd32fef6b3366f3c337ebe66",
+      "source_id": "exec-56b0c8f5-621b-40dc-9a5e-f3ea0aa7cb87",
+      "generation_attempt": 134,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-1001",
+      "sha256": "6623b893af66704ab89d9abe8980dc68d12c8abad79dc8165d1334745a6aa7b1",
+      "source_id": "exec-e03e8b66-aa11-4c3e-bc11-cda23947170b",
+      "generation_attempt": 135,
+      "decode_dimensions_hash_receipt_source": "pass"
+    },
+    {
+      "stem": "RP2-1002",
+      "sha256": "99c0f74522e6636790e5c6776c9a893ab290f68889412234750771bc57cc5774",
+      "source_id": "exec-1d70eb1f-5263-4ddd-81af-b70f76a55736",
+      "generation_attempt": 136,
+      "decode_dimensions_hash_receipt_source": "pass"
+    }
+  ],
+  "issues": [],
+  "unexpected_cels": [],
+  "verified_bases": 132,
+  "total_generation_attempts": 136,
+  "accepted_generations": 132,
+  "unaccepted_attempts": [
+    {
+      "attempt": 52,
+      "row": "RP2-0922",
+      "source": "/workspace/generated_images/exec-1b7f1391-fa32-4a80-a380-d73e9bdc68b0.png",
+      "status": "unaccepted",
+      "reason": "Near-copy of preceding0921; redo tighter portrait before acceptance",
+      "included_imagegen_only": true
+    },
+    {
+      "attempt": 75,
+      "row": "RP2-0944",
+      "source": "/workspace/generated_images/exec-218f5fd9-9c43-425a-97f3-65dc5357b632.png",
+      "status": "unaccepted",
+      "reason": "Near-copy of preceding wide; replace with hands insert before acceptance",
+      "included_imagegen_only": true
+    },
+    {
+      "attempt": 91,
+      "row": "RP2-0959",
+      "source": "/workspace/generated_images/exec-52bdc5b7-25a9-43fa-89a2-1f6776018e31.png",
+      "status": "unaccepted",
+      "reason": "Introduced chair rather than established kneeling; replace cropped hands before acceptance",
+      "included_imagegen_only": true
+    },
+    {
+      "attempt": 104,
+      "row": "RP2-0971",
+      "source": "/workspace/generated_images/exec-7349d575-b3f3-479b-a377-17ee54ecdc30.png",
+      "status": "unaccepted",
+      "reason": "Background pestle appeared upright before0976; replace tight face with no tools visible",
+      "included_imagegen_only": true
+    }
+  ],
+  "included_imagegen_only": true,
+  "paid_fallback": false,
+  "credits_used": false,
+  "next_missing_assigned_slot": null,
+  "stop_boundary": "RP2-1002; RP2-1003 is outside scope",
+  "unsaved_or_unpushed_accepted_originals": [],
+  "technical_result": "PASS",
+  "artistic_review": "Per-plate visual pass completed during production; loose picture bar, not blanket perfect-continuity certification.",
+  "continuity_notes": [
+    "0902 adviser hat resembles Hokage hat; all faces remain silhouette.",
+    "0946/0948 closeup backgrounds simplify candle/table placement.",
+    "0969 background jars rendered as glass instead of clay.",
+    "0996 ochre jar rendered capped without an explicit capping action.",
+    "Minor cushion, jar finish and pendant exposure variations across stills."
+  ],
+  "edit_notes": [
+    "0898,0933,0952,0996: one empty SAGE pane; add copy at exact voice cue.",
+    "0949 blanket name area blank for edit.",
+    "0998-1002: same notebook right page; add name/word at exact cue.1000 and1002 have one crossing stroke;1002 pencil starts again immediately below."
+  ]
+}
