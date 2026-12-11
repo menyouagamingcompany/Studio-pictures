@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1363",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1363.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "53132b2e6850fa7d35a34c0ea18102a8ff8f719c388adef39afdf7f035ea57cc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-11e65538-5318-4947-9885-598b1c50abb6",
+  "source_generation_receipt": {
+    "id": "exec-11e65538-5318-4947-9885-598b1c50abb6",
+    "source": "/workspace/generated_images/exec-11e65538-5318-4947-9885-598b1c50abb6.png",
+    "sha256": "521b9383e1cececc5b17dcd28d654bb0b45af343a3710020af845339ef96d6eb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:36:30.982485+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Visual pass: boy continues with cost in grim profile and long shadow, ordinary pace; no literal bill or print."
+}

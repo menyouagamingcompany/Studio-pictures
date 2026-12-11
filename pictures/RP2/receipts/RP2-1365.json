@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1365",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1365.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4b876e2a50ff8bfbb41c15b5dd88ebbcb307471741ead21c45a8c6b5310617c2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e2c38b5b-3847-4f94-bbd0-23ac463e7226",
+  "source_generation_receipt": {
+    "id": "exec-e2c38b5b-3847-4f94-bbd0-23ac463e7226",
+    "source": "/workspace/generated_images/exec-e2c38b5b-3847-4f94-bbd0-23ac463e7226.png",
+    "sha256": "3a6d8e487014170814c843209a1cda71dfc1a3857c9b4d5ad5910c1a4ee8ff10",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:37:59.804829+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 60,
+  "verification": "Visual pass: approved Kenji arms folded under corner lamp, green vest Leaf headband no fan no second adult, print-free."
+}

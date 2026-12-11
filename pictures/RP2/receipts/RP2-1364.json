@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1364",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1364.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "28e468cef3787778633de6b7ab24c11585a874ae197a599bbcb0e6190c32f26b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cc2941ef-19eb-456b-9bb9-b66cfedc6cd2",
+  "source_generation_receipt": {
+    "id": "exec-cc2941ef-19eb-456b-9bb9-b66cfedc6cd2",
+    "source": "/workspace/generated_images/exec-cc2941ef-19eb-456b-9bb9-b66cfedc6cd2.png",
+    "sha256": "8c1e40b84448ee6d2a1b3327e88f5da218f3faa3ddaf357cf52e1af3571dd286",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:37:14.812511+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 59,
+  "verification": "Visual pass: approved road corner at night lit lamp, Kenji alone arms folded, no Daisuke, no print."
+}
