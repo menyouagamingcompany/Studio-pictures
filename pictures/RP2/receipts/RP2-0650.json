@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0650",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0650.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3b034eae407531251dc5ec5ce14e9c9ce91512094f5e12a86da0d9ad8a5f772b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e2666100-baae-400f-a06d-d120ffc20557",
+  "source_generation_receipt": {
+    "id": "exec-e2666100-baae-400f-a06d-d120ffc20557",
+    "source": "/workspace/generated_images/exec-e2666100-baae-400f-a06d-d120ffc20557.png",
+    "sha256": "e44094504586dda711013286ed9ea7e8a1ef3a6f06f9ee7d4011468998dc1ec7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:32:41.923563+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 13,
+  "verification": "Visually reviewed: eyes shut and one faint sleeping signature beyond opaque screen, no other figures or text."
+}

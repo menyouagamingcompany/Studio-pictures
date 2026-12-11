@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0651",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0651.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1e9ac27e8d227737da7184964144b311458b25a65d61bcac40904389f27ae61f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7182d63f-561b-4682-89ca-70cc3092eb87",
+  "source_generation_receipt": {
+    "id": "exec-7182d63f-561b-4682-89ca-70cc3092eb87",
+    "source": "/workspace/generated_images/exec-7182d63f-561b-4682-89ca-70cc3092eb87.png",
+    "sha256": "5e1bce87ba2d92a2e7f60aeda9ab0031b0a6cf99b3e9e4c1c64b5311446ee78b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:33:29.626796+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Visually reviewed: patient closed-eye listening present room, stable costume candle, no literal train or print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0649",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0649.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "410d43770e70bbb4cc9c4f7f8ccbb12355e3a5e5ae17d4771d934d4586e3ed64",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5c3ccbbe-9f62-404a-b0f9-ad5c149e5a9c",
+  "source_generation_receipt": {
+    "id": "exec-5c3ccbbe-9f62-404a-b0f9-ad5c149e5a9c",
+    "source": "/workspace/generated_images/exec-5c3ccbbe-9f62-404a-b0f9-ad5c149e5a9c.png",
+    "sha256": "b5714290dad92378a2574eb7fc14d3d1da8ed83294b976596b9f244f8ced299b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:31:57.735642+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 12,
+  "verification": "Visually reviewed: close crop both lids shut, no active effect or print."
+}
