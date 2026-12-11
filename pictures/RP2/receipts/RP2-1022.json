@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1022",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1022.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1effda5310f004205e7e1a92424cb8b4015253b8bafa62a111db20c7e85f315c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ee4fdaab-ad4f-4b2c-96b4-d65fcc5c2c76",
+  "source_generation_receipt": {
+    "id": "exec-ee4fdaab-ad4f-4b2c-96b4-d65fcc5c2c76",
+    "source": "/workspace/generated_images/exec-ee4fdaab-ad4f-4b2c-96b4-d65fcc5c2c76.png",
+    "sha256": "2b12cd80b2c71c60c0ddea5df6485ed779420c06fc65ee9e99d43623d55cbb83",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:08:46.650744+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Visual pass: tinted imagined departure toward river, alive unharmed Shisui, no witnessed death or print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1023",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1023.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c383b078b8f5fc94abc96ec8e98b8d91e96e10f1c7293a620d4a6c77c0d717bb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a71782cb-6a08-4cc8-a2b3-397a0acb24de",
+  "source_generation_receipt": {
+    "id": "exec-a71782cb-6a08-4cc8-a2b3-397a0acb24de",
+    "source": "/workspace/generated_images/exec-a71782cb-6a08-4cc8-a2b3-397a0acb24de.png",
+    "sha256": "00f32cb7886ed51e6c7d055c8ae67662447bc32dcfec7e73dfc7a62169f4780b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:09:34.946124+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Visual pass: high rear hands and uneaten wooden lunchbox, no premature eye effect or print."
+}

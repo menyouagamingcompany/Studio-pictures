@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1024",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1024.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "006e12061140ad5e2ffa70459f9acd9870dbb4f5e79184cec387c3754ab80897",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a5e85e62-518e-486e-b3ac-266a87ba9248",
+  "source_generation_receipt": {
+    "id": "exec-a5e85e62-518e-486e-b3ac-266a87ba9248",
+    "source": "/workspace/generated_images/exec-a5e85e62-518e-486e-b3ac-266a87ba9248.png",
+    "sha256": "590b11cb82e8b4b5e54f9d1e46b9ffe56ce11ea37d752d4eb9e50b9419b22e28",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:10:14.272294+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Visual pass: distinct side eye closeup, pale blue before cue, no print."
+}
