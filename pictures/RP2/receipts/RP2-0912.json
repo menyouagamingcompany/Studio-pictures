@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0912",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0912.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1c9e3af99d43aafa62d6481410c2b94e0bf9defe9c81db9b53fb4b9f11cd9cdb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dabfd6a9-93e5-460c-ac11-6a6484f3cdc0",
+  "source_generation_receipt": {
+    "id": "exec-dabfd6a9-93e5-460c-ac11-6a6484f3cdc0",
+    "source": "/workspace/generated_images/exec-dabfd6a9-93e5-460c-ac11-6a6484f3cdc0.png",
+    "sha256": "0811df70cc8bb426a243c79717523930fe42522eabb305d48be5c1158fb69243",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:39:15.231011+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 42,
+  "verification": "Visual pass: distinct grey party memory, current bedroom sleeplessness and resolve, no actual escape, print-free."
+}
