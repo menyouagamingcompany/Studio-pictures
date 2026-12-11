@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0891",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0891.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5c102b59bd6b7289cc2d6f66bc0dc176ffee189561cce46d14efdaadf8c8cbe3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0448a6de-5765-4cd1-8614-177fb1da9a25",
+  "source_generation_receipt": {
+    "id": "exec-0448a6de-5765-4cd1-8614-177fb1da9a25",
+    "source": "/workspace/generated_images/exec-0448a6de-5765-4cd1-8614-177fb1da9a25.png",
+    "sha256": "680681c825ec57c90a2030d36a18da54b7692d2f653b05d1128402f4233071d6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:24:36.043633+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Visual pass: sleepless calculation; 0892 grey-tinted past-life office memory, empty print areas."
+}
