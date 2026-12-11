@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__DAISUKE.jpg",
+  "aliases": [
+    "DAISUKE"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-a9e6ad96-432e-4973-99b0-df8c4f0301e2.png",
+  "saved_utc": "2026-12-11T13:23:53.229833+00:00",
+  "sha256": "2b087d1c0922bcb1914bb2092827f5af64b3cebaf71fae5558fd0f6a912fff72",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: mid-30s carpenter, brown hair/stubble, grey work shirt and apron; left hand detail has thumb, index, middle only, right hand five; plain jacket inset. No text.",
+  "paid_fallback": false
+}

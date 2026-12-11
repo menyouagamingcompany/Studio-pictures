@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__SACHI_SHAWL.jpg",
+  "aliases": [
+    "SACHI_SHAWL"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-deec3623-aa20-4883-a686-28248ec90483.png",
+  "saved_utc": "2026-12-11T13:23:53.166772+00:00",
+  "sha256": "c94ca84c147a944c63fd296f54fe6bf546a0ef2e2751d3b412015f92781d38e2",
+  "size": [
+    1659,
+    948
+  ],
+  "verification": "Visually reviewed: Part 1 Sachi identity, low black ponytail, green kimono top/white apron, Part 2 dark brown eyes; shawl variant grey. No text.",
+  "paid_fallback": false
+}

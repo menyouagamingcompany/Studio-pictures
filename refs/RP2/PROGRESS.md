@@ -7,3 +7,6 @@ VERIFIED LOOK__RIMURU7_NIGHT_MS.jpg | included image tool | receipt receipts/LOO
 VERIFIED LOOK__RIMURU4_MEMORY.jpg | included image tool | receipt receipts/LOOK__RIMURU4_MEMORY.json
 VERIFIED LOOK__GOAT_RIMURU.jpg | included image tool | receipt receipts/LOOK__GOAT_RIMURU.json
 VERIFIED LOOK__CAT_RIMURU.jpg | included image tool | receipt receipts/LOOK__CAT_RIMURU.json
+VERIFIED LOOK__SACHI.jpg | included image tool | receipt receipts/LOOK__SACHI.json
+VERIFIED LOOK__SACHI_SHAWL.jpg | included image tool | receipt receipts/LOOK__SACHI_SHAWL.json
+VERIFIED LOOK__DAISUKE.jpg | included image tool | receipt receipts/LOOK__DAISUKE.json
