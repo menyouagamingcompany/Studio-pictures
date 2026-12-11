@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0958",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0958.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "504fad98ba86f45783b50c5ec1c7c35515ee1627be046a3583386fdcbbf9d73f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-258f4fc9-8c89-4029-b524-788f729361fd",
+  "source_generation_receipt": {
+    "id": "exec-258f4fc9-8c89-4029-b524-788f729361fd",
+    "source": "/workspace/generated_images/exec-258f4fc9-8c89-4029-b524-788f729361fd.png",
+    "sha256": "a12525958fa3e375cedcc7c72fcf1a30f6f112abdad726b4a13e00f5846d617c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:16:27.132749+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 90,
+  "verification": "Visual pass: violet hypothetical intervention, no factual outcome, silhouettes and print-free."
+}
