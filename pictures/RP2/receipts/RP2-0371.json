@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0371",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0371.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "c546ecee62d7e5f2bbb71dcad4a4f48f6049293f66575ba03b285173d7244e75",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6c5c4c82-d762-4a63-bd3d-9047ee837539",
+  "source_generation_receipt": {
+    "id": "exec-6c5c4c82-d762-4a63-bd3d-9047ee837539",
+    "path": "/workspace/generated_images/exec-6c5c4c82-d762-4a63-bd3d-9047ee837539.png",
+    "sha256": "642588f89e578dba5016dbaf472d0b126c02052a9bb3f310346e4cdf33273c8c"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 25,
+  "verified_utc": "2026-12-11T19:04:24.542847+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Ninth attempt normal goat with four even legs and near matching horns.",
+    "print_free": true
+  }
+}

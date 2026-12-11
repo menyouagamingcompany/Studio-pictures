@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0372",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0372.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "e95879b0ec6045ac635e52fd1c38378bfab6841e0a0d203a1b2fef51be400aff",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2247b000-6046-404b-89c7-d8a50eec439e",
+  "source_generation_receipt": {
+    "id": "exec-2247b000-6046-404b-89c7-d8a50eec439e",
+    "path": "/workspace/generated_images/exec-2247b000-6046-404b-89c7-d8a50eec439e.png",
+    "sha256": "3773a4a1d7aa148d473de2323c0c0ce40e126c76eebe2ff7edd727ac76c76b53"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 26,
+  "verified_utc": "2026-12-11T19:05:05.031290+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Nearly matching horns close view, ordinary horizontal goat pupils.",
+    "print_free": true
+  }
+}

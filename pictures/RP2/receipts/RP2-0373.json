@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0373",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0373.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "9ccf19d4ee6e21fca021943903417380a6e7b55f38decf4954a46511006cf60d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f1f28eef-847f-4176-b50e-98e8026107dd",
+  "source_generation_receipt": {
+    "id": "exec-f1f28eef-847f-4176-b50e-98e8026107dd",
+    "path": "/workspace/generated_images/exec-f1f28eef-847f-4176-b50e-98e8026107dd.png",
+    "sha256": "7383e4dba06d879c98cb4a9dd957150143b76ada32474c02919caabf83c1d137"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 28,
+  "verified_utc": "2026-12-11T19:06:38.497378+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo leans to inspect goat eyes; two connected hands, cup down.",
+    "print_free": true
+  }
+}
