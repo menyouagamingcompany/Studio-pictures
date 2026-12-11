@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0949",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0949.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1e1f119361535716f0dac2cca785b4bb75a24421cf2275c99dfc81d60cab2cd5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d66fcb2d-c67c-4e6b-a78e-6748b131d798",
+  "source_generation_receipt": {
+    "id": "exec-d66fcb2d-c67c-4e6b-a78e-6748b131d798",
+    "source": "/workspace/generated_images/exec-d66fcb2d-c67c-4e6b-a78e-6748b131d798.png",
+    "sha256": "3dc8e95637070256c40b88e38542b223a2977857b8d8c3ec400a92cced1c05c7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:09:59.560213+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 81,
+  "verification": "Visual pass: blank blanket memory and single infant handoff, current Kiyo question, no confession or print."
+}

@@ -901,3 +901,9 @@ DONE RP2-0947 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 
 DONE RP2-0948 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 80
 2026-12-11 scope J: RP2-1019–1021 exact bases and receipts verified. 20 included generations including one continuity correction. Next RP2-1022.
+
+DONE RP2-0949 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 81
+
+DONE RP2-0950 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 82
+
+DONE RP2-0951 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 83
