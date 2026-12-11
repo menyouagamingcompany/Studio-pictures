@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0654",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0654.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ce458045fa4a03b1ceb87e8c26ac6143d6478548ccb65fe03395b19c264565b6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-19fd1802-03b6-4a04-b19b-1eff62fadbed",
+  "source_generation_receipt": {
+    "id": "exec-19fd1802-03b6-4a04-b19b-1eff62fadbed",
+    "source": "/workspace/generated_images/exec-19fd1802-03b6-4a04-b19b-1eff62fadbed.png",
+    "sha256": "5bd5a2520222655098a59e9ba154ec38224438756330912488d4eb82807a0abc",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:36:28.944399+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 17,
+  "verification": "Visually reviewed: Kiyo asks next question, boy eyes closed, no prematurely visible passersby or text."
+}

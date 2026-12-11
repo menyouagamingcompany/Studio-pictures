@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0653",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0653.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "084564cc377d6e3ae6076236c981597dfeca82d6f5802d7844512defa20c6e52",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d432be0c-b032-4f22-94e1-1bfd60563010",
+  "source_generation_receipt": {
+    "id": "exec-d432be0c-b032-4f22-94e1-1bfd60563010",
+    "source": "/workspace/generated_images/exec-d432be0c-b032-4f22-94e1-1bfd60563010.png",
+    "sha256": "c45a72f59b0075410e5e980b874df419511bb80afd62e8145e0a1d74bc311a52",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:35:43.966103+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 16,
+  "verification": "Visually reviewed: eyes closed boy answers asleep, no Sage window, single candle and blank tags."
+}

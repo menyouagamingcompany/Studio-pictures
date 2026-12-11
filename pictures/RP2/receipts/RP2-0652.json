@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0652",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0652.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d0736541497cfd2616b17b9329bc423cdbfc9ca55a9d805362e84a4611f966d6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-149f9432-243b-401e-b7d2-fd4e5fd107ac",
+  "source_generation_receipt": {
+    "id": "exec-149f9432-243b-401e-b7d2-fd4e5fd107ac",
+    "source": "/workspace/generated_images/exec-149f9432-243b-401e-b7d2-fd4e5fd107ac.png",
+    "sha256": "87f0353b2a4a0b9e6ad2b1bf9011e8a1bb3d08de6eb60ba82182a1bfc6157114",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:35:02.195041+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Visually reviewed: boy eyes shut, one empty pale blue gold window, one low sleeping cat beyond screen, no lettering."
+}
