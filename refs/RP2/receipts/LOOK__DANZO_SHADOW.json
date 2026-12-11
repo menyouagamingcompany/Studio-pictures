@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__DANZO_SHADOW.jpg",
+  "aliases": [
+    "DANZO_SHADOW"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-8d153202-b47a-413c-a12f-6a4fdc6930eb.png",
+  "saved_utc": "2026-12-11T13:43:30.147524+00:00",
+  "sha256": "5ac46a1d34b84762366ad6561baca247febb8b6a80a45a7a0a7668ff295b16e1",
+  "size": [
+    1672,
+    941
+  ],
+  "verification": "Visually reviewed against guard rails: dark silhouette face black, right eye/arm wrapping cane. No text.",
+  "paid_fallback": false
+}

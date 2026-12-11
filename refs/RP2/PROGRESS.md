@@ -28,3 +28,6 @@ VERIFIED LOOK__GORO_FATHER.jpg | included image tool | receipt receipts/LOOK__GO
 VERIFIED LOOK__KENJI.jpg | included image tool | receipt receipts/LOOK__KENJI.json
 VERIFIED LOOK__ROOT.jpg | included image tool | receipt receipts/LOOK__ROOT.json
 VERIFIED LOOK__ROOT_SENTRY.jpg | included image tool | receipt receipts/LOOK__ROOT_SENTRY.json
+VERIFIED LOOK__ZETSU_INK.jpg | included image tool | receipt receipts/LOOK__ZETSU_INK.json
+VERIFIED LOOK__TOBI.jpg | included image tool | receipt receipts/LOOK__TOBI.json
+VERIFIED LOOK__DANZO_SHADOW.jpg | included image tool | receipt receipts/LOOK__DANZO_SHADOW.json

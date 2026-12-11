@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__TOBI.jpg",
+  "aliases": [
+    "TOBI"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-bf7b7cef-b4e7-43ef-8909-c624dad2febb.png",
+  "saved_utc": "2026-12-11T13:43:30.082045+00:00",
+  "sha256": "8db39ffb5123ffc9c8ee46182f415615497ac1f95d143ada54054db6b50cc932",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against guard rails: long plain black hooded cloak orange swirl mask one eye hole face concealed. No text.",
+  "paid_fallback": false
+}
