@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0166",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0166.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "62f0f8a55b8461d42a8a8892397f2f04708fafaeae3d5e229b81f9b38fe958eb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-00cdb1c1-e472-4fb7-a747-e4907740135d",
+  "source_generation_receipt": {
+    "id": "exec-00cdb1c1-e472-4fb7-a747-e4907740135d",
+    "source": "/workspace/generated_images/exec-00cdb1c1-e472-4fb7-a747-e4907740135d.png",
+    "sha256": "225ddc96715932bbf0eb4a54194eb7765c7364df9b06100aaceb17aa4da234eb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:25:45.643322+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 51,
+  "verification": "Decoded and dimensions verified; visually reviewed: Single grey cat one eye half blink matched shelf/paw/tail and jars, no text."
+}

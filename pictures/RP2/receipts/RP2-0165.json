@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0165",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0165.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "393ad2d62aceed6f30f4fccc06c4ffd11af371e084fa044ab57f2fe2e527bc32",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c6f6e4e2-8a13-4952-895f-bac01dbc38dd",
+  "source_generation_receipt": {
+    "id": "exec-c6f6e4e2-8a13-4952-895f-bac01dbc38dd",
+    "source": "/workspace/generated_images/exec-c6f6e4e2-8a13-4952-895f-bac01dbc38dd.png",
+    "sha256": "4e5271b4108d543415d7b168cbf6f7d3cb1834ddbbd4131ac399c6ba9c959ea8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:25:04.168758+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 50,
+  "verification": "Decoded and dimensions verified; visually reviewed: Single old grey cat asleep between two bottom-shelf jars, blank tags and no text."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0167",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0167.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "42a5a31b2f6e73fa2d276185976e34f42609c6b18cb3bfb5c8c303fbb6e684ab",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-72656b35-6ca8-49ea-a9c7-0e9b27e06c16",
+  "source_generation_receipt": {
+    "id": "exec-72656b35-6ca8-49ea-a9c7-0e9b27e06c16",
+    "source": "/workspace/generated_images/exec-72656b35-6ca8-49ea-a9c7-0e9b27e06c16.png",
+    "sha256": "eef392bd65bf1a8df367e628d2ac9b105a8bc45309db041bdfe04b1214824560",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:26:35.389716+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 52,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo kneels north points opposite south, face hidden, Rimuru standing before kneeling, one candle stable screen passage cat; no text."
+}
