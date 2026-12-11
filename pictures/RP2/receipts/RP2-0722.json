@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0722",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0722.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cb942c338bbd20dbf10770d222e8263564b7ab58182999ce22c889de5cb80d83",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3e63b9a5-be65-41f3-86b9-c80e43910786",
+  "source_generation_receipt": {
+    "id": "exec-3e63b9a5-be65-41f3-86b9-c80e43910786",
+    "source": "/workspace/generated_images/exec-3e63b9a5-be65-41f3-86b9-c80e43910786.png",
+    "sha256": "50d948abeed3891c143bbe198d017b0b0ffc2ae9bfeaf790e9038a3d4c13d06d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:29:24.326668+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 85,
+  "verification": "Visually reviewed: tentative question across candle, blue eyes, Kiyo quiet no external event."
+}

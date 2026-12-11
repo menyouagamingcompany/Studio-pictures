@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0721",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0721.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a8fd1016670cb96feef35457043c9f3070029840470740fffdb1f0285796ff5d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-47dc5a8e-dc9f-45ab-bf1c-dc2cecce258a",
+  "source_generation_receipt": {
+    "id": "exec-47dc5a8e-dc9f-45ab-bf1c-dc2cecce258a",
+    "source": "/workspace/generated_images/exec-47dc5a8e-dc9f-45ab-bf1c-dc2cecce258a.png",
+    "sha256": "31385749bae9dd85780c1f731c9e2c741d7c709fb854bf5496a2dcec93e4eb68",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:28:32.134729+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 84,
+  "verification": "Visually reviewed: hesitant boy question beginning, both blue eyes, no effects or print."
+}
