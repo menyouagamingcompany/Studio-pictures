@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0810",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0810.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5104f69b6a8d3ab2830a4233671a1944dbaf83f929e18cd1ac64753d9dae9cb5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ff09569f-63d4-4c68-9f88-d03a8fa7a107",
+  "source_generation_receipt": {
+    "id": "exec-ff09569f-63d4-4c68-9f88-d03a8fa7a107",
+    "source": "/workspace/generated_images/exec-ff09569f-63d4-4c68-9f88-d03a8fa7a107.png",
+    "sha256": "439c7485d42673c1d4e1bc0f51c15b62f298d631b9f64b2aaecf9621407ed24a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:23:43.995145+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 63,
+  "verification": "Visual pass: corrected dark-tinted subjective eye and anonymous head only, no premature tower river or bandaged man."
+}

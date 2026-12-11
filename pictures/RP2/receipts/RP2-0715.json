@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0715",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0715.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "42aeb4086eb7d8fc44f43fa5a28730a3e235b924bcdae44f5762fef3930b8113",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-85796aae-149b-48e5-9cfd-8d9290970f1d",
+  "source_generation_receipt": {
+    "id": "exec-85796aae-149b-48e5-9cfd-8d9290970f1d",
+    "source": "/workspace/generated_images/exec-85796aae-149b-48e5-9cfd-8d9290970f1d.png",
+    "sha256": "a055e28d6266562487dcf3df3216b33ca594c5a5b9063d109d2dc8116dd76cac",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:23:48.741265+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 78,
+  "verification": "Visually reviewed: calm upright Kiyo resolve, ordinary eyes, no violent cutaway or text."
+}

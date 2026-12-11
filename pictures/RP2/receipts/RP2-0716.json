@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0716",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0716.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1d8f622a77c1512440a7c61ce38eb437bed3f38f868e6c8023ca70beda9114e7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0250804c-1486-4922-977c-814827b2856b",
+  "source_generation_receipt": {
+    "id": "exec-0250804c-1486-4922-977c-814827b2856b",
+    "source": "/workspace/generated_images/exec-0250804c-1486-4922-977c-814827b2856b.png",
+    "sha256": "e273e2bff5288a0f58484629208fb1940512fd28ddb5c3835888acdcc8f72529",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:24:33.151107+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 79,
+  "verification": "Visually reviewed: thin mouth restrained flat delivery with relaxed spotted hand, no melodrama or print."
+}
