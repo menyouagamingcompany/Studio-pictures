@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0902",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0902.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "67b3a5185e7879bb04101e5fe5bfb6d4af9f139f3d1800ddd91ab961e5d434f2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7a68f48b-a651-4f48-add2-f20e3b177ba5",
+  "source_generation_receipt": {
+    "id": "exec-7a68f48b-a651-4f48-add2-f20e3b177ba5",
+    "source": "/workspace/generated_images/exec-7a68f48b-a651-4f48-add2-f20e3b177ba5.png",
+    "sha256": "28346066916cf36f86968645f20c46c5b8c27323b7b0151a6439a63dfef0b1ac",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:33:01.008873+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Visual pass: imagined tower silhouettes only, no child arrival or real order; 0902 advisor hat resembles Hokage hat, loose-picture continuity note."
+}
