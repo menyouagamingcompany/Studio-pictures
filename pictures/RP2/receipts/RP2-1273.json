@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1273",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1273.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5a3d8840945b0da6aa36c13268471e439412c97ff5c4a5a5eda73e5a55bce2af",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8743967d-94ee-4f9e-ae93-4b0cd0e61c28",
+  "source_generation_receipt": {
+    "id": "exec-8743967d-94ee-4f9e-ae93-4b0cd0e61c28",
+    "source": "/workspace/generated_images/exec-8743967d-94ee-4f9e-ae93-4b0cd0e61c28.png",
+    "sha256": "53cd17de251362093f69091c38b389370c5cde73506e5a8bcbd991d28cb64a15",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:47:40.406136+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 73,
+  "verification": "Visual pass: Kiyo plain Bed instruction low close angle, hall warm light exact face no smile or print."
+}

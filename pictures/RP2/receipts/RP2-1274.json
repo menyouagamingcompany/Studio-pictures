@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1274",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1274.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8b3e193f53ea1e12782d0e72225d77d23992034b965b06b36dde6a9881100f3b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c0036243-3204-466b-ad3f-be3c04da09af",
+  "source_generation_receipt": {
+    "id": "exec-c0036243-3204-466b-ad3f-be3c04da09af",
+    "source": "/workspace/generated_images/exec-c0036243-3204-466b-ad3f-be3c04da09af.png",
+    "sha256": "10c7581e554d4f53906b3c2de93d8641a761cd9b2389fe90d6649d914415bd7a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:48:33.380692+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 74,
+  "verification": "Visual pass: Kiyo puts boy to bed, pale grey sleepwear blue wave quilt cream pillow, futon away from far window, desk and open passage, dim hall light no print."
+}

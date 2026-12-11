@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1275",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1275.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4190fe5c6e55d8f595aff0b73266135ef156e7985181f38d9009013b4266c610",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d79c167d-7129-4672-af30-8e1ccf291f82",
+  "source_generation_receipt": {
+    "id": "exec-d79c167d-7129-4672-af30-8e1ccf291f82",
+    "source": "/workspace/generated_images/exec-d79c167d-7129-4672-af30-8e1ccf291f82.png",
+    "sha256": "61aabb0bce23ef8a30971e5235f71cea1cf40f9e1c98d0573c844ad53e884b01",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:49:21.840169+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 75,
+  "verification": "Visual pass: precise quilt corner tuck, same blue waves cream futon and spotted hands, room dim stable no print."
+}
