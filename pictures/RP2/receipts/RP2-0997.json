@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0997",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0997.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6b12705ec23235776204e22200f21d737bbefe88f45950a3bd8580c663323af0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fd3d5011-a32b-41fe-97df-b859294e2f2c",
+  "source_generation_receipt": {
+    "id": "exec-fd3d5011-a32b-41fe-97df-b859294e2f2c",
+    "source": "/workspace/generated_images/exec-fd3d5011-a32b-41fe-97df-b859294e2f2c.png",
+    "sha256": "de48dd2ec1aa877cd632748191967a69705863d81730d142ccaa5ec06f44ca48",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:47:02.005060+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 131,
+  "verification": "Visual pass: old practice finishes unchanged choice, later separate bedroom ledger blank reserved edit, lamp/book/hand geography established."
+}
