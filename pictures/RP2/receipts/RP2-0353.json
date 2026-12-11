@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0353",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0353.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "ef7d05a134d35ebac49517f8f260b7dc942c9e2a3b3f84b5fd6d8974adda3a2d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c6123862-6da9-43c8-a680-e0f4e9026133",
+  "source_generation_receipt": {
+    "id": "exec-c6123862-6da9-43c8-a680-e0f4e9026133",
+    "path": "/workspace/generated_images/exec-c6123862-6da9-43c8-a680-e0f4e9026133.png",
+    "sha256": "41fd2fbb0ae574008b40a5ecb4ed605a3284adabd521b4463e792fa31acaf9d8"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 1,
+  "verified_utc": "2026-12-11T18:47:20.109243+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Human child closes same shoji; candle table and one shelf tabby, no print.",
+    "print_free": true
+  }
+}
