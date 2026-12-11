@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0565",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0565.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ef3cdde8284ce4105028d6dab3c13701ebeee9aeea3099799d75c235cec38f4a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b9f51cab-be9c-4386-b2d5-7f28f58f2fe2",
+  "source_generation_receipt": {
+    "id": "exec-b9f51cab-be9c-4386-b2d5-7f28f58f2fe2",
+    "source": "/workspace/generated_images/exec-b9f51cab-be9c-4386-b2d5-7f28f58f2fe2.png",
+    "sha256": "b566ab2346c19cd2007b63ed73297236b59ada080536d4ddca3bb6ed494881d2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:36:44.153879+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 42,
+  "verification": "Decoded and dimensions verified; visually reviewed: Tight entry feet insert, removed sandals, no premature Daisuke."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0566",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0566.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5e25db21fbca33d7c3b922fbe4deca3c807a7c48e8633094f82907c00ef06ea1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a08010c7-e067-43c5-a693-354fc018eb84",
+  "source_generation_receipt": {
+    "id": "exec-a08010c7-e067-43c5-a693-354fc018eb84",
+    "source": "/workspace/generated_images/exec-a08010c7-e067-43c5-a693-354fc018eb84.png",
+    "sha256": "031aefeb4c46fcea39a90c0418a7f1b72caa6fb1439ed7144265b4ed5c19fc05",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:36:35.235557+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 41,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke enters kitchen wiping hands; boys barefoot, low table."
+}
