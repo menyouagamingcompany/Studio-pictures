@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1166",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1166.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4af26c1bb1e41d64b454f4ba3ed82512c320d30a362b50ab07ed539410340726",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2a8524b2-22dc-44bd-83ec-6d4922038928",
+  "source_generation_receipt": {
+    "id": "exec-2a8524b2-22dc-44bd-83ec-6d4922038928",
+    "source": "/workspace/generated_images/exec-2a8524b2-22dc-44bd-83ec-6d4922038928.png",
+    "sha256": "0334fa9a86475d4c56ec67b5a0ff01a990a75003228d5581236f064e7d6ee4f7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:37:43.848622+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 56,
+  "verification": "Visual pass: side-by-side walk past pine toward main road, child carries single bundle, no officers yet, print free."
+}

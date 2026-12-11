@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1165",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1165.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ec875fce705745ed758e9652863baa5c99d3bb617a7097ea5161fdb4d55ab92c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-abfe4cec-4687-47a1-bec4-d3dcaa0ebc14",
+  "source_generation_receipt": {
+    "id": "exec-abfe4cec-4687-47a1-bec4-d3dcaa0ebc14",
+    "source": "/workspace/generated_images/exec-abfe4cec-4687-47a1-bec4-d3dcaa0ebc14.png",
+    "sha256": "250667d543e81c5afdb86dd1efb735d8221e5ed312dc980260f47c5b139ffcbe",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:36:48.351416+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Visual pass: dry unsmiling Kiyo reaction, final face grey bun dark shawl, no print."
+}

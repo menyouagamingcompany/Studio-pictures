@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1164",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1164.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8698e6e8100bd908a0a10a42ce4dfec1f6ad7f62f840c3cb86efac45957f05c0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c47c5ac5-6c0f-4a19-af7c-67285e3cf455",
+  "source_generation_receipt": {
+    "id": "exec-c47c5ac5-6c0f-4a19-af7c-67285e3cf455",
+    "source": "/workspace/generated_images/exec-c47c5ac5-6c0f-4a19-af7c-67285e3cf455.png",
+    "sha256": "275f89bc6c71684b0a6865fc0062f48408331fcab37f0cacab035525dff759df",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:36:48.028487+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 54,
+  "verification": "Visual pass: child reply holding same tied bundle, pine yard evening, pale blue eyes, no print."
+}
