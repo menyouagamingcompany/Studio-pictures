@@ -58,3 +58,4 @@ STOPPED 2026-12-09 23:23:33 UTC at OR1 Obito Regressor E001 pictures OR1-069
 STOPPED 2026-12-10 15:51:56 UTC at OR1 Obito Regressor E001 part 2 OR1-007b (this session only; another session published the overlapping images and advanced through this row).
 STOPPED 2026-12-10 16:50:43 UTC at OR1 Obito Regressor E001 part 2 OR1-062b
 STOPPED 2026-12-10 19:16:07 UTC at OR1 Obito Regressor E001 exact redraws v1 OR1-132_ex (reverse order, next OR1-099_ex; part 3 checkpoint OR1-216-n3).
+PART 2 CHECKPOINT 2026-12-11 01:38:31 UTC at OR1-173b (next OR1-174b, within the OR1-170c to OR1-188b claim).
