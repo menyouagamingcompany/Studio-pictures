@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0038",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0038.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f7c6178de33b35a54f0a8e3d03269b9ac101bcf8cb15fa8bdde4d45b49805252",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d4ea332e-0f17-4867-9995-83ff7365fd1a",
+  "source": "/workspace/generated_images/exec-d4ea332e-0f17-4867-9995-83ff7365fd1a.png",
+  "source_sha256": "2bd946d6781af43bc0c89460083e5bd4986e568261a9e1015774b16969072119",
+  "saved_utc": "2026-12-11T17:36:34.107886+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Right eye macro red exactly one comma tomoe pupil, clean skin white bangs classroom window reflection no text.",
+  "paid_fallback": false
+}
