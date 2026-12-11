@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0502",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0502.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6029945988ffce872d9bf294c14258c2ed50952c3c1ae28d8e4a0328c11ea3d9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-321826a8-7baf-4d97-97cf-7a4a95af71bf",
+  "source_generation_receipt": {
+    "id": "exec-321826a8-7baf-4d97-97cf-7a4a95af71bf",
+    "source": "/workspace/generated_images/exec-321826a8-7baf-4d97-97cf-7a4a95af71bf.png",
+    "sha256": "f1f18e49f7f383f195fc98ed3ce667b64abc0e122a35080e17554891eac71275",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:58:53.288514+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 89,
+  "verification": "Decoded and dimensions verified; visually reviewed: Touch released right hand lowered gap clear dark eyes grey gate."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0503",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0503.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2da0cb948ce03685d5ff087fa56441e671fd6c9cd0f6d20070d19fcd1a0d380f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9afd140e-9eb6-4021-8b08-da5e11ef4143",
+  "source_generation_receipt": {
+    "id": "exec-9afd140e-9eb6-4021-8b08-da5e11ef4143",
+    "source": "/workspace/generated_images/exec-9afd140e-9eb6-4021-8b08-da5e11ef4143.png",
+    "sha256": "5ad890868850baddef94cf2fe0d7550a304372814145288eecc87d091d89ee92",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:58:53.514288+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 90,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer matter-of-fact comment hands on own knees dark eyes."
+}

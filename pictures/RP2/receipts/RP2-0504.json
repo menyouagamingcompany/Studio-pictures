@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0504",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0504.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0dff26ad9ac8e37e1b33d2d83a98ee25d240ed3d5400bc164d1ac2843a75c7cc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-60540b74-1bfe-4239-9b4f-fc0e32616062",
+  "source_generation_receipt": {
+    "id": "exec-60540b74-1bfe-4239-9b4f-fc0e32616062",
+    "source": "/workspace/generated_images/exec-60540b74-1bfe-4239-9b4f-fc0e32616062.png",
+    "sha256": "3c3accbd12c4501ca865a97105b61ec619d26705520b020fbaaac322fbac9b53",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:58:53.675883+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 91,
+  "verification": "Decoded and dimensions verified; visually reviewed: Loose string comment mouth/collar detail no new bundle no contact."
+}
