@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__ACADEMY_CLASS.jpg",
+  "aliases": [
+    "ACADEMY_CLASS"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-ced907bd-d364-41b5-ab5b-633a1ba2b9b1.png",
+  "saved_utc": "2026-12-11T13:57:50.422748+00:00",
+  "sha256": "2480f63fce2dd4b21a1343fc7ad93ee9e6e062697641c2362ef768786f4feb2f",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: tiered wood desks blank board front windows left door right coherent reverse. No text/people.",
+  "paid_fallback": false
+}

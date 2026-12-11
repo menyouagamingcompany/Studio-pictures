@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__SACHI_STALL.jpg",
+  "aliases": [
+    "SACHI_STALL"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-e6e1352f-e7d1-49d4-80ab-13d0b9d6189d.png",
+  "saved_utc": "2026-12-11T13:57:50.321024+00:00",
+  "sha256": "bd9083e827cedc955bbdccc1d7aa721268afeb7f680011c2cf14ead645855099",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: wooden market herb counter bundles string blank labels baskets consistent reverse. No text/people.",
+  "paid_fallback": false
+}

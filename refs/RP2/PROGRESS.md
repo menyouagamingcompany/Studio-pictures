@@ -43,3 +43,6 @@ VERIFIED PLACE__AKIYAMA_HALL.jpg | included image tool | receipt receipts/PLACE_
 VERIFIED PLACE__AKIYAMA_WORKSHOP.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_WORKSHOP.json
 VERIFIED PLACE__AKIYAMA_GARDEN.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_GARDEN.json
 VERIFIED PLACE__RIMURU_ROOM.jpg | included image tool | receipt receipts/PLACE__RIMURU_ROOM.json
+VERIFIED PLACE__SACHI_STALL.jpg | included image tool | receipt receipts/PLACE__SACHI_STALL.json
+VERIFIED PLACE__ACADEMY_CLASS.jpg | included image tool | receipt receipts/PLACE__ACADEMY_CLASS.json
+VERIFIED PLACE__ACADEMY_YARD.jpg | included image tool | receipt receipts/PLACE__ACADEMY_YARD.json
