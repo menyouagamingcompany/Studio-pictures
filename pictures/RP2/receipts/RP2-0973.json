@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0973",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0973.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "eaf7db14037fa77592669a53d5a5827c2a3fd7e2faf670e555ea3fd767f365a0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f14797b2-cafd-4245-b835-98ef19629589",
+  "source_generation_receipt": {
+    "id": "exec-f14797b2-cafd-4245-b835-98ef19629589",
+    "source": "/workspace/generated_images/exec-f14797b2-cafd-4245-b835-98ef19629589.png",
+    "sha256": "c6368598aa66c05525d82d87f6e01e507200844fe9e190946d454734d4233e03",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:28:27.159781+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 107,
+  "verification": "Visual pass: Kiyo assessment cutaways, hidden roofs not exposed, return to actual room, pestle down, no print."
+}
