@@ -1,6 +1,9 @@
 Scope E: RP2-0432–RP2-0535 inclusive
 Worker: Codex scope E delegated drawing worker / environment 7e83b3fe08088191b893b02c7c87034d
 Start: 2026-12-11T18:47:35.564789+00:00
-Next required slot: RP2-0432 base
+Next required slot: NONE in E — all 104 bases + 9 cels delivered and audited
 Included ImageGen only; no paid fallback or credits.
-Generation count: 0
+Generation count: 125 including corrections and one transport failure with no output.
+Checkpoint: all exact assets on fetched main bee4a48c4a6f1e56294dd879b2a3f4e837498494
+Visual continuity review pending: see receipts/SCOPE_E_AUDIT_20261211.json; no final editorial approval claimed.
+Scope boundary: stop at RP2-0535; no claim on F.

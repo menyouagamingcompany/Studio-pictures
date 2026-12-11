@@ -495,3 +495,5 @@ DONE RP2-0532 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0533 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 123
 DONE RP2-0534 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 124
 DONE RP2-0535 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 125
+
+E DELIVERY CHECKPOINT 2026-12-11: RP2-0432–0535 | 104 bases + 9 cels + 113 exact receipts | fetched-main decode/dimensions/SHA/source/remote audit PASS | 125 included calls | next missing NONE in E | visual notes in SCOPE_E_REVIEW_20261211.md and receipts/SCOPE_E_AUDIT_20261211.json | no final editorial approval claimed.
