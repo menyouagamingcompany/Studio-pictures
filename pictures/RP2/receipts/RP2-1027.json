@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1027",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1027.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9e91671ab1d90a577eb7b99b071cf50e4d16299719067bf29c278d6e751f4265",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-96530b94-5bbb-45bc-b555-d6a5015d4566",
+  "source_generation_receipt": {
+    "id": "exec-96530b94-5bbb-45bc-b555-d6a5015d4566",
+    "source": "/workspace/generated_images/exec-96530b94-5bbb-45bc-b555-d6a5015d4566.png",
+    "sha256": "6a790ffcd04388365d82f40d6df5a9b1a94f9910a2d24b8545a158584aa136a1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:12:43.015910+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Visual pass: red right iris held, left blue, lunch on knees, no premature face cover or print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1025",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1025.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "772997b47a3462955d0ba55a8a0579c9d51f265a59df72d3dc6f1ef7da1b4871",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-16db74f9-1623-464e-a8e8-f921b7447b22",
+  "source_generation_receipt": {
+    "id": "exec-16db74f9-1623-464e-a8e8-f921b7447b22",
+    "source": "/workspace/generated_images/exec-16db74f9-1623-464e-a8e8-f921b7447b22.png",
+    "sha256": "3a1fdbdde224c0664c2d2d60d40f9baea8518e0ce9bd0080f3d6540cbe90ceb3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:11:20.138970+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Visual pass: seated in sun with same wooden lunch on knees, eyes pale blue, no print."
+}
