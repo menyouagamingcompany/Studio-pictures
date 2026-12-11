@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0536",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0536.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fd81c1afca8a55fb92bdf769156e0edefe53d2df66518e3d5f7af0a54397c33c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fe0c70d8-fd73-4de0-bd48-4895b538fca2",
+  "source_generation_receipt": {
+    "id": "exec-fe0c70d8-fd73-4de0-bd48-4895b538fca2",
+    "source": "/workspace/generated_images/exec-fe0c70d8-fd73-4de0-bd48-4895b538fca2.png",
+    "sha256": "c6dd42cc93a2bb7a487824db99c15857d2320ae700791c331e0c0c066e5628ba",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:00:20.018136+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Decoded and dimensions verified; visually reviewed: Wide winter Academy yard, Naruto seated on swing and Rimuru on roots, families leaving; clear print-free art."
+}
