@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1182",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1182.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3028afee8f3863f43e1249853856ba6184e4e5760000c14f822b5dba760148fb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-224a388e-6908-4086-b265-0b6ef6948382",
+  "source_generation_receipt": {
+    "id": "exec-224a388e-6908-4086-b265-0b6ef6948382",
+    "source": "/workspace/generated_images/exec-224a388e-6908-4086-b265-0b6ef6948382.png",
+    "sha256": "d06f3ec5e361c78e0434b3ce83404e8b7e24d1c75b604186bd3a2b4f9b7adfb6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:56:07.752514+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 75,
+  "verification": "Visual pass: final held look uphill exact Kiyo profile eye black no effects, dusk, no print."
+}

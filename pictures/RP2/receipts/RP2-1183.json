@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1183",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1183.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0a2d50dd007d2d4e399d48deb11b2190c8dd9417fa9d8084fd3fbe6dac6d4c79",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ffce3ba8-8747-4db3-916f-af6c54bb864f",
+  "source_generation_receipt": {
+    "id": "exec-ffce3ba8-8747-4db3-916f-af6c54bb864f",
+    "source": "/workspace/generated_images/exec-ffce3ba8-8747-4db3-916f-af6c54bb864f.png",
+    "sha256": "8384ca12190a3618adea7f64a8b597fa857afea672fbe0d9c6840348b06ec2b6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:56:54.681951+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 76,
+  "verification": "Visual pass: locked side gate geography start of last look, child waiting same bundle, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1183",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1183_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1cd4b5510611817c7d548c1a9956e7e20f509b752fd2762083c0590ff78a6c95",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6735e89e-e302-4aba-9595-a0522a885e71",
+  "source_generation_receipt": {
+    "id": "exec-6735e89e-e302-4aba-9595-a0522a885e71",
+    "source": "/workspace/generated_images/exec-6735e89e-e302-4aba-9595-a0522a885e71.png",
+    "sha256": "d36dbd7801d278922a485b9cdcd77bceedf1b63ed1477ffca34edeab5922dcc3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:57:48.560415+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 78,
+  "verification": "Visual pass: Kiyo turns right away from district and walks without looking again, fixed camera background and bundle, no print."
+}

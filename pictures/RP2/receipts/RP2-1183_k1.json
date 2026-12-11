@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1183",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1183_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "402cc284f4d1d19a3537a65809008eda6939f6f11e17b9dbbd23a34e96630b89",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4288bd7d-2ea1-42c8-9d84-a8d16b56dbf4",
+  "source_generation_receipt": {
+    "id": "exec-4288bd7d-2ea1-42c8-9d84-a8d16b56dbf4",
+    "source": "/workspace/generated_images/exec-4288bd7d-2ea1-42c8-9d84-a8d16b56dbf4.png",
+    "sha256": "426254d90ae9c98d351705d9ac90860f41d40eb17bd4dea87b19e9acc490acdc",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:57:48.285232+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 77,
+  "verification": "Visual pass: final backward look left uphill, locked gate road ledger camera boy bundle, no print."
+}
