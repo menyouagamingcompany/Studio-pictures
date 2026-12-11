@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0497",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0497.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3a6a90e2902d8df7a5889021ce5fdd57b1ce6449f7986bc85a8849186146872f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-78de8ae4-3948-4fb2-954d-101082a3719d",
+  "source_generation_receipt": {
+    "id": "exec-78de8ae4-3948-4fb2-954d-101082a3719d",
+    "source": "/workspace/generated_images/exec-78de8ae4-3948-4fb2-954d-101082a3719d.png",
+    "sha256": "57e5b439325078701b3546bab3bfb9cc6be556a67b9fe21f186f49323fdd8e16",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:52:44.799162+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 84,
+  "verification": "Decoded and dimensions verified; visually reviewed: Small sleepy herbs reply pale blue eyes hold intact."
+}

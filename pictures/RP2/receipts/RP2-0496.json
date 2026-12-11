@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0496",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0496.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7253c3a3ad3b094fd8f9c5f50ae6a278a44440e277a1c6a05e3b7a359c7534a3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5b4085af-d64c-4cee-b7c5-c3954ab42ac8",
+  "source_generation_receipt": {
+    "id": "exec-5b4085af-d64c-4cee-b7c5-c3954ab42ac8",
+    "source": "/workspace/generated_images/exec-5b4085af-d64c-4cee-b7c5-c3954ab42ac8.png",
+    "sha256": "795a11b681513988094360e4472a37a76f8ae29ce097310685003356eded4b81",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:52:44.583018+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 83,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer repeats warm question red eyes same contact."
+}

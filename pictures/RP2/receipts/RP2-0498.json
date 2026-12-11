@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0498",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0498.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7ce3700bb5eb2cbbf8fce75607c1070644d4d0289b5f9a329543f76fa22e3719",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3bb769bb-2902-434c-8283-27fffc45d3ad",
+  "source_generation_receipt": {
+    "id": "exec-3bb769bb-2902-434c-8283-27fffc45d3ad",
+    "source": "/workspace/generated_images/exec-3bb769bb-2902-434c-8283-27fffc45d3ad.png",
+    "sha256": "310a11fa87bf94624d0d48d16adcc957d3c7eb4243b79fe35af23964962189b0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:52:45.016969+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 85,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sleepy pale blue child eye close no activation."
+}
