@@ -437,3 +437,6 @@ DONE RP2-0488_k1 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | 
 DONE RP2-0488_k2 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 72
 
 2026-12-11T19:42Z | Scope F | Verified/pushed 0536-0568 bases and 0554 k1-k3; first missing 0569 base. 46 included ImageGen calls conservatively incl. two interrupted requests without files. Continuity review notes retained: 0541 seat perspective; 0548 greener repeated-afternoon foliage. No paid fallback.
+DONE RP2-0489 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 73
+DONE RP2-0489_k1 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 74
+DONE RP2-0489_k2 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 75

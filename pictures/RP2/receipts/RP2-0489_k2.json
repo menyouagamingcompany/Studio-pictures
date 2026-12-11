@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0489",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0489_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b1278857ee9476cac561a44c948e331b410ce84fc58fa8addbda4495393a5c63",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-09688960-6c3d-43c7-8939-7a0951de1d85",
+  "source_generation_receipt": {
+    "id": "exec-09688960-6c3d-43c7-8939-7a0951de1d85",
+    "source": "/workspace/generated_images/exec-09688960-6c3d-43c7-8939-7a0951de1d85.png",
+    "sha256": "cf26a9fc87f39fc0cc5e203c327733bd5bb5c7030bd1c633ef2f507ad89e3c9a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:45:23.397895+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 75,
+  "verification": "Decoded and dimensions verified; visually reviewed: Locked final sleepy still face shoulders low pale blue eyes same grip."
+}

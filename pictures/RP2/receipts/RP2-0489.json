@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0489",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0489.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9966ded1541da3c03c32eb81fefb966d168d3e0fda88828ddfcbd62a8dc85203",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-07bdff2a-233b-4daa-bae1-d87a7af2b582",
+  "source_generation_receipt": {
+    "id": "exec-07bdff2a-233b-4daa-bae1-d87a7af2b582",
+    "source": "/workspace/generated_images/exec-07bdff2a-233b-4daa-bae1-d87a7af2b582.png",
+    "sha256": "3fbc9b96a452f4db16191e46ec3f890eab5aadd26c7bd65d17a30c7f62c2df41",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:45:22.936110+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 73,
+  "verification": "Decoded and dimensions verified; visually reviewed: Locked breath settling from flinch no outward power same contact."
+}
