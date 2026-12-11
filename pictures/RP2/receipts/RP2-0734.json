@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0734",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0734.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "db1e518b7d9af258efd5b29c2921d026d42c6f99745aeac479d23880f78f4e95",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-12349db8-a22c-46cd-8d62-da1576b3c269",
+  "source_generation_receipt": {
+    "id": "exec-12349db8-a22c-46cd-8d62-da1576b3c269",
+    "source": "/workspace/generated_images/exec-12349db8-a22c-46cd-8d62-da1576b3c269.png",
+    "sha256": "27d4bcca11e085a413371d577280783a1fdf28243a8d342c3dfb338e72ab379b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:40:22.060225+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 98,
+  "verification": "Visually reviewed: small unsmiling approval, standing Kiyo supporting hand and kneeling closed-eyed boy, print-free."
+}

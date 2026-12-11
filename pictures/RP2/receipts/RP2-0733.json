@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0733",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0733.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3df5d2e022df2ba6860bacc14b29db90afa58a1edecb08bdf5d16db7a951d9d6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-562a16ba-6f01-477e-8bbe-c6c7fbe676ea",
+  "source_generation_receipt": {
+    "id": "exec-562a16ba-6f01-477e-8bbe-c6c7fbe676ea",
+    "source": "/workspace/generated_images/exec-562a16ba-6f01-477e-8bbe-c6c7fbe676ea.png",
+    "sha256": "e0d8d7c1e1d88f93e311a2c337125691916068d57c900e49de3af51b0646c3a8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:39:40.259558+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 97,
+  "verification": "Visually reviewed: boy shut eyes admits limit, roof completely empty in subjective insert, no watcher or count marks."
+}
