@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0395",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0395.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "0ed1c01219bb2c44ecb8889117ad9db4b7bdcbc5dbfcbbf276f56d4f19ac1c35",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7e758304-bab9-4525-b7dd-4f7062d8232f",
+  "source_generation_receipt": {
+    "id": "exec-7e758304-bab9-4525-b7dd-4f7062d8232f",
+    "path": "/workspace/generated_images/exec-7e758304-bab9-4525-b7dd-4f7062d8232f.png",
+    "sha256": "9946a8a034c4353c8a02f345c97057164f3cebaf76f0c32633c524b779d8a95f"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 56,
+  "verified_utc": "2026-12-11T19:29:43.329892+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Quiet wide space, Daisuke works without another question, child at threshold.",
+    "print_free": true
+  }
+}

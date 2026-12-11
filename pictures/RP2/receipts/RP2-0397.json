@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0397",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0397.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "d8e4278f260931d812df5b5faeb65d8b9f1fa73d04255e3457971ccde8621337",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4d907801-133a-4055-b3fa-1f51b8976d09",
+  "source_generation_receipt": {
+    "id": "exec-4d907801-133a-4055-b3fa-1f51b8976d09",
+    "path": "/workspace/generated_images/exec-4d907801-133a-4055-b3fa-1f51b8976d09.png",
+    "sha256": "56db17880fcda0833f5f3d38686346c39bf278c7aa2dcb74904ad875e6e4ec1a"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 59,
+  "verified_utc": "2026-12-11T19:38:44.073376+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Exterior seventh-day routine at attached shop, front bench facing road, returning basket boy.",
+    "print_free": true
+  }
+}

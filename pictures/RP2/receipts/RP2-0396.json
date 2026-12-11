@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0396",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0396.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "81ae563187a2d7c12481b3e858ed4072ab85d6d53ebe6981c1a2a4d5c469d377",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e85f3119-5c40-4195-985e-ecbf0f80aa77",
+  "source_generation_receipt": {
+    "id": "exec-e85f3119-5c40-4195-985e-ecbf0f80aa77",
+    "path": "/workspace/generated_images/exec-e85f3119-5c40-4195-985e-ecbf0f80aa77.png",
+    "sha256": "2bdf45fbca988d0d026c0bbc0284b564974dbcb29256dfdcca96aa96dafa0f03"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 58,
+  "verified_utc": "2026-12-11T19:36:49.499408+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy picks up weekly basket; Daisuke corrected work clothes, no new question.",
+    "print_free": true
+  }
+}
