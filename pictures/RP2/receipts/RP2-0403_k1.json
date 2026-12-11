@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0403",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0403_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "499dc3e4b0cfd00b78be0b68a2047f804eae790b883dc67809433ae0bf3281e8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-88073688-ec1f-4286-985c-2068547cfee2",
+  "source_generation_receipt": {
+    "id": "exec-88073688-ec1f-4286-985c-2068547cfee2",
+    "path": "/workspace/generated_images/exec-88073688-ec1f-4286-985c-2068547cfee2.png",
+    "sha256": "fc70372a04bb1ddceb1baee2039c4c214aa901975ff43e0b86b1691714f3b81d"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 68,
+  "verified_utc": "2026-12-11T19:46:40.744793+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Same camera cup tilts at back collar, water at lip, cat/candle fixed.",
+    "print_free": true
+  }
+}

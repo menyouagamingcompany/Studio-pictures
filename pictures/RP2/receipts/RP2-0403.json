@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0403",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0403.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "4146e54abaf46212c8f204c6e41dcb00e7214af29228d35ebe62fa9b9308d07a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f9319fbf-f4fa-45bb-b8da-5169b268dced",
+  "source_generation_receipt": {
+    "id": "exec-f9319fbf-f4fa-45bb-b8da-5169b268dced",
+    "path": "/workspace/generated_images/exec-f9319fbf-f4fa-45bb-b8da-5169b268dced.png",
+    "sha256": "89d13a17ef5653d357198bda162b92688a5b4d4c4b2ac64c1db328c42a45a896"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 67,
+  "verified_utc": "2026-12-11T19:45:51.715717+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Water attempt setup cup upright, collar dry, single tabby on shelf.",
+    "print_free": true
+  }
+}

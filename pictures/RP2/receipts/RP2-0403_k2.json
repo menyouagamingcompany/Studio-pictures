@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0403",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0403_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "4eeac164a4b46982dd38e69e042b76d134e2b5ceaa6f04c625c7d1f3a6fe7985",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2fbc78a7-410e-4cc4-afcf-c1177fbdd2a2",
+  "source_generation_receipt": {
+    "id": "exec-2fbc78a7-410e-4cc4-afcf-c1177fbdd2a2",
+    "path": "/workspace/generated_images/exec-2fbc78a7-410e-4cc4-afcf-c1177fbdd2a2.png",
+    "sha256": "fc4ef8c22e33a737c2a2c870f43d52684db43efaf565cb5dda494dfd90e49092"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 69,
+  "verified_utc": "2026-12-11T19:47:29.391800+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Cold stream down back collar, stiffening shoulders, matched camera and cat.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0402",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0402.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "45beb5fc7313592cacd24b80d9658fed8d1e98a809ebf9ec2fcee9d231592f1c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c115315c-2ef8-434e-bd4c-f2d6298932c1",
+  "source_generation_receipt": {
+    "id": "exec-c115315c-2ef8-434e-bd4c-f2d6298932c1",
+    "path": "/workspace/generated_images/exec-c115315c-2ef8-434e-bd4c-f2d6298932c1.png",
+    "sha256": "4cfe38113622eb288f53d1fe30ad07a73e4792b7ecbd116603940e0887e6fcee"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 66,
+  "verified_utc": "2026-12-11T19:44:51.720757+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Single old gray tabby released into lap in separate dry-collar attempt.",
+    "print_free": true
+  }
+}

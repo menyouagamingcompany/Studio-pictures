@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0401",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0401.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "192ea8de90a54f3be9434587f50f46d3e5390706e93fbddaca0a438269131b5f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-07750c3d-417b-4961-a372-c12466b9c419",
+  "source_generation_receipt": {
+    "id": "exec-07750c3d-417b-4961-a372-c12466b9c419",
+    "path": "/workspace/generated_images/exec-07750c3d-417b-4961-a372-c12466b9c419.png",
+    "sha256": "2b716d3c7621bdedea826b9913414cafebb78558f0c9a7289f7632605407c854"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 65,
+  "verified_utc": "2026-12-11T19:43:58.509871+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Clap separate attempt, right eye red one tomoe left blue, collar dry.",
+    "print_free": true
+  }
+}
