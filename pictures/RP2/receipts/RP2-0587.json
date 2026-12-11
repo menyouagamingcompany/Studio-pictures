@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0587",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0587.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c06df334be75cf40cfeb60af76581b17e9a28eb614ec94240f61f8f6a64ec207",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f53ee86d-d69f-45ad-889a-9b820f84aa6e",
+  "source_generation_receipt": {
+    "id": "exec-f53ee86d-d69f-45ad-889a-9b820f84aa6e",
+    "source": "/workspace/generated_images/exec-f53ee86d-d69f-45ad-889a-9b820f84aa6e.png",
+    "sha256": "8b3f706ed00ab72e07bccf9b3c5cdd8c442058f7e4536bad32de639275c07196",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:05:17.375149+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 67,
+  "verification": "Decoded and dimensions verified; visually reviewed: Empty night road after Naruto disappears, family listens at open door."
+}

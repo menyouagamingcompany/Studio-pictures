@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0588",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0588.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "556d75bbd4fda9ca7b61733f581803204a43fd0e7ce2441fcda9c866a09c4fe6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b407bd91-5986-4cee-8ab6-a76120a85fc5",
+  "source_generation_receipt": {
+    "id": "exec-b407bd91-5986-4cee-8ab6-a76120a85fc5",
+    "source": "/workspace/generated_images/exec-b407bd91-5986-4cee-8ab6-a76120a85fc5.png",
+    "sha256": "799eb629aed976d5a21240f268bdcab47104a6cae96a8af9df2a8953064f0f64",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:05:17.686496+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 68,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sachi closes front sliding door after departure."
+}
