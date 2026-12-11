@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1328",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1328.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c6df49a7bcb39585d9bf7791f6b6026bf4696c8b77ee0ef1079df9920bf7f613",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1b1750d5-b471-410a-b2fa-9200dc903987",
+  "source_generation_receipt": {
+    "id": "exec-1b1750d5-b471-410a-b2fa-9200dc903987",
+    "source": "/workspace/generated_images/exec-1b1750d5-b471-410a-b2fa-9200dc903987.png",
+    "sha256": "e92598cf3cf044715a71e323f340ff3341eb758cc42098ccd1e10efbaa333967",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:05:33.329383+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Visual pass: silent boy holds folded cloth privately, blue eyes, grey pajamas, moonlit blue quilt; no readable embroidery."
+}

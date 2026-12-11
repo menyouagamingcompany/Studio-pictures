@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1327",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1327.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8d95235ce10181c76b20390c2576a1937263db010ce21e1ba4dcfbd37c02e666",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-429b231c-6c4a-4b0d-bd29-3b560d9f9f40",
+  "source_generation_receipt": {
+    "id": "exec-429b231c-6c4a-4b0d-bd29-3b560d9f9f40",
+    "source": "/workspace/generated_images/exec-429b231c-6c4a-4b0d-bd29-3b560d9f9f40.png",
+    "sha256": "a17c827a69a814ceed57e6b5df112f370741d0b3c7c265c28e5766948f7ff7ab",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:04:53.534656+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Visual pass: silent closed-mouth boy folds cloth inward, blue eyes, matching quilt and grey sleep clothes, print-free."
+}

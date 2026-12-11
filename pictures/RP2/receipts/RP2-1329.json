@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1329",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1329.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5a49da48b7204f81df4c9a42e9bd0394549c0142944df4b0cf45ae25f03d0fa5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-df74a433-2099-40ae-87c4-c7ec42ef4424",
+  "source_generation_receipt": {
+    "id": "exec-df74a433-2099-40ae-87c4-c7ec42ef4424",
+    "source": "/workspace/generated_images/exec-df74a433-2099-40ae-87c4-c7ec42ef4424.png",
+    "sha256": "930e5d8d2d255db19b3d0e762000ff65b51e4264983f4c2a727beb09a2b2d886",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:06:19.684178+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 16,
+  "verification": "Visual pass: barefoot boy crosses approved hall into spare room, folded cloth, grey pajamas, pale eye; no text."
+}
