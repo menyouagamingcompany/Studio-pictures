@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1005",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1005.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "43e8b7023f964283511398e3645abf7ee88387fd0d183c5ab7140e6faf2336fb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8736bb05-c261-4cff-91a4-c84c8cabd4ac",
+  "source_generation_receipt": {
+    "id": "exec-8736bb05-c261-4cff-91a4-c84c8cabd4ac",
+    "source": "/workspace/generated_images/exec-8736bb05-c261-4cff-91a4-c84c8cabd4ac.png",
+    "sha256": "053ac35bdaaa6e8923deded5562fc7bbb5cdbd551620c649b9cddf7d6f3eb664",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:53:58.431288+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 3,
+  "verification": "Visual pass: distinct welcoming doorway two-shot, gift concealed until next cue, approved looks and kitchen, no print."
+}

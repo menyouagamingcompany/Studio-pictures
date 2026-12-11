@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1006",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1006.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0910d81040ac97b66f7b097fc512d4569759b52a18148d4bdac316950ea52c03",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-906f7bf8-6783-4f35-9c3a-a65a06fbb714",
+  "source_generation_receipt": {
+    "id": "exec-906f7bf8-6783-4f35-9c3a-a65a06fbb714",
+    "source": "/workspace/generated_images/exec-906f7bf8-6783-4f35-9c3a-a65a06fbb714.png",
+    "sha256": "7d0067c5b6467df4bf6341f065aae6860fa78def26023a5f22c8cb81a99593a3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:54:47.037947+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 4,
+  "verification": "Visual pass: tight gifts and hands insert, weed and chipped pot match voice, no premature fish, no print."
+}

@@ -853,3 +853,5 @@ DONE RP2-0746 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0746_k1 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 111
 DONE RP2-0746_k2 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 112
 DONE RP2-0746_k3 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 113
+
+2026-12-11 scope J: RP2-1004–1006 saved and visually checked, exact JPEGs and SHA-256 receipts. 4 included generations total, no paid fallback. Next RP2-1007.
