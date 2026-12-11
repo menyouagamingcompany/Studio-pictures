@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__RIMURU6.jpg",
+  "aliases": [
+    "RIMURU6"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-968c4e29-fb4a-4781-9bef-c63b2eb2d4bf.png",
+  "saved_utc": "2026-12-11T13:16:16.315585+00:00",
+  "sha256": "0a23f479f687eb31fa8059de2a78afe435906ca057db486878add1b86974eccd",
+  "size": [
+    1659,
+    948
+  ],
+  "verification": "Visually reviewed generated sheet: Part 1 face/hair/clothes continuity; no visible horn, headband, whiskers, crest or text. Awakened-eye sheet corrected: anatomical right red, left pale blue; large one-tomoe detail.",
+  "paid_fallback": false
+}
