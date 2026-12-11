@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0559",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0559.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "704d2c1215b439733bf90640ab1cfa4dd3a11fcfbf114f8c1248a1dee3e7259a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c57d0a36-e5b3-410f-9516-9da8de815879",
+  "source_generation_receipt": {
+    "id": "exec-c57d0a36-e5b3-410f-9516-9da8de815879",
+    "source": "/workspace/generated_images/exec-c57d0a36-e5b3-410f-9516-9da8de815879.png",
+    "sha256": "7d92d2fad76b65b2f4a368ac4e732bfd2883b1cdfb2a87199c263354644a2bfd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:29:40.718602+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 33,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sachi directs them to wash and asks about fish."
+}

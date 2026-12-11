@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0560",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0560.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "490b9b25e9778a31681b43692cb913a1fba7b663cd1c0da97c5f80e18c4bbe0d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1e01c4c3-d75e-45be-85bd-d80f30c00bb3",
+  "source_generation_receipt": {
+    "id": "exec-1e01c4c3-d75e-45be-85bd-d80f30c00bb3",
+    "source": "/workspace/generated_images/exec-1e01c4c3-d75e-45be-85bd-d80f30c00bb3.png",
+    "sha256": "80cee7b8c365454dba785f2d05ba2f9ed8b23f0841653355ddfa07c04552561e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:29:46.578431+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 35,
+  "verification": "Decoded and dimensions verified; visually reviewed: Corrected doorway reverse: fence beyond Naruto, no duplicate house."
+}
