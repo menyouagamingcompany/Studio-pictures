@@ -186,3 +186,6 @@ DONE RP2-0309 required slots | scope C | exact-stem receipts verified | JPEG q90
 DONE RP2-0047 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0047.json | included ImageGen only | scope A
 DONE RP2-0048 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0048.json | included ImageGen only | scope A
 DONE RP2-0049 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0049.json | included ImageGen only | scope A
+DONE RP2-0192 | scope B | receipt receipts/RP2-0192.json | JPEG q90 1920x1080 verified | included ImageGen generation 80
+DONE RP2-0193 | scope B | receipt receipts/RP2-0193.json | JPEG q90 1920x1080 verified | included ImageGen generation 81
+DONE RP2-0194 | scope B | receipt receipts/RP2-0194.json | JPEG q90 1920x1080 verified | included ImageGen generation 82

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0192",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0192.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "72627522f8ec6fd467cf3b3c24e9636361f0f24f267ef36245b6dc98f7d23365",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bcb650d1-04ee-4a7f-aa07-86a42ae37fe4",
+  "source_generation_receipt": {
+    "id": "exec-bcb650d1-04ee-4a7f-aa07-86a42ae37fe4",
+    "source": "/workspace/generated_images/exec-bcb650d1-04ee-4a7f-aa07-86a42ae37fe4.png",
+    "sha256": "30503ac129f5b2570cb0ad5a459c2f3049fb5b0b44fc1e53c03645523cd5da14",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:47:57.367625+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 80,
+  "verification": "Decoded and dimensions verified; visually reviewed: Medic herb order explanatory insert blank paper closed-eye sign. Costume corrected plain black grey obi; original79 exec-9aab0781-f168-4da4-93cd-daf9669e1cc3 correction80 counted."
+}

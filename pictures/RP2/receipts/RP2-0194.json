@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0194",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0194.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e2b5c303ec491002d2700f2d3bb00107be03ea072e4ea7cb43f81c5753962e97",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-53518a52-3972-4aaa-a38f-2f255c09dfc0",
+  "source_generation_receipt": {
+    "id": "exec-53518a52-3972-4aaa-a38f-2f255c09dfc0",
+    "source": "/workspace/generated_images/exec-53518a52-3972-4aaa-a38f-2f255c09dfc0.png",
+    "sha256": "e9bae0e0a86d9cda228ad7f32693f57218207447375c5d3588c0cfbcf0a5143a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:49:32.686519+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 82,
+  "verification": "Decoded and dimensions verified; visually reviewed: Explanatory daylight front-gate delivery routine, correct basket boy police gate architecture no text."
+}

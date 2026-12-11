@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0193",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0193.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8229e82b20ced8c235d39094cc695157c08de570d88bcda0305f263d307334ba",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-491a289f-8afa-4366-8e06-6f985c67d47b",
+  "source_generation_receipt": {
+    "id": "exec-491a289f-8afa-4366-8e06-6f985c67d47b",
+    "source": "/workspace/generated_images/exec-491a289f-8afa-4366-8e06-6f985c67d47b.png",
+    "sha256": "2dd03521aec9c720686192e687fbad337272184991d6e8146101dc263f2c3f71",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:48:36.749697+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 81,
+  "verification": "Decoded and dimensions verified; visually reviewed: Soft explanatory memory Sachi sends boy with basket, correct clothing hair eyes blank parcels no text."
+}
