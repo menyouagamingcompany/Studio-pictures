@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0898",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0898.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5bbe2f5918107ce4c9bc31b81f3f1266154820a7fd1b626032cffbb528caa8a4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8f166880-53e6-404b-92d6-f3dfb6b7c3eb",
+  "source_generation_receipt": {
+    "id": "exec-8f166880-53e6-404b-92d6-f3dfb6b7c3eb",
+    "source": "/workspace/generated_images/exec-8f166880-53e6-404b-92d6-f3dfb6b7c3eb.png",
+    "sha256": "fb502645aed17e26af4d3fd04fdf9c9a209edf755edff2dd8bbbc76b14c11fe4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:28:49.918795+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Visual pass: hypothetical shrine retains silhouettes, no future face, 0898 one empty SAGE pane, print-free."
+}
