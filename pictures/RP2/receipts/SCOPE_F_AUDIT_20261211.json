@@ -1,0 +1,1141 @@
+{
+  "scope": "F",
+  "range": [
+    "RP2-0536",
+    "RP2-0638"
+  ],
+  "audited_utc": "2026-12-11T21:05:06.729922+00:00",
+  "audited_main_sha": "a547b8bdca127d60d82122d3cf811b5bae80d2d9",
+  "expected_bases": 103,
+  "expected_cels": 5,
+  "verified_bases": 103,
+  "verified_cels": 5,
+  "missing_slots": [],
+  "unexpected_slots": [],
+  "image_receipt_pairs": 108,
+  "format": "JPEG quality 90 at 1920x1080",
+  "successful_generations": 117,
+  "interrupted_attempts_counted_conservatively": 2,
+  "pre_generation_validation_rejections": 2,
+  "total_tool_request_ordinals": 121,
+  "generation_attempts_including_interrupted": 119,
+  "paid_fallback": false,
+  "credits_used": false,
+  "status": "All assigned slots produced and technically verified on main; continuity notes pending review, not blanket artistic DONE.",
+  "continuity_review_notes": [
+    {
+      "rows": [
+        "RP2-0541"
+      ],
+      "note": "Lower-body stopping insert has stylized seat/knee perspective; review at assembly."
+    },
+    {
+      "rows": [
+        "RP2-0548"
+      ],
+      "note": "Repeated-afternoon thought insert has fuller green foliage than present winter yard; review whether memory reading is clear."
+    },
+    {
+      "rows": [
+        "RP2-0576",
+        "RP2-0580"
+      ],
+      "note": "Dinner reverse shots vary apparent seat positions and minor dish detail; review cuts against established table geography."
+    },
+    {
+      "rows": [
+        "RP2-0592"
+      ],
+      "note": "Window sky in long-look shot is warmer/duskier than surrounding night shots."
+    },
+    {
+      "rows": [
+        "RP2-0615",
+        "RP2-0619"
+      ],
+      "note": "Reverse shop views simplify chest/bench geometry; review camera continuity."
+    }
+  ],
+  "slots": [
+    {
+      "stem": "RP2-0536",
+      "sha256": "fd81c1afca8a55fb92bdf769156e0edefe53d2df66518e3d5f7af0a54397c33c",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0537",
+      "sha256": "5b435da360aaecf134272695684ebf416bd64df238c8708133014dd66227d19a",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0538",
+      "sha256": "68d7b1f7afd425682c6299d50ebc3ca830e71027139c533958251f931f47ae93",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0539",
+      "sha256": "f94b9d7ade9a63a12a8a9dc7b9808f8153705d815dc26f4bed32489004c8e3d4",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0540",
+      "sha256": "4a510e0daf0bf15c8741b7f0019d7267ccd2ae189288e680d37a486d3fb96bc1",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0541",
+      "sha256": "1579291b77eaa75b01db4cac489144135bab080761f55f4d8e6971e0a7489397",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0542",
+      "sha256": "520829f0d00d117815c9d09addfa41bc4910a3cfcfff0281e13a1793b4b987da",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0543",
+      "sha256": "9677950e6fa8439b5328adef7942394689a66c0ba0f31fc896e5d3c6bd778bde",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0544",
+      "sha256": "3267e00bc27ede2f8f07df162bc71024094a45fc9ef55ed232420c861058dfd9",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0545",
+      "sha256": "0224da1646d79e6b2838d39683f0b38bab8b4b4e2a5d14748ff6dfb1da1add3d",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0546",
+      "sha256": "66ec6b267d03fe6c1ba7647ed345002192fc07dd3cdf8e9209319ba19603f641",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0547",
+      "sha256": "72eecb1a2772233e09f1efd64fdaec7e008de3f7097831d35e3b9f6021ffdd90",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0548",
+      "sha256": "35d68356cb30a7f8d13d8adbddc0ccc5773e693cf90fd3fc483f86bc0d071b60",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0549",
+      "sha256": "23b85e18d1eedf3776d5441efdc950711c9ccc2af49e2f15e16d9d70d3699751",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0550",
+      "sha256": "c7439c840501914c903d21b56172afe8ff607d2c7b7f4f17c67becb668698ec5",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0551",
+      "sha256": "aba9add20bc420adcf3e76859816b10fa02e038a0a705fd7caf854f19a404e22",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0552",
+      "sha256": "b0df6113a3e5bfd7314117264b1b32af6bbcdbda2576db00b41feebc5b9bd533",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0553",
+      "sha256": "1557664001cd01ceba973fff3493ddf20f3957a5bb90481f30f47ef87264dcf6",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0554",
+      "sha256": "5002bdc46a712d3c9d9bfa8d2d5f76e1fdae84dc4d5efff48656890a826c54db",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0555",
+      "sha256": "c430ff94d02e2b7092334dfbc60b7d88b251ec2abb4eec8f9ebba760d23ef5fa",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0556",
+      "sha256": "94cba353f977000a09446d6b48e9554750ba9e0eb210f0f46286f42ed866e2cb",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0557",
+      "sha256": "3b6822d3ba5fdf611c5a789452aff62660367b91ebf3d8db23fa85099a58531a",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0558",
+      "sha256": "ceb1eca9ab6951ea790c9940fae51200dfdd326f2c7d8d0aea6565de6dacb98e",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0559",
+      "sha256": "704d2c1215b439733bf90640ab1cfa4dd3a11fcfbf114f8c1248a1dee3e7259a",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0560",
+      "sha256": "490b9b25e9778a31681b43692cb913a1fba7b663cd1c0da97c5f80e18c4bbe0d",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0561",
+      "sha256": "d72e27ce918e326abf7d3a6205dde3056745c50106e2811b95ee846d8ba4a5c7",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0562",
+      "sha256": "ac62b27def7e9be9a08938aa75b194643b201c77c8704ab5f659c06a69389345",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0563",
+      "sha256": "55dcfbcd8b0cc928e7aba4eb562bc7e1cb036f93aaf0394850a6b0007a39f93e",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0564",
+      "sha256": "9d052df94cbb3739d39e3757d98090aac9e3b557644bfa855c0809e0b9a48c01",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0565",
+      "sha256": "ef3cdde8284ce4105028d6dab3c13701ebeee9aeea3099799d75c235cec38f4a",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0566",
+      "sha256": "5e25db21fbca33d7c3b922fbe4deca3c807a7c48e8633094f82907c00ef06ea1",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0567",
+      "sha256": "053339fca3e078fe11ec1a631fb98b9842e03f063e484545a61967dd71672a36",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0568",
+      "sha256": "5178751fbbffabe547fcd2c8e246ea6aadb57b9d737a74d1676c2b053cbd38ab",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0569",
+      "sha256": "8ebee503eae15f0b49322faf7b5f88ed94c8eb476edbc5917eeb1d07ceb35fbb",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0570",
+      "sha256": "b2d7e7ea0bce3ce81bf7dbacfeb233ee8e72266ce55f51716f49e0f3a7f20c83",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0571",
+      "sha256": "23ecbfbcc5daa225f01008c10194594ab2066c0c73f1a87ef996146ca2d66cfd",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0572",
+      "sha256": "e13d30efa41f0ecd1498ec8b348f6ef9e37c59eead519f9988689f5570a1eb3e",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0573",
+      "sha256": "31ba83b88ecea2c0be4bc346205ba3a7b103f9dc6a399a4119e1c32d857fe5f6",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0574",
+      "sha256": "e9c62151fbff60ae87a89d65065d8b255f7dfa0f9929daefd306be0cf7e84a66",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0575",
+      "sha256": "145837a46425979b101464b9853aa2f103336fe60c7e253737828accfcd47f62",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0576",
+      "sha256": "a6621f85fcc54a7193ae8e5db2d3851d63150c5e8503b1857af6fe8ca6dd9ce4",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0577",
+      "sha256": "91a63f389ff46698ce63f4c77fe87928090db0055e77b12b2e20044e588500a9",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0578",
+      "sha256": "9b433942922b6b887de5612cfedc5c135d7e2d4286473e373c5327acbf08485b",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0579",
+      "sha256": "2d1db0ce0b06b40a1d11678056f4ec575f3ec9878797de6e56a36a03f58a4ef1",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0580",
+      "sha256": "e15dbf62ab0e8815e7c06d226681ff97a4288a2e6f006bb796a743bb89343df7",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0581",
+      "sha256": "efbbcfb9d757a690115042810039d64a915be2b742b213c3120f00ec796ef464",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0582",
+      "sha256": "cd1d8754dffdd67069445fac894b11a53f6b352788624e08df33d363fdec3aba",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0583",
+      "sha256": "727a33dff133d6470c846b010e08a28630199ba4c2e40437e2c45e401784bc27",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0584",
+      "sha256": "4cab384ea7bddbc4dfdde4b9f7c649adb8cd9090ef436ba8ded1bacbf5f06ac4",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0585",
+      "sha256": "119fa1747ff607b2554712e3487e4b27b9803a90dbe88ea1ad87db64476421ce",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0586",
+      "sha256": "34c3743a89c950bebac7e6045c7f56e7db3788a62fc0f4fe6b6b28e07bd9b2da",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0587",
+      "sha256": "c06df334be75cf40cfeb60af76581b17e9a28eb614ec94240f61f8f6a64ec207",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0588",
+      "sha256": "556d75bbd4fda9ca7b61733f581803204a43fd0e7ce2441fcda9c866a09c4fe6",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0589",
+      "sha256": "cebb0a3b43af788df639bc62706df01d7247a8ff6ed98e7336ba5c8a7e9971c7",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0590",
+      "sha256": "3863d5a39ca6b7d410471cdd82dfecfceba46a33bbadf20d4a779c5b31de27ed",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0591",
+      "sha256": "f204c704b1ccafa0ebe55dfc574b700b0231119ddcfbdbae4bcf6fa4bbf40c00",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0592",
+      "sha256": "4b701979acb38318f2d4087d5d2cafb79752d532f7f132e88123ff2242e34699",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0593",
+      "sha256": "65f5a098bc8e15b59bf692f12254db83c419c2aeac2fcdea3686fd2241c9a3df",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0594",
+      "sha256": "5c814f51ef4a59e95e537bd66d0f54213816072403f8be5fe55ff836b79a9339",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0595",
+      "sha256": "1cabae90717353c4b9dc8c7ba5b9917d9425d246568a7c4d33398bc2c01749e1",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0596",
+      "sha256": "88faf54f6e92da550bef49dae1068ec1ec745d374a3e614d6a818eb43d5e52c7",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0597",
+      "sha256": "6d38e04d35baa6aace15cb2fda5fc4e614575282eb4706f3b26491b6c62fb793",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0598",
+      "sha256": "f7b60adf9deb7cd47eb92b536abc409b89c6b94ba1f9980987b444736d60840b",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0599",
+      "sha256": "942b26879d3dfafb0c10f2164fc68cffed3af4a06132ada2273a841790f4c645",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0600",
+      "sha256": "28cf6e3f722cfcc18a5bdb52cca816208297f4c161f1d6ae05ad3b19305d5701",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0601",
+      "sha256": "88a2e581ac4b5548219864acaa3376c96d1027511c512a861f77cc024ddf1049",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0602",
+      "sha256": "061dd76ab2ea0636e052e870d72e1028964a3acf4a492f12f215889ea47f1a80",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0603",
+      "sha256": "f5c48f50bd82a9add58ab371aef09850603db40d9c338278b218342d9c4e6b0c",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0604",
+      "sha256": "33997701d6a4187e93458fccac0e681891ce455938aba95c3303dcdb40b6abc8",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0605",
+      "sha256": "c2f09aea082b665bb37b4e75b5eac9d82d8395bc02dda783a6ab3dcc763351c7",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0606",
+      "sha256": "691f26ea1c052d8087c4d15ba97f1acf3cbf1ef81bd8c11b7bbcca6014c84252",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0607",
+      "sha256": "8091cf53e42418473321478f279b1aee227d58661d0957b6e830a0c2358e919d",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0608",
+      "sha256": "792f2b83fcfeda8255b15913f8921c847a64c447b9d5e2b91ca2b923b32d08ac",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0609",
+      "sha256": "cccbb91f97facc885ff89edbf5c9db7f9a7af6eadd1627a2da0922fdabaef189",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0610",
+      "sha256": "e47132a1152c759e4baf6ef7de3d9da16968bb0d741ff9514a5fb323ee2136d7",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0611",
+      "sha256": "b71a18ab83557e0c0ebdd42b1ded797df780e4d209c74b5144f835b0cf4ded1f",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0612",
+      "sha256": "3bd72c6c9e636064c063b13a751afecdaec22e88eccbc840be84a9701b85d122",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0613",
+      "sha256": "71ab1a4cec5f52c526ae62f8f51e345e62ec19be35ac594e97df482f71ab4760",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0614",
+      "sha256": "5a2af9d9041fbdccb8fe7dd6b245cf0ac1178749bcc877786c6bab9786f77e18",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0615",
+      "sha256": "56db1e6f77cf52a5404d89dda892c3b1f599c75571fb2b456d30bfae02ac3f13",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0616",
+      "sha256": "ddd55f526621d46b4379a0dcf58152d734e445edc23a95bcc403b8da29bb31c7",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0617",
+      "sha256": "375ea381b15181d9f5e1b184854c928ae8748afcbebb12beab4169d51f22eca3",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0618",
+      "sha256": "4a4c405d4c3bceef4d04bba74126b6ed88d382b0e26507fe0bf3f947ae6f2417",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0619",
+      "sha256": "7ee8090b8f5846cc0bf027ef91520fd9204da51fe102383e8b7b5c6429f23e85",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0620",
+      "sha256": "59cb5db46554cd8b5bcf6121f0aab912948d5b265a65d8b75ff32888a10ce3c3",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0621",
+      "sha256": "4b941af507020166b231aeeb5b1efdef79567a856b87bc446d50411400278e4a",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0622",
+      "sha256": "51fb64e7aa5509ca04deea1693f21a01dbdd3f1c92ad87689901f318f8cadfd5",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0623",
+      "sha256": "edd44c4fc370e19a0f9c456666d8e93fed6085bcd121de9d62236054bd651c72",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0624",
+      "sha256": "21e05f5c330d4f08ea751d59d99e9e4760025fd1690a765c3c5352d4ce06a4dd",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0625",
+      "sha256": "9d65cb622891955eccb18f10f5506508d48f43c33afbbad6dede2d85800cd2ad",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0626",
+      "sha256": "f0216b94ad6f7f1b89919a3763fd1da73d4c3a8fbcb2a8a929cf73714848ade5",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0627",
+      "sha256": "5e50508530479bf9ff734ca0cbd8862fc271d0dfec27612354ee91aec147b353",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0628",
+      "sha256": "52beb53c4cce08cde1cb30edd41f345e361eda4600eacc0a5f4a23cd2b640988",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0629",
+      "sha256": "4537c410764e41153a2ab7d4f5467bc6554f3cb48df729efeec8c8d1a141b94e",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0630",
+      "sha256": "769e62a32a89828dc5d45b2ad8cad1956be909ea375e9e95db86a8ec8e59feb6",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0631",
+      "sha256": "5f1deed8df1e03667e0267a7c65fa5bbd0451b210ea4478d6837fea228907339",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0632",
+      "sha256": "f23e8c288faf797e6e5a68a38eb0842ac060b8f95a67dd381b2f2d466da16b7e",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0633",
+      "sha256": "ea96bcee887f609d30d6de94f6d6652b41935ea73501f0d9ad00f72b661a5e2a",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0634",
+      "sha256": "22bdd366d27152f1aff5d097e247e1e7bb73170b802c26e2a92229fc9951b42b",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0635",
+      "sha256": "8d11f7b3166212544e81cbd20d10c613a5108ff79f8c49f661249ac4d69bd0a9",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0636",
+      "sha256": "cd8f510c2710accda528d6523970da324de6628fa43537713c941cf3d491526f",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0637",
+      "sha256": "8bda389f4d9d97b8b1e0adb26b993c6a899d6bc18ef4ffe47a22f31d4681928c",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0638",
+      "sha256": "8bbb2c75301aeef47bfa180664fda955e51782012a09b06c0a36a5488c7f7159",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0554_k1",
+      "sha256": "a1bf54214f3ef9ce4543af3f10e759e170b993caf97512598dc5229e8f3e0855",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0554_k2",
+      "sha256": "887d4821ddc29a56e4fe4fba6cda7e31187e17f7e7e192307b02b329463fc1fb",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0554_k3",
+      "sha256": "999e92f48f24ba4a66e63fe8bd102f260ceb3c75fc9a01af139aebc33aededf3",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0586_k1",
+      "sha256": "8675cb734ac8acfff480b2943b1280a83cac51ae05ca5a816b0f150b947d8895",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    },
+    {
+      "stem": "RP2-0586_k2",
+      "sha256": "391e97acd64af7b8172a54523f61b8a3713f954b3ac9379fec624a2be716639c",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "source_verified": true,
+      "remote_hash_verified": true
+    }
+  ]
+}

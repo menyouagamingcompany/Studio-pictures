@@ -622,3 +622,5 @@ DONE RP2-0784 | scope H | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0785 | scope H | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 37
 
 DONE RP2-0786 | scope H | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 38
+
+2026-12-11T21:05:06.734825+00:00 | Scope F 0536-0638 | All 103 bases + exact 5 cels produced, decoded 1920x1080 JPEG q90, source PNG provenance and image/receipt SHA-256 read back on fetched main: 108/108 pass, no missing/unexpected slots. Audit SCOPE_F_AUDIT_20261211.json. 119 generation attempts conservatively incl. two interruptions; 117 successful (108 saved, 9 corrections); two additional pre-generation validation rejections, receipt ordinals run to121. Included ImageGen only/no credits. No pending originals or pushes. Stop at0638; no next assigned slot. Artistic continuity review notes remain in audit:0541 seat perspective,0548 foliage,0576/0580 seating/dishes,0592 duskier window,0615/0619 reverse shop geography. Not blanket artistic DONE.

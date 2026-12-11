@@ -1,7 +1,9 @@
 Scope F: RP2-0536–RP2-0638 inclusive
 Worker: Codex scope F delegated drawing worker / environment 8c70b684c91c8191899d098ea6fa415f
-Start: 2026-12-11T18:58:59.100517+00:00
-Status: active
-Next required slot: RP2-0613 base
+Status: all assigned slots produced; 103 bases + 5 exact cels technically verified on main; continuity notes pending review.
+Next required slot: none in assigned scope; stopped at RP2-0638.
 Included ImageGen only; no paid fallback or credits.
-Generation count: 93 (includes 2 interrupted attempts without saved outputs)
+Generation count: 119 attempted generations conservatively incl. 2 interrupted attempts; 117 successful outputs (108 saved + 9 corrections).
+Tool request ordinals: 121, including 2 pre-generation schema rejections.
+Audit: pictures/RP2/receipts/SCOPE_F_AUDIT_20261211.json
+Originals: /workspace/generated_images preserved.
