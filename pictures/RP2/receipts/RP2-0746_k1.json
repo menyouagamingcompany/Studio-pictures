@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0746",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0746_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "54545e180106e416a750945d9ab8497e4b3d5deb29e1d8e0dc20ad368ddece93",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5f96204b-97e2-49f9-805c-cdf824fd6692",
+  "source_generation_receipt": {
+    "id": "exec-5f96204b-97e2-49f9-805c-cdf824fd6692",
+    "source": "/workspace/generated_images/exec-5f96204b-97e2-49f9-805c-cdf824fd6692.png",
+    "sha256": "7526bf16fb157d7e88172de81fee704b433a8257d917264568b2e683a27837b1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:51:25.688122+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 111,
+  "verification": "Visually reviewed: locked camera background and character scale retained, two hands final of three seals, eye asleep one shelf cat."
+}
