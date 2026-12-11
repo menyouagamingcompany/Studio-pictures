@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0268",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0268.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "b3484b8c8bb570aaa22c302a9160ae29be2a5a2c4eed6ad6e54a057cfc601c17",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c52cd66f-003d-4f1f-8605-b51b4346d51a",
+  "source_generation_receipt": {
+    "id": "exec-c52cd66f-003d-4f1f-8605-b51b4346d51a",
+    "path": "/workspace/generated_images/exec-c52cd66f-003d-4f1f-8605-b51b4346d51a.png",
+    "sha256": "4c748fa7e33c3a92458f59eee6e653a961ae3df03266ab76a59140e716b0b051"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 27,
+  "verified_utc": "2026-12-11T17:07:49.465621+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo assesses time, still kneeling, correct face/costume/place, no text.",
+    "print_free": true
+  }
+}

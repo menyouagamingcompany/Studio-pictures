@@ -68,3 +68,6 @@ DONE RP2-0022 base + k1 + k2 | matched fingers-apart to pinch/tug motion; all sl
 DONE RP2-0265 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
 DONE RP2-0266 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
 DONE RP2-0267 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0268 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0269 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0270 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0269",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0269.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "7cd773842b95d6cdb8b02793ea7b8d727362e72cd4206a8772c07346a06ac8a5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1cfc18b6-c6e2-495a-9f84-a1f132bd90a1",
+  "source_generation_receipt": {
+    "id": "exec-1cfc18b6-c6e2-495a-9f84-a1f132bd90a1",
+    "path": "/workspace/generated_images/exec-1cfc18b6-c6e2-495a-9f84-a1f132bd90a1.png",
+    "sha256": "72284bd0c55e9818323eb69c37f33f1d04b9b0e217a53315f21c421fee84c0b5"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 28,
+  "verified_utc": "2026-12-11T17:07:49.705182+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy listens gravely with cloth under nose, both blue eyes; no actual police visitor or printed text.",
+    "print_free": true
+  }
+}

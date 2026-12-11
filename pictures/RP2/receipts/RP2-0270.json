@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0270",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0270.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "070ac925d8c7578783c939d812af3ef311a6309085fff96007f93821f61a9138",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-02d66846-a2a7-4605-968d-44bdcb0c67d8",
+  "source_generation_receipt": {
+    "id": "exec-02d66846-a2a7-4605-968d-44bdcb0c67d8",
+    "path": "/workspace/generated_images/exec-02d66846-a2a7-4605-968d-44bdcb0c67d8.png",
+    "sha256": "2e0e51c82e9a7901974fcdfb64f986b0b2b7925f38981f987dfb78d52ca6c801"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 29,
+  "verified_utc": "2026-12-11T17:07:49.962220+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Severe warning at same table, Kiyo seated right, boy seated left cloth in lap, no text.",
+    "print_free": true
+  }
+}
