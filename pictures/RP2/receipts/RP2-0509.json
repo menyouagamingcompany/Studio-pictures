@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0509",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0509.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8dc0a8c83828b4592cf2316b7eacfa4111a13969330c938a8a66e70acf85a768",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ac5dc8a7-163c-4bf1-ad63-69e7f2ac4fb5",
+  "source_generation_receipt": {
+    "id": "exec-ac5dc8a7-163c-4bf1-ad63-69e7f2ac4fb5",
+    "source": "/workspace/generated_images/exec-ac5dc8a7-163c-4bf1-ad63-69e7f2ac4fb5.png",
+    "sha256": "e099e7d6090395da46d1261cc7bda9eee24ccf1125eb7be5e082bb666753332f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:05:37.418503+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 97,
+  "verification": "Decoded and dimensions verified; visually reviewed: Ledger brush after boy gone blank page tiny dab. Original96 rejected wrong-direction boy."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0508",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0508.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ca1cad6f30a798dcc9e77d25abc17a8dd58396047cadb84a001a05289da93b4d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-22703d7c-ccc7-4150-a969-a25229239617",
+  "source_generation_receipt": {
+    "id": "exec-22703d7c-ccc7-4150-a969-a25229239617",
+    "source": "/workspace/generated_images/exec-22703d7c-ccc7-4150-a969-a25229239617.png",
+    "sha256": "6a173f7d4f8e15a377ff9f4243bb5bc6701622ecbbd2ad2bdb2219d4e4e04df8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:05:37.161316+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 95,
+  "verification": "Decoded and dimensions verified; visually reviewed: Ordinary side walk no looking back empty basket gate distant."
+}

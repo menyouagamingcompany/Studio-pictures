@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0510",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0510.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b1701169d779a6dc837e14b3dbc887360ef506736319148827debaea0ffd7d6c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-80c8b4ce-6bbf-4ab9-b88d-08c5752019e8",
+  "source_generation_receipt": {
+    "id": "exec-80c8b4ce-6bbf-4ab9-b88d-08c5752019e8",
+    "source": "/workspace/generated_images/exec-80c8b4ce-6bbf-4ab9-b88d-08c5752019e8.png",
+    "sha256": "d18dc968195ac8c7efee1fae36ec025c2dc3fbdc8b6454eb80abd9390e866aa1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:05:37.664997+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 98,
+  "verification": "Decoded and dimensions verified; visually reviewed: Next-week back room wide Kiyo right boy left kneeling high collar eyes normal; one candle cup scissors down."
+}
