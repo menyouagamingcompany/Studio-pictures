@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1028",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1028_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4b1248abb2d3f0031b2e69f13dac70dd49e039fad7dd0b0ca7d27f2d47cbf603",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-06a588b5-7b44-4a67-ab30-c33bfa816a69",
+  "source_generation_receipt": {
+    "id": "exec-06a588b5-7b44-4a67-ab30-c33bfa816a69",
+    "source": "/workspace/generated_images/exec-06a588b5-7b44-4a67-ab30-c33bfa816a69.png",
+    "sha256": "6c2389192e83d5e9b02e286bb9879bd0459923da8719f1742226031f5bdc277c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:14:45.416335+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Visual pass: anchored k2 same covered-face pose and background with right-side light nearly faded, no print."
+}

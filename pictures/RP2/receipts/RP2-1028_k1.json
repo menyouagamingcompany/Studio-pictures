@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1028",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1028_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "298846116e3a8d82be3f18775e8b55050b3c05e1750d7d14cf4aabf0db91bb8f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-412bd870-6cb7-4277-b055-f97d9234ba5f",
+  "source_generation_receipt": {
+    "id": "exec-412bd870-6cb7-4277-b055-f97d9234ba5f",
+    "source": "/workspace/generated_images/exec-412bd870-6cb7-4277-b055-f97d9234ba5f.png",
+    "sha256": "f2221d0480e2f5675ff2bd1fe8426b436aaf8e4f9bdbc99136a069ac262eb9b2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:14:12.317209+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Visual pass: anchored motion cel face in hands with localized right-side red light, no blood or print."
+}

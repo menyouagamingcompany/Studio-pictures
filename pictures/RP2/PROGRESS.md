@@ -923,3 +923,4 @@ DONE RP2-0957 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 2026-12-11 scope J: RP2-1025–1027 exact bases and receipts verified; right eye cue only at 1026. 26 included generations. Next RP2-1028 base then k1–k2.
 
 DONE RP2-0958 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 90
+2026-12-11 scope J: RP2-1028 base+k1+k2 complete, anchored motion reviewed, exact JPEGs/receipts verified. 29 included generations. Next RP2-1029.

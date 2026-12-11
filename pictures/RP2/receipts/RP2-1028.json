@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1028",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1028.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4a6a9192a366f12628bb30ba4c3845c7d93e905124d9730ee1c1269137d207aa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8802aa7a-35bc-4a79-9de7-93c3b64ed9c3",
+  "source_generation_receipt": {
+    "id": "exec-8802aa7a-35bc-4a79-9de7-93c3b64ed9c3",
+    "source": "/workspace/generated_images/exec-8802aa7a-35bc-4a79-9de7-93c3b64ed9c3.png",
+    "sha256": "8898015f78a64f5afab39dbf82682b2d7e9d50ac89617ca7b243a0d0066986df",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:13:40.394495+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 27,
+  "verification": "Visual pass: motion base hands raise, anatomy outfit scale camera lunch background anchored to 1027, no print."
+}
