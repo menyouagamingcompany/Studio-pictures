@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0770",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0770.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "91b3276b7f2a4d715bb80c5abca4970e436fec389d3335ec78163eeaa2f71b4a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-675a36f1-f861-4dfc-a625-76068a5c7cef",
+  "source_generation_receipt": {
+    "id": "exec-675a36f1-f861-4dfc-a625-76068a5c7cef",
+    "source": "/workspace/generated_images/exec-675a36f1-f861-4dfc-a625-76068a5c7cef.png",
+    "sha256": "9c9385476e21d29c9e436efd00688d1feb1645bb974b20e9343a8aa8899df99f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:51:35.341458+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Visual pass: closed outer lattice door and anonymous knock shadow, brazier/front geography, no early visitor reveal or text."
+}

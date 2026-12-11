@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0771",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0771.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c37636306252b29cdde1d1d814746001f295e81e5d2281c93bd5a106d5e5c7e4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-998a6579-3b7d-49b7-9bfb-89d0f2d59f6b",
+  "source_generation_receipt": {
+    "id": "exec-998a6579-3b7d-49b7-9bfb-89d0f2d59f6b",
+    "source": "/workspace/generated_images/exec-998a6579-3b7d-49b7-9bfb-89d0f2d59f6b.png",
+    "sha256": "d49c7acd3aad710f237cc2738f13860c3d7b8ee0cf73f25e7560a33f8fef909b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:52:23.200499+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Visual pass: Kiyo upright before second knock, child still seated, one candle one cat, blank labels."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0772",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0772.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1c623f774d6342f7fb7f0c4f777667770af9ada08dd923780e7f1e15012b29a7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b7a6a46d-ad42-4e13-b471-5d591da3fdae",
+  "source_generation_receipt": {
+    "id": "exec-b7a6a46d-ad42-4e13-b471-5d591da3fdae",
+    "source": "/workspace/generated_images/exec-b7a6a46d-ad42-4e13-b471-5d591da3fdae.png",
+    "sha256": "cc1aa0e8d1c29d0f71ff995f253921f7d3a54fbed7471fe0aa99de57cb3da7d3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:52:58.863970+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Visual pass: swift precise step from cushion, spotted hand black kimono one candle, no effects/text."
+}
