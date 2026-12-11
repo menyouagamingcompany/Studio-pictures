@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0999",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0999.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "be6bb92be022dfc41da743cc4feb0a2b58d6d28b8470c2b7a5d45b9974aa4ea3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3b3440a0-96af-4725-b242-adb65656761a",
+  "source_generation_receipt": {
+    "id": "exec-3b3440a0-96af-4725-b242-adb65656761a",
+    "source": "/workspace/generated_images/exec-3b3440a0-96af-4725-b242-adb65656761a.png",
+    "sha256": "f75b6cc3bd627d328fffa473fdf09f6fc7f4be3f50da0a996779a7c386a15b83",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:49:15.485684+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 133,
+  "verification": "Visual pass: blank copy area first write, single horizontal crossing stroke at1000, quiet pause, same right-page location and lamp."
+}
