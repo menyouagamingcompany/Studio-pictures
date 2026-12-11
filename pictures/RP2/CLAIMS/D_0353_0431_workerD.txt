@@ -1,7 +1,10 @@
 Scope D: RP2-0353–RP2-0431 inclusive
 Worker: Codex scope D delegated drawing worker / environment 494de5f1ab7c819186de07757d88ca32
 Start: 2026-12-11T18:46:18.125611+00:00
-Next required slot: RP2-0401 base
+Next required slot: none — scope D complete and audited
 Included ImageGen only; no paid fallback or credits.
-Generation count: 63 attempts (62 returned images; 1 interrupted call without saved output).
-Checkpoint: RP2-0353–0400 inclusive plus 0354 k1–k3 and 0387 k1–k2 = 53 verified exact slots.
+Completed: 2026-12-11T20:16:19.796193+00:00
+79 bases + 7 required cels = 86 exact JPEGs and receipts, verified against remote 3759c91c930c0ec1ed280f6b18975d997cc02aa2
+Generation count: 102 calls (100 returned originals, 14 superseded corrections; 2 unsaved failed calls).
+Audit: pictures/RP2/receipts/SCOPE_D_AUDIT_20261211.json
+Unresolved continuity blocker: none known; stop at assigned RP2-0431 boundary.

@@ -1,0 +1,809 @@
+{
+  "scope": "D",
+  "attempts": 102,
+  "returned_originals": 100,
+  "paid_fallback": false,
+  "credits_used": false,
+  "originals": [
+    {
+      "receipt_id": "exec-07750c3d-417b-4961-a372-c12466b9c419",
+      "source_path": "/workspace/generated_images/exec-07750c3d-417b-4961-a372-c12466b9c419.png",
+      "sha256": "2b716d3c7621bdedea826b9913414cafebb78558f0c9a7289f7632605407c854",
+      "accepted_slot": "RP2-0401",
+      "disposition": "accepted",
+      "bytes": 1968432
+    },
+    {
+      "receipt_id": "exec-0838d6e8-4193-4cb1-b91a-03ff72f98ea7",
+      "source_path": "/workspace/generated_images/exec-0838d6e8-4193-4cb1-b91a-03ff72f98ea7.png",
+      "sha256": "e43f78783ea3ac7d0f423717da347163c93fff88f2b1b7797c72d1c2127e1720",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 2214095
+    },
+    {
+      "receipt_id": "exec-087329ae-53f3-4e18-96c3-942200da3aa5",
+      "source_path": "/workspace/generated_images/exec-087329ae-53f3-4e18-96c3-942200da3aa5.png",
+      "sha256": "1b31c2c32436db5375f89ceff56ad72fbd79254759394931cce8d628876b32a0",
+      "accepted_slot": "RP2-0377",
+      "disposition": "accepted",
+      "bytes": 2605125
+    },
+    {
+      "receipt_id": "exec-0d38f8d4-87a8-4c2e-971a-442deef5abec",
+      "source_path": "/workspace/generated_images/exec-0d38f8d4-87a8-4c2e-971a-442deef5abec.png",
+      "sha256": "feb8010919bff9e2d7ba8058f0b68d6557f8049926222440a5241665c5a04616",
+      "accepted_slot": "RP2-0394",
+      "disposition": "accepted",
+      "bytes": 2146757
+    },
+    {
+      "receipt_id": "exec-0f486d22-6222-485d-833e-9f376b50f3df",
+      "source_path": "/workspace/generated_images/exec-0f486d22-6222-485d-833e-9f376b50f3df.png",
+      "sha256": "822037544b342eb7708b168a587d966b5f8c8c259d3609a4c49a7728fd429b8a",
+      "accepted_slot": "RP2-0375",
+      "disposition": "accepted",
+      "bytes": 1808223
+    },
+    {
+      "receipt_id": "exec-1044c01e-18d6-4810-bb09-38f50e1ed415",
+      "source_path": "/workspace/generated_images/exec-1044c01e-18d6-4810-bb09-38f50e1ed415.png",
+      "sha256": "77b284b97ecf7ac3c0d573b379dfca94e96aec03ecdbd0033b047a462629f087",
+      "accepted_slot": "RP2-0431",
+      "disposition": "accepted",
+      "bytes": 3012820
+    },
+    {
+      "receipt_id": "exec-112c200f-ff3b-49ef-bfd2-9eb7f9668090",
+      "source_path": "/workspace/generated_images/exec-112c200f-ff3b-49ef-bfd2-9eb7f9668090.png",
+      "sha256": "5ab557015b8ac4222faea8d4043a73296381d57779132ed19fba6542595fe28e",
+      "accepted_slot": "RP2-0376",
+      "disposition": "accepted",
+      "bytes": 1999054
+    },
+    {
+      "receipt_id": "exec-1265caa0-5ba5-4de7-b845-cc2a88e9050a",
+      "source_path": "/workspace/generated_images/exec-1265caa0-5ba5-4de7-b845-cc2a88e9050a.png",
+      "sha256": "f02a807b3fca28e2d5cf005261309c36ae06cf1c1f1b28c2d8ed8dd31dd5e1e9",
+      "accepted_slot": "RP2-0422",
+      "disposition": "accepted",
+      "bytes": 1906521
+    },
+    {
+      "receipt_id": "exec-12708eeb-b5b3-4d16-8aad-e90462912799",
+      "source_path": "/workspace/generated_images/exec-12708eeb-b5b3-4d16-8aad-e90462912799.png",
+      "sha256": "5ac63964b9601d012bc2fa0d2e958ab5c051de0d33ecbed06ac668b900ef49fe",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 2112916
+    },
+    {
+      "receipt_id": "exec-13af5a36-402d-49dc-9539-cdfaaa1a9db3",
+      "source_path": "/workspace/generated_images/exec-13af5a36-402d-49dc-9539-cdfaaa1a9db3.png",
+      "sha256": "0d65e9482d6f043e545a161e41721f9d24f104464666a44a58b1533ae66212fd",
+      "accepted_slot": "RP2-0398",
+      "disposition": "accepted",
+      "bytes": 2737840
+    },
+    {
+      "receipt_id": "exec-17a0b312-9e63-421e-b686-d5e9b7f03c26",
+      "source_path": "/workspace/generated_images/exec-17a0b312-9e63-421e-b686-d5e9b7f03c26.png",
+      "sha256": "a9de94d6c47e71a055e3947b6afc3fad7228ce2e9382fe1994c1d00dbf8e0983",
+      "accepted_slot": "RP2-0429",
+      "disposition": "accepted",
+      "bytes": 2060157
+    },
+    {
+      "receipt_id": "exec-17c3e7b9-e41f-4b05-90b5-3acaf63ab87c",
+      "source_path": "/workspace/generated_images/exec-17c3e7b9-e41f-4b05-90b5-3acaf63ab87c.png",
+      "sha256": "ced8cddacd46111b8c815ba9bbeb44616c922561472d4d49eb1e395c2378b485",
+      "accepted_slot": "RP2-0387",
+      "disposition": "accepted",
+      "bytes": 2127679
+    },
+    {
+      "receipt_id": "exec-1a3fe0fe-a54d-40bd-b5ba-f623a0b184fb",
+      "source_path": "/workspace/generated_images/exec-1a3fe0fe-a54d-40bd-b5ba-f623a0b184fb.png",
+      "sha256": "7e6c1d4ce9de15e3a75a990c45d6a98f555d0920907a291b9f3446782b493838",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 2611811
+    },
+    {
+      "receipt_id": "exec-1b79aff2-1e63-47b2-b570-92754615abcc",
+      "source_path": "/workspace/generated_images/exec-1b79aff2-1e63-47b2-b570-92754615abcc.png",
+      "sha256": "f94b115b967d0c06e2efff25000c69672fc474b5128c33eb295f3bbc8b68db37",
+      "accepted_slot": "RP2-0425",
+      "disposition": "accepted",
+      "bytes": 1803823
+    },
+    {
+      "receipt_id": "exec-1efa6804-5284-4f4f-88d9-72d14a2b8b62",
+      "source_path": "/workspace/generated_images/exec-1efa6804-5284-4f4f-88d9-72d14a2b8b62.png",
+      "sha256": "0d64e95cf68442952d941cee84a2ada9deb2ca0481639011f8550117270d97dd",
+      "accepted_slot": "RP2-0382",
+      "disposition": "accepted",
+      "bytes": 2126836
+    },
+    {
+      "receipt_id": "exec-1fae37fc-0cf4-43ee-8110-6817c7590660",
+      "source_path": "/workspace/generated_images/exec-1fae37fc-0cf4-43ee-8110-6817c7590660.png",
+      "sha256": "79be7e0e7d5313b0bd19684500de5ad3f00250fbbdf07affce6e2229cfc58e46",
+      "accepted_slot": "RP2-0424",
+      "disposition": "accepted",
+      "bytes": 1732307
+    },
+    {
+      "receipt_id": "exec-1ffde0c3-3ee0-40af-a1ac-d3b04a2471ab",
+      "source_path": "/workspace/generated_images/exec-1ffde0c3-3ee0-40af-a1ac-d3b04a2471ab.png",
+      "sha256": "1e243640aa44f8e370192e196d210685dcc1b978badd8b3a027517ad2ef55b3e",
+      "accepted_slot": "RP2-0426",
+      "disposition": "accepted",
+      "bytes": 2812683
+    },
+    {
+      "receipt_id": "exec-2247b000-6046-404b-89c7-d8a50eec439e",
+      "source_path": "/workspace/generated_images/exec-2247b000-6046-404b-89c7-d8a50eec439e.png",
+      "sha256": "3773a4a1d7aa148d473de2323c0c0ce40e126c76eebe2ff7edd727ac76c76b53",
+      "accepted_slot": "RP2-0372",
+      "disposition": "accepted",
+      "bytes": 1862201
+    },
+    {
+      "receipt_id": "exec-2267c8d6-382c-48a2-a875-c01550b385a1",
+      "source_path": "/workspace/generated_images/exec-2267c8d6-382c-48a2-a875-c01550b385a1.png",
+      "sha256": "caf78337a66c15e9696a6e3dfda0fc3121dcdbee8458b8b08d7b5a537abbee8e",
+      "accepted_slot": "RP2-0354_k1",
+      "disposition": "accepted",
+      "bytes": 1930067
+    },
+    {
+      "receipt_id": "exec-232c7f9d-e429-4a62-b69d-fd1d3213cc38",
+      "source_path": "/workspace/generated_images/exec-232c7f9d-e429-4a62-b69d-fd1d3213cc38.png",
+      "sha256": "02584abeb900bdd63f0e807a9d05478c98e80eab5a3f9fe84a67ef97af43ed7d",
+      "accepted_slot": "RP2-0354",
+      "disposition": "accepted",
+      "bytes": 2056928
+    },
+    {
+      "receipt_id": "exec-24064416-a3af-4eaa-bf99-106c46a496ef",
+      "source_path": "/workspace/generated_images/exec-24064416-a3af-4eaa-bf99-106c46a496ef.png",
+      "sha256": "187b0185fd4a61a38109f7fefcc2c93bb416c369d100917587bd1dd119b69348",
+      "accepted_slot": "RP2-0417",
+      "disposition": "accepted",
+      "bytes": 1872718
+    },
+    {
+      "receipt_id": "exec-25fa27dc-2c93-4ab1-8325-f5300559f800",
+      "source_path": "/workspace/generated_images/exec-25fa27dc-2c93-4ab1-8325-f5300559f800.png",
+      "sha256": "3c339dbd735a46a60cbac45bef4cb49162289870abbc7a47b167f47b163c0d7a",
+      "accepted_slot": "RP2-0356",
+      "disposition": "accepted",
+      "bytes": 1945325
+    },
+    {
+      "receipt_id": "exec-25fa9b51-2b97-4847-a648-c5ec9f412b45",
+      "source_path": "/workspace/generated_images/exec-25fa9b51-2b97-4847-a648-c5ec9f412b45.png",
+      "sha256": "04047ad64e1ea5a50ae34332cd9286842fbe92083ac7f98ca041f776f0b7fc66",
+      "accepted_slot": "RP2-0400",
+      "disposition": "accepted",
+      "bytes": 1685277
+    },
+    {
+      "receipt_id": "exec-2c867070-a769-481b-8a46-b3722cf5c79b",
+      "source_path": "/workspace/generated_images/exec-2c867070-a769-481b-8a46-b3722cf5c79b.png",
+      "sha256": "200dbdbdd03badb4b3678e657b0b1d40c83da5e7a3f959139b0402a15945c7df",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 2119754
+    },
+    {
+      "receipt_id": "exec-2fbc78a7-410e-4cc4-afcf-c1177fbdd2a2",
+      "source_path": "/workspace/generated_images/exec-2fbc78a7-410e-4cc4-afcf-c1177fbdd2a2.png",
+      "sha256": "fc4ef8c22e33a737c2a2c870f43d52684db43efaf565cb5dda494dfd90e49092",
+      "accepted_slot": "RP2-0403_k2",
+      "disposition": "accepted",
+      "bytes": 1911034
+    },
+    {
+      "receipt_id": "exec-300a00b2-013c-4cbc-a2af-8fc67b9cfb49",
+      "source_path": "/workspace/generated_images/exec-300a00b2-013c-4cbc-a2af-8fc67b9cfb49.png",
+      "sha256": "22a98295dece892c363079c18cfc2cd43918e4adab0605d85defbd485e768042",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 1932425
+    },
+    {
+      "receipt_id": "exec-314ef4b9-1e7d-4f98-a67e-b3d2790d7d6e",
+      "source_path": "/workspace/generated_images/exec-314ef4b9-1e7d-4f98-a67e-b3d2790d7d6e.png",
+      "sha256": "ac5c1441ac5cc2cbeeacc379ecdc98b2ed5c400731e5a2b99addbe13a7e9de17",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 2390162
+    },
+    {
+      "receipt_id": "exec-325e3d1b-c384-4eb2-98ac-105d32ca15e5",
+      "source_path": "/workspace/generated_images/exec-325e3d1b-c384-4eb2-98ac-105d32ca15e5.png",
+      "sha256": "da9162ae94a3bce7dcbc5fd135df4ac35dafa9dadcd21bfd9627e53a01a40533",
+      "accepted_slot": "RP2-0420",
+      "disposition": "accepted",
+      "bytes": 1825474
+    },
+    {
+      "receipt_id": "exec-332c43bb-8e29-4077-ad9b-7cabf3aeef74",
+      "source_path": "/workspace/generated_images/exec-332c43bb-8e29-4077-ad9b-7cabf3aeef74.png",
+      "sha256": "dc34f267bfa82c228324e3da0222f0d63f158eaf5727bc6ce743eb7a9f2f3e89",
+      "accepted_slot": "RP2-0414",
+      "disposition": "accepted",
+      "bytes": 1823876
+    },
+    {
+      "receipt_id": "exec-33e2ec45-23de-4db5-994b-2d954ec916cd",
+      "source_path": "/workspace/generated_images/exec-33e2ec45-23de-4db5-994b-2d954ec916cd.png",
+      "sha256": "016568bca3d9b848554375c09c40c60c28955922c81d236444e71f749c01f2c4",
+      "accepted_slot": "RP2-0367",
+      "disposition": "accepted",
+      "bytes": 1809373
+    },
+    {
+      "receipt_id": "exec-35bd4296-a9cb-4977-9991-0a6a3d0c246e",
+      "source_path": "/workspace/generated_images/exec-35bd4296-a9cb-4977-9991-0a6a3d0c246e.png",
+      "sha256": "f64b3cc4c14cc949f3f10a6407b7ad6f97f9385b2c4059f32b95bdd26a73a063",
+      "accepted_slot": "RP2-0388",
+      "disposition": "accepted",
+      "bytes": 2078573
+    },
+    {
+      "receipt_id": "exec-37192b07-fe58-4a8f-a1eb-84d99bbdb868",
+      "source_path": "/workspace/generated_images/exec-37192b07-fe58-4a8f-a1eb-84d99bbdb868.png",
+      "sha256": "cc9a0be4c50ef851ec638efa3b6e8e42e1292f2a925cc343c5b63d20bac2fe70",
+      "accepted_slot": "RP2-0412",
+      "disposition": "accepted",
+      "bytes": 2489699
+    },
+    {
+      "receipt_id": "exec-3fac08a3-ce97-4131-9212-1999f6573584",
+      "source_path": "/workspace/generated_images/exec-3fac08a3-ce97-4131-9212-1999f6573584.png",
+      "sha256": "706a7ee28d1b0ee74e910cb08a7516e42674cafda57c14233f714f4cfe3f5a94",
+      "accepted_slot": "RP2-0387_k2",
+      "disposition": "accepted",
+      "bytes": 2153984
+    },
+    {
+      "receipt_id": "exec-40263ab2-9d57-4b9f-9772-b695ad11bc7e",
+      "source_path": "/workspace/generated_images/exec-40263ab2-9d57-4b9f-9772-b695ad11bc7e.png",
+      "sha256": "0f3948de2267884c8e68b8707b94f2f759158c358c46d66188f2c0a9b565e276",
+      "accepted_slot": "RP2-0392",
+      "disposition": "accepted",
+      "bytes": 2280016
+    },
+    {
+      "receipt_id": "exec-411bfd14-88c8-4a0b-b4fb-e1d2e330251f",
+      "source_path": "/workspace/generated_images/exec-411bfd14-88c8-4a0b-b4fb-e1d2e330251f.png",
+      "sha256": "062c95992b28e5519b68a0ce5283c52fddb6c9c9cc471cf2541b2171b4f82a0a",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 1829134
+    },
+    {
+      "receipt_id": "exec-4d907801-133a-4055-b3fa-1f51b8976d09",
+      "source_path": "/workspace/generated_images/exec-4d907801-133a-4055-b3fa-1f51b8976d09.png",
+      "sha256": "56db17880fcda0833f5f3d38686346c39bf278c7aa2dcb74904ad875e6e4ec1a",
+      "accepted_slot": "RP2-0397",
+      "disposition": "accepted",
+      "bytes": 3120869
+    },
+    {
+      "receipt_id": "exec-4df471a7-ddeb-40bf-b079-ee05356235d5",
+      "source_path": "/workspace/generated_images/exec-4df471a7-ddeb-40bf-b079-ee05356235d5.png",
+      "sha256": "c65a0fdf7c782f0f8b337f08782e5d79916bd39b66c9bd78dfde76e72c7e2fc5",
+      "accepted_slot": "RP2-0406",
+      "disposition": "accepted",
+      "bytes": 1960966
+    },
+    {
+      "receipt_id": "exec-4e712095-ce33-42bd-a65c-e9c8dfe20143",
+      "source_path": "/workspace/generated_images/exec-4e712095-ce33-42bd-a65c-e9c8dfe20143.png",
+      "sha256": "ca289af16f6bd690874002c6bcdc3752c7cac4004bf5d37fd9dace01ef6523ba",
+      "accepted_slot": "RP2-0354_k3",
+      "disposition": "accepted",
+      "bytes": 1986782
+    },
+    {
+      "receipt_id": "exec-500a5170-b244-4fda-b466-e409aa531370",
+      "source_path": "/workspace/generated_images/exec-500a5170-b244-4fda-b466-e409aa531370.png",
+      "sha256": "17e31bd9ffc6d08991a71213573259d64d3895072ddf518a65d0c58ac95e2b64",
+      "accepted_slot": "RP2-0365",
+      "disposition": "accepted",
+      "bytes": 1975530
+    },
+    {
+      "receipt_id": "exec-514f563a-70ec-4cb0-8c27-e6b56e2c730a",
+      "source_path": "/workspace/generated_images/exec-514f563a-70ec-4cb0-8c27-e6b56e2c730a.png",
+      "sha256": "b7fb96d61e9b736fad28cd2003ac657f035f988ab433f37d8a2b2c4c0c7cdc39",
+      "accepted_slot": "RP2-0368",
+      "disposition": "accepted",
+      "bytes": 1883875
+    },
+    {
+      "receipt_id": "exec-56be10dd-fa06-4c14-8105-10f66a5897ca",
+      "source_path": "/workspace/generated_images/exec-56be10dd-fa06-4c14-8105-10f66a5897ca.png",
+      "sha256": "bd09910d2da3eaee1d5b76a8bcf2bf155c4b1a0a30d92b8f9a25da6907c64431",
+      "accepted_slot": "RP2-0390",
+      "disposition": "accepted",
+      "bytes": 1990547
+    },
+    {
+      "receipt_id": "exec-58636abd-fef3-4915-af28-410d8e852523",
+      "source_path": "/workspace/generated_images/exec-58636abd-fef3-4915-af28-410d8e852523.png",
+      "sha256": "919bdc6207d19826e624d93d204c631750225a96a8913a3bd72fd264867eb71c",
+      "accepted_slot": "RP2-0355",
+      "disposition": "accepted",
+      "bytes": 1938357
+    },
+    {
+      "receipt_id": "exec-5b64bea5-c0e9-41ec-8139-90c88923193d",
+      "source_path": "/workspace/generated_images/exec-5b64bea5-c0e9-41ec-8139-90c88923193d.png",
+      "sha256": "6f59d946663dda097e7be17880a9250061c89245b39abc00f421f36e0786abb6",
+      "accepted_slot": "RP2-0360",
+      "disposition": "accepted",
+      "bytes": 2037355
+    },
+    {
+      "receipt_id": "exec-5fb29ea1-1cf1-44fc-abdd-4a7b08250f13",
+      "source_path": "/workspace/generated_images/exec-5fb29ea1-1cf1-44fc-abdd-4a7b08250f13.png",
+      "sha256": "23d9feb7372d95c5f895541366adba03c2cba5f86cb042e68b1b26c7cb04ed99",
+      "accepted_slot": "RP2-0399",
+      "disposition": "accepted",
+      "bytes": 1922779
+    },
+    {
+      "receipt_id": "exec-6056f047-7b4d-446e-a629-6c84f30549c8",
+      "source_path": "/workspace/generated_images/exec-6056f047-7b4d-446e-a629-6c84f30549c8.png",
+      "sha256": "26986e1694f68533815cc3c396251c3f4b3a4ca7af874345158bf7c278621ab2",
+      "accepted_slot": "RP2-0413",
+      "disposition": "accepted",
+      "bytes": 1838705
+    },
+    {
+      "receipt_id": "exec-63cc264d-5fb4-48f3-95af-84c469129826",
+      "source_path": "/workspace/generated_images/exec-63cc264d-5fb4-48f3-95af-84c469129826.png",
+      "sha256": "4734ab31ab0f08ac1f3332c5a6df26186072bc447191aa3f61db16a66693c557",
+      "accepted_slot": "RP2-0427",
+      "disposition": "accepted",
+      "bytes": 2334939
+    },
+    {
+      "receipt_id": "exec-677d656e-93b3-4b50-823b-858ce9f8b520",
+      "source_path": "/workspace/generated_images/exec-677d656e-93b3-4b50-823b-858ce9f8b520.png",
+      "sha256": "955dd6ac937ac53485c8c2f1de40e6b254cd9dbe3113ac04196c56cb6f69e5f6",
+      "accepted_slot": "RP2-0363",
+      "disposition": "accepted",
+      "bytes": 2471741
+    },
+    {
+      "receipt_id": "exec-68bcaae6-8811-4ece-934f-6b330ae8dbe0",
+      "source_path": "/workspace/generated_images/exec-68bcaae6-8811-4ece-934f-6b330ae8dbe0.png",
+      "sha256": "6dfeb54bac21c47a1d18648a4fbf491b7ce82878f61f86ad11c9bcb69f55eb0b",
+      "accepted_slot": "RP2-0374",
+      "disposition": "accepted",
+      "bytes": 2383556
+    },
+    {
+      "receipt_id": "exec-6949689c-5ff3-4b16-9839-6567c1bbfb69",
+      "source_path": "/workspace/generated_images/exec-6949689c-5ff3-4b16-9839-6567c1bbfb69.png",
+      "sha256": "4aaa8e5f4a966e6e35281fb8440c546bc997c22e0bef45246c34d63539a030ba",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 2111898
+    },
+    {
+      "receipt_id": "exec-6c5c4c82-d762-4a63-bd3d-9047ee837539",
+      "source_path": "/workspace/generated_images/exec-6c5c4c82-d762-4a63-bd3d-9047ee837539.png",
+      "sha256": "642588f89e578dba5016dbaf472d0b126c02052a9bb3f310346e4cdf33273c8c",
+      "accepted_slot": "RP2-0371",
+      "disposition": "accepted",
+      "bytes": 1961563
+    },
+    {
+      "receipt_id": "exec-790513dc-811f-4c69-a344-45b4bd6d9747",
+      "source_path": "/workspace/generated_images/exec-790513dc-811f-4c69-a344-45b4bd6d9747.png",
+      "sha256": "0e366118bcf1a50984b4f8a3e0664960f8407833a9b252f6eee8c9e332eca7a2",
+      "accepted_slot": "RP2-0416",
+      "disposition": "accepted",
+      "bytes": 1871705
+    },
+    {
+      "receipt_id": "exec-7e758304-bab9-4525-b7dd-4f7062d8232f",
+      "source_path": "/workspace/generated_images/exec-7e758304-bab9-4525-b7dd-4f7062d8232f.png",
+      "sha256": "9946a8a034c4353c8a02f345c97057164f3cebaf76f0c32633c524b779d8a95f",
+      "accepted_slot": "RP2-0395",
+      "disposition": "accepted",
+      "bytes": 2691791
+    },
+    {
+      "receipt_id": "exec-7ebc5bb2-e030-45a3-b6f4-e211fc436e95",
+      "source_path": "/workspace/generated_images/exec-7ebc5bb2-e030-45a3-b6f4-e211fc436e95.png",
+      "sha256": "047ac955912df4579c3c8892b622d11b542e74680878bdcf0f928cafe3306f6e",
+      "accepted_slot": "RP2-0380",
+      "disposition": "accepted",
+      "bytes": 2308553
+    },
+    {
+      "receipt_id": "exec-7fb3ef48-c8ae-4a71-ac2a-fc71ab52dc0d",
+      "source_path": "/workspace/generated_images/exec-7fb3ef48-c8ae-4a71-ac2a-fc71ab52dc0d.png",
+      "sha256": "9067a0ef355ddd0bcbc855596af64fe52ca06406fa2ec01b89b0108e755b1c78",
+      "accepted_slot": "RP2-0364",
+      "disposition": "accepted",
+      "bytes": 2024990
+    },
+    {
+      "receipt_id": "exec-8366b5b5-a729-4527-a873-0338c3d45d10",
+      "source_path": "/workspace/generated_images/exec-8366b5b5-a729-4527-a873-0338c3d45d10.png",
+      "sha256": "bcd430dc5d8424c5578034160448e9309e0ee27867e0708fc863b992e5ed39f6",
+      "accepted_slot": "RP2-0381",
+      "disposition": "accepted",
+      "bytes": 2389990
+    },
+    {
+      "receipt_id": "exec-8476a2fd-44a2-499a-a395-0174cc71af80",
+      "source_path": "/workspace/generated_images/exec-8476a2fd-44a2-499a-a395-0174cc71af80.png",
+      "sha256": "3ea2faaa473fe752c0f136f23e9a244ecbbe50e0ca03c6eaf505e6c4ebb9afb6",
+      "accepted_slot": "RP2-0354_k2",
+      "disposition": "accepted",
+      "bytes": 1908298
+    },
+    {
+      "receipt_id": "exec-8513aedc-f8dd-4fd7-a9f4-60ce74db7272",
+      "source_path": "/workspace/generated_images/exec-8513aedc-f8dd-4fd7-a9f4-60ce74db7272.png",
+      "sha256": "7c144b4bbc8b35ba8a73c78b55560ae61a3bf2fa1c626ce0d6a5c8bba294cb1f",
+      "accepted_slot": "RP2-0410",
+      "disposition": "accepted",
+      "bytes": 2902019
+    },
+    {
+      "receipt_id": "exec-873fdd61-175c-472d-b64e-41df4b270ca3",
+      "source_path": "/workspace/generated_images/exec-873fdd61-175c-472d-b64e-41df4b270ca3.png",
+      "sha256": "69cd6535008e5fd09076bc24592f303723a82c343da5af397a6ecc3d0ff1db42",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 3135813
+    },
+    {
+      "receipt_id": "exec-87ddabee-c247-4275-ac38-57a10687b20c",
+      "source_path": "/workspace/generated_images/exec-87ddabee-c247-4275-ac38-57a10687b20c.png",
+      "sha256": "b0ea79e99ddeb4a0874284f911e54a0b1384fe65c1d443ced0fda33167f30653",
+      "accepted_slot": "RP2-0379",
+      "disposition": "accepted",
+      "bytes": 2133393
+    },
+    {
+      "receipt_id": "exec-88073688-ec1f-4286-985c-2068547cfee2",
+      "source_path": "/workspace/generated_images/exec-88073688-ec1f-4286-985c-2068547cfee2.png",
+      "sha256": "fc70372a04bb1ddceb1baee2039c4c214aa901975ff43e0b86b1691714f3b81d",
+      "accepted_slot": "RP2-0403_k1",
+      "disposition": "accepted",
+      "bytes": 1915036
+    },
+    {
+      "receipt_id": "exec-8a50a396-1455-4e6f-9ddb-f7fade3e0633",
+      "source_path": "/workspace/generated_images/exec-8a50a396-1455-4e6f-9ddb-f7fade3e0633.png",
+      "sha256": "fe041582ef638482db535e0a278ef94a2a9eadf14ffa1e0a2dddabfc50a5fade",
+      "accepted_slot": "RP2-0357",
+      "disposition": "accepted",
+      "bytes": 1758582
+    },
+    {
+      "receipt_id": "exec-8da41274-dbd1-49a4-9443-df0cd5a5f369",
+      "source_path": "/workspace/generated_images/exec-8da41274-dbd1-49a4-9443-df0cd5a5f369.png",
+      "sha256": "f3c9c8e098b5ce77c498b0b3efab90c6474be4427a2b05aef590bbffd287d7e6",
+      "accepted_slot": "RP2-0407",
+      "disposition": "accepted",
+      "bytes": 2037844
+    },
+    {
+      "receipt_id": "exec-8e02d9e8-d59a-4351-9a71-c4bc01e459fa",
+      "source_path": "/workspace/generated_images/exec-8e02d9e8-d59a-4351-9a71-c4bc01e459fa.png",
+      "sha256": "525613414101fcc5541c86b3575ee416c5a406c560bcc4ebf2963880ab4e3dd7",
+      "accepted_slot": "RP2-0370",
+      "disposition": "accepted",
+      "bytes": 2008620
+    },
+    {
+      "receipt_id": "exec-90733a6a-bbae-43cf-b980-7fe491e14875",
+      "source_path": "/workspace/generated_images/exec-90733a6a-bbae-43cf-b980-7fe491e14875.png",
+      "sha256": "167c7c5a2e15bb893ed3855c291807a5246fade5e929f303c7d4d82efa949081",
+      "accepted_slot": "RP2-0384",
+      "disposition": "accepted",
+      "bytes": 2147185
+    },
+    {
+      "receipt_id": "exec-91eef400-f497-4313-a5a3-3bcfc0b04fa2",
+      "source_path": "/workspace/generated_images/exec-91eef400-f497-4313-a5a3-3bcfc0b04fa2.png",
+      "sha256": "2a8c624534a8465d4db1c6e6cf3dfba1aed4118ad7b5055a43412f5cb79021f9",
+      "accepted_slot": "RP2-0391",
+      "disposition": "accepted",
+      "bytes": 2121312
+    },
+    {
+      "receipt_id": "exec-99260b7d-05d6-4bfc-8c9d-2ebd9ee567a9",
+      "source_path": "/workspace/generated_images/exec-99260b7d-05d6-4bfc-8c9d-2ebd9ee567a9.png",
+      "sha256": "80d63752f8bbe36f9e3d17de26ddc90a60ca448d3f6fbd8fd83a087f7a27a2ee",
+      "accepted_slot": "RP2-0430",
+      "disposition": "accepted",
+      "bytes": 2914764
+    },
+    {
+      "receipt_id": "exec-9a48a2ee-fb41-42c0-8204-15e5eee40f63",
+      "source_path": "/workspace/generated_images/exec-9a48a2ee-fb41-42c0-8204-15e5eee40f63.png",
+      "sha256": "82be2682dc8186b0f66b9e71619daad9001fb8fbe2516837f0ede0549888b54a",
+      "accepted_slot": "RP2-0359",
+      "disposition": "accepted",
+      "bytes": 1912480
+    },
+    {
+      "receipt_id": "exec-9a51030c-b131-4455-a89d-44e11b1c44c3",
+      "source_path": "/workspace/generated_images/exec-9a51030c-b131-4455-a89d-44e11b1c44c3.png",
+      "sha256": "f3b5006cb7dff487d05a96f35318e13af103c1bfcbb79635fe424844ee9bc000",
+      "accepted_slot": "RP2-0389",
+      "disposition": "accepted",
+      "bytes": 2129338
+    },
+    {
+      "receipt_id": "exec-a479c410-4fda-4b37-9e45-7eb9e6b41399",
+      "source_path": "/workspace/generated_images/exec-a479c410-4fda-4b37-9e45-7eb9e6b41399.png",
+      "sha256": "e8839a37343cd6a358b590dc2287b1bfef480e1d245e67b938cccf73e5e49e0e",
+      "accepted_slot": "RP2-0387_k1",
+      "disposition": "accepted",
+      "bytes": 2101760
+    },
+    {
+      "receipt_id": "exec-a4e313c4-90c8-4c8b-9cce-7207f5b5a852",
+      "source_path": "/workspace/generated_images/exec-a4e313c4-90c8-4c8b-9cce-7207f5b5a852.png",
+      "sha256": "cf35ad0ca42891ae6641f17b002a30152cbf0afc3f9aa48e58e6dcb2fc446a09",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 2017949
+    },
+    {
+      "receipt_id": "exec-a6592934-10dc-49c7-a3c9-47ea2ee0e735",
+      "source_path": "/workspace/generated_images/exec-a6592934-10dc-49c7-a3c9-47ea2ee0e735.png",
+      "sha256": "fbba7279409215d3ab064653ae400d13fed42c012e8e06aabe8bc67f1f7174b5",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 2003399
+    },
+    {
+      "receipt_id": "exec-b1442dc8-45d5-47c7-a35c-d91ba21397dd",
+      "source_path": "/workspace/generated_images/exec-b1442dc8-45d5-47c7-a35c-d91ba21397dd.png",
+      "sha256": "3891d19a8b0e5a717e4779419ad6032db4f1d5d78ae6ae745247f01e4ffc9a4f",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 2176897
+    },
+    {
+      "receipt_id": "exec-b3202ff6-e7d6-4014-a2c1-13f88bd26742",
+      "source_path": "/workspace/generated_images/exec-b3202ff6-e7d6-4014-a2c1-13f88bd26742.png",
+      "sha256": "9d2520285ba23efab708817c282ec10ab6b255718acc322146899bae2baa5543",
+      "accepted_slot": "RP2-0411",
+      "disposition": "accepted",
+      "bytes": 2749878
+    },
+    {
+      "receipt_id": "exec-b38e2215-4c4b-47b2-bb31-2e43eefbc07b",
+      "source_path": "/workspace/generated_images/exec-b38e2215-4c4b-47b2-bb31-2e43eefbc07b.png",
+      "sha256": "6a9d627b1e17c947fbbf86678da7183e9162f1274d3162d416fe11f05ae75702",
+      "accepted_slot": "RP2-0428",
+      "disposition": "accepted",
+      "bytes": 1959438
+    },
+    {
+      "receipt_id": "exec-b5615de9-bdc1-429b-9c91-c8c25fd41bc5",
+      "source_path": "/workspace/generated_images/exec-b5615de9-bdc1-429b-9c91-c8c25fd41bc5.png",
+      "sha256": "50fdcf2cb07234528daf92edf3ba29c1e380f8db8954737616c52595fa7040e6",
+      "accepted_slot": "RP2-0385",
+      "disposition": "accepted",
+      "bytes": 2118984
+    },
+    {
+      "receipt_id": "exec-b7fbad3a-f6c1-4bf5-a124-299446e85e28",
+      "source_path": "/workspace/generated_images/exec-b7fbad3a-f6c1-4bf5-a124-299446e85e28.png",
+      "sha256": "58af02003ae7c3d35d7f9465674739a4c1074761e7dccbfc21a187f9dd3e7422",
+      "accepted_slot": "RP2-0383",
+      "disposition": "accepted",
+      "bytes": 2126725
+    },
+    {
+      "receipt_id": "exec-ba4db386-9351-4434-9031-58b6f6cca053",
+      "source_path": "/workspace/generated_images/exec-ba4db386-9351-4434-9031-58b6f6cca053.png",
+      "sha256": "2dbc8c89c23aa9085aa96faac20a0b87e2182c9aa5c38b8e6af5f414222930e7",
+      "accepted_slot": "RP2-0362",
+      "disposition": "accepted",
+      "bytes": 1855743
+    },
+    {
+      "receipt_id": "exec-ba5ad6d5-7143-442a-a2a6-5d99c31d1cde",
+      "source_path": "/workspace/generated_images/exec-ba5ad6d5-7143-442a-a2a6-5d99c31d1cde.png",
+      "sha256": "a6e08a1af6b9fb6e12acf8f84dce3d14f93ee76a07b081a43ad1909dd6bc0672",
+      "accepted_slot": "RP2-0405",
+      "disposition": "accepted",
+      "bytes": 1979425
+    },
+    {
+      "receipt_id": "exec-bf0adb3d-075b-464f-be79-ed3c65b58416",
+      "source_path": "/workspace/generated_images/exec-bf0adb3d-075b-464f-be79-ed3c65b58416.png",
+      "sha256": "4c14c18d2fa721dd5990c21498dbc0f716675d634cb2fba37bf8a2989a848e44",
+      "accepted_slot": "RP2-0366",
+      "disposition": "accepted",
+      "bytes": 1959743
+    },
+    {
+      "receipt_id": "exec-bff06fbd-4970-4696-ab7f-2dd4213df4dc",
+      "source_path": "/workspace/generated_images/exec-bff06fbd-4970-4696-ab7f-2dd4213df4dc.png",
+      "sha256": "1625a7e1cf11089f6cc5444d047a28683e9691cde5956b6e63cc0d599adfe821",
+      "accepted_slot": "RP2-0404",
+      "disposition": "accepted",
+      "bytes": 1987685
+    },
+    {
+      "receipt_id": "exec-c115315c-2ef8-434e-bd4c-f2d6298932c1",
+      "source_path": "/workspace/generated_images/exec-c115315c-2ef8-434e-bd4c-f2d6298932c1.png",
+      "sha256": "4cfe38113622eb288f53d1fe30ad07a73e4792b7ecbd116603940e0887e6fcee",
+      "accepted_slot": "RP2-0402",
+      "disposition": "accepted",
+      "bytes": 1974217
+    },
+    {
+      "receipt_id": "exec-c5a35638-a663-40dd-96de-20f9cbaf1d59",
+      "source_path": "/workspace/generated_images/exec-c5a35638-a663-40dd-96de-20f9cbaf1d59.png",
+      "sha256": "2475b6fcbb5e8cc62649eebf94437b01c9963cb8cba43941b46279a2ebcf7c27",
+      "accepted_slot": "RP2-0421",
+      "disposition": "accepted",
+      "bytes": 1924183
+    },
+    {
+      "receipt_id": "exec-c6123862-6da9-43c8-a680-e0f4e9026133",
+      "source_path": "/workspace/generated_images/exec-c6123862-6da9-43c8-a680-e0f4e9026133.png",
+      "sha256": "41fd2fbb0ae574008b40a5ecb4ed605a3284adabd521b4463e792fa31acaf9d8",
+      "accepted_slot": "RP2-0353",
+      "disposition": "accepted",
+      "bytes": 2061758
+    },
+    {
+      "receipt_id": "exec-c7b6099e-6031-4817-b210-8ce656e8c7a2",
+      "source_path": "/workspace/generated_images/exec-c7b6099e-6031-4817-b210-8ce656e8c7a2.png",
+      "sha256": "464a119213f5ae506fb07048c973c15388283349f6212a5741932102bedffab3",
+      "accepted_slot": "RP2-0393",
+      "disposition": "accepted",
+      "bytes": 2171488
+    },
+    {
+      "receipt_id": "exec-ca9b62b0-02cc-4d75-800a-51e3d550f2b0",
+      "source_path": "/workspace/generated_images/exec-ca9b62b0-02cc-4d75-800a-51e3d550f2b0.png",
+      "sha256": "3cde9218f08891ccb1c60ce3533f22289f6313cb98cc5a7d2771352c8b75b5fc",
+      "accepted_slot": "RP2-0408",
+      "disposition": "accepted",
+      "bytes": 1982618
+    },
+    {
+      "receipt_id": "exec-ce31570d-c82d-461f-b9c4-8934356fa594",
+      "source_path": "/workspace/generated_images/exec-ce31570d-c82d-461f-b9c4-8934356fa594.png",
+      "sha256": "f71ad6cbd558d44a2e707ca4913bdf97e08eb1e3475f4914c2c70e8050d6c212",
+      "accepted_slot": "RP2-0361",
+      "disposition": "accepted",
+      "bytes": 1943293
+    },
+    {
+      "receipt_id": "exec-cf7bcd27-029e-45ba-93ff-3f3a5abb747f",
+      "source_path": "/workspace/generated_images/exec-cf7bcd27-029e-45ba-93ff-3f3a5abb747f.png",
+      "sha256": "bc2c5ef0f39ff691484843638db8407531372e27d1976e9df415b9ef9e4c941b",
+      "accepted_slot": "RP2-0409",
+      "disposition": "accepted",
+      "bytes": 2962442
+    },
+    {
+      "receipt_id": "exec-dc3b4c4b-3794-49b3-818d-af2ab67aea2b",
+      "source_path": "/workspace/generated_images/exec-dc3b4c4b-3794-49b3-818d-af2ab67aea2b.png",
+      "sha256": "19d18d9e7a3551b3aca5c39eb0db6c3a53bbcf0d568f0d13dfc151fc3f62d857",
+      "accepted_slot": "RP2-0369",
+      "disposition": "accepted",
+      "bytes": 1992061
+    },
+    {
+      "receipt_id": "exec-de56a6b1-eb0d-49b6-82ea-049ba2f69e72",
+      "source_path": "/workspace/generated_images/exec-de56a6b1-eb0d-49b6-82ea-049ba2f69e72.png",
+      "sha256": "2775232083c47083b49d2c16fc844b63627bbc1bcb9e86a3863f8b32f89c5a72",
+      "accepted_slot": "RP2-0358",
+      "disposition": "accepted",
+      "bytes": 1884252
+    },
+    {
+      "receipt_id": "exec-e189b3cb-c1ae-4422-b5eb-e9dd4772986e",
+      "source_path": "/workspace/generated_images/exec-e189b3cb-c1ae-4422-b5eb-e9dd4772986e.png",
+      "sha256": "b2702fc4d2c27356a682adeaa531b55775f740ba86c2a88d0d813c9ee8160ac4",
+      "accepted_slot": "RP2-0418",
+      "disposition": "accepted",
+      "bytes": 1865725
+    },
+    {
+      "receipt_id": "exec-e817f144-9410-4f17-b930-13fa683357cf",
+      "source_path": "/workspace/generated_images/exec-e817f144-9410-4f17-b930-13fa683357cf.png",
+      "sha256": "9c72ebc89d14594e98d9b6af83f0d9813fff5af1dce282c62874e17eb7083111",
+      "accepted_slot": "RP2-0419",
+      "disposition": "accepted",
+      "bytes": 2750085
+    },
+    {
+      "receipt_id": "exec-e85f3119-5c40-4195-985e-ecbf0f80aa77",
+      "source_path": "/workspace/generated_images/exec-e85f3119-5c40-4195-985e-ecbf0f80aa77.png",
+      "sha256": "2bdf45fbca988d0d026c0bbc0284b564974dbcb29256dfdcca96aa96dafa0f03",
+      "accepted_slot": "RP2-0396",
+      "disposition": "accepted",
+      "bytes": 2162609
+    },
+    {
+      "receipt_id": "exec-e9ae48ff-3344-42f7-ab8c-ee29d2c95a6c",
+      "source_path": "/workspace/generated_images/exec-e9ae48ff-3344-42f7-ab8c-ee29d2c95a6c.png",
+      "sha256": "79112c2a241daea3e7e9509ab7644c0a6ad667ec275782e5a6657f151829c2c3",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 1774597
+    },
+    {
+      "receipt_id": "exec-eaaa6db6-0b21-430c-8127-351f0f28b732",
+      "source_path": "/workspace/generated_images/exec-eaaa6db6-0b21-430c-8127-351f0f28b732.png",
+      "sha256": "1acfed35c06d23c9cc8b7066f91086524e0458865ca909588c9a9d9ee576a6c2",
+      "accepted_slot": "RP2-0415",
+      "disposition": "accepted",
+      "bytes": 2979726
+    },
+    {
+      "receipt_id": "exec-f03f9508-9f03-481a-a57a-a0e9ce867bca",
+      "source_path": "/workspace/generated_images/exec-f03f9508-9f03-481a-a57a-a0e9ce867bca.png",
+      "sha256": "35c948202a44b442a6aea1063fb4dca291afd37cade15552f862d1ef7756e8bd",
+      "accepted_slot": "RP2-0423",
+      "disposition": "accepted",
+      "bytes": 1849711
+    },
+    {
+      "receipt_id": "exec-f1f28eef-847f-4176-b50e-98e8026107dd",
+      "source_path": "/workspace/generated_images/exec-f1f28eef-847f-4176-b50e-98e8026107dd.png",
+      "sha256": "7383e4dba06d879c98cb4a9dd957150143b76ada32474c02919caabf83c1d137",
+      "accepted_slot": "RP2-0373",
+      "disposition": "accepted",
+      "bytes": 1914804
+    },
+    {
+      "receipt_id": "exec-f443a064-a200-461e-b800-039ebac8a0e1",
+      "source_path": "/workspace/generated_images/exec-f443a064-a200-461e-b800-039ebac8a0e1.png",
+      "sha256": "3b346c32971ec1567c8170ae914f944ac512e157d565052ec63e29e1acf6d5f2",
+      "accepted_slot": "RP2-0386",
+      "disposition": "accepted",
+      "bytes": 2465255
+    },
+    {
+      "receipt_id": "exec-f8769190-2cd0-4ffe-8869-0575b026a7dd",
+      "source_path": "/workspace/generated_images/exec-f8769190-2cd0-4ffe-8869-0575b026a7dd.png",
+      "sha256": "537042123993627e122046c0c2e9652a53223e8ab297827825092575645fee6a",
+      "accepted_slot": "RP2-0378",
+      "disposition": "accepted",
+      "bytes": 2476279
+    },
+    {
+      "receipt_id": "exec-f9319fbf-f4fa-45bb-b8da-5169b268dced",
+      "source_path": "/workspace/generated_images/exec-f9319fbf-f4fa-45bb-b8da-5169b268dced.png",
+      "sha256": "89d13a17ef5653d357198bda162b92688a5b4d4c4b2ac64c1db328c42a45a896",
+      "accepted_slot": "RP2-0403",
+      "disposition": "accepted",
+      "bytes": 2006122
+    },
+    {
+      "receipt_id": "exec-fbf7178e-4075-4ee6-ad52-aa4a7bb1a704",
+      "source_path": "/workspace/generated_images/exec-fbf7178e-4075-4ee6-ad52-aa4a7bb1a704.png",
+      "sha256": "5a87b4b77ddf018a856e78ed62a6601e5d53f88f108d766c61ef320e8cf7b267",
+      "accepted_slot": null,
+      "disposition": "superseded correction source",
+      "bytes": 2229642
+    }
+  ]
+}
