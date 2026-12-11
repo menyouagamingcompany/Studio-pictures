@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0602",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0602.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "061dd76ab2ea0636e052e870d72e1028964a3acf4a492f12f215889ea47f1a80",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-809abce2-8651-4c4c-b04f-5e519d38d488",
+  "source_generation_receipt": {
+    "id": "exec-809abce2-8651-4c4c-b04f-5e519d38d488",
+    "source": "/workspace/generated_images/exec-809abce2-8651-4c4c-b04f-5e519d38d488.png",
+    "sha256": "a258b3c83cfe9183db6ab7f3d4e1a4266da189338a00bfffec4c83080fa51cbb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:19:59.027625+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 83,
+  "verification": "Decoded and dimensions verified; visually reviewed: Present Goro father's hard-faced portrait."
+}

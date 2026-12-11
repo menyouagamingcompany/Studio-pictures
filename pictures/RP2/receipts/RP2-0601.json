@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0601",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0601.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "88a2e581ac4b5548219864acaa3376c96d1027511c512a861f77cc024ddf1049",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-daa1a8e5-fd76-4f9d-a54f-9de1fe7cd2a6",
+  "source_generation_receipt": {
+    "id": "exec-daa1a8e5-fd76-4f9d-a54f-9de1fe7cd2a6",
+    "source": "/workspace/generated_images/exec-daa1a8e5-fd76-4f9d-a54f-9de1fe7cd2a6.png",
+    "sha256": "2c2c54124ede6ffccb21a1ddf6dfb1ff349cb1f0a0af9b22619ddf0ccdf921a4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:19:58.635969+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 82,
+  "verification": "Decoded and dimensions verified; visually reviewed: Soft-tinted past Academy gate memory identifies same vest."
+}
