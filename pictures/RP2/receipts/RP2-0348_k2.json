@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0348",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0348_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "81af1867795523d7cf3b23e02363c45ef3b382bfaded812d7ddc8db6a37e7f21",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-947ef91e-dc98-4dcd-a1d0-45c61368df9e",
+  "source_generation_receipt": {
+    "id": "exec-947ef91e-dc98-4dcd-a1d0-45c61368df9e",
+    "path": "/workspace/generated_images/exec-947ef91e-dc98-4dcd-a1d0-45c61368df9e.png",
+    "sha256": "1147b1b383b0cc385f2e42445410a218900e01b56f84c27911f83a1c513ddec6"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 126,
+  "verified_utc": "2026-12-11T18:37:40.727106+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Same camera goat scale and background; sideways tipping with four legs and two horns.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0348_k1",
+  "motion_continuity_verified": true
+}

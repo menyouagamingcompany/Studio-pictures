@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0347",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0347.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "c7cb133773af7c9f38c82b27a81e266606ee43ae03a83512fbb75a1ced357897",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4efdd10d-c575-4d3e-8e7c-76077f88b214",
+  "source_generation_receipt": {
+    "id": "exec-4efdd10d-c575-4d3e-8e7c-76077f88b214",
+    "path": "/workspace/generated_images/exec-4efdd10d-c575-4d3e-8e7c-76077f88b214.png",
+    "sha256": "b833dd23482f0b4d9a5c9ce43771b60580f5a4b284efc5d2121e0d8065d9b04d"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 121,
+  "verified_utc": "2026-12-11T18:37:39.836410+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Same bad goat with one empty pale blue and gold glass window; no printed content.",
+    "print_free": true
+  }
+}

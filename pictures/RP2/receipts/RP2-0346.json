@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0346",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0346.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "6e16ba54984aab08189e581e784015aede606fef3a1e2f4d49029ebe2d2d4e04",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c51895d9-5c9e-420d-b90c-410407912314",
+  "source_generation_receipt": {
+    "id": "exec-c51895d9-5c9e-420d-b90c-410407912314",
+    "path": "/workspace/generated_images/exec-c51895d9-5c9e-420d-b90c-410407912314.png",
+    "sha256": "49d0291f30c5ee0dce0d4968abdd7e3bcb201c56eb6c4c021d5532ed78c486c3"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 120,
+  "verified_utc": "2026-12-11T18:37:39.497136+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Awkward bad-goat stance, asymmetric horns, uneven hind legs, four hooves; established winter forest.",
+    "print_free": true
+  }
+}

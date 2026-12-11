@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0348",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-0348_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "5ef1266cf850a8878e8c77ee61384ac5c39d2238dcf664f55be0455aaf74ddc6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e957aaf5-c69f-4a4f-9dc4-a7d4c31f8237",
+  "source_generation_receipt": {
+    "id": "exec-e957aaf5-c69f-4a4f-9dc4-a7d4c31f8237",
+    "path": "/workspace/generated_images/exec-e957aaf5-c69f-4a4f-9dc4-a7d4c31f8237.png",
+    "sha256": "d8afd9b0c9073444007e694a6d60b2ff9a48cee62669fa90b8bfc69883f228a3"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 127,
+  "verified_utc": "2026-12-11T18:37:41.043381+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Settled side landing in snow, same anatomy identity scale and camera; relieved unhurt goat.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0348_k2",
+  "motion_continuity_verified": true
+}

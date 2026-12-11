@@ -1,0 +1,36 @@
+{
+  "row": "RP2-0348",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0348_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "e4eca94b369d6c0caeaf5cab938249958afdbdb131fe3a89bd5d656d66085a2a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e59c6f1c-68c5-40a3-963d-1935edeeda12",
+  "source_generation_receipt": {
+    "id": "exec-e59c6f1c-68c5-40a3-963d-1935edeeda12",
+    "path": "/workspace/generated_images/exec-e59c6f1c-68c5-40a3-963d-1935edeeda12.png",
+    "sha256": "9a515dbf6e109e1843714f261c3e65abef567accb30dad9a8efc284c750f6787"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 125,
+  "verified_utc": "2026-12-11T18:37:40.408168+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Wobbly first step anchored to base; corrected two unequal horns, four legs, shorter hind leg.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0348",
+  "motion_continuity_verified": true,
+  "rejected_source_generation": {
+    "id": "exec-fa337c45-829f-49bc-8166-9bef6591c86a",
+    "reason": "Extra third horn corrected using included ImageGen",
+    "counted_in_worker_generation_total": true
+  }
+}
