@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1253",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1253.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b91b03f4a5b09bedda1dc8476f38f95fb21b3be5281c037a2fad99770a048cd0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9f6fdbbf-8ad8-497f-a79f-7a327ea471f7",
+  "source_generation_receipt": {
+    "id": "exec-9f6fdbbf-8ad8-497f-a79f-7a327ea471f7",
+    "source": "/workspace/generated_images/exec-9f6fdbbf-8ad8-497f-a79f-7a327ea471f7.png",
+    "sha256": "b88835c4b551298d1420b8c8d3db655063d971027ddd9de63904643bba780cf1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:29:07.349471+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 49,
+  "verification": "Visual pass: closer asleep Sachi mouth slightly parted after sentence, arms pose costume anchored, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1254",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1254.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "696d665174503ab1ce98f3cd521acfb81fa7cf0ddaa4a9f9ad496e958bc4d961",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ebf86f7c-cdbb-4a13-8509-76cb9710af21",
+  "source_generation_receipt": {
+    "id": "exec-ebf86f7c-cdbb-4a13-8509-76cb9710af21",
+    "source": "/workspace/generated_images/exec-ebf86f7c-cdbb-4a13-8509-76cb9710af21.png",
+    "sha256": "849a0237a9f9bd6b5db12748a47d86ed3ca79ef8e769177f61637f6cde134162",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:29:59.005608+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 50,
+  "verification": "Visual pass: Daisuke studies own cup after Sachi sleeps, plain grey shirt no apron, normal right hand near cup, left hidden, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1252",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1252_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b65f4b5a1dc9a2491a0863479a9ddd0890c20ccc4e9cc011fae68e585aacc279",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-560f2115-95ea-4576-a8b4-defcd8042b9d",
+  "source_generation_receipt": {
+    "id": "exec-560f2115-95ea-4576-a8b4-defcd8042b9d",
+    "source": "/workspace/generated_images/exec-560f2115-95ea-4576-a8b4-defcd8042b9d.png",
+    "sha256": "972982bc5106909acf82864c2233ea8ae63e6d2d57ba8f35532be865edad3574",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:28:03.004353+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Visual pass: Sachi awake speaking, head raised over same folded arms; camera costume scale cup cloth background locked to base, no print."
+}

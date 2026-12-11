@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1252",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1252.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e933a89d0b7e3a5031c9d67cf56c2f29807c7005080ea2bc2d39fc15bb810afa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e5f35713-b552-4784-88db-e172cbcc2e7b",
+  "source_generation_receipt": {
+    "id": "exec-e5f35713-b552-4784-88db-e172cbcc2e7b",
+    "source": "/workspace/generated_images/exec-e5f35713-b552-4784-88db-e172cbcc2e7b.png",
+    "sha256": "81648e8d54f7e9d8e4ebb32133a01b7c17a20e7a080893bb23aba29fac77f370",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:27:16.402923+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Visual pass: Sachi asleep head on folded arms, correct costume night table. Motion anchor camera/cup/shelf fixed. Editorial: generated metal clip on cloth edge inherited from 1251; review prop."
+}
