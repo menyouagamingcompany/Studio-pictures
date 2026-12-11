@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0382",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0382.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "72e81e5f6473001cffc7c626f9bc400c3aceedac5f27da55c1bccb712ecbdef9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1efa6804-5284-4f4f-88d9-72d14a2b8b62",
+  "source_generation_receipt": {
+    "id": "exec-1efa6804-5284-4f4f-88d9-72d14a2b8b62",
+    "path": "/workspace/generated_images/exec-1efa6804-5284-4f4f-88d9-72d14a2b8b62.png",
+    "sha256": "0d64e95cf68442952d941cee84a2ada9deb2ca0481639011f8550117270d97dd"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 38,
+  "verified_utc": "2026-12-11T19:15:09.753844+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy watches at threshold; plane continues in foreground.",
+    "print_free": true
+  }
+}

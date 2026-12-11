@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0380",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0380.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "59bbbaa472f65bca722bd7170bb1419714bea30d6432b1b47841942b517f8958",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7ebc5bb2-e030-45a3-b6f4-e211fc436e95",
+  "source_generation_receipt": {
+    "id": "exec-7ebc5bb2-e030-45a3-b6f4-e211fc436e95",
+    "path": "/workspace/generated_images/exec-7ebc5bb2-e030-45a3-b6f4-e211fc436e95.png",
+    "sha256": "047ac955912df4579c3c8892b622d11b542e74680878bdcf0f928cafe3306f6e"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 35,
+  "verified_utc": "2026-12-11T19:12:17.226142+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy returns small nod with empty basket; pale blue eyes, no crest.",
+    "print_free": true
+  }
+}

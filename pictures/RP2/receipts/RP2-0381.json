@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0381",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0381.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "2caae9d465cc893df514b2349c787b4d7c72b17c1df0761e7d2ac8c3b35ae8f9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8366b5b5-a729-4527-a873-0338c3d45d10",
+  "source_generation_receipt": {
+    "id": "exec-8366b5b5-a729-4527-a873-0338c3d45d10",
+    "path": "/workspace/generated_images/exec-8366b5b5-a729-4527-a873-0338c3d45d10.png",
+    "sha256": "bcd430dc5d8424c5578034160448e9309e0ee27867e0708fc863b992e5ed39f6"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 37,
+  "verified_utc": "2026-12-11T19:14:10.291230+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Daisuke planes board; corrected three-digit left hand; child at threshold sparrow hidden.",
+    "print_free": true
+  }
+}
