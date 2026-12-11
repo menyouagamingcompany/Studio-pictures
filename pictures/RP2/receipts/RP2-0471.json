@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0471",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0471.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3e8f7201e289e3de54627b735d7e55a6e0f2f2251040456ca685beff655c34da",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-09b3d057-362a-4c82-9377-8a24d86db67f",
+  "source_generation_receipt": {
+    "id": "exec-09b3d057-362a-4c82-9377-8a24d86db67f",
+    "source": "/workspace/generated_images/exec-09b3d057-362a-4c82-9377-8a24d86db67f.png",
+    "sha256": "c4c330133b6792b03f69e0ae8a1ba1fcd41c3c674cda18a71ba42aa1cbb36eea",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:28:27.145277+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 50,
+  "verification": "Decoded and dimensions verified; visually reviewed: Thought of absorption only throat detail no energy transfer continuous touch."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0473",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0473.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "210a2e7fbeaec946d4681d3046a3a14e12d8d587ce68434069926e91848645c0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0807f43d-d34a-46f9-bb43-740adac747f2",
+  "source_generation_receipt": {
+    "id": "exec-0807f43d-d34a-46f9-bb43-740adac747f2",
+    "source": "/workspace/generated_images/exec-0807f43d-d34a-46f9-bb43-740adac747f2.png",
+    "sha256": "40b3153c1a02f939f4272ea554d461baae7dcb89c24e7796e9b559d460e553fe",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:28:27.545854+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 52,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer occupies exit axis same contact empty basket no actual arrest. Warm edge stronger review note."
+}
