@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0686",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0686.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d4d29f84b4f3b28abeb50b50cdee2450e78c79d73fdc6098a29054d9194aeb6b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c85a38ff-d568-4a48-901f-bb56d55e5fcc",
+  "source_generation_receipt": {
+    "id": "exec-c85a38ff-d568-4a48-901f-bb56d55e5fcc",
+    "source": "/workspace/generated_images/exec-c85a38ff-d568-4a48-901f-bb56d55e5fcc.png",
+    "sha256": "63e900198eaab36d1a436b303115fce7e3239e40d32079ce8b1747f1e4a926b6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:00:53.861258+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 49,
+  "verification": "Visually reviewed: child grips puckered red stitching, face remains concealed, no print."
+}

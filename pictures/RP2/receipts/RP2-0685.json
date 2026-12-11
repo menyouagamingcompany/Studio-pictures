@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0685",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0685.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2f63ad4d0c102bb01839f807f85dcf8d4307bebcb6411c9d797b50615f8f419e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e968c2bb-ea5e-40c9-ae22-f63fa51c03fd",
+  "source_generation_receipt": {
+    "id": "exec-e968c2bb-ea5e-40c9-ae22-f63fa51c03fd",
+    "source": "/workspace/generated_images/exec-e968c2bb-ea5e-40c9-ae22-f63fa51c03fd.png",
+    "sha256": "5d02fbaa5da18d326b968da7ab0ac111d7faf2f497b1df0b5e51ee815f72dfe1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:00:05.491851+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 48,
+  "verification": "Visually reviewed: younger Kiyo gives remembered correction, daughter face hidden, child holds needle, no print."
+}

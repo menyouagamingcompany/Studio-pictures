@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0687",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0687.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fcc27d254c70bdebea22197c472668b25d4d50a5196e22d55a84c1acc5859dad",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1973375c-d04e-4f27-ba25-5510969616e4",
+  "source_generation_receipt": {
+    "id": "exec-1973375c-d04e-4f27-ba25-5510969616e4",
+    "source": "/workspace/generated_images/exec-1973375c-d04e-4f27-ba25-5510969616e4.png",
+    "sha256": "30445add045b31c7af619b41176d6d4621ddd6f7bbf5ff187b165c863e9c0c3b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:01:32.247287+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 50,
+  "verification": "Visually reviewed: distant fox silhouette memory above rooftops no casualties or new story outcome."
+}
