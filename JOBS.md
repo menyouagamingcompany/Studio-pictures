@@ -43,7 +43,7 @@ Push everything already drawn, then add one line under Log: `STOPPED <time UTC> 
 | 6 | MN_P1 thumbnails, 3 new designs (D1 rent collector, D2 face-off, D3 rising from the seal) | `lanes/MN_P1/THUMBS_D1-D3.md` | `pictures/MN_P1/THUMBS/` | DONE |
 | 7 | MN_P1 thumbnail D3 redraw (one focal point: Sage Minato rising from the seal, angry Kurama) | `lanes/MN_P1/THUMBS_D3R.md` | `pictures/MN_P1/THUMBS/` | DONE |
 | 8 | OR1 Obito Regressor E001 pictures (reference sheets first, then OR1-001 to OR1-260) | `lanes/OR1/LANE_OR1.md` | `pictures/OR1/` | DONE |
-| 9 | OR1 Obito Regressor E001, the whole episode's remaining pictures in one go: 38 exact redraws first (`OR1_E001_EXACT_REDRAWS_v1.md` + `_v2.md` + `_v3.md`) + 2 story redraws + part 2 (197 rows OR1-001b...) + part 3 (843 rows OR1-001-n1...) = with job 8's 260, all 1,300 the episode needs | `lanes/OR1/LANE_OR1_PART2.md` | `pictures/OR1/` | WORKING |
+| 9 | OR1 Obito Regressor E001, the whole episode's remaining pictures in one go: 38 exact redraws first (`OR1_E001_EXACT_REDRAWS_v1.md` + `_v2.md` + `_v3.md`) + 2 story redraws + part 2 (197 rows OR1-001b...) + part 3 (843 rows OR1-001-n1...) = with job 8's 260, all 1,300 the episode needs | `lanes/OR1/LANE_OR1_PART2.md` | `pictures/OR1/` | DONE |
 | 10 | RP2 Rimuru Uchiha Part 2 (Otsutsuki Uchiha Hybrid Part 2), the whole episode's pictures in one go: reference sheets first, then RP2-0001 to RP2-1786 (+191 cels on 83 KEY rows) | `lanes/RP2/LANE_RP2.md` | `pictures/RP2/` | PENDING |
 
 Job 2 sits after lane C on purpose: an older chat was still drawing lane B on 5 Dec. By the time this chat reaches job 2, only rows that chat left undrawn remain, and step 3 skips the rest.
