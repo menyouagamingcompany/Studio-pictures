@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1163",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1163.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "060f2ea1d2afb344e8015dccc01717b258b82d77dac2d37a3f59fedbd318700b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-41fa62d3-a3af-41ca-8b6a-97a41ba0d5b5",
+  "source_generation_receipt": {
+    "id": "exec-41fa62d3-a3af-41ca-8b6a-97a41ba0d5b5",
+    "source": "/workspace/generated_images/exec-41fa62d3-a3af-41ca-8b6a-97a41ba0d5b5.png",
+    "sha256": "40280cf7ea35441b28a0031110c95b8769c0d541603b86a7ead6411fcdf5599a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:35:16.344352+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Visual pass: Kiyo firm quiet instruction no running, child beside carrying bundle, final identity and shawl, print free."
+}

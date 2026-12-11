@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1162",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1162.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e80f01901106f9869c5aa3e56e0e7ad141f34924ce0d6c3f98bc69b09efc0621",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-79dfadd1-2a11-4cc3-808e-800b4b68883e",
+  "source_generation_receipt": {
+    "id": "exec-79dfadd1-2a11-4cc3-808e-800b4b68883e",
+    "source": "/workspace/generated_images/exec-79dfadd1-2a11-4cc3-808e-800b4b68883e.png",
+    "sha256": "2dfeaf17de5f7e0e4fa2e2baeab0c7688642a56d76430088177332d9c51bf05b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:35:16.032763+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 52,
+  "verification": "Visual pass: same tied bundle now held by child, side-by-side shopping cover, no print."
+}

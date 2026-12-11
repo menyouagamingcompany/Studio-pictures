@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1161",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1161.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "869e7f36aa3b6351cd40d9573327f9b1b8ae5c15d7b0dd1dfc46000917d9b290",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8b2295d1-b887-4ff0-b7ae-282644cf7b67",
+  "source_generation_receipt": {
+    "id": "exec-8b2295d1-b887-4ff0-b7ae-282644cf7b67",
+    "source": "/workspace/generated_images/exec-8b2295d1-b887-4ff0-b7ae-282644cf7b67.png",
+    "sha256": "85ca6e3fb6d03deadea1097c389ee94d67fab9095f2e0fe423e6ece23ab6c37e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:33:50.690058+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 51,
+  "verification": "Visual pass: Kiyo indicates beside her, child listens, same shawl bundle and closed door pine yard, no print."
+}
