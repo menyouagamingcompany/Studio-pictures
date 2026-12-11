@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__HOKAGE_TOWER.jpg",
+  "aliases": [
+    "HOKAGE_TOWER"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-14c1141a-d26c-4b3b-8968-5b4674844ab3.png",
+  "saved_utc": "2026-12-11T14:13:39.790637+00:00",
+  "sha256": "3c8744890c1839c490d7f9577f82fa3bf4a1308d5473d6a29488d012d90ea3ab",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: evening tower prominent lit window and only shadowed Hokage. No text.",
+  "paid_fallback": false
+}

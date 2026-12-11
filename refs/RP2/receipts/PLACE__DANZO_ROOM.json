@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__DANZO_ROOM.jpg",
+  "aliases": [
+    "DANZO_ROOM"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-5bdd5f9f-2a2a-4042-90a7-a4942c07e554.png",
+  "saved_utc": "2026-12-11T14:13:39.861648+00:00",
+  "sha256": "86a379a8739933e4a75396229fabbe022bf78d77dfc2712ff02ebac6671149b2",
+  "size": [
+    1672,
+    941
+  ],
+  "verification": "Visually reviewed: underground jars desk oil lamp stairs; Danzo face fully black shadow. No text.",
+  "paid_fallback": false
+}

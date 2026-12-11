@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__NAKA_SHRINE_NIGHT.jpg",
+  "aliases": [
+    "NAKA_SHRINE_NIGHT"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-38f4379f-8776-4146-baa2-38a31e42f4d5.png",
+  "saved_utc": "2026-12-11T14:13:39.688577+00:00",
+  "sha256": "bf976e971b266d93b08497553c5e6b53fcdd7b7917525aab309aac58dc8218c0",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: same road-end shrine steps night timber meeting interior clan silhouettes faces hidden. No text.",
+  "paid_fallback": false
+}
