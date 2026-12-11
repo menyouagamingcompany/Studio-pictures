@@ -368,3 +368,6 @@ DONE RP2-0115 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-011
 DONE RP2-0436 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 5
 DONE RP2-0437 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 6
 DONE RP2-0438 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 7
+DONE RP2-0116 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0116.json | included ImageGen only | scope A
+DONE RP2-0117 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0117.json | included ImageGen only | scope A
+DONE RP2-0118 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0118.json | included ImageGen only | scope A
