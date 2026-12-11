@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0159",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0159.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "efe394949084e54a59bb4b124ba7840f896dc2ac7027b6560f2dbac59cd3f17f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5058d5e9-55fd-46e9-89b1-e88320cab8ca",
+  "source_generation_receipt": {
+    "id": "exec-5058d5e9-55fd-46e9-89b1-e88320cab8ca",
+    "source": "/workspace/generated_images/exec-5058d5e9-55fd-46e9-89b1-e88320cab8ca.png",
+    "sha256": "9c35f7d3abe96736e4419e7769a0ba2d86fc5f8d7afb5bfe093098899e104bf4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:20:10.382821+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 44,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo places packed basket inside entry, face cropped, boy barefoot pair sandals outside; no text."
+}

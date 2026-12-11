@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0160",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0160.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c96d1325e2e194d2cf64ed1e95232ede436149fc2c77d17e57b658a6a9068dbc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c675d14c-f596-4491-a2e3-b31e9a6a5c75",
+  "source_generation_receipt": {
+    "id": "exec-c675d14c-f596-4491-a2e3-b31e9a6a5c75",
+    "source": "/workspace/generated_images/exec-c675d14c-f596-4491-a2e3-b31e9a6a5c75.png",
+    "sha256": "af788b072122dcca512f165f72cc774e5e99a768b29b0efc0991131bea773178",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:20:52.976857+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Decoded and dimensions verified; visually reviewed: Two successive doors outer closed inner sliding shut, basket left entry and boy barefoot, Kiyo rear no portrait no text."
+}

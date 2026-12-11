@@ -108,3 +108,6 @@ A generation count through 0028: 46 calls (43 saved slots, 2 corrections, 1 outp
 DONE RP2-0283 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
 DONE RP2-0284 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
 DONE RP2-0285 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0159 | scope B | receipt receipts/RP2-0159.json | JPEG q90 1920x1080 verified | included ImageGen generation 44
+DONE RP2-0160 | scope B | receipt receipts/RP2-0160.json | JPEG q90 1920x1080 verified | included ImageGen generation 45
+DONE RP2-0161 | scope B | receipt receipts/RP2-0161.json | JPEG q90 1920x1080 verified | included ImageGen generation 46

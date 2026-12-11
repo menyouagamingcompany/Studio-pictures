@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0161",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0161.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a4b924a4698704379114ab9c6d8181d51d97b47e2c29773cea3328b24c6367bf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8ccf673b-4a77-41cb-9102-7b7c479097c1",
+  "source_generation_receipt": {
+    "id": "exec-8ccf673b-4a77-41cb-9102-7b7c479097c1",
+    "source": "/workspace/generated_images/exec-8ccf673b-4a77-41cb-9102-7b7c479097c1.png",
+    "sha256": "736c60784fd886b4b30460f40006ecf3b5e24e114c9c47f6b059e5cca8742006",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:21:44.693162+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rear crossing front room north-facing cloth west camphor east brazier center and east passage, Kiyo face unseen no text."
+}
