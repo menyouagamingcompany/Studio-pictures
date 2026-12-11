@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0621",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0621.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4b941af507020166b231aeeb5b1efdef79567a856b87bc446d50411400278e4a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2bec0dc0-898a-4142-ae8a-1d5ef31f04e7",
+  "source_generation_receipt": {
+    "id": "exec-2bec0dc0-898a-4142-ae8a-1d5ef31f04e7",
+    "source": "/workspace/generated_images/exec-2bec0dc0-898a-4142-ae8a-1d5ef31f04e7.png",
+    "sha256": "29998dc66fb90afbbea818b91425fa6429cde472808ad7671574446bb8a6360a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:46:40.947044+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 102,
+  "verification": "Decoded and dimensions verified; visually reviewed: Father listens to first choice, no flashback attack."
+}

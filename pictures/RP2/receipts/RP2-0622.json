@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0622",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0622.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "51fb64e7aa5509ca04deea1693f21a01dbdd3f1c92ad87689901f318f8cadfd5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-82207ebf-260f-4cc5-b64c-cb55e74f21c9",
+  "source_generation_receipt": {
+    "id": "exec-82207ebf-260f-4cc5-b64c-cb55e74f21c9",
+    "source": "/workspace/generated_images/exec-82207ebf-260f-4cc5-b64c-cb55e74f21c9.png",
+    "sha256": "c21fe7482db15dd24a5ae31466b924b7f294cac5af81f1c3951c83fc5d070d3c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:46:41.341508+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 103,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke finishes first choice before lifting plane."
+}
