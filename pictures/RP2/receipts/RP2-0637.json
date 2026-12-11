@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0637",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0637.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8bda389f4d9d97b8b1e0adb26b993c6a899d6bc18ef4ffe47a22f31d4681928c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-53d7c255-a09b-4470-a4c0-072c26d2ae1f",
+  "source_generation_receipt": {
+    "id": "exec-53d7c255-a09b-4470-a4c0-072c26d2ae1f",
+    "source": "/workspace/generated_images/exec-53d7c255-a09b-4470-a4c0-072c26d2ae1f.png",
+    "sha256": "aabf6d553e7bda1ab4de06cda504ef32152d89ad64cebe07071287befd661a3d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:03:58.929752+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 120,
+  "verification": "Decoded and dimensions verified; visually reviewed: Joint sanded very smooth, faint ordinary face reflection in polished wood."
+}

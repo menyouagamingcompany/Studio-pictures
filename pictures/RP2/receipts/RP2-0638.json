@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0638",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0638.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8bbb2c75301aeef47bfa180664fda955e51782012a09b06c0a36a5488c7f7159",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9f9a0760-8e29-4d5d-8ebc-033fdb76a3d8",
+  "source_generation_receipt": {
+    "id": "exec-9f9a0760-8e29-4d5d-8ebc-033fdb76a3d8",
+    "source": "/workspace/generated_images/exec-9f9a0760-8e29-4d5d-8ebc-033fdb76a3d8.png",
+    "sha256": "e22787051c125ae84143855b43cffeb8bfaa5af96228624aecf6ca89d54c2afb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:03:59.358177+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 121,
+  "verification": "Decoded and dimensions verified; visually reviewed: Final silent sanding; Rimuru does not answer, Daisuke stays turned away."
+}
