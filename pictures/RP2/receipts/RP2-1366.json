@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1366",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1366.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "86499d8dbd36993cb7d0548467121073831134154d98361fdedac7dd70eb5035",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a1be8017-67d7-4fab-b23a-9e406ae762a8",
+  "source_generation_receipt": {
+    "id": "exec-a1be8017-67d7-4fab-b23a-9e406ae762a8",
+    "source": "/workspace/generated_images/exec-a1be8017-67d7-4fab-b23a-9e406ae762a8.png",
+    "sha256": "528a3510fd9f500f81b8311403ed6901c2681faebdc44eac8675788277b5d275",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:39:01.677998+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 61,
+  "verification": "Visual pass: boy observes from shadow, Kenji alone under lamp and empty adjacent space; no Daisuke or print."
+}

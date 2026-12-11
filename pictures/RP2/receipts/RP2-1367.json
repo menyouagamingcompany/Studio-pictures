@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1367",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1367.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c0bdec6a2ad62ae0a916b547d31bbaf2069270996be0c61c9ff9fd1eefaec372",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-add1dea6-19f2-4585-9f51-2044b78acae4",
+  "source_generation_receipt": {
+    "id": "exec-add1dea6-19f2-4585-9f51-2044b78acae4",
+    "source": "/workspace/generated_images/exec-add1dea6-19f2-4585-9f51-2044b78acae4.png",
+    "sha256": "98a98c58358f80d2d43c2c5e735f19eddce06722b3eac7c4a48b92d73a63ec02",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:39:50.060997+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 62,
+  "verification": "Visual pass: hidden boy listens beside one blank Sage pane, single Kenji distant under lamp, no added signatures or print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1368",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1368.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5df090b1960d598c1ec6f0ae90778609b1b31ab09ab622a5f21804e798120ad4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3d66c6a4-5ec8-490f-9272-e67392eb48bd",
+  "source_generation_receipt": {
+    "id": "exec-3d66c6a4-5ec8-490f-9272-e67392eb48bd",
+    "source": "/workspace/generated_images/exec-3d66c6a4-5ec8-490f-9272-e67392eb48bd.png",
+    "sha256": "65ad67483c4b7c17173d1ffb2fcbbf3f5e02c7247ac10c995eb41040a8e61d0a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:40:25.324086+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 63,
+  "verification": "Visual pass: boy steps into house shadow before lamp pool, Kenji alone distant and unaware; no seals smoke or print."
+}
