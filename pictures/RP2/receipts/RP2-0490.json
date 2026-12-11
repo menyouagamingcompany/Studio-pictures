@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0490",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0490.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1fc34c4919da2fa02571b89f348d287af98a6383625c707126d85cabe3f83a26",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-179d88fa-1ce3-4a5d-960e-8aa0b9915d93",
+  "source_generation_receipt": {
+    "id": "exec-179d88fa-1ce3-4a5d-960e-8aa0b9915d93",
+    "source": "/workspace/generated_images/exec-179d88fa-1ce3-4a5d-960e-8aa0b9915d93.png",
+    "sha256": "a4c209526c7c336e6dc55df5ed8bfb981a35d70afcfab356688b466e59a6dd32",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:48:06.437848+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 77,
+  "verification": "Decoded and dimensions verified; visually reviewed: Hidden seal clothed abdomen stillness contact above crop. Call76 rejected near-copy."
+}

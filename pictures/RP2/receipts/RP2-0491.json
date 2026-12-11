@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0491",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0491.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3e835f52e69171d61ac2746d9d5aa563e8e1931d47c715df8f31c18bca36a1ab",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3a7a7a17-fcdd-47db-8cbd-d1cb23b70685",
+  "source_generation_receipt": {
+    "id": "exec-3a7a7a17-fcdd-47db-8cbd-d1cb23b70685",
+    "source": "/workspace/generated_images/exec-3a7a7a17-fcdd-47db-8cbd-d1cb23b70685.png",
+    "sha256": "9c4dbd0ccf6bf405d8f49fa37151a4365ca812a09135baa87c3fd6a10876be87",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:48:06.652976+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 78,
+  "verification": "Decoded and dimensions verified; visually reviewed: Silent three calm half-lidded blue eyes close."
+}

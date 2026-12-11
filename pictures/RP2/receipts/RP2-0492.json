@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0492",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0492.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "262f89d43d004d835c62cb37883d75acbef0c03fce166d477dfa5aef7e67cc9d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cf1ce7e2-5b4e-494a-b774-782ea822fa8e",
+  "source_generation_receipt": {
+    "id": "exec-cf1ce7e2-5b4e-494a-b774-782ea822fa8e",
+    "source": "/workspace/generated_images/exec-cf1ce7e2-5b4e-494a-b774-782ea822fa8e.png",
+    "sha256": "c47929e0e1cf77928f504a9aaf2092825aeaf72e7b4dd5bf7c6b58aff5206ab3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:48:06.880976+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 79,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rise reversing blank Sage window no visible activation continuous grip."
+}
