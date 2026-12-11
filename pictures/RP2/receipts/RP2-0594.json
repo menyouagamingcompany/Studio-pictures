@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0594",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0594.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5c814f51ef4a59e95e537bd66d0f54213816072403f8be5fe55ff836b79a9339",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1c4787f1-9cfd-4a30-88c9-c5f7e62c6e28",
+  "source_generation_receipt": {
+    "id": "exec-1c4787f1-9cfd-4a30-88c9-c5f7e62c6e28",
+    "source": "/workspace/generated_images/exec-1c4787f1-9cfd-4a30-88c9-c5f7e62c6e28.png",
+    "sha256": "ae815983a634c49ef9eb8c89853476e50d179c4fb45e2b0a8bd7f136877014a8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:12:09.220552+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 74,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru calm reply, no watcher materialized."
+}
