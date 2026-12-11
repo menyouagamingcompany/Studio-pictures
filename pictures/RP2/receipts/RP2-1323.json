@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1323",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1323.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4c680c6a317a5dbc69eb64b47cc12f684ebf5de39a47a248d077408c0cb35fcb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ea87ca9e-91d3-4920-af50-92613ad82810",
+  "source_generation_receipt": {
+    "id": "exec-ea87ca9e-91d3-4920-af50-92613ad82810",
+    "source": "/workspace/generated_images/exec-ea87ca9e-91d3-4920-af50-92613ad82810.png",
+    "sha256": "d3f15be94ecd1beec2dfde5deb6f3747a50068bad61dd5fb630892e33eb37e57",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:01:52.381294+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 10,
+  "verification": "Visual pass: white hooked stitching in abstract illegible marks above cut notch on same linen; moonlit insert, no readable language."
+}

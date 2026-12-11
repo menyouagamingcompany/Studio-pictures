@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1322",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1322.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5d2c8c1f62c6dc1aebd63b69ac23884e0259de18406d4e1b7e82eea510001538",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-16b444ca-cd32-4963-b48d-6bd6a1458021",
+  "source_generation_receipt": {
+    "id": "exec-16b444ca-cd32-4963-b48d-6bd6a1458021",
+    "source": "/workspace/generated_images/exec-16b444ca-cd32-4963-b48d-6bd6a1458021.png",
+    "sha256": "352e2a26f92fad9ef51383e52a4f8790329db9ff310e9dd31c11dc9f0b3573a6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:01:24.365514+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Visual pass: two child hands unfold single cloth, cut corner visible, blue quilt retained; no legible markings."
+}
