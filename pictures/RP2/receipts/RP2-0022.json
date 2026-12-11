@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0022",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0022.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "80a70b62c467f6bcbca0271e15b08b4dcea52239fc2a894c9e3963ad3fa19fba",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a3c0990a-745a-4cd0-b7af-e1e14f29ec14",
+  "source": "/workspace/generated_images/exec-a3c0990a-745a-4cd0-b7af-e1e14f29ec14.png",
+  "source_sha256": "27a59fababf4e7410847a2f01efb9f664737eefc6cff6ece59703b9fe04c4a77",
+  "saved_utc": "2026-12-11T17:04:47.269983+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Base poised small right hand thumb/index apart around blue strand, matched camera costume leg background no text/blood.",
+  "paid_fallback": false
+}
