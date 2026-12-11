@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0143",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0143.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f9fe7e452f2151b28652dbbbff82339bcee7d6904dfe7c723c0a45522ef77f86",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-47c3467a-5143-4a0f-a13a-910bb48ef4b6",
+  "source_generation_receipt": {
+    "id": "exec-47c3467a-5143-4a0f-a13a-910bb48ef4b6",
+    "source": "/workspace/generated_images/exec-47c3467a-5143-4a0f-a13a-910bb48ef4b6.png",
+    "sha256": "9cfd53b83336d9d067226c7248eafd980161428a6f75544586224e2a479ad2eb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:04:48.856650+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Decoded and dimensions verified; visually reviewed: Wide subjective repeating fans everywhere in coherent gate view, boy basket and matched shrine street; print-free."
+}

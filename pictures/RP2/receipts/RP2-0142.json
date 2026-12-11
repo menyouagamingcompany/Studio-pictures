@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0142",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0142.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "eeee31f1762e022dd06e67da7b262099ed707bab50c5388597206ef25f0c3c9f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-74ac6e5a-524f-4f53-a074-9b52bf77fa60",
+  "source_generation_receipt": {
+    "id": "exec-74ac6e5a-524f-4f53-a074-9b52bf77fa60",
+    "source": "/workspace/generated_images/exec-74ac6e5a-524f-4f53-a074-9b52bf77fa60.png",
+    "sha256": "11595fafa814d420a96f175d031c0556d6dc63c289190a7616487b70fb0b2ecd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:03:37.255703+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru recognition profile toward passing fan crest; correct boy model basket and gate geography; no text."
+}

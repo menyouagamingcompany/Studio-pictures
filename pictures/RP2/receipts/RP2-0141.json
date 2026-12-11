@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0141",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0141.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2b5cab6daa11c028522cdf7c663a909360030de991f50460426a5618238d2c78",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-affa605f-13a8-4370-a644-21287d2e2ea6",
+  "source_generation_receipt": {
+    "id": "exec-affa605f-13a8-4370-a644-21287d2e2ea6",
+    "source": "/workspace/generated_images/exec-affa605f-13a8-4370-a644-21287d2e2ea6.png",
+    "sha256": "90ef05e12b55d8de75c12f6be8945cad0c196e091367f53ec97e1b7374d90811",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:02:48.045497+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rear fan crests on two passing men; boy basket gate continuity no text."
+}
