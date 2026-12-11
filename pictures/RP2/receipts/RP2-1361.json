@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1361",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1361.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dc09495977abbccffaaf219e952b8008b0fffb67c54537c466a80c44c82db519",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0fed6a4d-87a5-4209-b03e-423af8974bfc",
+  "source_generation_receipt": {
+    "id": "exec-0fed6a4d-87a5-4209-b03e-423af8974bfc",
+    "source": "/workspace/generated_images/exec-0fed6a4d-87a5-4209-b03e-423af8974bfc.png",
+    "sha256": "d47bc6bdc7802478a61f92427f9c9cc7d0c2ebf8c49f451671d765cf0eec3aeb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:34:47.721724+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 56,
+  "verification": "Visual pass: chest hand lowered, grim ordinary running effort continues, correct damp clothes white hair blue eye, print-free."
+}

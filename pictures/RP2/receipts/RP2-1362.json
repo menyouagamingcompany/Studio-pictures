@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1362",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1362.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "96c5751b527068c533e60d5bb3dafd9608f302240706f8e8e68b9abb17f94519",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-848d5a3b-1511-4373-9a5d-dcdf265c9880",
+  "source_generation_receipt": {
+    "id": "exec-848d5a3b-1511-4373-9a5d-dcdf265c9880",
+    "source": "/workspace/generated_images/exec-848d5a3b-1511-4373-9a5d-dcdf265c9880.png",
+    "sha256": "11927ef9f8c1ec245da5c9889c5aae463c3a100685b04308b2e1a193c089d70e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:35:17.051249+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 57,
+  "verification": "Visual pass: two bare feet ordinary unchanged running pace detail, grey sleep shorts, moonlit road; no print."
+}

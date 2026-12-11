@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1360",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1360.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "192e2e8a0afdfc62e898e66680c65c75bde7936c2e9b61b7dda05c2824c0dcb9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-18133acc-8f1f-4b2f-ba9c-9b4821c691e5",
+  "source_generation_receipt": {
+    "id": "exec-18133acc-8f1f-4b2f-ba9c-9b4821c691e5",
+    "source": "/workspace/generated_images/exec-18133acc-8f1f-4b2f-ba9c-9b4821c691e5.png",
+    "sha256": "0dc27e058888309beb48098aaa9410b4454c469b48bf58f68fa5713ef234fb76",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:34:16.777636+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Visual pass: grim boy considers cost through face and palm while running; no literal loan props or power effect, print-free."
+}
