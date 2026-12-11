@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0476",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0476.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "79ac0d3d663440bbeb134b965fb0b928623d86f808d81767bdf7beef1f0000da",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-81c74933-2ed5-4176-b042-6f65b98542ed",
+  "source_generation_receipt": {
+    "id": "exec-81c74933-2ed5-4176-b042-6f65b98542ed",
+    "source": "/workspace/generated_images/exec-81c74933-2ed5-4176-b042-6f65b98542ed.png",
+    "sha256": "d0630bddef9d8be734845ce2fa3942ee46139cb855ef520b4471a80eb7806be8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:30:37.349750+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Decoded and dimensions verified; visually reviewed: Exhalation settling shoulders continuous hold blue eyes."
+}

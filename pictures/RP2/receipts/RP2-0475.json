@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0475",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0475.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "59ae78818c3cd80f768b852443088e1ccb968676f75fbed2abfd80a810f262ca",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dfad413f-5532-428f-a34c-f2a99393952c",
+  "source_generation_receipt": {
+    "id": "exec-dfad413f-5532-428f-a34c-f2a99393952c",
+    "source": "/workspace/generated_images/exec-dfad413f-5532-428f-a34c-f2a99393952c.png",
+    "sha256": "f12c61ba5c513654ed22a513f878f091015f692d620a14262662c5b18c5bcac8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:30:37.101581+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 54,
+  "verification": "Decoded and dimensions verified; visually reviewed: Measured inhalation same held chin no activation."
+}

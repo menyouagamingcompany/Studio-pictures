@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0474",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0474.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0a5c47ac424144f622d9da5b0f05c8aab64ef745eceab57532e1fb1830feacfa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-06ca8caf-7824-40ce-8852-00cdf32f571b",
+  "source_generation_receipt": {
+    "id": "exec-06ca8caf-7824-40ce-8852-00cdf32f571b",
+    "source": "/workspace/generated_images/exec-06ca8caf-7824-40ce-8852-00cdf32f571b.png",
+    "sha256": "af9e65b87846e068a0977bdda5df5f39102ed85f5a40b9c688e9f2b150afc3ad",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:30:36.864503+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Decoded and dimensions verified; visually reviewed: Countdown blank Sage window same hold blue child eyes."
+}
