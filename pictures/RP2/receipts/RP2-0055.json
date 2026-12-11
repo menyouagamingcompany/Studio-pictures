@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0055",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0055.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f3e0ab0e45d298ddb11e22bac086af04b8712702633951720b20aa095923f784",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-173635d7-0f1c-4a1f-bec8-1b280e27e298",
+  "source": "/workspace/generated_images/exec-173635d7-0f1c-4a1f-bec8-1b280e27e298.png",
+  "source_sha256": "856e1d79c184e6bfadb8fbe8c32bd7786dbfebe222fa69fcdb1ad05f6df8fbfb",
+  "saved_utc": "2026-12-11T17:55:10.900860+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Hinata quiet observation cream lavender hood pale eyes lunchbox closed mouth near bench pump beyond no text.",
+  "paid_fallback": false
+}
