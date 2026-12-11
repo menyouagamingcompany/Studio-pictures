@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1268",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1268_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "947afec6b30fd60be73ab543092afa348073e0b30197208949652ef2d4b7b104",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e2b8636e-eb31-4694-9332-0512878888c3",
+  "source_generation_receipt": {
+    "id": "exec-e2b8636e-eb31-4694-9332-0512878888c3",
+    "source": "/workspace/generated_images/exec-e2b8636e-eb31-4694-9332-0512878888c3.png",
+    "sha256": "8effe4bf52a52d785cab1fa770a58fede29bfbc72690ae788c5e8a409295ffc9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:42:39.660492+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 67,
+  "verification": "Visual pass: Daisuke awake looking at boy, key right hand coat knees, same camera anatomy scale background props as base, no print."
+}

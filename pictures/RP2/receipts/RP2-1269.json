@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1269",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1269.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "93c5726383255e8ad3529d310b01a88e280b1d8966eec694837dbe3a36f226d4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-766a4a38-24ba-4529-856e-a28bdc4c9bb4",
+  "source_generation_receipt": {
+    "id": "exec-766a4a38-24ba-4529-856e-a28bdc4c9bb4",
+    "source": "/workspace/generated_images/exec-766a4a38-24ba-4529-856e-a28bdc4c9bb4.png",
+    "sha256": "a4c464713005df8cfa4133aa7a9cd0ddf5126cf571d8e459e829b156636f778f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:44:00.790216+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 69,
+  "verification": "Visual pass: right hand iron key on separate dark coat knees, grey sleeve no apron, chair edge, no print."
+}

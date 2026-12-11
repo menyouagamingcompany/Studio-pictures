@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1268",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1268_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e8cd38db1efba9d18d391ae73da4e729f3444c39dda57b91cc021fb24b55433b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-973f6b81-a47e-475b-96a7-45a0d612bbad",
+  "source_generation_receipt": {
+    "id": "exec-973f6b81-a47e-475b-96a7-45a0d612bbad",
+    "source": "/workspace/generated_images/exec-973f6b81-a47e-475b-96a7-45a0d612bbad.png",
+    "sha256": "28539cc0ab49f75af715a69eb082b88cfc2c86df0caeb8de73f1c1034bd9c6aa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:43:19.956036+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 68,
+  "verification": "Visual pass: head dropping asleep eyes shut key remains right hand, exact costume body scale camera background anchored, no print."
+}

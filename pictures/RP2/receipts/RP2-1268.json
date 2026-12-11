@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1268",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1268.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1d5c34b8887d2c4836f559ac16ca505d3ec4d2b2e5a480b713374d5024300a0c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-871ece90-2e58-4016-9a76-7f2a8c970580",
+  "source_generation_receipt": {
+    "id": "exec-871ece90-2e58-4016-9a76-7f2a8c970580",
+    "source": "/workspace/generated_images/exec-871ece90-2e58-4016-9a76-7f2a8c970580.png",
+    "sha256": "a7725c76a44d88258bb14c9f619aa8e829d2ec475374c3c8fb490a906cfba0f3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:41:56.409177+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 66,
+  "verification": "Visual pass: Daisuke asleep low backed chair, key right hand separate dark coat across knees, left hidden, boy foreground, stable night kitchen no print. Motion anchor."
+}

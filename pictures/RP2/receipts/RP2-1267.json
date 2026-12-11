@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1267",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1267.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "432cc8a70cfa22694cc6120036f4026fd6fc6016c8476921848208f1445eb096",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c0722dc3-d5c8-411d-8556-f43cb5f9d5c9",
+  "source_generation_receipt": {
+    "id": "exec-c0722dc3-d5c8-411d-8556-f43cb5f9d5c9",
+    "source": "/workspace/generated_images/exec-c0722dc3-d5c8-411d-8556-f43cb5f9d5c9.png",
+    "sha256": "3cebc577e56abab6306141fe498d541a9dc8a58768dfd3ed6237c23cc944ef5e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:41:05.265459+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Visual pass: unreadable boy meets father gaze, white hair pale-blue eyes navy, no print. Sparrow visible at collar in this shot."
+}
