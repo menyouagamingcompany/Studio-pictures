@@ -502,3 +502,5 @@ DONE RP2-0647 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0648 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 11
 
 2026-12-11T20:10Z | Scope F checkpoint | All 0536-0588 bases and five required cels locally decoded/hash-receipted and committed. Remote verified through 0582; 0583 onward pending push: GitHub HTTPS missing credentials (could not read Username). First missing 0589 base; 68 included calls incl. retries and two interrupted attempts. Continuity review: 0541 seat/knee perspective, 0548 greener repeated-afternoon foliage; dinner reverse framing/seating may need assembly review. No paid fallback.
+
+2026-12-11T20:32:45.595522+00:00 | Scope F checkpoint | Locally audited 77 bases 0536-0612 plus all five scope-F cels (82 image/receipt pairs, decode/dimensions/SHA-256 pass). GitHub fetch healthy again; syncing pending local commits before more generation. Next 0613 base. 93 included ImageGen calls conservatively incl two interrupted attempts, no paid fallback. Continuity review notes remain recorded, not unverified DONE.
