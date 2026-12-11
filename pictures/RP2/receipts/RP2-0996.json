@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0996",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0996.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "52addac0f932aaaab66576fe51d8aa90fe609ef06cc6cdb685b90ce090278f2f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-71555744-1e55-40f0-a00b-d79598e28dd6",
+  "source_generation_receipt": {
+    "id": "exec-71555744-1e55-40f0-a00b-d79598e28dd6",
+    "source": "/workspace/generated_images/exec-71555744-1e55-40f0-a00b-d79598e28dd6.png",
+    "sha256": "071d5062c865937f314941a6561eb6d57b6a779957b740d42776fe75d1a7d313",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:45:08.856594+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 130,
+  "verification": "Visual pass: steady closed-eye count, grey meeting memory, one empty SAGE pane;0996 jar rendered capped without action, continuity note."
+}
