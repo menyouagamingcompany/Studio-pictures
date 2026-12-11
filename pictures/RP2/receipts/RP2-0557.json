@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0557",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0557.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3b6822d3ba5fdf611c5a789452aff62660367b91ebf3d8db23fa85099a58531a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9939320f-5dde-4101-ae56-2c73a291bd2a",
+  "source_generation_receipt": {
+    "id": "exec-9939320f-5dde-4101-ae56-2c73a291bd2a",
+    "source": "/workspace/generated_images/exec-9939320f-5dde-4101-ae56-2c73a291bd2a.png",
+    "sha256": "eb1e90e901244a53fe97779a8f9a527de78a078171d82db07353aef3e536c894",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:26:44.302919+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 31,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sachi accepts immediately, practical warmth."
+}
