@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1209",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1209.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "72bc0a00de5163d8d95ee1caacd6216136fb09c7aa32cbf285f5c6bbe3bc9e87",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7e4a1d8f-9f7d-45de-91e3-34ab89b64393",
+  "source_generation_receipt": {
+    "id": "exec-7e4a1d8f-9f7d-45de-91e3-34ab89b64393",
+    "source": "/workspace/generated_images/exec-7e4a1d8f-9f7d-45de-91e3-34ab89b64393.png",
+    "sha256": "739941856e38faa14560dfe0f559a64ad611970210870441b9c232095c3b49f7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:52:22.285416+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Visual pass: Daisuke speaks about joinery; right hand gesture, left hidden; Kiyo and approved night kitchen; no text."
+}
