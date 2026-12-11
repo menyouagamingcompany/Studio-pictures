@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0294",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0294.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "17c48aaf907e802572a0baa666fad837ea78e2294c6006bc1bd87a144c1744d8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e0f136ad-989e-4222-a306-21f864f1b8ef",
+  "source_generation_receipt": {
+    "id": "exec-e0f136ad-989e-4222-a306-21f864f1b8ef",
+    "path": "/workspace/generated_images/exec-e0f136ad-989e-4222-a306-21f864f1b8ef.png",
+    "sha256": "5a2b6d312accfc4ade30bbb5e5e9a94dc36f633492c1272014f659bf19e0ffbe"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 53,
+  "verified_utc": "2026-12-11T17:31:30.955654+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Second seventh-day visit: Kiyo kneeling grinding herbs, boy right red left blue, collar closed clean face, no text.",
+    "print_free": true
+  }
+}

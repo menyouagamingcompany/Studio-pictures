@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0292",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0292.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "fd99381f1c5b9a47ee3fdc304a264b38e2fdb39f33f19e8960b72e7b49910664",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-851cf2b4-8a46-49bb-bc47-2d7778dcc7da",
+  "source_generation_receipt": {
+    "id": "exec-851cf2b4-8a46-49bb-bc47-2d7778dcc7da",
+    "path": "/workspace/generated_images/exec-851cf2b4-8a46-49bb-bc47-2d7778dcc7da.png",
+    "sha256": "8b57dc49b24913ae91aea825915b694223d72c9384a2ab8b1ce8e2f04c4677c2"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 51,
+  "verified_utc": "2026-12-11T17:31:30.387013+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Warm memory of four-year-old boy at eyebright counter with Kiyo partial profile only, no text.",
+    "print_free": true
+  }
+}
