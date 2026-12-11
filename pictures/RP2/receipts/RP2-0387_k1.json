@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0387",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0387_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "ba205c738594a85dca796baa3d09591d62bc4c2e6ebef81e72dfa3643c29a266",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a479c410-4fda-4b37-9e45-7eb9e6b41399",
+  "source_generation_receipt": {
+    "id": "exec-a479c410-4fda-4b37-9e45-7eb9e6b41399",
+    "path": "/workspace/generated_images/exec-a479c410-4fda-4b37-9e45-7eb9e6b41399.png",
+    "sha256": "e8839a37343cd6a358b590dc2287b1bfef480e1d245e67b938cccf73e5e49e0e"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 45,
+  "verified_utc": "2026-12-11T19:20:54.081328+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Plane moving in earlier stroke position; locked bench board clamp and three-digit hand.",
+    "print_free": true
+  }
+}

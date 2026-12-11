@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0388",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0388.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "6cdf1d15f25d00cb932059b4a640464292b73c6eb88bacf18de572d7a75f990b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-35bd4296-a9cb-4977-9991-0a6a3d0c246e",
+  "source_generation_receipt": {
+    "id": "exec-35bd4296-a9cb-4977-9991-0a6a3d0c246e",
+    "path": "/workspace/generated_images/exec-35bd4296-a9cb-4977-9991-0a6a3d0c246e.png",
+    "sha256": "f64b3cc4c14cc949f3f10a6407b7ad6f97f9385b2c4059f32b95bdd26a73a063"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 47,
+  "verified_utc": "2026-12-11T19:22:23.731931+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Daisuke long quiet look toward boy after stop; plane still.",
+    "print_free": true
+  }
+}

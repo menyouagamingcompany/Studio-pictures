@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0387",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0387_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "bdfa17630b49d5dc3b0069416ef563da07bdd81fee2bfe11322e84b9fd7a706a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3fac08a3-ce97-4131-9212-1999f6573584",
+  "source_generation_receipt": {
+    "id": "exec-3fac08a3-ce97-4131-9212-1999f6573584",
+    "path": "/workspace/generated_images/exec-3fac08a3-ce97-4131-9212-1999f6573584.png",
+    "sha256": "706a7ee28d1b0ee74e910cb08a7516e42674cafda57c14233f714f4cfe3f5a94"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 46,
+  "verified_utc": "2026-12-11T19:21:32.374299+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Plane stopped sharp after short stroke; matching bench board clamp and three-digit hand.",
+    "print_free": true
+  }
+}

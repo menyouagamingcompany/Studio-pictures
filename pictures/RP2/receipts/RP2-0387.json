@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0387",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0387.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "776fd45211fca6e57b5ee6a17d3ee81bb02566843662ff76bc05d985f22341fb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-17c3e7b9-e41f-4b05-90b5-3acaf63ab87c",
+  "source_generation_receipt": {
+    "id": "exec-17c3e7b9-e41f-4b05-90b5-3acaf63ab87c",
+    "path": "/workspace/generated_images/exec-17c3e7b9-e41f-4b05-90b5-3acaf63ab87c.png",
+    "sha256": "ced8cddacd46111b8c815ba9bbeb44616c922561472d4d49eb1e395c2378b485"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 44,
+  "verified_utc": "2026-12-11T19:20:11.264163+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Stopped plane registered to board/clamp; corrected thumb index middle only.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0386",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0386.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "0fe9f8de64ecdb96531ecbb2a49c6348ac204995ce38608ea38d8b49ef22333d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f443a064-a200-461e-b800-039ebac8a0e1",
+  "source_generation_receipt": {
+    "id": "exec-f443a064-a200-461e-b800-039ebac8a0e1",
+    "path": "/workspace/generated_images/exec-f443a064-a200-461e-b800-039ebac8a0e1.png",
+    "sha256": "3b346c32971ec1567c8170ae914f944ac512e157d565052ec63e29e1acf6d5f2"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 42,
+  "verified_utc": "2026-12-11T19:18:45.235098+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy references remaining fingers; three-digit left hand on board while plane moves.",
+    "print_free": true
+  }
+}
