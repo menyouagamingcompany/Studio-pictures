@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0606",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0606.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "691f26ea1c052d8087c4d15ba97f1acf3cbf1ef81bd8c11b7bbcca6014c84252",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9e1578bd-b581-4848-b975-8c6ccbc8ee0b",
+  "source_generation_receipt": {
+    "id": "exec-9e1578bd-b581-4848-b975-8c6ccbc8ee0b",
+    "source": "/workspace/generated_images/exec-9e1578bd-b581-4848-b975-8c6ccbc8ee0b.png",
+    "sha256": "f3841c85e668442a219e2d8d79696840a7fb56fed0c75763c68b98442bdb2d07",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:25:12.345538+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 87,
+  "verification": "Decoded and dimensions verified; visually reviewed: Soft-tinted memory of real kunai and pouch, no live attack."
+}

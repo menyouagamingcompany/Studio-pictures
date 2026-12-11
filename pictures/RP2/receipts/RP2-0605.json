@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0605",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0605.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c2f09aea082b665bb37b4e75b5eac9d82d8395bc02dda783a6ab3dcc763351c7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ac2fea69-9e9b-4837-95a0-25bcc0e40aa0",
+  "source_generation_receipt": {
+    "id": "exec-ac2fea69-9e9b-4837-95a0-25bcc0e40aa0",
+    "source": "/workspace/generated_images/exec-ac2fea69-9e9b-4837-95a0-25bcc0e40aa0.png",
+    "sha256": "703e56eed2916b05853f3b1f668ed81e4f565b53124246535b7d1d23586c5c14",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:25:11.942430+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 86,
+  "verification": "Decoded and dimensions verified; visually reviewed: Visitor begins account, present-day controlled explanation."
+}
