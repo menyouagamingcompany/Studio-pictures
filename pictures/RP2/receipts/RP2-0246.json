@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0246",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0246.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "6e910c0007e0b5026f2193321a7a12539b73cd54c4847445faa447bafc5b257c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2df94d43-6bbb-4c3e-bbfa-000d1b40f634",
+  "source_generation_receipt": {
+    "id": "exec-2df94d43-6bbb-4c3e-bbfa-000d1b40f634",
+    "path": "/workspace/generated_images/exec-2df94d43-6bbb-4c3e-bbfa-000d1b40f634.png",
+    "sha256": "f51ad5471ef76dccfdbadf070d8bfdd0e81c78e3f3c7b03914145bd04aa834f5"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 1,
+  "verified_utc": "2026-12-11T16:42:01.477635+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo stern at candlelit low table, hands in lap, Rimuru left foreground, blank jar labels, no printed text. Same back room blocking.",
+    "print_free": true
+  }
+}
