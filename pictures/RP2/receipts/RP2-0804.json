@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0804",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0804.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6d4c968747992c8d97c480e2551e3ec661e1e89ab3c7872901b5196692c60bea",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fb8cbd9e-c2c3-4c32-9eac-c70441217911",
+  "source_generation_receipt": {
+    "id": "exec-fb8cbd9e-c2c3-4c32-9eac-c70441217911",
+    "source": "/workspace/generated_images/exec-fb8cbd9e-c2c3-4c32-9eac-c70441217911.png",
+    "sha256": "6866813b5f2eb98203b27933bd4d71e8aeff91c333258f0c1a1255cbee69b918",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:18:45.066449+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 56,
+  "verification": "Visual pass: exact first dropper set-down on tray beside cloth, bowl held left, single tool, stable patient knee/brazier."
+}

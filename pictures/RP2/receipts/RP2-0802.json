@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0802",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0802.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0105720ad11a9889d0511693c2a63d70253e9836ba111a759ec6fd62fc6aa695",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-393db330-d247-4b80-aad7-6ee07887415b",
+  "source_generation_receipt": {
+    "id": "exec-393db330-d247-4b80-aad7-6ee07887415b",
+    "source": "/workspace/generated_images/exec-393db330-d247-4b80-aad7-6ee07887415b.png",
+    "sha256": "656eea1455bddd15f38e48193facc9b51413b0bb9ad53c711ad1a8acad7c0fa0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:17:24.495780+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 54,
+  "verification": "Visual pass: Kiyo quiet observation of secrecy, tools held, Shisui eyes closed, no hidden watcher reveal/text."
+}
