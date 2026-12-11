@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0389",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0389.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "4a4f643b9d9ab3394321e8da885c83b31d5641148a05bde2047c251c46967952",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9a51030c-b131-4455-a89d-44e11b1c44c3",
+  "source_generation_receipt": {
+    "id": "exec-9a51030c-b131-4455-a89d-44e11b1c44c3",
+    "path": "/workspace/generated_images/exec-9a51030c-b131-4455-a89d-44e11b1c44c3.png",
+    "sha256": "f3b5006cb7dff487d05a96f35318e13af103c1bfcbb79635fe424844ee9bc000"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 48,
+  "verified_utc": "2026-12-11T19:23:20.944359+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Daisuke studies raised left palm with exact thumb index middle, stopped plane below.",
+    "print_free": true
+  }
+}

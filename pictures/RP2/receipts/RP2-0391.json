@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0391",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0391.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "c8bfd95ea86379e685111b905eb296367fda32f045fa03947e534300c72a6f7d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-91eef400-f497-4313-a5a3-3bcfc0b04fa2",
+  "source_generation_receipt": {
+    "id": "exec-91eef400-f497-4313-a5a3-3bcfc0b04fa2",
+    "path": "/workspace/generated_images/exec-91eef400-f497-4313-a5a3-3bcfc0b04fa2.png",
+    "sha256": "2a8c624534a8465d4db1c6e6cf3dfba1aed4118ad7b5055a43412f5cb79021f9"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 51,
+  "verified_utc": "2026-12-11T19:25:25.663309+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Matter-of-fact reply at threshold, corrected sandals and matching handled basket.",
+    "print_free": true
+  }
+}

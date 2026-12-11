@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0390",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0390.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "9b9762d3d1013970ddf6872666de28dd476f6cf8b66d7fcd4dab011fe9741849",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-56be10dd-fa06-4c14-8105-10f66a5897ca",
+  "source_generation_receipt": {
+    "id": "exec-56be10dd-fa06-4c14-8105-10f66a5897ca",
+    "path": "/workspace/generated_images/exec-56be10dd-fa06-4c14-8105-10f66a5897ca.png",
+    "sha256": "bd09910d2da3eaee1d5b76a8bcf2bf155c4b1a0a30d92b8f9a25da6907c64431"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 49,
+  "verified_utc": "2026-12-11T19:24:04.537251+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Daisuke returns gaze to boy and asks, stopped plane remains.",
+    "print_free": true
+  }
+}
