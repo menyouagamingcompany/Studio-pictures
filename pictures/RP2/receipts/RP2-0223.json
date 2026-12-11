@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0223",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0223.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fccfec56d3ebac51590470f1a6fb0d6edf0f133fb605cc2ef746ce7663faf448",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f9356c64-5a5f-46ac-a6d4-2b182ad4b4c1",
+  "source_generation_receipt": {
+    "id": "exec-f9356c64-5a5f-46ac-a6d4-2b182ad4b4c1",
+    "source": "/workspace/generated_images/exec-f9356c64-5a5f-46ac-a6d4-2b182ad4b4c1.png",
+    "sha256": "562526355b39df590cdf6c5c4cbf3b6a093a8307d12386a6a132c10b9c59389e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:17:45.130519+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 116,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo subjective grip on sparrow correct wood bird dark key natural hand no text."
+}

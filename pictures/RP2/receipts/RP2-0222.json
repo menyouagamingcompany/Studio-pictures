@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0222",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0222.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e0c02db5063ea78603c78c0f28748e7bc7822125d7c995fd6e673e39aff69630",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5fe68d3f-e11a-4fc8-840b-23506937902b",
+  "source_generation_receipt": {
+    "id": "exec-5fe68d3f-e11a-4fc8-840b-23506937902b",
+    "source": "/workspace/generated_images/exec-5fe68d3f-e11a-4fc8-840b-23506937902b.png",
+    "sha256": "283a211766568455cd94c1791d5f5dd1e3923f163c9e27af14f874bb1b55b9f6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:17:05.675855+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 115,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo emotional wound explanation no actual wound injury black eyes correct blue aura no text."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0224",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0224.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "acc0cb7a1c4d551651fbd3246b32b7003b13f18713890a214957189dbaa4d55a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4a2a2dfc-5e9c-4055-acf7-dc78f28f7455",
+  "source_generation_receipt": {
+    "id": "exec-4a2a2dfc-5e9c-4055-acf7-dc78f28f7455",
+    "source": "/workspace/generated_images/exec-4a2a2dfc-5e9c-4055-acf7-dc78f28f7455.png",
+    "sha256": "6ddfde530f77a63c7d0e3393c4ed2e3d58f839607ce609dc5c0c11fc2097a67f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:18:22.792088+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 117,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo asks what did they break observant concern ordinary black eyes blue outline no text."
+}
