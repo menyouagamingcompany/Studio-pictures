@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1234",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1234.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4385ec08fa33ca3b2b84f44d58980fd277c895b2158c390af4e0d05fb9f04bd7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c4729829-8562-4bc0-a9a7-beb5f94ba8ea",
+  "source_generation_receipt": {
+    "id": "exec-c4729829-8562-4bc0-a9a7-beb5f94ba8ea",
+    "source": "/workspace/generated_images/exec-c4729829-8562-4bc0-a9a7-beb5f94ba8ea.png",
+    "sha256": "9c90faff4c782ad9b1fca84b641fed471baac29b0a0ffb95cfd402ca0a41b521",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:13:35.885731+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Visual pass: blunt honest Kiyo close-up, approved lined face, warm night kitchen, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1236",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1236.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a5b08d3a956f950c6118e430c7be9af877eed54728541a080ce2a8fbc2059de4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9a2b4ddd-35a8-4b38-a07d-555864d12980",
+  "source_generation_receipt": {
+    "id": "exec-9a2b4ddd-35a8-4b38-a07d-555864d12980",
+    "source": "/workspace/generated_images/exec-9a2b4ddd-35a8-4b38-a07d-555864d12980.png",
+    "sha256": "9883935a7197f23b96e4d299418b26e68c11eb4051e41c546178ce9cfff70499",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:14:49.773158+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Visual pass: Kiyo subtle cup turn on wood, spotted hands, tea ripple, no print."
+}

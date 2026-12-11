@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1235",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1235.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "965ceb456ffcffa9cd9704e1db3821ff353069ed9a62c80692a426e6fc53f2dc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f4c534e8-35e8-4638-944b-3c333fbb243e",
+  "source_generation_receipt": {
+    "id": "exec-f4c534e8-35e8-4638-944b-3c333fbb243e",
+    "source": "/workspace/generated_images/exec-f4c534e8-35e8-4638-944b-3c333fbb243e.png",
+    "sha256": "86493c8fb9d0f8251b228d0ce28fca2352d987910d6487f118a68c411f0d73f8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:14:13.228450+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Visual pass: memory hands fold intact fan corner underneath, no cutting, earlier Kiyo sleeves, no print."
+}
