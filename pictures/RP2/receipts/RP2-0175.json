@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0175",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0175.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5d0f2b306e1ae55b31244a43cfe3860f56f05e7a540a10d63510b8e014f3064e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e66e6ad8-0b9b-4ae3-b2e2-56b4b82491b4",
+  "source_generation_receipt": {
+    "id": "exec-e66e6ad8-0b9b-4ae3-b2e2-56b4b82491b4",
+    "source": "/workspace/generated_images/exec-e66e6ad8-0b9b-4ae3-b2e2-56b4b82491b4.png",
+    "sha256": "666a32bb6c5191b8be8c3ced9a9be41165bc20266b820473be26dd932cfe25e1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:32:54.026758+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 60,
+  "verification": "Decoded and dimensions verified; visually reviewed: Aged eye profile ordinary black cloudy edge no activation or text."
+}

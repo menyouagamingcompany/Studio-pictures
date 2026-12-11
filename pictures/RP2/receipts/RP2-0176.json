@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0176",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0176.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6d5785ac24b62be458dcb09c24190d6a7d08692f5057be25dea8473d70bec160",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cf6ec872-0292-4a5a-9547-14a10a7d1127",
+  "source_generation_receipt": {
+    "id": "exec-cf6ec872-0292-4a5a-9547-14a10a7d1127",
+    "source": "/workspace/generated_images/exec-cf6ec872-0292-4a5a-9547-14a10a7d1127.png",
+    "sha256": "30839c92a1a8441fcf6a21b6aaf22f295886900b2dce799946d9dd215da5d13b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:33:47.237183+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 61,
+  "verification": "Decoded and dimensions verified; visually reviewed: Long spotted folded still hands natural anatomy black sleeves single candle table no text."
+}
