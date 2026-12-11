@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0725",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0725.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "79af4b81206d47f105fb681fb9825625fcd2ebb3cbdc706c0ebb2dc1c481332e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dc2ab380-e5f4-48a3-8399-43803c6b78b3",
+  "source_generation_receipt": {
+    "id": "exec-dc2ab380-e5f4-48a3-8399-43803c6b78b3",
+    "source": "/workspace/generated_images/exec-dc2ab380-e5f4-48a3-8399-43803c6b78b3.png",
+    "sha256": "05b5069986fb091716a24a5b4310f746086cf070daec46480d02341cd8597789",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:32:01.701845+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 88,
+  "verification": "Visually reviewed: Kiyo ordinary work answer present room empty hands, no revenge action or text."
+}

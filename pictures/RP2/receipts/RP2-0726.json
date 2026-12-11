@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0726",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0726.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "605a64cdd7b2ec3c20f901988d5063763e56225c1286f5137e80ce45154cb41d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9017f3ad-506a-4911-a2ae-184fbcd9dccc",
+  "source_generation_receipt": {
+    "id": "exec-9017f3ad-506a-4911-a2ae-184fbcd9dccc",
+    "source": "/workspace/generated_images/exec-9017f3ad-506a-4911-a2ae-184fbcd9dccc.png",
+    "sha256": "a26a0793f9b08e5d8cb94e7a8880f609bb950873b29efc8ed919eeac7ad89f25",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:32:51.506380+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 89,
+  "verification": "Visually reviewed: ordinary practical answer received by boy blue eyes, single candle, no revenge cues."
+}
