@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0546",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0546.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "66ec6b267d03fe6c1ba7647ed345002192fc07dd3cdf8e9209319ba19603f641",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-14b67504-307b-48be-95a8-d5d41d28053f",
+  "source_generation_receipt": {
+    "id": "exec-14b67504-307b-48be-95a8-d5d41d28053f",
+    "source": "/workspace/generated_images/exec-14b67504-307b-48be-95a8-d5d41d28053f.png",
+    "sha256": "03385c1b221dd1d3df9b09371495e634a9e4201239672b2f1396096d05eaf30a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:13:05.896515+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 17,
+  "verification": "Decoded and dimensions verified; visually reviewed: Empty rooftops evoke surveillance anxiety, no visible Root."
+}
