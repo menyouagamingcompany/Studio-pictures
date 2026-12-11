@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0499",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0499.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "95831e09451c9ad1c0950e5f7cc2b1399097f426b1419952e09c1c0d99cd9fb9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1b1dec5d-eecd-41b8-852b-a450be3775d4",
+  "source_generation_receipt": {
+    "id": "exec-1b1dec5d-eecd-41b8-852b-a450be3775d4",
+    "source": "/workspace/generated_images/exec-1b1dec5d-eecd-41b8-852b-a450be3775d4.png",
+    "sha256": "d710c4d7f2268169637ed638af16d09b5ed90bf9a47b5a2725206f2b4a08c1c4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:55:12.005196+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 86,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sleepy wrap reply empty basket; forearm guard drift noted for review."
+}

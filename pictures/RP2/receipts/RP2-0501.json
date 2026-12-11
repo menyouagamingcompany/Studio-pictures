@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0501",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0501.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9bb2fe43c092159c15a0658311040c4f41e9474cc9f338901445d3ba45a609ff",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ab0f92e3-2385-4a26-b6b6-09dd5c44f7d0",
+  "source_generation_receipt": {
+    "id": "exec-ab0f92e3-2385-4a26-b6b6-09dd5c44f7d0",
+    "source": "/workspace/generated_images/exec-ab0f92e3-2385-4a26-b6b6-09dd5c44f7d0.png",
+    "sha256": "817edd758e94cad3b0e8429892cdc16a65bcf0b60dc8f06186ff7b48099fd2d0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:55:12.411440+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 88,
+  "verification": "Decoded and dimensions verified; visually reviewed: Red gone plain dark two eyes no tomoe no warm effect."
+}

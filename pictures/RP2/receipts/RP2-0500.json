@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0500",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0500.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ae2a5f2fb84a46135ddb4a1cb8dae83baed30376def9028e1498d9287286e4ea",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-92396b89-ef0e-424e-973d-afb760ca64a2",
+  "source_generation_receipt": {
+    "id": "exec-92396b89-ef0e-424e-973d-afb760ca64a2",
+    "source": "/workspace/generated_images/exec-92396b89-ef0e-424e-973d-afb760ca64a2.png",
+    "sha256": "58a4ccc634e58a05822cc9f2a400ea1a384125e43c50521aef70990735b50587",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:55:12.257418+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 87,
+  "verification": "Decoded and dimensions verified; visually reviewed: Last held gaze red officer blue child same contact."
+}
