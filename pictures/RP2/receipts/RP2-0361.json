@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0361",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0361.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "bb50a2bc7867736689ff9806d5fcbd95b02392a5f102438b9119af33984b6182",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ce31570d-c82d-461f-b9c4-8934356fa594",
+  "source_generation_receipt": {
+    "id": "exec-ce31570d-c82d-461f-b9c4-8934356fa594",
+    "path": "/workspace/generated_images/exec-ce31570d-c82d-461f-b9c4-8934356fa594.png",
+    "sha256": "f71ad6cbd558d44a2e707ca4913bdf97e08eb1e3475f4914c2c70e8050d6c212"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 13,
+  "verified_utc": "2026-12-11T18:55:39.101811+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Unreadable profile; hands lowered, cup on table, crooked goat and single tabby.",
+    "print_free": true
+  }
+}

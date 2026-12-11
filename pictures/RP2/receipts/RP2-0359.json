@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0359",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0359.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "1f8fc701a53aa6b99cd57bd50bf3e094a2c5172006f0bdfd3873709b4fc863ac",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9a48a2ee-fb41-42c0-8204-15e5eee40f63",
+  "source_generation_receipt": {
+    "id": "exec-9a48a2ee-fb41-42c0-8204-15e5eee40f63",
+    "path": "/workspace/generated_images/exec-9a48a2ee-fb41-42c0-8204-15e5eee40f63.png",
+    "sha256": "82be2682dc8186b0f66b9e71619daad9001fb8fbe2516837f0ede0549888b54a"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 11,
+  "verified_utc": "2026-12-11T18:54:09.258604+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Cup touches tabletop under spotted hand; single candle.",
+    "print_free": true
+  }
+}

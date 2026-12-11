@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0360",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0360.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "a4518bb8def44cc2868b6933765cbd9fb279437322d944f1cd562864a5186c96",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5b64bea5-c0e9-41ec-8139-90c88923193d",
+  "source_generation_receipt": {
+    "id": "exec-5b64bea5-c0e9-41ec-8139-90c88923193d",
+    "path": "/workspace/generated_images/exec-5b64bea5-c0e9-41ec-8139-90c88923193d.png",
+    "sha256": "6f59d946663dda097e7be17880a9250061c89245b39abc00f421f36e0786abb6"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 12,
+  "verified_utc": "2026-12-11T18:54:43.150192+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Tiny movement at closed mouth corner; cup already down.",
+    "print_free": true
+  }
+}
