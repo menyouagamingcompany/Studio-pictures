@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0922",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0922.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "33ab6dae18d3e54a62cbcb8e985a6572878969f3b8eed34e0fd68ed3c4aa3de5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ce2cf400-d0fb-4f0b-a2a8-f03cbbcc251e",
+  "source_generation_receipt": {
+    "id": "exec-ce2cf400-d0fb-4f0b-a2a8-f03cbbcc251e",
+    "source": "/workspace/generated_images/exec-ce2cf400-d0fb-4f0b-a2a8-f03cbbcc251e.png",
+    "sha256": "b5e186befa989cf52e50cc380c8a39a7990ee1dd4d43fee723c2f7e9d94fd0ec",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:48:50.939015+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Visual pass: distinct tight question and reply coverage; pestle remains down, no relocation, no print."
+}
