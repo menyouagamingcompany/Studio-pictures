@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__ROAD_CORNER.jpg",
+  "aliases": [
+    "ROAD_CORNER"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-f82e30b4-51d3-4b76-a116-388100a19427.png",
+  "saved_utc": "2026-12-11T14:06:28.665633+00:00",
+  "sha256": "f43dbd21a842cb8cb1f08caeca151270bb4652dd26bd2bc93f97a8e716b4af54",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: same single square post lamp at dirt/stone road junction day unlit evening lit. No text/people.",
+  "paid_fallback": false
+}

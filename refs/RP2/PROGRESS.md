@@ -49,3 +49,6 @@ VERIFIED PLACE__ACADEMY_YARD.jpg | included image tool | receipt receipts/PLACE_
 VERIFIED PLACE__UCHIHA_GATE.jpg | included image tool | receipt receipts/PLACE__UCHIHA_GATE.json
 VERIFIED PLACE__UCHIHA_MAIN_ROAD.jpg | included image tool | receipt receipts/PLACE__UCHIHA_MAIN_ROAD.json
 VERIFIED PLACE__UCHIHA_WALL_ROAD.jpg | included image tool | receipt receipts/PLACE__UCHIHA_WALL_ROAD.json
+VERIFIED PLACE__ROAD_CORNER.jpg | included image tool | receipt receipts/PLACE__ROAD_CORNER.json
+VERIFIED PLACE__KIYO_EXT.jpg | included image tool | receipt receipts/PLACE__KIYO_EXT.json
+VERIFIED PLACE__KIYO_FRONT.jpg | included image tool | receipt receipts/PLACE__KIYO_FRONT.json

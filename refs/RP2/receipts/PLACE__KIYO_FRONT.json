@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__KIYO_FRONT.jpg",
+  "aliases": [
+    "KIYO_FRONT"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-97824735-05d4-48e9-96f6-c40ff99c2c2c.png",
+  "saved_utc": "2026-12-11T14:06:28.860074+00:00",
+  "sha256": "694fed2a26488c9e633d8715c6034e3c12b459d03ebc4d75d8c6665265367d05",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: south exterior door north oiled screen east pass opening central brazier west cloth east camphor box; reverse views corrected. No text/people.",
+  "paid_fallback": false
+}
