@@ -10,3 +10,6 @@ VERIFIED LOOK__CAT_RIMURU.jpg | included image tool | receipt receipts/LOOK__CAT
 VERIFIED LOOK__SACHI.jpg | included image tool | receipt receipts/LOOK__SACHI.json
 VERIFIED LOOK__SACHI_SHAWL.jpg | included image tool | receipt receipts/LOOK__SACHI_SHAWL.json
 VERIFIED LOOK__DAISUKE.jpg | included image tool | receipt receipts/LOOK__DAISUKE.json
+VERIFIED LOOK__DAISUKE_VEST.jpg | included image tool | receipt receipts/LOOK__DAISUKE_VEST.json
+VERIFIED LOOK__GOAT_DAISUKE.jpg | included image tool | receipt receipts/LOOK__GOAT_DAISUKE.json
+VERIFIED LOOK__NARUTO6.jpg | included image tool | receipt receipts/LOOK__NARUTO6.json

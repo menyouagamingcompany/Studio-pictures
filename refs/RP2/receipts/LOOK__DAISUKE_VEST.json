@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__DAISUKE_VEST.jpg",
+  "aliases": [
+    "DAISUKE_VEST"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-5d0dd485-8153-4376-88a6-4ecaa6480be1.png",
+  "saved_utc": "2026-12-11T13:27:15.822702+00:00",
+  "sha256": "ef24ec30d901d9bfffc5aef69794916f02476729746d5a9827208ae583b5fb8e",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against lane: same Daisuke face, old green vest with loose straps, grey shirt; three-digit left palm detail. No text.",
+  "paid_fallback": false
+}

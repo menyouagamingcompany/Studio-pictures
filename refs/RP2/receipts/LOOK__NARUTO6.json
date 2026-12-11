@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__NARUTO6.jpg",
+  "aliases": [
+    "NARUTO6"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-bb84c4f9-99e9-4d07-ab50-d5b8b09a0cb8.png",
+  "saved_utc": "2026-12-11T13:27:15.975020+00:00",
+  "sha256": "00f46ae31ff618eeb5bb2a7e178a92fe7355fa6a0d2a9078c7053fe680dfa7e5",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against lane: six/seven ages, blond blue eyes three whiskers each cheek, white shirt red spiral (corrected), green shorts, no headband/goggles. No text.",
+  "paid_fallback": false
+}
