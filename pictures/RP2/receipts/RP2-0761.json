@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0761",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0761.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3fe8cfc8a0e4584fc318f1941c371d1d356b686f4d7e0b6ae901e36de50f7a62",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0d0afbd3-9238-44dc-9581-6d46eeaf96ed",
+  "source_generation_receipt": {
+    "id": "exec-0d0afbd3-9238-44dc-9581-6d46eeaf96ed",
+    "source": "/workspace/generated_images/exec-0d0afbd3-9238-44dc-9581-6d46eeaf96ed.png",
+    "sha256": "4906f8f979474ce97a45b0353591aca18ed982ffdb6db5ed2138faac723891d0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:45:18.352379+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 13,
+  "verification": "Visual pass: ordinary gaze moved down road, low ponytail, young tired face, no print."
+}

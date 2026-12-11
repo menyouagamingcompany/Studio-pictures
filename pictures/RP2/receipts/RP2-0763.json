@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0763",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0763.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d7dafcf885db3aaeb44f3d1193afc49701e567a946de56068075216dcb625f34",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4b6a23b0-a08c-44e5-be6a-ae0a8aad1311",
+  "source_generation_receipt": {
+    "id": "exec-4b6a23b0-a08c-44e5-be6a-ae0a8aad1311",
+    "source": "/workspace/generated_images/exec-4b6a23b0-a08c-44e5-be6a-ae0a8aad1311.png",
+    "sha256": "36d5ad7a492b0634289759e1c0b5cfcd94802ec30f87b9911fbb74575479a991",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:46:48.423564+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Visual pass: seated breath control, right-only muted red eye and blue left, blank classroom materials. Pendant exposed; eye tomoe subtle at this scale."
+}

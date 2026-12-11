@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0762",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0762.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cab9d29b5962f2d697cc43c08848d7a41f7f158bc9d9ca96d09cab1882d4e68a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cabfcea9-d6e1-4482-965e-9df1e0f1aff3",
+  "source_generation_receipt": {
+    "id": "exec-cabfcea9-d6e1-4482-965e-9df1e0f1aff3",
+    "source": "/workspace/generated_images/exec-cabfcea9-d6e1-4482-965e-9df1e0f1aff3.png",
+    "sha256": "28392763f6e6969ceed48c1f7a04c882592fc4a58ffd7b9b7cda7cc6a25732b7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:45:45.199676+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Visual pass: one blank blue gold SAGE window, pale blue eyes, no letters or symbols."
+}
