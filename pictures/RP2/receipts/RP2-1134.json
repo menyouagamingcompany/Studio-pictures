@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1134",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1134.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0a49ac4185735f700b69a906a141bb35078bde344c0bcfd04ada51aa70ac5fb4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-53f2b4cf-98dd-436e-af9f-5584409508d6",
+  "source_generation_receipt": {
+    "id": "exec-53f2b4cf-98dd-436e-af9f-5584409508d6",
+    "source": "/workspace/generated_images/exec-53f2b4cf-98dd-436e-af9f-5584409508d6.png",
+    "sha256": "7768d98a74081bd7d56890de7fcea6a7708f47b1e30107e5ea718587986696de",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:10:09.982723+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Visual pass: boy identifying old medic in present workshop, apron folded foreground, pale blue eyes, print free."
+}

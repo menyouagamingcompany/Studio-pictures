@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1135",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1135.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "31f929533aa881c190fba69a583b908b103aa92619bc7df955ffa779585f684c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7e5ea389-174e-4dea-a285-a657877be1b5",
+  "source_generation_receipt": {
+    "id": "exec-7e5ea389-174e-4dea-a285-a657877be1b5",
+    "source": "/workspace/generated_images/exec-7e5ea389-174e-4dea-a285-a657877be1b5.png",
+    "sha256": "9f74d4018b7b9df06c2605f4ebc52f4c1ac52d9978b40cf99f15927517786845",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:10:50.013087+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Visual pass: still recognition on Daisuke face, no apron straps, no print."
+}

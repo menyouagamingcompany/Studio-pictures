@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1136",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1136.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8f7542dee0f62b69e445a68b9a39691cefeda86ed006d0a1267e38f19afaa61b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-10bbfaa8-4514-4575-b7ed-65ce675af54a",
+  "source_generation_receipt": {
+    "id": "exec-10bbfaa8-4514-4575-b7ed-65ce675af54a",
+    "source": "/workspace/generated_images/exec-10bbfaa8-4514-4575-b7ed-65ce675af54a.png",
+    "sha256": "30bb68ce242d4269d1f582be17ac399ad283c7b99102d3d7584fec7a7ac188b3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:10:50.310911+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Visual pass: single deliberate nod to child, plain grey shirt, folded apron on bench, no print."
+}
