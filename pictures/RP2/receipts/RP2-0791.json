@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0791",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0791.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dc11dafaec5baf28792315498bf4bd9f31ded3f45b9d641d653cd2feebab53e0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bd508abb-7923-4662-aad2-feb5525a9f60",
+  "source_generation_receipt": {
+    "id": "exec-bd508abb-7923-4662-aad2-feb5525a9f60",
+    "source": "/workspace/generated_images/exec-bd508abb-7923-4662-aad2-feb5525a9f60.png",
+    "sha256": "5a9170dc787e265699205c6931c2362156cec21185f07f033593d8d998bb5561",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:08:46.011816+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 43,
+  "verification": "Visual pass: high angle closed-eye seated Shisui with relaxed hands, wash utensils maintained, no print."
+}

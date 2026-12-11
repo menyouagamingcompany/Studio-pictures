@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0790",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0790.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "546403ba8a2961adf06c65e4b88ab02b7c40f31cad1feb817418c1e18278bc10",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-873cf8e1-6b3e-4795-988c-9db563dee831",
+  "source_generation_receipt": {
+    "id": "exec-873cf8e1-6b3e-4795-988c-9db563dee831",
+    "source": "/workspace/generated_images/exec-873cf8e1-6b3e-4795-988c-9db563dee831.png",
+    "sha256": "7453415d338b7622b00c837bc657817343560128690305d13bd5b9e9ac33e032",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:08:45.735858+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 42,
+  "verification": "Visual pass: closed-eye earnest conversation, held wash tools and opaque paper stable, no literal shrine listeners."
+}
