@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0967",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0967.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "69785091a84914af22d7934d4419dd21d1cb69e2b685b54932ac9be03ccdb2a6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a308cadc-3a3f-429c-b07a-feb567e463e2",
+  "source_generation_receipt": {
+    "id": "exec-a308cadc-3a3f-429c-b07a-feb567e463e2",
+    "source": "/workspace/generated_images/exec-a308cadc-3a3f-429c-b07a-feb567e463e2.png",
+    "sha256": "ce52bf24ea9eeb0654b3d00340200a287666acbe33543e6e99b04c23b4fa5a28",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:23:06.995154+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 100,
+  "verification": "Visual pass: cedar memory then present reply and still face, no violence or print;0969 background jars rendered glass rather than clay, continuity note."
+}
