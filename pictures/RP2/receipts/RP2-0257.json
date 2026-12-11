@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0257",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0257.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "e4c5d691e19db3049d5e32985be28be9117ab9a273c0dcf53329053d246337ec",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e0353f78-51b0-4104-acdb-416de75611fb",
+  "source_generation_receipt": {
+    "id": "exec-e0353f78-51b0-4104-acdb-416de75611fb",
+    "path": "/workspace/generated_images/exec-e0353f78-51b0-4104-acdb-416de75611fb.png",
+    "sha256": "520683b795053a7e593ae16aa43c6c01b76d714951c8983bde07cfbc1d2e37dc"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 13,
+  "verified_utc": "2026-12-11T16:54:49.970707+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy inhales, hands on thighs, right red left blue; same costume and room; no text.",
+    "print_free": true
+  }
+}

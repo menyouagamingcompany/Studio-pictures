@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0256",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0256.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "61f348d5420106a52ce8f287133b0e262dac7445881b211047e0df72d7a5b5f0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a5f72d40-dfa2-49ae-bbbd-8bdf987a7f92",
+  "source_generation_receipt": {
+    "id": "exec-a5f72d40-dfa2-49ae-bbbd-8bdf987a7f92",
+    "path": "/workspace/generated_images/exec-a5f72d40-dfa2-49ae-bbbd-8bdf987a7f92.png",
+    "sha256": "be0805b6876bf4f0b1274b40a3479db43e870a1324de6767b0b38f92f364f128"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 12,
+  "verified_utc": "2026-12-11T16:54:49.745309+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Front eye insert: red anatomical right viewer left with one comma; anatomical left blue; no text or blood.",
+    "print_free": true
+  }
+}

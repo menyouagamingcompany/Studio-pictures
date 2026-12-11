@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0258",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0258.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "fc1980ea38363453d8ab871a012b75c1f0b0a48d01ef8903d7de4ceb99c477ad",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8d7e7f87-835a-4bf0-adcf-2c09729880a7",
+  "source_generation_receipt": {
+    "id": "exec-8d7e7f87-835a-4bf0-adcf-2c09729880a7",
+    "path": "/workspace/generated_images/exec-8d7e7f87-835a-4bf0-adcf-2c09729880a7.png",
+    "sha256": "fcd42eb6697ae0ba13a1852994123b071a20b797a0a11aa29ddf23135adcf5aa"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 14,
+  "verified_utc": "2026-12-11T16:54:50.192572+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo gives exhalation instruction with palm down; same table blocking, no text.",
+    "print_free": true
+  }
+}
