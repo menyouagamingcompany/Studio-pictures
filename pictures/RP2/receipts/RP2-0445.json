@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0445",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0445.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c8245ec6f9339888edf60f702f26f9099a051b419a3148aa0de96392dc8824ad",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5f13317e-d398-4f9f-86b0-1371adf06439",
+  "source_generation_receipt": {
+    "id": "exec-5f13317e-d398-4f9f-86b0-1371adf06439",
+    "source": "/workspace/generated_images/exec-5f13317e-d398-4f9f-86b0-1371adf06439.png",
+    "sha256": "aaedb3888582df94b73a5487b7f4757b70e74c4721f3aac98748e48c26f5ebd3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:02:32.535734+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Decoded and dimensions verified; visually reviewed: Pleasant crouched officer portrait dark eyes hand on own knee."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0447",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0447.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f50ac7676aa16080fe0ac3f08f5ba716e9735d21afd5d5e735be5949dc9024ca",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-03d890ea-98c0-4796-beb6-475b566538cd",
+  "source_generation_receipt": {
+    "id": "exec-03d890ea-98c0-4796-beb6-475b566538cd",
+    "source": "/workspace/generated_images/exec-03d890ea-98c0-4796-beb6-475b566538cd.png",
+    "sha256": "edfa82768696c39c047e7f11cb7a4fa05752d394d16c9a5799f6d820e97fe967",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:02:33.019967+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 16,
+  "verification": "Decoded and dimensions verified; visually reviewed: Child terse herbs reply blue eyes visible cord tucked carving."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0446",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0446.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f6e1a6b9841d9dc570bb9a2ffb35cc95946c0a84238e8a00ab846d73c549a33a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1575d51e-9203-4da0-acd0-149ffd715071",
+  "source_generation_receipt": {
+    "id": "exec-1575d51e-9203-4da0-acd0-149ffd715071",
+    "source": "/workspace/generated_images/exec-1575d51e-9203-4da0-acd0-149ffd715071.png",
+    "sha256": "ce481653797df3f6cb89106b7268603207036421d1a8893039b2a08539f29337",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:02:32.776307+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer asking question dark eyes no touch same blocking."
+}

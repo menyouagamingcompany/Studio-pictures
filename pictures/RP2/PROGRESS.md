@@ -380,3 +380,6 @@ Scope D checkpoint: RP2-0353–0364 complete including 0354 k1–k3; 15 JPEGs an
 DONE RP2-0442 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 11
 DONE RP2-0443 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 12
 DONE RP2-0444 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 13
+DONE RP2-0445 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 14
+DONE RP2-0446 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 15
+DONE RP2-0447 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 16
