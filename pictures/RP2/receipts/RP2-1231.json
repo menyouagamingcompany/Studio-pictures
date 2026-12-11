@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1231",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1231.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "85d75cea2147d11092af8890049164a7d7eab09ed5128db780ab4bc0f8305680",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6188170b-4bc8-4f7a-9b73-03b3f87d9d09",
+  "source_generation_receipt": {
+    "id": "exec-6188170b-4bc8-4f7a-9b73-03b3f87d9d09",
+    "source": "/workspace/generated_images/exec-6188170b-4bc8-4f7a-9b73-03b3f87d9d09.png",
+    "sha256": "28c40f63d8f055f8d8e8b7cdc9923c244cd0225ee31dc8e4845f33723c2871c9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:11:27.734558+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Visual pass: sustained silence two-shot, women seated unchanged and cups, approved kitchen night, no print."
+}

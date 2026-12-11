@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1233",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1233.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5e36faa5f6e6a61bc9513c12f164b6411bd4e66855f53ad55d7af52899618c6c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f238491a-f040-4013-bb5f-9d3abe3d212f",
+  "source_generation_receipt": {
+    "id": "exec-f238491a-f040-4013-bb5f-9d3abe3d212f",
+    "source": "/workspace/generated_images/exec-f238491a-f040-4013-bb5f-9d3abe3d212f.png",
+    "sha256": "2f1f3c3d593d00f0f1485fe92f5e58189bbdd2d40df0ae7150342ff1549fe1b7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:12:57.372432+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 27,
+  "verification": "Visual pass: guarded regret in Kiyo tight profile, correct identity and warm kitchen, no print."
+}

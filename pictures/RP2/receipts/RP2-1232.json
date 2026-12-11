@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1232",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1232.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ffa39fff698ac425494673434e68757be968533b01ee279cb7e83ee57f93ca21",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0e96f249-af74-4cb2-ae6c-80796f4e81af",
+  "source_generation_receipt": {
+    "id": "exec-0e96f249-af74-4cb2-ae6c-80796f4e81af",
+    "source": "/workspace/generated_images/exec-0e96f249-af74-4cb2-ae6c-80796f4e81af.png",
+    "sha256": "6337974ddea8e982d01bb29c0fe6379e4dfbeeb48dbadc136c736b0190e6c7e1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:12:13.451864+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Visual pass: Kiyo admits folding corner, lowered gaze and still hands, present night table, no print."
+}
