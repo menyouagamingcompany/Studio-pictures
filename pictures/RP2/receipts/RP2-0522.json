@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0522",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0522.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6702ed3572915ce6112b201f7c134641a6b2591676f96abf008523202e97b594",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3360a12d-cd0c-4e9d-9d74-40cb01260706",
+  "source_generation_receipt": {
+    "id": "exec-3360a12d-cd0c-4e9d-9d74-40cb01260706",
+    "source": "/workspace/generated_images/exec-3360a12d-cd0c-4e9d-9d74-40cb01260706.png",
+    "sha256": "c110aac0d0f4f4f20721d039da551359f399b0f8fe8a8e15f965c2ed85f8a11a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:16:43.580624+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 110,
+  "verification": "Decoded and dimensions verified; visually reviewed: Return same room held closed scissors right hand before setting down."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0520",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0520.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "82522581591232326e4428531da84e84b902b8411db1b88558a4ec6369226493",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-21bc5576-2d49-46bf-87d1-92c1e4b585ee",
+  "source_generation_receipt": {
+    "id": "exec-21bc5576-2d49-46bf-87d1-92c1e4b585ee",
+    "source": "/workspace/generated_images/exec-21bc5576-2d49-46bf-87d1-92c1e4b585ee.png",
+    "sha256": "4cfa4724efdcccc5d566ff81d3b3e0cfd3d0fceec5a88c69c62f7f5baaa53b61",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:16:43.131317+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 108,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo says families counted flat delivery normal eyes."
+}

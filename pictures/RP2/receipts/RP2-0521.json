@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0521",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0521.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "be3ac8051a2606d407439723134aea709fc04379b0c3badad99c98e54ad86df8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3de93e81-8e8d-495b-b404-2d7d6a66693a",
+  "source_generation_receipt": {
+    "id": "exec-3de93e81-8e8d-495b-b404-2d7d6a66693a",
+    "source": "/workspace/generated_images/exec-3de93e81-8e8d-495b-b404-2d7d6a66693a.png",
+    "sha256": "f98b33784bf0421077ad3b80c838513e6b115ea384771cba7e8b4ddfdadce73f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:16:43.346920+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 109,
+  "verification": "Decoded and dimensions verified; visually reviewed: Blue-violet illustrative shrine night cutaway backs of adult silhouettes no present arrival."
+}
