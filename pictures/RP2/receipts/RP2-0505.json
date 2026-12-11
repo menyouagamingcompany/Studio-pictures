@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0505",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0505.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e820335796da40f4e86a1b8c85ed309f5976fbb02f4e34d4126a79fbca84e889",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4baae748-7506-4198-918b-903214e0e266",
+  "source_generation_receipt": {
+    "id": "exec-4baae748-7506-4198-918b-903214e0e266",
+    "source": "/workspace/generated_images/exec-4baae748-7506-4198-918b-903214e0e266.png",
+    "sha256": "1b5d84944c378e84b8ec1be21774e14489d1db8ea7f84be0ee91640a840bb826",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:01:36.825592+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 92,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer stands dark eyes says straight home no contact."
+}

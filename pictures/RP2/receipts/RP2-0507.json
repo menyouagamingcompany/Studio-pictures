@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0507",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0507.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ac24ac8d96e96da146ab0c8f8d0b9354668cdd612b33b26162b8cc5477061ed7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-93a5dc69-2c5c-4434-8ae4-cd76e18027c5",
+  "source_generation_receipt": {
+    "id": "exec-93a5dc69-2c5c-4434-8ae4-cd76e18027c5",
+    "source": "/workspace/generated_images/exec-93a5dc69-2c5c-4434-8ae4-cd76e18027c5.png",
+    "sha256": "e29ce1a0f69a53796df76a12aaaf9102f39d1c8ba97126f52bdc672ada2a6a25",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:01:37.202104+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 94,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sandals walking normal stride basket empty no running."
+}

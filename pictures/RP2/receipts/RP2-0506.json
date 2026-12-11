@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0506",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0506.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b9fdb0eb25d35f97135f6742cfaac9e65a37cb1449838861c35797b6b9dee23c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0eafbf41-6703-4e0d-ba76-dfeaa70ae60d",
+  "source_generation_receipt": {
+    "id": "exec-0eafbf41-6703-4e0d-ba76-dfeaa70ae60d",
+    "source": "/workspace/generated_images/exec-0eafbf41-6703-4e0d-ba76-dfeaa70ae60d.png",
+    "sha256": "9363b8f5c32ec9325d67c530e46e5f20d470418f74295bfd48e8edf528485535",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:01:37.051147+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 93,
+  "verification": "Decoded and dimensions verified; visually reviewed: Wide ordinary walk away empty basket grey gate officer behind."
+}
