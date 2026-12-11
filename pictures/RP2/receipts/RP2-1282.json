@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1282",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1282.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "48c4871af0387fe66cfbeec569adef33ebdc445563e5328ed600580d1e489285",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-61c091dd-57c8-47f8-b463-46166534a5e5",
+  "source_generation_receipt": {
+    "id": "exec-61c091dd-57c8-47f8-b463-46166534a5e5",
+    "source": "/workspace/generated_images/exec-61c091dd-57c8-47f8-b463-46166534a5e5.png",
+    "sha256": "53911468f949d99608bbf3705829c79a2345c33b8f8b3634c7b49d10cca068c0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:56:12.256503+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 83,
+  "verification": "Visual pass: Kiyo sits beside awake boy hands knees, quilt bed away window clear aisle stable dark room no glow print."
+}

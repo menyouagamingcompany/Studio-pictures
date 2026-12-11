@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1284",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1284.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "04692ce439404787ded86dbce9cb2c199f919910dcf8146f620779b8029d416c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f85f6dc8-676b-4320-b46a-12f86e9ceec6",
+  "source_generation_receipt": {
+    "id": "exec-f85f6dc8-676b-4320-b46a-12f86e9ceec6",
+    "source": "/workspace/generated_images/exec-f85f6dc8-676b-4320-b46a-12f86e9ceec6.png",
+    "sha256": "cb4de827828594e764d2668bcf3d857a004ab9b80ddc31d02ba33949102a79e0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:59:28.220407+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 87,
+  "verification": "Visual pass: right palm over hidden seal through quilt, grey collar cord no exposed markings, no glow print."
+}

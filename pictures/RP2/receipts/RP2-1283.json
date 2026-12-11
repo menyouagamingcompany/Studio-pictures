@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1283",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1283.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "644a9de0ef462febe0eca4890ecb4fb157b9bcb31d29aaee1d41929a4da981a3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-147f835e-c2fd-4d8d-8b6e-ceddd427641c",
+  "source_generation_receipt": {
+    "id": "exec-147f835e-c2fd-4d8d-8b6e-ceddd427641c",
+    "source": "/workspace/generated_images/exec-147f835e-c2fd-4d8d-8b6e-ceddd427641c.png",
+    "sha256": "8e1662afaabd4a4c058d42c766b98d3268a82fd575b1f56df3d47d9bc8771432",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:57:15.688979+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 84,
+  "verification": "Visual pass: Kiyo right palm flat on quilt over boy chest, left hand own knee, blue eyes awake correct costume room no visible seal glow print. Motion anchor."
+}

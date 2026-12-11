@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1283",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1283_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2760d439787ed81973752ce19dfdb7e86f07d5a0807c6253e5770eacb1b22307",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7a8c7482-0496-4528-a557-dbbc889daa6f",
+  "source_generation_receipt": {
+    "id": "exec-7a8c7482-0496-4528-a557-dbbc889daa6f",
+    "source": "/workspace/generated_images/exec-7a8c7482-0496-4528-a557-dbbc889daa6f.png",
+    "sha256": "11af499e0a6943b2f77191c59c0b1ddf7bbcbabd10b8159a907e7420f45b0daf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:58:45.421492+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 86,
+  "verification": "Visual pass: right palm settles flat with cloth indentation, hidden seal no glow, exact camera background anatomy costumes scale match base/k1 no print."
+}
