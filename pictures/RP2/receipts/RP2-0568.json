@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0568",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0568.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5178751fbbffabe547fcd2c8e246ea6aadb57b9d737a74d1676c2b053cbd38ab",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ea249e7b-fe83-4890-a993-a113a5bb2f0f",
+  "source_generation_receipt": {
+    "id": "exec-ea249e7b-fe83-4890-a993-a113a5bb2f0f",
+    "source": "/workspace/generated_images/exec-ea249e7b-fe83-4890-a993-a113a5bb2f0f.png",
+    "sha256": "2e3e5d9b0893b8f098b427f08d5a96e63e59d47cfbd1178ec8baf1f4b04691ff",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:41:14.449565+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Decoded and dimensions verified; visually reviewed: Clear healed left-hand insert thumb index middle only."
+}

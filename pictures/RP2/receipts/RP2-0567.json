@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0567",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0567.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "053339fca3e078fe11ec1a631fb98b9842e03f063e484545a61967dd71672a36",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a31d8892-5c67-492d-9f36-3b5fe3bef3ac",
+  "source_generation_receipt": {
+    "id": "exec-a31d8892-5c67-492d-9f36-3b5fe3bef3ac",
+    "source": "/workspace/generated_images/exec-a31d8892-5c67-492d-9f36-3b5fe3bef3ac.png",
+    "sha256": "2ca46cfcdb2829d0f3e1276fb3f5b77de267bbb53d5f34a604e39bc2a36e37a3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:40:13.637027+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke calm look down at Naruto, hands outside crop."
+}
