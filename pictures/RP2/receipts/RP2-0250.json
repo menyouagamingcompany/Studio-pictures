@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0250",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0250.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "480cfac8ce3b8c59ea46c530d5f8099340f8503a78cc3a5678e3dc6315c18658",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2b3e6f64-448c-4f47-a243-9e0c5cc475ca",
+  "source_generation_receipt": {
+    "id": "exec-2b3e6f64-448c-4f47-a243-9e0c5cc475ca",
+    "path": "/workspace/generated_images/exec-2b3e6f64-448c-4f47-a243-9e0c5cc475ca.png",
+    "sha256": "e9cd517ed93bfb30588d518e884d97d060eea115f26f9cf127c31c57a3c60f58"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 5,
+  "verified_utc": "2026-12-11T16:47:28.384878+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "High two-shot of age question; same kneeling blocking and low table, blank labels, no text.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0252",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0252.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "6806b62a41dc43b1ee93583dc7f06f279abd3a63069ff8589fbf30517f5eab5b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1a4c7a38-1397-4423-9dab-d430dd15c68a",
+  "source_generation_receipt": {
+    "id": "exec-1a4c7a38-1397-4423-9dab-d430dd15c68a",
+    "path": "/workspace/generated_images/exec-1a4c7a38-1397-4423-9dab-d430dd15c68a.png",
+    "sha256": "1377652d10b5ca57b1dab647360aaa264b74f96a5239538f5c09d757843b013d"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 7,
+  "verified_utc": "2026-12-11T16:47:28.706381+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo closes both eyes; natural unmarked eyelids, no injury or blood, no text.",
+    "print_free": true
+  }
+}

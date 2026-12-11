@@ -17,3 +17,6 @@ DONE RP2-0005 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-000
 DONE RP2-0006 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0006.json | included ImageGen only | scope A
 DONE RP2-0007 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0007.json | included ImageGen only | scope A
 A generation count through RP2-0007: 8 included calls (7 accepted slots, 1 background correction). Next RP2-0008 base + k1-k3.
+DONE RP2-0250 base | scope C | receipt receipts/RP2-0250.json | verified JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0251 base | scope C | receipt receipts/RP2-0251.json | verified JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0252 base | scope C | receipt receipts/RP2-0252.json | verified JPEG q90 1920x1080 | included ImageGen only

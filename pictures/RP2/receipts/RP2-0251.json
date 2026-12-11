@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0251",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0251.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "5e3792cf059ede76a429af5caf8a491d8096a09af4e4a9d9c37d3086332cb8ae",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8d3d98b8-b844-4015-bf85-5bd7854adcf0",
+  "source_generation_receipt": {
+    "id": "exec-8d3d98b8-b844-4015-bf85-5bd7854adcf0",
+    "path": "/workspace/generated_images/exec-8d3d98b8-b844-4015-bf85-5bd7854adcf0.png",
+    "sha256": "1f86fbcf3a3d30e2a2c7b4dff9f5f7dea9385d979e9ed1dd5604a07b13798673"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 6,
+  "verified_utc": "2026-12-11T16:47:28.552343+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy answers age in profile, pale blue eye and white hair; correct navy costume; no text.",
+    "print_free": true
+  }
+}
