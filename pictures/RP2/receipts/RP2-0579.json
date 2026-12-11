@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0579",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0579.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2d1db0ce0b06b40a1d11678056f4ec575f3ec9878797de6e56a36a03f58a4ef1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1bf68a35-c57f-4ed9-8bbd-abf3720ec085",
+  "source_generation_receipt": {
+    "id": "exec-1bf68a35-c57f-4ed9-8bbd-abf3720ec085",
+    "source": "/workspace/generated_images/exec-1bf68a35-c57f-4ed9-8bbd-abf3720ec085.png",
+    "sha256": "5b68360a5a6b00d39d11694cb2bc3a8cddeee0c9681b9f4923f99bd4128d2ef9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:54:47.086923+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 57,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sachi listens as though his news matters."
+}

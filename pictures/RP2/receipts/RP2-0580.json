@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0580",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0580.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e15dbf62ab0e8815e7c06d226681ff97a4288a2e6f006bb796a743bb89343df7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-207c893b-9219-41ba-a481-5e45f18dddf8",
+  "source_generation_receipt": {
+    "id": "exec-207c893b-9219-41ba-a481-5e45f18dddf8",
+    "source": "/workspace/generated_images/exec-207c893b-9219-41ba-a481-5e45f18dddf8.png",
+    "sha256": "a08a7d5c5a151271001d3873caa94916be0c9b9e672ad48deaa93f9949b48e31",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:54:47.485834+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke seriously debates strongest Hokage with Naruto."
+}
