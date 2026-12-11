@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0550",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0550.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c7439c840501914c903d21b56172afe8ff607d2c7b7f4f17c67becb668698ec5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c4227eeb-8853-46ad-ade0-5a7fa0d9691f",
+  "source_generation_receipt": {
+    "id": "exec-c4227eeb-8853-46ad-ade0-5a7fa0d9691f",
+    "source": "/workspace/generated_images/exec-c4227eeb-8853-46ad-ade0-5a7fa0d9691f.png",
+    "sha256": "b13be05322846e7bbad30013dfd534228621c9122ade890f26b4ec0f0d5063bd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:16:08.805453+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Decoded and dimensions verified; visually reviewed: Naruto cautiously repeats invitation, still seated."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0551",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0551.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "aba9add20bc420adcf3e76859816b10fa02e038a0a705fd7caf854f19a404e22",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7d1ebf9f-446d-4de3-a3f8-1f9f09885f03",
+  "source_generation_receipt": {
+    "id": "exec-7d1ebf9f-446d-4de3-a3f8-1f9f09885f03",
+    "source": "/workspace/generated_images/exec-7d1ebf9f-446d-4de3-a3f8-1f9f09885f03.png",
+    "sha256": "f0f259ab5c622df38437b656050bd9b1741fd61df938639ba8e57c72a04b06d1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:16:09.240485+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Decoded and dimensions verified; visually reviewed: Seated Rimuru calmly explains too much rice."
+}
