@@ -12,3 +12,7 @@
 {"attempt": 12, "slot": "RP2-1220", "source": "/workspace/generated_images/exec-57c5997d-da53-475e-886e-bf259ae5f508.png", "status": "accepted", "included_imagegen_only": true}
 {"attempt": 13, "slot": "RP2-1221", "source": "/workspace/generated_images/exec-bc8110fe-ac84-4e59-9df7-44d12b98f863.png", "status": "superseded", "reason": "Women at table must remain present; tighter crop correction removes erroneously empty visible table", "included_imagegen_only": true}
 {"attempt": 14, "slot": "RP2-1221", "source": "/workspace/generated_images/exec-41f8d820-dcbb-45e9-b1b0-89f3ebcae6a1.png", "status": "accepted", "included_imagegen_only": true}
+{"attempt": 15, "slot": "RP2-1222", "source": "/workspace/generated_images/exec-82580ef5-82a6-43ca-8b13-9e90dd64b107.png", "status": "superseded", "reason": "Reference apron reappeared on foreground adult; corrected to plain grey shirt", "included_imagegen_only": true}
+{"attempt": 16, "slot": "RP2-1222", "source": "/workspace/generated_images/exec-71934aa7-9a63-42ee-9f28-864a6202a676.png", "status": "accepted", "included_imagegen_only": true}
+{"attempt": 17, "slot": "RP2-1223", "source": "/workspace/generated_images/exec-b17d5af5-5f2a-402b-bd25-799a68a243e7.png", "status": "accepted", "included_imagegen_only": true}
+{"attempt": 18, "slot": "RP2-1224", "source": "/workspace/generated_images/exec-830a75e4-83f9-4c68-8222-43a615afff09.png", "status": "accepted", "included_imagegen_only": true}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1224",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1224.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9ebd2aaae4d0881117d4da6b9ea643d53902856fa2dbffb447d6f03ff2c2028d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-830a75e4-83f9-4c68-8222-43a615afff09",
+  "source_generation_receipt": {
+    "id": "exec-830a75e4-83f9-4c68-8222-43a615afff09",
+    "source": "/workspace/generated_images/exec-830a75e4-83f9-4c68-8222-43a615afff09.png",
+    "sha256": "61a8efa44f867395e9927f3920cc3fa1baef2670241c2eb74c9dfcb9b1b8b0a2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:06:09.464066+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Visual pass: Kiyo speaks carefully to Sachi at low table, cup and shelf lantern, approved identities, no print."
+}

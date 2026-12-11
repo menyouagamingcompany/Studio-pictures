@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1222",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1222.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "35e190b614be12844971ac04adfd1e4e0ac55b8433400809b36268253502279f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-71934aa7-9a63-42ee-9f28-864a6202a676",
+  "source_generation_receipt": {
+    "id": "exec-71934aa7-9a63-42ee-9f28-864a6202a676",
+    "source": "/workspace/generated_images/exec-71934aa7-9a63-42ee-9f28-864a6202a676.png",
+    "sha256": "7ccb38c018f3ea4f68ee298e5115ea6431df95e2b3b4eec698b1b0d1a21c3dea",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:04:28.310315+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 16,
+  "verification": "Visual pass: boy slowly stacks dishes, watchful eyes, hidden sparrow, corrected plain grey adult shirt no straps, no print."
+}

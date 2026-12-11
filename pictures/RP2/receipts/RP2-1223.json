@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1223",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1223.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "390e7d93fec26cac76e7d749ba8fbdf26eef57c6554868ccf4f3217f6916180a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b17d5af5-5f2a-402b-bd25-799a68a243e7",
+  "source_generation_receipt": {
+    "id": "exec-b17d5af5-5f2a-402b-bd25-799a68a243e7",
+    "source": "/workspace/generated_images/exec-b17d5af5-5f2a-402b-bd25-799a68a243e7.png",
+    "sha256": "b2b4d8e15a0e68289c88ebbd12e5742a02df8314dfcd3595fc4ef190525b57b9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:05:21.996472+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 17,
+  "verification": "Visual pass: boy listens from sink, Kiyo and Sachi remain seated with cups at cleared table, reference identities and night kitchen, no print."
+}
