@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0692",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0692.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "82de19edb632d90f5222e0c95540c8c69b18c218340498099bb419cabbd4acec",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-62df0fb1-1db5-4902-97c1-70237e46fb2d",
+  "source_generation_receipt": {
+    "id": "exec-62df0fb1-1db5-4902-97c1-70237e46fb2d",
+    "source": "/workspace/generated_images/exec-62df0fb1-1db5-4902-97c1-70237e46fb2d.png",
+    "sha256": "0455073a1967601479e98648110da3c30d31cae381a374b128c99d3b6c62a651",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:05:42.888950+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Visually reviewed: boy blue eyes thoughtful reaction to concealment, no actual disclosure or text."
+}

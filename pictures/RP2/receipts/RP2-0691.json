@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0691",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0691.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b5eb12e714b8d75afd1334b330a7bb52cc32c0c2d5b54143e2c10e1852c656f9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-39433ea7-04f5-4394-a1a1-9e8d7090aebb",
+  "source_generation_receipt": {
+    "id": "exec-39433ea7-04f5-4394-a1a1-9e8d7090aebb",
+    "source": "/workspace/generated_images/exec-39433ea7-04f5-4394-a1a1-9e8d7090aebb.png",
+    "sha256": "e20ad4354780ee935f1d7427d5377d12cd7e8357d5f2e71bd38975c598921e97",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:04:58.322190+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 54,
+  "verification": "Visually reviewed: hypothetical removal discussed in present, no disclosure event, blue eyes boy no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0693",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0693.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ca9dc6b5971ab92100a16411c01a11857c40b9702d7367311d267fdde00901be",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-32ab0a1b-e805-42d3-bf4b-f1931a7f927a",
+  "source_generation_receipt": {
+    "id": "exec-32ab0a1b-e805-42d3-bf4b-f1931a7f927a",
+    "source": "/workspace/generated_images/exec-32ab0a1b-e805-42d3-bf4b-f1931a7f927a.png",
+    "sha256": "2e1412e4b292c097fe945d645784c8732f1edeb3f799a3407a30c74bed8bd1b6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:06:30.468416+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 56,
+  "verification": "Visually reviewed: Kiyo speaks in present, writers and clan head unrevealed, still hands candle, no print."
+}
