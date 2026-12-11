@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0524",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0524.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fbccb489e17a4a8373c46f17c3dd6f627d386e689c1d265086fc1c395c7840df",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-377bec29-2319-48b5-968a-ae299e665253",
+  "source_generation_receipt": {
+    "id": "exec-377bec29-2319-48b5-968a-ae299e665253",
+    "source": "/workspace/generated_images/exec-377bec29-2319-48b5-968a-ae299e665253.png",
+    "sha256": "e21e683a5d3400a678e4ab8cec8774b2ba423dfefa5da4438624e5fc501191af",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:20:10.282890+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 113,
+  "verification": "Decoded and dimensions verified; visually reviewed: Dry admission head portrait no smile. Original112 rejected candle height shrink."
+}

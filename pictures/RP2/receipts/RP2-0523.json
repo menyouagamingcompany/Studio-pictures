@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0523",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0523.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e315e9280d9f05e01785eeee595c2c0822a073b548dcbded4b7e64d25fa8f7a5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-42c65ff9-18c0-4632-a8b0-420e768582ea",
+  "source_generation_receipt": {
+    "id": "exec-42c65ff9-18c0-4632-a8b0-420e768582ea",
+    "source": "/workspace/generated_images/exec-42c65ff9-18c0-4632-a8b0-420e768582ea.png",
+    "sha256": "50d386c3415d733d8c8ba651f8660f7cfa80be9e9996522ab75ed0169c5aeaf1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:20:10.038122+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 111,
+  "verification": "Decoded and dimensions verified; visually reviewed: Exact scissors set-down cue same candle and table."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0525",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0525.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e3f0b330c0ae76998ccfd17376799c8ca89c2af4571202edbd88eaf33d9e7bf8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-19a50c96-eaad-4adc-8c62-6db4aa547e39",
+  "source_generation_receipt": {
+    "id": "exec-19a50c96-eaad-4adc-8c62-6db4aa547e39",
+    "source": "/workspace/generated_images/exec-19a50c96-eaad-4adc-8c62-6db4aa547e39.png",
+    "sha256": "8adde66fc401962c0c5bae1089c65689f8b4ab3402efd66e1654db1b079e3e47",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:20:10.485698+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 114,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo folded hands scissors down candle unchanged reflecting ordinary gate book."
+}

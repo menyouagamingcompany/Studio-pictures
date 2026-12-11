@@ -475,3 +475,6 @@ DONE RP2-0521 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0522 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 110
 
 SCOPE D VERIFIED COMPLETE 2026-12-11T20:16:19.796193+00:00: RP2-0353–0431 inclusive, 79 bases + 7 exact cels = 86 remote-readback JPEGs and matching receipts. Decode, 1920x1080, q90 quantization, SHA-256 and original source hashes PASS at 3759c91c930c0ec1ed280f6b18975d997cc02aa2. Audit: receipts/SCOPE_D_AUDIT_20261211.json; generation inventory: receipts/SCOPE_D_GENERATIONS_20261211.json. 102 included tool calls, 100 originals (86 accepted + 14 correction sources), two unsaved failed calls; no credits/paid fallback. Next missing slot NONE in D. No known unresolved continuity blocker. Scope stops before 0432; other workers preserved.
+DONE RP2-0523 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 111
+DONE RP2-0524 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 113
+DONE RP2-0525 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 114
