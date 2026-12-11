@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1315",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1315.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "75b7b606b7e863f612eabc6a93e329a39131894e8ae1633489fdc4496c0cd57d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d1eb2b0e-f320-4ea5-8f06-5f4b07a38d94",
+  "source_generation_receipt": {
+    "id": "exec-d1eb2b0e-f320-4ea5-8f06-5f4b07a38d94",
+    "source": "/workspace/generated_images/exec-d1eb2b0e-f320-4ea5-8f06-5f4b07a38d94.png",
+    "sha256": "02941d96fa340ca4b3e1da3800353c4af0ccf031c286a6746280535d3dda7cce",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:55:46.745521+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Visual pass: white-haired seven-year-old awake gripping chest; correct right single-tomoe red and left blue eye; grey sleeping clothes; moonlit room; print-free."
+}
