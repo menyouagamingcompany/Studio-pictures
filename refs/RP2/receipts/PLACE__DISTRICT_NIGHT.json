@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__DISTRICT_NIGHT.jpg",
+  "aliases": [
+    "DISTRICT_NIGHT"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-ccca1b9a-ef1c-42bf-bd61-705ad87f776f.png",
+  "saved_utc": "2026-12-11T14:19:41.892857+00:00",
+  "sha256": "37e2d45b6ce26f6e57a7f9c4c17d9cea97e901df7dd4e654ca257df81f9be0aa",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: same district road empty sandal radishes open paper door lamp, deeper interior hidden, no bodies blood. No text/people.",
+  "paid_fallback": false
+}

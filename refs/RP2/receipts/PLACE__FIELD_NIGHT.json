@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__FIELD_NIGHT.jpg",
+  "aliases": [
+    "FIELD_NIGHT"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-1cd0a9cb-1199-4218-accf-9529fc20355a.png",
+  "saved_utc": "2026-12-11T14:19:41.994784+00:00",
+  "sha256": "8cac879bde41b7889a77ce823aad5e9580c7e575282f0c800af09590b7fec69d",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: same north-wall field long grass path forest edge night and matching dawn. No text/people.",
+  "paid_fallback": false
+}

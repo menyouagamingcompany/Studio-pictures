@@ -61,3 +61,6 @@ VERIFIED PLACE__DANZO_ROOM.jpg | included image tool | receipt receipts/PLACE__D
 VERIFIED PLACE__MEMORY_MOTHER.jpg | included image tool | receipt receipts/PLACE__MEMORY_MOTHER.json
 VERIFIED PLACE__NIGHT_ROAD.jpg | included image tool | receipt receipts/PLACE__NIGHT_ROAD.json
 VERIFIED PLACE__UCHIHA_WALL_NIGHT.jpg | included image tool | receipt receipts/PLACE__UCHIHA_WALL_NIGHT.json
+VERIFIED PLACE__DISTRICT_NIGHT.jpg | included image tool | receipt receipts/PLACE__DISTRICT_NIGHT.json
+VERIFIED PLACE__FIELD_NIGHT.jpg | included image tool | receipt receipts/PLACE__FIELD_NIGHT.json
+VERIFIED PLACE__MOON_TITLE.jpg | included image tool | receipt receipts/PLACE__MOON_TITLE.json

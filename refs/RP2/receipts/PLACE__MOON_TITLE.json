@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__MOON_TITLE.jpg",
+  "aliases": [
+    "MOON_TITLE"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-bbc5c491-e328-4829-be2f-a14809445d41.png",
+  "saved_utc": "2026-12-11T14:19:42.062787+00:00",
+  "sha256": "a400d9e536a5ca52ac24923a4e5c7570a94485de0a8a4ab20757d5dcd1c59a72",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: huge pale Moon above matching Uchiha roofs no title lettering. No text/people.",
+  "paid_fallback": false
+}
