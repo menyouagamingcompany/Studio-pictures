@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1380",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1380.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8c4977aee2d0ad32a111830b1fae9116074fc04f30a9d107dcddcf331c77c966",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4d7246f5-e4ed-43fc-b638-12479a5f0b7c",
+  "source_generation_receipt": {
+    "id": "exec-4d7246f5-e4ed-43fc-b638-12479a5f0b7c",
+    "source": "/workspace/generated_images/exec-4d7246f5-e4ed-43fc-b638-12479a5f0b7c.png",
+    "sha256": "1a29e271b38c9ffe6ad2f7fd02e5866708a7971d59547f2028ee0bfce2adad0d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:53:01.634666+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 80,
+  "verification": "Visual pass: single undivided sentry patrol image, plain grey cloak hood toward field, moonlit wall no other figures or print."
+}

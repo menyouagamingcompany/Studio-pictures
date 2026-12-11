@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1378",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1378.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "51495ce5d000cd64ea1a22e38a9ae6c2a378a450fb99df5018bc388e015dca60",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f4e84ad9-60e4-4f42-ae9c-ad3044140eb1",
+  "source_generation_receipt": {
+    "id": "exec-f4e84ad9-60e4-4f42-ae9c-ad3044140eb1",
+    "source": "/workspace/generated_images/exec-f4e84ad9-60e4-4f42-ae9c-ad3044140eb1.png",
+    "sha256": "5752cb6d462f998679fb21e07bd1e04be5f7612a85a5f3fcc60ae80e795fd015",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:50:58.832724+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 77,
+  "verification": "Visual pass: closed barred district gate in rough stone wall, tiled cap ditch moonlight no ground guards or print."
+}
