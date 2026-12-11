@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0642",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0642.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "da4ef19b60ed980fb85a52d1ea9b70c34baf2318dad1fe6b5dc851b5955f1f5d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4575c3f3-d0d7-416a-b4e6-fd261ae7c6a5",
+  "source_generation_receipt": {
+    "id": "exec-4575c3f3-d0d7-416a-b4e6-fd261ae7c6a5",
+    "source": "/workspace/generated_images/exec-4575c3f3-d0d7-416a-b4e6-fd261ae7c6a5.png",
+    "sha256": "d43abe26bc806308b81f4f52a6ad19a5a6a81b2f5103a0fed34c727b59a88c68",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:25:19.070356+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 4,
+  "verification": "Visually reviewed: Kiyo points to oiled paper with single cat low shadow beyond; eye remains asleep; no print."
+}

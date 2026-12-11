@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0641",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0641.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d7174155d207204ed208a0e9441377f913557f05dda6a0fd5ac9084adaf9dab5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c3368f78-176e-481c-a512-5d9d7c330ea9",
+  "source_generation_receipt": {
+    "id": "exec-c3368f78-176e-481c-a512-5d9d7c330ea9",
+    "source": "/workspace/generated_images/exec-c3368f78-176e-481c-a512-5d9d7c330ea9.png",
+    "sha256": "73767181bc676caf717685ce51a49bbf630d51179a5e95ec5ef6fe8c3d574619",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:24:34.198444+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 3,
+  "verification": "Visually reviewed: boy listens with both pale blue eyes, Kiyo asking, consistent room no print."
+}

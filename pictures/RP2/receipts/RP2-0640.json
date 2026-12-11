@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0640",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0640.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "02b4b845425e6604a6098cbd34290a90ffc5ea4dfc8fcd53e925eec6bace8144",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0e564ca4-76a6-4506-b5e4-0767fea1ec67",
+  "source_generation_receipt": {
+    "id": "exec-0e564ca4-76a6-4506-b5e4-0767fea1ec67",
+    "source": "/workspace/generated_images/exec-0e564ca4-76a6-4506-b5e4-0767fea1ec67.png",
+    "sha256": "870d45038c26fdb662df690247475d0bf5a8cd69cb8fad516faf8c69741adeea",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:23:49.363252+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 2,
+  "verification": "Visually reviewed: Kiyo asks quietly, folded still hands, consistent identities, single candle, blank labels."
+}
