@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0470",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0470.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4c58339c80bb138e15bc598eecf64c0cc882fcd936cf12db60c758da704ec3f1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-16086ae8-4cbb-4037-89eb-de8c79e5fadd",
+  "source_generation_receipt": {
+    "id": "exec-16086ae8-4cbb-4037-89eb-de8c79e5fadd",
+    "source": "/workspace/generated_images/exec-16086ae8-4cbb-4037-89eb-de8c79e5fadd.png",
+    "sha256": "a563b1e745edba9af383c19f4c19ae7c6552fd4ae8e4c98193a549a7e83a94a4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:25:49.184329+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 49,
+  "verification": "Decoded and dimensions verified; visually reviewed: Faint violet thought overlay imaginary crack only actual contact unchanged."
+}

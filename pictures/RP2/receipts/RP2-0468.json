@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0468",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0468.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9609d64d62ea951745d7260d9fe6b40ca86dc688eb60967e0ceba46809dae35e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-68db94ea-e9b3-46db-beb5-05bb66cc1ec1",
+  "source_generation_receipt": {
+    "id": "exec-68db94ea-e9b3-46db-beb5-05bb66cc1ec1",
+    "source": "/workspace/generated_images/exec-68db94ea-e9b3-46db-beb5-05bb66cc1ec1.png",
+    "sha256": "89ff498f23349fbb3c2187afa21ec5a875090a1fb96a7a1627b3670f96d57e44",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:25:48.803775+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Decoded and dimensions verified; visually reviewed: Availability only one blank glass window no action contact preserved. Original46 rejected costume/posture drift."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0469",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0469.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "81cd7efeefe69e3b97a5ed71bcebb2265a22ea8b76a1468900ec67caf6ddf40b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4afa90ed-d6a4-4426-894c-8e2e3ff079c4",
+  "source_generation_receipt": {
+    "id": "exec-4afa90ed-d6a4-4426-894c-8e2e3ff079c4",
+    "source": "/workspace/generated_images/exec-4afa90ed-d6a4-4426-894c-8e2e3ff079c4.png",
+    "sha256": "027369fda601be1f47659167a75fd8cc85272d3f6bd07159261f1af05ee003d3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:25:49.038504+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 48,
+  "verification": "Decoded and dimensions verified; visually reviewed: Considering possibility focused blue eyes no power action same contact."
+}
