@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0571",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0571.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "23ecbfbcc5daa225f01008c10194594ab2066c0c73f1a87ef996146ca2d66cfd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cc877a7d-c3e1-4ad2-a9e0-2cda6e423fb7",
+  "source_generation_receipt": {
+    "id": "exec-cc877a7d-c3e1-4ad2-a9e0-2cda6e423fb7",
+    "source": "/workspace/generated_images/exec-cc877a7d-c3e1-4ad2-a9e0-2cda6e423fb7.png",
+    "sha256": "b1138f38e7bffec52d6573f01c6acf5d256056e4ac183bf011efb0a1f9ab50b7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:46:13.877679+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 49,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke dry teasing question about manners."
+}
