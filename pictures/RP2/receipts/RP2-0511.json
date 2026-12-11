@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0511",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0511.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ad5859fd02a660d101cd3dd26b26fb9d0ffb20fc64ec8b2dfa47cbd447a311d9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-947705cb-3c81-471a-b45f-c96f6841a296",
+  "source_generation_receipt": {
+    "id": "exec-947705cb-3c81-471a-b45f-c96f6841a296",
+    "source": "/workspace/generated_images/exec-947705cb-3c81-471a-b45f-c96f6841a296.png",
+    "sha256": "d63d776b539ea479cca4a5d363d4b1909bc22d126edb8075054f8a6b8bf37c41",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:08:28.322492+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 99,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy tells incident next week normal blue eyes Kiyo right reverse shoji."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0513",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0513.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e579eccdb15501c0a73782a7018340ed7ad401e4492d0de7458ccc358dbe9357",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-073c0c34-e30f-4a07-8001-ed5931f12282",
+  "source_generation_receipt": {
+    "id": "exec-073c0c34-e30f-4a07-8001-ed5931f12282",
+    "source": "/workspace/generated_images/exec-073c0c34-e30f-4a07-8001-ed5931f12282.png",
+    "sha256": "ead570cd60379e3119ca9a2f826114d11cb2387a0dd057d7b4f6332f551708b0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:08:28.729263+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 101,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo day finally names Tekka dry delivery hands lap scissors down."
+}

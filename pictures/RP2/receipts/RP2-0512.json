@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0512",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0512.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ca7c051c616f37ed9f0d62245155ecd8a911edbca14d1dda51aaf4dc44305e6b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-de279818-3967-414e-9752-8c76fc78e47a",
+  "source_generation_receipt": {
+    "id": "exec-de279818-3967-414e-9752-8c76fc78e47a",
+    "source": "/workspace/generated_images/exec-de279818-3967-414e-9752-8c76fc78e47a.png",
+    "sha256": "d2e4ae3c84a6184f378041aa6bad1ee34eb522152a1757c3fd26ecd5727ea035",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:08:28.567722+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 100,
+  "verification": "Decoded and dimensions verified; visually reviewed: Long silence overlong candle wick scissors untouched."
+}
