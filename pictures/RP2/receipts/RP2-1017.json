@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1017",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1017.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c8182cceac419016fb66cece29c078d2163290a79dee459eea3642b1b15ff40a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4c374651-017b-4ac7-b8c0-fccd679b15f3",
+  "source_generation_receipt": {
+    "id": "exec-4c374651-017b-4ac7-b8c0-fccd679b15f3",
+    "source": "/workspace/generated_images/exec-4c374651-017b-4ac7-b8c0-fccd679b15f3.png",
+    "sha256": "bfd560ba3c43b43ba441e4002368eba22de4c7ea2c95b314cdcec03f3b74880b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:04:06.753063+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Visual pass: present students report river news, no depicted death or printed note."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1016",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1016.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9338c2e3f86d55e68daa2374c2608c576abd2d6737455f261e528c0a74a7ab89",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-efca781e-2c92-4746-9f2f-a1a1b36f537e",
+  "source_generation_receipt": {
+    "id": "exec-efca781e-2c92-4746-9f2f-a1a1b36f537e",
+    "source": "/workspace/generated_images/exec-efca781e-2c92-4746-9f2f-a1a1b36f537e.png",
+    "sha256": "20c28e008b131166a42bc709dd71a727f67b758b3109424acca264b528f1d5ba",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:03:20.187618+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Visual pass: tinted recognition portrait Shisui alive as memory, approved identity, no injury or print."
+}

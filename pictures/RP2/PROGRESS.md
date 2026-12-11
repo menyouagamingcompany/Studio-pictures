@@ -887,3 +887,5 @@ DONE RP2-0941 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 
 DONE RP2-0942 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 73
 2026-12-11 scope J: RP2-1013–1015 exact bases and receipts verified, empty river cutaway per script. 13 included generations. Next RP2-1016.
+
+2026-12-11 scope J: RP2-1016–1018 exact bases and receipts verified. 16 included generations total. Next RP2-1019.
