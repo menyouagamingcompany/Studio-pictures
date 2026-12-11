@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0554",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0554_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a1bf54214f3ef9ce4543af3f10e759e170b993caf97512598dc5229e8f3e0855",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b38bd02d-4bc2-40d3-a016-306d70fbd82c",
+  "source_generation_receipt": {
+    "id": "exec-b38bd02d-4bc2-40d3-a016-306d70fbd82c",
+    "source": "/workspace/generated_images/exec-b38bd02d-4bc2-40d3-a016-306d70fbd82c.png",
+    "sha256": "d290932943ff151acafb397bd908cdf7dab92a717fd2783941f4c9b4eb45518a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:21:04.557443+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Decoded and dimensions verified; visually reviewed: Cel 1 anchored tree, swing, Rimuru; Naruto grips before leap."
+}

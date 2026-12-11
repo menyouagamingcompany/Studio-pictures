@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0554",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0554.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5002bdc46a712d3c9d9bfa8d2d5f76e1fdae84dc4d5efff48656890a826c54db",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dbdafa80-ff85-4465-864a-8ebabb456972",
+  "source_generation_receipt": {
+    "id": "exec-dbdafa80-ff85-4465-864a-8ebabb456972",
+    "source": "/workspace/generated_images/exec-dbdafa80-ff85-4465-864a-8ebabb456972.png",
+    "sha256": "71cbc009f3c1e2ec15b401cc7383b83b62349b8b1d027ce55fd12eac340cbd7a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:21:23.076569+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Decoded and dimensions verified; visually reviewed: Base dynamic leap and seat impact, no text."
+}

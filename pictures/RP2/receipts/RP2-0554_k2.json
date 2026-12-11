@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0554",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0554_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "887d4821ddc29a56e4fe4fba6cda7e31187e17f7e7e192307b02b329463fc1fb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-25a83ee9-f6e4-4835-b566-190829428ba5",
+  "source_generation_receipt": {
+    "id": "exec-25a83ee9-f6e4-4835-b566-190829428ba5",
+    "source": "/workspace/generated_images/exec-25a83ee9-f6e4-4835-b566-190829428ba5.png",
+    "sha256": "8915cbc0fb64fe4822a9a1984bb03023c4945a20b614ece0b79a1c8bea70fd7b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:21:04.890233+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Decoded and dimensions verified; visually reviewed: Cel 2 Naruto airborne, empty swing recoils; anchored background."
+}

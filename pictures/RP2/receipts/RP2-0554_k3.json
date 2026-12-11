@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0554",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-0554_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "999e92f48f24ba4a66e63fe8bd102f260ceb3c75fc9a01af139aebc33aededf3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-da812fbe-cb61-4d86-bde3-43b179c51f24",
+  "source_generation_receipt": {
+    "id": "exec-da812fbe-cb61-4d86-bde3-43b179c51f24",
+    "source": "/workspace/generated_images/exec-da812fbe-cb61-4d86-bde3-43b179c51f24.png",
+    "sha256": "7690f8778c8b7901f828f90f1bcfd2af26256edb9618c6bd13560533a765b327",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:21:05.241886+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 27,
+  "verification": "Decoded and dimensions verified; visually reviewed: Cel 3 empty seat hits tree, Naruto landed left, camera anchored."
+}
