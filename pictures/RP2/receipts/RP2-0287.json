@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0287",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0287.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "55aa48324730560675b627e1882023f2bb2a04ea6434dc1ee8e538a15e9ef82e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-61db2efa-5d72-407e-9f97-d711322ec0c6",
+  "source_generation_receipt": {
+    "id": "exec-61db2efa-5d72-407e-9f97-d711322ec0c6",
+    "path": "/workspace/generated_images/exec-61db2efa-5d72-407e-9f97-d711322ec0c6.png",
+    "sha256": "0e8965f4c69ac7d14e372efe9a1fbf024fec513d728d96b28a3282953c722ddb"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 46,
+  "verified_utc": "2026-12-11T17:24:15.515064+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy asks name, pale blue eyes and white hair, basket handle in hand, no text.",
+    "print_free": true
+  }
+}

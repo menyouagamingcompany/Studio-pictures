@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0286",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0286.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "5f7732449aec43103e3994eeb2a50432e760076127804000a46cba1fffcdb329",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d7d0d731-b916-459d-ab01-6a8b471a2cb6",
+  "source_generation_receipt": {
+    "id": "exec-d7d0d731-b916-459d-ab01-6a8b471a2cb6",
+    "path": "/workspace/generated_images/exec-d7d0d731-b916-459d-ab01-6a8b471a2cb6.png",
+    "sha256": "f07953e26dd9652db8b26f02ee972ae2f47fc6ff28203d67a88d46c76f1d8872"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 45,
+  "verified_utc": "2026-12-11T17:24:15.190313+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy turns up from stone step at entrance, sandals fastened, empty basket; no text.",
+    "print_free": true
+  }
+}

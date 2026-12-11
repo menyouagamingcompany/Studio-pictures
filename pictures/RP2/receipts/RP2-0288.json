@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0288",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0288.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "d7226801591700f5fa22aa453cdac2869ee4d6215735c9cdbb043dc79a72c6ab",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-80f1e820-71f0-471d-915e-59217ba12956",
+  "source_generation_receipt": {
+    "id": "exec-80f1e820-71f0-471d-915e-59217ba12956",
+    "path": "/workspace/generated_images/exec-80f1e820-71f0-471d-915e-59217ba12956.png",
+    "sha256": "aa977d188bbaad4c730f2a9a36aff5246bb7f24d98578117fd1140de1157194e"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 47,
+  "verified_utc": "2026-12-11T17:24:15.836391+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo looks down from raised step, hand at doorframe, correct daytime identity and exterior sign; no text.",
+    "print_free": true
+  }
+}
