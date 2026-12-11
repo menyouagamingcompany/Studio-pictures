@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0585",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0585.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "119fa1747ff607b2554712e3487e4b27b9803a90dbe88ea1ad87db64476421ce",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-af9ff85c-7610-4415-8068-3cee014f43d4",
+  "source_generation_receipt": {
+    "id": "exec-af9ff85c-7610-4415-8068-3cee014f43d4",
+    "source": "/workspace/generated_images/exec-af9ff85c-7610-4415-8068-3cee014f43d4.png",
+    "sha256": "4bdec75c581e275415023912ad177331bced72730c13c9f602b58937871dac48",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:01:49.391300+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 63,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sachi gives Thursday answer, doorway open."
+}
