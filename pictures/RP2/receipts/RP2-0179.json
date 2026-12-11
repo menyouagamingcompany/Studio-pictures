@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0179",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0179.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5edff0ab62dad407dac5602f95ff40344e8d257d9a0c3033d4b71e26f97d19af",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dee2b997-3cea-4fec-aad2-a3442925defe",
+  "source_generation_receipt": {
+    "id": "exec-dee2b997-3cea-4fec-aad2-a3442925defe",
+    "source": "/workspace/generated_images/exec-dee2b997-3cea-4fec-aad2-a3442925defe.png",
+    "sha256": "43313cee3d7e0b395b5bb15a545fff9f5be4a56716b205bd8e56012dcc518796",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:36:46.457790+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy cautious reply close angle correct eyes hair screen candle, no text."
+}

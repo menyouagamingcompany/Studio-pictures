@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0178",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0178.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b9feda7685ffede299309378955b3a605f9b68ba2691a4f74edaedebc2b78c47",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7c2615e9-4931-4ac3-8b59-708284b221a5",
+  "source_generation_receipt": {
+    "id": "exec-7c2615e9-4931-4ac3-8b59-708284b221a5",
+    "source": "/workspace/generated_images/exec-7c2615e9-4931-4ac3-8b59-708284b221a5.png",
+    "sha256": "5c269bf7ac114a2579175dff5c387b7d38587b9af7b60524d266c1aad51e0a13",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:36:12.010967+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 64,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy replies one word across table, correct model screen south, no writing."
+}

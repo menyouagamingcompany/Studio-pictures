@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0177",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0177.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f9ba193a884143829cd4336d8650ac583c83792e5357c72c401f671ac57b1ae7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3d2950d0-28d5-49ba-b61a-e58bbf5595a4",
+  "source_generation_receipt": {
+    "id": "exec-3d2950d0-28d5-49ba-b61a-e58bbf5595a4",
+    "source": "/workspace/generated_images/exec-3d2950d0-28d5-49ba-b61a-e58bbf5595a4.png",
+    "sha256": "0db3ff0ec00c8856e4139378081fa42643960aafaee18540960a8c3e945838de",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:35:25.201239+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 63,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo speaks clever/foolish across table. Wrong-height cat removed from crop; original generation 62 exec-3ffabdb5-1730-448a-93fc-074ae561e24c correction 63 counted. No text."
+}
