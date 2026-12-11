@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0282",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0282.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "5a007c7d6c5b2fa368eefd5897705ba3852f2fb09823df7fb67b7f459f560dee",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ed9e450c-b0aa-43b8-9263-6ac4656670ab",
+  "source_generation_receipt": {
+    "id": "exec-ed9e450c-b0aa-43b8-9263-6ac4656670ab",
+    "path": "/workspace/generated_images/exec-ed9e450c-b0aa-43b8-9263-6ac4656670ab.png",
+    "sha256": "65f54b9b18e1e667207e894d05c078b04c113af65d3cfb16cd402318939276f7"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 41,
+  "verified_utc": "2026-12-11T17:18:46.524764+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Soft memory of cadet at herb stall with new plain paper; six-year-old white-haired boy behind counter, no text.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0281",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0281.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "e3777e63f37a8d4c3564d365de19a71f4da90b21a356f681490db86838ea2a2d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ced4021b-a93a-469e-977e-2eea2ece1566",
+  "source_generation_receipt": {
+    "id": "exec-ced4021b-a93a-469e-977e-2eea2ece1566",
+    "path": "/workspace/generated_images/exec-ced4021b-a93a-469e-977e-2eea2ece1566.png",
+    "sha256": "069c330bb46313b95a4cbabcf5e8eca5af7a5cefedda0462824383837271271d"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 40,
+  "verified_utc": "2026-12-11T17:18:46.218961+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Desaturated past-life adult office meeting memory, identity matches sheet, blank papers, no text.",
+    "print_free": true
+  }
+}

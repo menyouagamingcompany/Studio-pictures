@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0280",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0280.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "887f3ba0eab1347e7a399dc77c9997aa2f16b66420af66dcad56b04537a27c9f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e2090601-b399-40b5-8aad-7b13f951bd42",
+  "source_generation_receipt": {
+    "id": "exec-e2090601-b399-40b5-8aad-7b13f951bd42",
+    "path": "/workspace/generated_images/exec-e2090601-b399-40b5-8aad-7b13f951bd42.png",
+    "sha256": "1ad3894354bd078ce6ce8437110d6a5dec5665f2e2ae67959d67ea80bae29844"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 39,
+  "verified_utc": "2026-12-11T17:18:45.882414+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy thoughtfully understands terms, cloth in lap and standing Kiyo at table edge; no text.",
+    "print_free": true
+  }
+}
