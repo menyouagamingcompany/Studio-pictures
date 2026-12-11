@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0789",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0789.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "57c71944cab37688294c879670c27b36de687f30ff90b03e0718fc6e30faa88f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e7e5d9a9-4626-4f82-93d0-0a1836e2984b",
+  "source_generation_receipt": {
+    "id": "exec-e7e5d9a9-4626-4f82-93d0-0a1836e2984b",
+    "source": "/workspace/generated_images/exec-e7e5d9a9-4626-4f82-93d0-0a1836e2984b.png",
+    "sha256": "d6aff1c3bb91f2458a4a0d1424e66314b48dbe16c2c91da40d01cdfa1a363239",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:07:12.306918+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 41,
+  "verification": "Visual pass: personal request with closed eyes, seated position and held bowl/dropper preserved."
+}

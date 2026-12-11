@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0787",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0787.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f7db688e56e52711776521c7383adb04bd9fdd71ad3f731182dac4a83e17a6e6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-04f95b84-ad62-4ab7-b4e1-01a027d97c8b",
+  "source_generation_receipt": {
+    "id": "exec-04f95b84-ad62-4ab7-b4e1-01a027d97c8b",
+    "source": "/workspace/generated_images/exec-04f95b84-ad62-4ab7-b4e1-01a027d97c8b.png",
+    "sha256": "b4664b0be3afbd7f2fd5b59e6ae6901bec80b179340c31bccdbf74f3dd52b83f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:05:44.924865+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Visual pass: blunt Kiyo reply, held dropper and same bowl, face matches approved, opaque paper and no text."
+}
