@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__TEKKA.jpg",
+  "aliases": [
+    "TEKKA"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-4f61277c-1371-42ce-98b0-1d55cf2a00da.png",
+  "saved_utc": "2026-12-11T13:35:18.583854+00:00",
+  "sha256": "b430c05b3e6bf3aede6ec08edd41b18643c4464e1cfc2b1f0cb91af4002d8e46",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against LOOKS: young long-jawed officer fan collar/back armband, separate three-tomoe eye detail. No text.",
+  "paid_fallback": false
+}

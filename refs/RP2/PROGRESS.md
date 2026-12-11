@@ -19,3 +19,6 @@ VERIFIED LOOK__IRUKA.jpg | included image tool | receipt receipts/LOOK__IRUKA.js
 VERIFIED LOOK__CLASS.jpg | included image tool | receipt receipts/LOOK__CLASS.json
 VERIFIED LOOK__ITACHI12.jpg | included image tool | receipt receipts/LOOK__ITACHI12.json
 VERIFIED LOOK__ITACHI_NIGHT.jpg | included image tool | receipt receipts/LOOK__ITACHI_NIGHT.json
+VERIFIED LOOK__SHISUI.jpg | included image tool | receipt receipts/LOOK__SHISUI.json
+VERIFIED LOOK__TEKKA.jpg | included image tool | receipt receipts/LOOK__TEKKA.json
+VERIFIED LOOK__GATE_OFFICER.jpg | included image tool | receipt receipts/LOOK__GATE_OFFICER.json

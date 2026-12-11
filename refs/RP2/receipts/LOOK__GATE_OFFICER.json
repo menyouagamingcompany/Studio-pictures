@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__GATE_OFFICER.jpg",
+  "aliases": [
+    "GATE_OFFICER"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-b0811c07-1511-4a73-870a-d70ad4c949ca.png",
+  "saved_utc": "2026-12-11T13:35:18.653708+00:00",
+  "sha256": "453341ce7d747640f604f2ca978d6f9e69a79dd6d328d3894a15c077fb92d5e3",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against LOOKS: distinct bored middle-aged man same police uniform brush and blank ledger on stand. No text.",
+  "paid_fallback": false
+}
