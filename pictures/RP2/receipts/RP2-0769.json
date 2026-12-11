@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0769",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0769.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "faee36b50dda9fd78a7dbba12ff4f21575999ebe8e67dcfe20f46c63100644ae",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-071d17ce-fb52-4ee2-9d0b-ee719adc59a4",
+  "source_generation_receipt": {
+    "id": "exec-071d17ce-fb52-4ee2-9d0b-ee719adc59a4",
+    "source": "/workspace/generated_images/exec-071d17ce-fb52-4ee2-9d0b-ee719adc59a4.png",
+    "sha256": "8289f171e96e5e47f4863f6589d97e7c7403898e70aa107f274747d252820698",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:51:00.000258+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Visual pass: established one-candle lesson, Kiyo and seated child, one resident cat west shelf, blank labels."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0767",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0767.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0bc6dcbd618f61e6469c420580ef5966bcb0bd8b1a3a546b6bf75583cef8f5b1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-747ab776-4020-47b4-908c-2292caddb5be",
+  "source_generation_receipt": {
+    "id": "exec-747ab776-4020-47b4-908c-2292caddb5be",
+    "source": "/workspace/generated_images/exec-747ab776-4020-47b4-908c-2292caddb5be.png",
+    "sha256": "1919fb092bfbceb2b3085ac95c2aff5d960d30749bae21dd5fc107a4ad1b6aee",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:49:17.379397+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Visual pass: present classroom with pale subjective Sasuke recollection in glass, no future action, blank materials."
+}
