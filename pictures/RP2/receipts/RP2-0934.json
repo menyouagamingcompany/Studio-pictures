@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0934",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0934.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "885ad63edb787dcf5056e5abf583013de2058d665499b765124008ccc94506d5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f75a002c-06f6-46ae-8683-c061e337c230",
+  "source_generation_receipt": {
+    "id": "exec-f75a002c-06f6-46ae-8683-c061e337c230",
+    "source": "/workspace/generated_images/exec-f75a002c-06f6-46ae-8683-c061e337c230.png",
+    "sha256": "00fcb2bd3ba326c258416f08e31d9ed394526806f134a3358217d4e1b21dd90d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:57:56.918399+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Visual pass: arithmetic held in face/hands, later proposal spoken, no actual escape, pestle untouched, no print."
+}
