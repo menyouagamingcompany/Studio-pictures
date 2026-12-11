@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0190",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0190.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2a87baafe31e084eb86690c87171ce2818f0a786ee563bc557c42c7f1ab1ca35",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9bcd0b18-185c-4963-b8be-517f8a09bbaa",
+  "source_generation_receipt": {
+    "id": "exec-9bcd0b18-185c-4963-b8be-517f8a09bbaa",
+    "source": "/workspace/generated_images/exec-9bcd0b18-185c-4963-b8be-517f8a09bbaa.png",
+    "sha256": "0c69953c4b837760fee610612cbc9f0033fb770a640605d920910f12c952f73f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:45:30.301626+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 77,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo focused attentive look mouth closed same identity north jars no text."
+}

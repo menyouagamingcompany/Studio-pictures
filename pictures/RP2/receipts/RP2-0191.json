@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0191",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0191.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3e7372c1c78693338ca2eeec47a7d2e7d9c01335cbac1566f471f86a0e6c06d0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b9f82416-60fe-4e4d-bce9-06678e087a46",
+  "source_generation_receipt": {
+    "id": "exec-b9f82416-60fe-4e4d-bce9-06678e087a46",
+    "source": "/workspace/generated_images/exec-b9f82416-60fe-4e4d-bce9-06678e087a46.png",
+    "sha256": "119dd4f8411190b987d113cf93cdeeef21cabbce4eea2a596c07b73a60a137aa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:46:26.034323+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 78,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo explains safe gate book small open palm, correct table model north jars candle no text."
+}

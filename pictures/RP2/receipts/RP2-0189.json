@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0189",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0189.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7252986aa4dc8a4e708880f05c4c2cc25c295c98bdf847d8f514c5da26d2a0d8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7d375ae0-7d0d-4d63-b2de-88eccc969598",
+  "source_generation_receipt": {
+    "id": "exec-7d375ae0-7d0d-4d63-b2de-88eccc969598",
+    "source": "/workspace/generated_images/exec-7d375ae0-7d0d-4d63-b2de-88eccc969598.png",
+    "sha256": "ed5b009f6ba29982fb485a51b6fa507d2cb8e5fc855c938e4eb694195899bc1f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:44:50.585210+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 76,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy says every seventh day concerned; medallion corrected hidden. Original generation75 exec-ceba4d3e-7306-4e49-873d-5768359e0d23 correction76 counted, no text."
+}
