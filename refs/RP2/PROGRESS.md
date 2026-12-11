@@ -58,3 +58,6 @@ VERIFIED PLACE__FOREST_STUMP.jpg | included image tool | receipt receipts/PLACE_
 VERIFIED PLACE__NAKA_SHRINE_NIGHT.jpg | included image tool | receipt receipts/PLACE__NAKA_SHRINE_NIGHT.json
 VERIFIED PLACE__HOKAGE_TOWER.jpg | included image tool | receipt receipts/PLACE__HOKAGE_TOWER.json
 VERIFIED PLACE__DANZO_ROOM.jpg | included image tool | receipt receipts/PLACE__DANZO_ROOM.json
+VERIFIED PLACE__MEMORY_MOTHER.jpg | included image tool | receipt receipts/PLACE__MEMORY_MOTHER.json
+VERIFIED PLACE__NIGHT_ROAD.jpg | included image tool | receipt receipts/PLACE__NIGHT_ROAD.json
+VERIFIED PLACE__UCHIHA_WALL_NIGHT.jpg | included image tool | receipt receipts/PLACE__UCHIHA_WALL_NIGHT.json

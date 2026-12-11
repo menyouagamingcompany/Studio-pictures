@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__UCHIHA_WALL_NIGHT.jpg",
+  "aliases": [
+    "UCHIHA_WALL_NIGHT"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-63c9d0fa-f4a5-46ed-87cb-0d1f08eed26a.png",
+  "saved_utc": "2026-12-11T14:16:42.975861+00:00",
+  "sha256": "8e0d7d5bc3470bf7966d3afb0323f5b3e0e47ff0ba3d77cab4769b1e297ac3d2",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: same stone wall tile cap ditch, north storehouses inside field outside, moonlit. No text.",
+  "paid_fallback": false
+}

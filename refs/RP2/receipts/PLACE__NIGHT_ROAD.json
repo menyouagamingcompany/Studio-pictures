@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__NIGHT_ROAD.jpg",
+  "aliases": [
+    "NIGHT_ROAD"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-d3883a2d-17ea-4a17-ab85-3ed75172c0a5.png",
+  "saved_utc": "2026-12-11T14:16:42.898439+00:00",
+  "sha256": "a947c997864b213bf9e9c7ceb41f04279996cccbffa597cf3f8f5974fcd65655",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: same village corner lamp ordinary houses dark moonlit road, empty. No text.",
+  "paid_fallback": false
+}
