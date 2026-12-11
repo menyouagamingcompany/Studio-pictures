@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1151",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1151.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cc809275af1cfc9d30e320e39ab2eeb14f26d610b3bbd6dbc815b106587bb581",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-586dd3c5-bb75-4d3f-a888-b7f0912c8fa5",
+  "source_generation_receipt": {
+    "id": "exec-586dd3c5-bb75-4d3f-a888-b7f0912c8fa5",
+    "source": "/workspace/generated_images/exec-586dd3c5-bb75-4d3f-a888-b7f0912c8fa5.png",
+    "sha256": "026ebea27067d70344b7e91dfe3772e747451ae29b87424e6d54eb2990206566",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:24:43.897752+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 41,
+  "verification": "Visual pass: last police on upper shrine steps entering calmly, approved uniform backs, early evening no print."
+}

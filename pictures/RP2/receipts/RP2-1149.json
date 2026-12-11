@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1149",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1149.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "73c6bfad0a10efc57d58b7f688163ac550c32ef10b17f9576b2d18b606b4dc61",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-28de9bb9-4c56-4a08-8684-12fe6f57beb5",
+  "source_generation_receipt": {
+    "id": "exec-28de9bb9-4c56-4a08-8684-12fe6f57beb5",
+    "source": "/workspace/generated_images/exec-28de9bb9-4c56-4a08-8684-12fe6f57beb5.png",
+    "sha256": "3068e4443f9595fcdedeaeeee03ffdaae831018f3615db90b49ea041459582e4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:23:54.678810+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Visual pass: ordinary residents and shopkeeper lighting lantern, early evening approved road, no print."
+}
