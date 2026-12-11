@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0683",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0683.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "833307ecc0d48991dc25053c6300bb01f54e18e868a3bc5b2039123f5912b629",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-24c30481-2fe8-463b-b093-6d74331c4842",
+  "source_generation_receipt": {
+    "id": "exec-24c30481-2fe8-463b-b093-6d74331c4842",
+    "source": "/workspace/generated_images/exec-24c30481-2fe8-463b-b093-6d74331c4842.png",
+    "sha256": "58af6d343c0069cb3d672fc5b0a9115057a5eff3bf64b55b08600acc619178da",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:58:24.911067+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Visually reviewed: single taut red stitch puckers cloth in young steady hands, face absent, no lettering."
+}

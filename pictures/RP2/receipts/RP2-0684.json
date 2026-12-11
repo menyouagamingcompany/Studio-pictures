@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0684",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0684.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "de93af83bcf85fa660f55423eb47e9c240cbf9dc9d49d149e0afd24fba4bfe0f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d6adfb87-7184-4024-be1d-facaa7d0563a",
+  "source_generation_receipt": {
+    "id": "exec-d6adfb87-7184-4024-be1d-facaa7d0563a",
+    "source": "/workspace/generated_images/exec-d6adfb87-7184-4024-be1d-facaa7d0563a.png",
+    "sha256": "dd0b0c1a3268f50f769f4b9696f554b2dcc076344b030c8433fb9e75b0518f11",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:59:12.941966+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Visually reviewed: smaller black-haired daughter rear-only stitching, younger Kiyo observes, private sepia memory."
+}

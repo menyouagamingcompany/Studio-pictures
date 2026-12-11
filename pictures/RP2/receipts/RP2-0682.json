@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0682",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0682.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "44e60583a540d28f93985520648ab506fd5e88bf0aa264d9410634a84a23670d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9d741d85-1a5f-45b5-8c16-442bf8b23d55",
+  "source_generation_receipt": {
+    "id": "exec-9d741d85-1a5f-45b5-8c16-442bf8b23d55",
+    "source": "/workspace/generated_images/exec-9d741d85-1a5f-45b5-8c16-442bf8b23d55.png",
+    "sha256": "7750bbbfff2a952407b6b41f13718065febb92583098d5037a08b3f5d58fb506",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:57:43.323228+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Visually reviewed: lamp-lit private memory daughter back only, red stitching no readable lettering or teacher."
+}
