@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0330",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0330.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "ca90cb31ce22d6d93a5a1b47b163421f3627ba489cff90dbb6b7ad4939c9c191",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7ce871f4-1953-4cf7-95d4-e5ccd9cee4be",
+  "source_generation_receipt": {
+    "id": "exec-7ce871f4-1953-4cf7-95d4-e5ccd9cee4be",
+    "path": "/workspace/generated_images/exec-7ce871f4-1953-4cf7-95d4-e5ccd9cee4be.png",
+    "sha256": "e903abfabd2d26fae71dada2b8189b733de46cc6c48368e4197721c0497a3ddb"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 95,
+  "verified_utc": "2026-12-11T18:10:34.498303+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy sits on same stump with seal kept hidden under closed shirt, blue eyes, no early effect or text.",
+    "print_free": true
+  }
+}

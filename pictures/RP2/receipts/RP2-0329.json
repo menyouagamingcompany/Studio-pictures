@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0329",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0329.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "1ab5e6c596719130d84c9046982886951b963cab9aa55b71d00cfc2c919e2a5f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b5eae13b-bbad-4bbf-bb2f-f15367a25d0d",
+  "source_generation_receipt": {
+    "id": "exec-b5eae13b-bbad-4bbf-bb2f-f15367a25d0d",
+    "path": "/workspace/generated_images/exec-b5eae13b-bbad-4bbf-bb2f-f15367a25d0d.png",
+    "sha256": "455873dcb49cf15ea57aa63b0aade308f5fcbac594103ebb53c755cc7d29c714"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 94,
+  "verified_utc": "2026-12-11T18:10:34.163804+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Establish snowy stump forest behind lumber yard with boy practicing, human only; reference puddle and shed, no text.",
+    "print_free": true
+  }
+}

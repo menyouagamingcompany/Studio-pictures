@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0328",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0328.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "60239968c21310b5f436ecb9fe5ae6a62daa55d3a949ecba11ce31eb12e021f3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fc6475d8-ba27-41fb-a405-cf92042c71c1",
+  "source_generation_receipt": {
+    "id": "exec-fc6475d8-ba27-41fb-a405-cf92042c71c1",
+    "path": "/workspace/generated_images/exec-fc6475d8-ba27-41fb-a405-cf92042c71c1.png",
+    "sha256": "6f56809fdf7a79a590b673d019af93cf0444275aaca4d186709c339dca825f63"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 93,
+  "verified_utc": "2026-12-11T18:10:33.833864+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Sage retained observation as one empty pale blue gold window at workshop threshold, right red left blue, no text.",
+    "print_free": true
+  }
+}
