@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0743",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0743.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7bbadf3928d447dac49ce9f1e0e3bf343cb8da793e55f2180184ebe8de7c1385",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-31165837-70a0-4741-801b-6ddc0c54648c",
+  "source_generation_receipt": {
+    "id": "exec-31165837-70a0-4741-801b-6ddc0c54648c",
+    "source": "/workspace/generated_images/exec-31165837-70a0-4741-801b-6ddc0c54648c.png",
+    "sha256": "dd09c31b01a0a0dce30ce7c813a6b4fc3c264006787811dd1b486d7303189953",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:47:52.835103+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 107,
+  "verification": "Visually reviewed: later dry herb visit at approved Kiyo exterior, white hair navy clothes, no wet reset within prior beat."
+}
