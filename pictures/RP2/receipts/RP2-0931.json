@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0931",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0931.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c9b64d340f748e45829c7fc67ce0352a852eb61c19f888a862439f6057ae8eb9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dc967c3f-6923-4743-b883-db68d42673c6",
+  "source_generation_receipt": {
+    "id": "exec-dc967c3f-6923-4743-b883-db68d42673c6",
+    "source": "/workspace/generated_images/exec-dc967c3f-6923-4743-b883-db68d42673c6.png",
+    "sha256": "5f4cad1da64c99211f3b02339f2e7690805cfd7b38a3dee555e59762bcdcc3e4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:55:36.494714+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 62,
+  "verification": "Visual pass: routine memory and Tekka evidence with blank pages, current SAGE one empty pane, no print."
+}
