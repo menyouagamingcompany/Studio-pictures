@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0953",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0953.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d805fecfb9f5d7e73201ab95a3bb3406ec39c0cacb75e38a7a8e8efbd4793c50",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-30b3888f-c6ee-4880-8034-bd2dc7f9b4f6",
+  "source_generation_receipt": {
+    "id": "exec-30b3888f-c6ee-4880-8034-bd2dc7f9b4f6",
+    "source": "/workspace/generated_images/exec-30b3888f-c6ee-4880-8034-bd2dc7f9b4f6.png",
+    "sha256": "8306b00b431d927eade599e81ecef7500b56efda53e60e69b8265af8f1640db2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:12:09.676378+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 85,
+  "verification": "Visual pass: one blank SAGE pane then unspoken thought and grey train-book memory, no confession or print."
+}
