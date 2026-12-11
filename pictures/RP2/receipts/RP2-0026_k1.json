@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0026",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0026_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1a451910848d78a4574c78d56d8bf9eee020a8eb30955b2cf2676a45388e4592",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f1af27ad-f138-4750-82c9-7d0d6a18a80a",
+  "source": "/workspace/generated_images/exec-f1af27ad-f138-4750-82c9-7d0d6a18a80a.png",
+  "source_sha256": "8e12c86005bbf6da64c885fe21bd5282617f69f4a24efa219ce5d8fb37117774",
+  "saved_utc": "2026-12-11T17:14:26.312568+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Cel1 cracking stone chips blue chakra inward, uninjured ankles and locked stance camera background no text.",
+  "paid_fallback": false
+}

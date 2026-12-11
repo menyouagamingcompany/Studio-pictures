@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0026",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0026_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "184c2681fb7d8b6840ddca7ce68d6f40f16bfb2e51c0197790fb82ffb5506b5d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-04a96bf9-a226-4639-8c26-82a771e281f1",
+  "source": "/workspace/generated_images/exec-04a96bf9-a226-4639-8c26-82a771e281f1.png",
+  "source_sha256": "c2a169c82fcaea9a32e71c0f2e5d8757c8e9e8fced0cdbbcacc12eee712f7771",
+  "saved_utc": "2026-12-11T17:14:26.556607+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Cel2 cuffs gone gravel falling, ankles free same stance anatomy clothing camera background, no text or injury.",
+  "paid_fallback": false
+}

@@ -101,3 +101,7 @@ DONE RP2-0282 required slots | scope C | exact-stem receipts verified | JPEG q90
 DONE RP2-0156 | scope B | receipt receipts/RP2-0156.json | JPEG q90 1920x1080 verified | included ImageGen generation 40
 DONE RP2-0157 | scope B | receipt receipts/RP2-0157.json | JPEG q90 1920x1080 verified | included ImageGen generation 41
 DONE RP2-0158 | scope B | receipt receipts/RP2-0158.json | JPEG q90 1920x1080 verified | included ImageGen generation 43
+DONE RP2-0026 base + k1 + k2 | matched stone crack/gravel fall; all slots verified JPEG 1920x1080 q90 and exact receipts | included ImageGen only | scope A
+DONE RP2-0027 base + k1 + k2 + k3 | matched reach/chest lock/lift; all slots verified JPEG 1920x1080 q90 and exact receipts | included ImageGen only | scope A
+DONE RP2-0028 base | verified JPEG 1920x1080 q90 and exact receipt | included ImageGen only | scope A
+A generation count through 0028: 46 calls (43 saved slots, 2 corrections, 1 output moderation block). Next RP2-0029 base.

@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0027",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0027.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e6ef64a42f9be7af98da16fa6951b2b26161bc923f772bf3f5e4996c203c1a54",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-167cb22e-fec9-4f6d-b972-413aa9878660",
+  "source": "/workspace/generated_images/exec-167cb22e-fec9-4f6d-b972-413aa9878660.png",
+  "source_sha256": "90cf95f77b221ba068b02625e812bc8680576956a15ce6217cee4f9f60ed85fd",
+  "saved_utc": "2026-12-11T17:18:36.984433+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Base adult behind child before reach, tucked pendant corrected from rejected exec-3c23ed39-af77-4d58-aa4e-4687e8dd87ce; correction counts, matched gate/gravel and eye state.",
+  "paid_fallback": false
+}
