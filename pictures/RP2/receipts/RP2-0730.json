@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0730",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0730.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a9070992f315cdb7d048953746aae0f0b76eeb436ed8c750c800c7f6c93a7916",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c5b79a0b-baa7-442e-832f-6341f31a730e",
+  "source_generation_receipt": {
+    "id": "exec-c5b79a0b-baa7-442e-832f-6341f31a730e",
+    "source": "/workspace/generated_images/exec-c5b79a0b-baa7-442e-832f-6341f31a730e.png",
+    "sha256": "98e842fa4f01543737a47f4b7300b5488061402b040448c3108ab31ad50a8409",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:36:19.450635+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 93,
+  "verification": "Visually reviewed: high angle closed-eye counting with standing Kiyo table hand, no actual outside figures."
+}

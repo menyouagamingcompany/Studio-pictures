@@ -5,6 +5,12 @@
       "source": "/workspace/generated_images/exec-dfd3d1be-931d-47a9-b378-e783e8510458.png",
       "reason": "red eye wrong anatomical side in profile",
       "replaced_by_generation": 9
+    },
+    {
+      "generation": 95,
+      "source": "/workspace/generated_images/exec-ca597f09-d906-4f39-9fa8-ace0b5904ee5.png",
+      "reason": "boy changed to standing during closed-eye count",
+      "replaced_by_generation": 96
     }
   ]
 }
