@@ -13,3 +13,6 @@ VERIFIED LOOK__DAISUKE.jpg | included image tool | receipt receipts/LOOK__DAISUK
 VERIFIED LOOK__DAISUKE_VEST.jpg | included image tool | receipt receipts/LOOK__DAISUKE_VEST.json
 VERIFIED LOOK__GOAT_DAISUKE.jpg | included image tool | receipt receipts/LOOK__GOAT_DAISUKE.json
 VERIFIED LOOK__NARUTO6.jpg | included image tool | receipt receipts/LOOK__NARUTO6.json
+VERIFIED LOOK__SASUKE7.jpg | included image tool | receipt receipts/LOOK__SASUKE7.json
+VERIFIED LOOK__HINATA7.jpg | included image tool | receipt receipts/LOOK__HINATA7.json
+VERIFIED LOOK__IRUKA.jpg | included image tool | receipt receipts/LOOK__IRUKA.json

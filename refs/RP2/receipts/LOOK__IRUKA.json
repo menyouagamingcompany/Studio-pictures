@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__IRUKA.jpg",
+  "aliases": [
+    "IRUKA"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-d4318ce1-ec0f-48f3-a8b7-40f5f3803232.png",
+  "saved_utc": "2026-12-11T13:29:51.979022+00:00",
+  "sha256": "d715c0663ffa2f1ed951c4750d435ef16e7b6981e07f82d866749ad11dbb05eb",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against LOOKS: high brown ponytail nose scar Leaf headband green vest navy uniform. No text.",
+  "paid_fallback": false
+}
