@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0383",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0383.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "94ccd945c7c67ae3408c4970e0815f0d50833e36388360960a52e4fd86f77060",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b7fbad3a-f6c1-4bf5-a124-299446e85e28",
+  "source_generation_receipt": {
+    "id": "exec-b7fbad3a-f6c1-4bf5-a124-299446e85e28",
+    "path": "/workspace/generated_images/exec-b7fbad3a-f6c1-4bf5-a124-299446e85e28.png",
+    "sha256": "58af02003ae7c3d35d7f9465674739a4c1074761e7dccbfc21a187f9dd3e7422"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 39,
+  "verified_utc": "2026-12-11T19:16:01.314931+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Daisuke speaks without looking up; board and plane continue at lower edge.",
+    "print_free": true
+  }
+}

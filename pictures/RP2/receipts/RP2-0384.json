@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0384",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0384.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "f4ab54c7bd0facb28021d26614dab17872d15726b65c0bd2da877f113cd40abb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-90733a6a-bbae-43cf-b980-7fe491e14875",
+  "source_generation_receipt": {
+    "id": "exec-90733a6a-bbae-43cf-b980-7fe491e14875",
+    "path": "/workspace/generated_images/exec-90733a6a-bbae-43cf-b980-7fe491e14875.png",
+    "sha256": "167c7c5a2e15bb893ed3855c291807a5246fade5e929f303c7d4d82efa949081"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 40,
+  "verified_utc": "2026-12-11T19:16:54.811403+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy calmly states correction at threshold, both blue eyes.",
+    "print_free": true
+  }
+}

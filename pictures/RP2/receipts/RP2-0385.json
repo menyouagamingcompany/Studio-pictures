@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0385",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0385.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "b8f00319579e9aee593e16cd117e5530c7c99c29a6e32d217df9f48c35f79fce",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b5615de9-bdc1-429b-9c91-c8c25fd41bc5",
+  "source_generation_receipt": {
+    "id": "exec-b5615de9-bdc1-429b-9c91-c8c25fd41bc5",
+    "path": "/workspace/generated_images/exec-b5615de9-bdc1-429b-9c91-c8c25fd41bc5.png",
+    "sha256": "50fdcf2cb07234528daf92edf3ba29c1e380f8db8954737616c52595fa7040e6"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 41,
+  "verified_utc": "2026-12-11T19:17:48.604906+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Clear thumb index middle left hand on board; plane still active.",
+    "print_free": true
+  }
+}
