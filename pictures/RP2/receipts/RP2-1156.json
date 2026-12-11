@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1156",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1156.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6952d8a4678c939a50303ca9ebf8781c481c05575d221c8b11a3a5c89848e1f9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-96ceb6a3-df2d-40d1-ac61-2c3146b681b0",
+  "source_generation_receipt": {
+    "id": "exec-96ceb6a3-df2d-40d1-ac61-2c3146b681b0",
+    "source": "/workspace/generated_images/exec-96ceb6a3-df2d-40d1-ac61-2c3146b681b0.png",
+    "sha256": "82c3ced90563dd47c818322433a66af25c2696a46fa50eb65878c00006b65649",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:29:25.990518+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Visual pass: final Kiyo identity dry greeting dark shawl open doorway, no smile or print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1155",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1155.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6b8e7a71af15c50ace5a795831f5b3c769ae27685282303ff24cdb169814a73a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-27b5c634-2507-416f-959a-dec9a2fb7592",
+  "source_generation_receipt": {
+    "id": "exec-27b5c634-2507-416f-959a-dec9a2fb7592",
+    "source": "/workspace/generated_images/exec-27b5c634-2507-416f-959a-dec9a2fb7592.png",
+    "sha256": "bede7fd53fcd41401a66b03bccb4c87fff01685dcc316f5ec90690fb53479eff",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:28:43.681228+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Visual pass: same small tied bundle shawl sandals insert, open threshold, no print."
+}

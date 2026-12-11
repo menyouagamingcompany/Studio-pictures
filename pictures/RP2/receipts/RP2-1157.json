@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1157",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1157.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cc09b90fcb71edfb787ecee1cc66a3a40296120700f64d6f36e42429e1d8102c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-524bee05-c8e8-4631-bedd-c9a401c0466a",
+  "source_generation_receipt": {
+    "id": "exec-524bee05-c8e8-4631-bedd-c9a401c0466a",
+    "source": "/workspace/generated_images/exec-524bee05-c8e8-4631-bedd-c9a401c0466a.png",
+    "sha256": "9f15914810cf52570b1e771961c614a980b2705e73aab536e5ef418518b58243",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:29:26.285429+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Visual pass: child response in same pine yard, pale blue eyes cord, print free."
+}
