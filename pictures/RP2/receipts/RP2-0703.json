@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0703",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0703.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5eca04377ed5cf360a74356cf1ecadf6d8e9e3ba030cdd9edeb08af05fcfba3e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-96e3fa8e-a91c-46a6-88da-773f070be4c2",
+  "source_generation_receipt": {
+    "id": "exec-96e3fa8e-a91c-46a6-88da-773f070be4c2",
+    "source": "/workspace/generated_images/exec-96e3fa8e-a91c-46a6-88da-773f070be4c2.png",
+    "sha256": "b2bdf4540693046078f4bd8272aba7d429b03ff8aef041a0fdef4e9d01e1a15c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:14:20.410969+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 66,
+  "verification": "Visually reviewed: clan loss told in present wide room, no battle or new figures, no text."
+}

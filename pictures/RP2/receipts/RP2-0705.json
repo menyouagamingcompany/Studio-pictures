@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0705",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0705.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "498fc3dcbf78d7346d85be380d034e5b2b92e2f1d112e4fdde646d76de255b1c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a4b91dca-f9f2-40ba-b016-e83ac9927dd2",
+  "source_generation_receipt": {
+    "id": "exec-a4b91dca-f9f2-40ba-b016-e83ac9927dd2",
+    "source": "/workspace/generated_images/exec-a4b91dca-f9f2-40ba-b016-e83ac9927dd2.png",
+    "sha256": "522649fb416973dcadbf3ae1d0253731d942d836820cdf46d6f5d5658f131bb9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:15:52.997768+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 68,
+  "verification": "Visually reviewed: present reaction to blame, no invented watchers, both eyes blue, single candle."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0704",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0704.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b0e9bfe53835494184aecb9069cf47ef4677ea71534b19085c1501399f975d3a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-700782ab-14c4-41ef-b3dc-3e6aaa130182",
+  "source_generation_receipt": {
+    "id": "exec-700782ab-14c4-41ef-b3dc-3e6aaa130182",
+    "source": "/workspace/generated_images/exec-700782ab-14c4-41ef-b3dc-3e6aaa130182.png",
+    "sha256": "db06314fed349862beca52f8a2e1216fa04c52eb118e5dece9faaeb5fefb6613",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:15:03.443795+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 67,
+  "verification": "Visually reviewed: restrained loss in Kiyo face, no grave casualty or future outcome, candle stable."
+}

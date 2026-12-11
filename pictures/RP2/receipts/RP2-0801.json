@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0801",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0801.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "09ee8f8583271fff061d6bcd7754d72d2fd04219753f02f6f5413f47aa75fb60",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-73b69c8c-c706-41ae-827e-a5db61cb3ca5",
+  "source_generation_receipt": {
+    "id": "exec-73b69c8c-c706-41ae-827e-a5db61cb3ca5",
+    "source": "/workspace/generated_images/exec-73b69c8c-c706-41ae-827e-a5db61cb3ca5.png",
+    "sha256": "d84059837a584f5abc88406f48a5ec643c99f2bd6a530f865fa374b589958a0c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:16:35.692139+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Visual pass: honest uncertainty on Kiyo face, held bowl and dropper, no claimed knowledge or lettering."
+}
