@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0757",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0757.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9ab6588b267fbe4838ca80ba2036c7a1baed9cb9671c6d5ae83b27376008b4ef",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fe12a3d4-87de-46d3-a31d-307f8edb8910",
+  "source_generation_receipt": {
+    "id": "exec-fe12a3d4-87de-46d3-a31d-307f8edb8910",
+    "source": "/workspace/generated_images/exec-fe12a3d4-87de-46d3-a31d-307f8edb8910.png",
+    "sha256": "dd569ba2e907383874e0d87a2485df3fb7ad9c75a7305258dcea5b7ac7aa5ea8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:41:52.209634+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Visual pass: Sasuke rubs center forehead watching departing low-ponytail brother, no eye powers or text."
+}

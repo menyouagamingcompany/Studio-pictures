@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0755",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0755.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6f121f73537fef046e68dabdec63e8fdf56d2cbeee7591e9fdad736c2400aee0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ff9b29ab-81e3-401e-addd-67d4bdab5740",
+  "source_generation_receipt": {
+    "id": "exec-ff9b29ab-81e3-401e-addd-67d4bdab5740",
+    "source": "/workspace/generated_images/exec-ff9b29ab-81e3-401e-addd-67d4bdab5740.png",
+    "sha256": "a1523f76c217319f2fe1b32a426a0b3839e05641dafbae608257da66cd8f284f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:38:48.515725+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visual pass: short spoken exchange, hands lowered, smaller Sasuke, matched gate wall and no lettering."
+}
