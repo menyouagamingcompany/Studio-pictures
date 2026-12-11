@@ -25,3 +25,6 @@ VERIFIED LOOK__GATE_OFFICER.jpg | included image tool | receipt receipts/LOOK__G
 VERIFIED LOOK__MP.jpg | included image tool | receipt receipts/LOOK__MP.json
 VERIFIED LOOK__CADET.jpg | included image tool | receipt receipts/LOOK__CADET.json
 VERIFIED LOOK__GORO_FATHER.jpg | included image tool | receipt receipts/LOOK__GORO_FATHER.json
+VERIFIED LOOK__KENJI.jpg | included image tool | receipt receipts/LOOK__KENJI.json
+VERIFIED LOOK__ROOT.jpg | included image tool | receipt receipts/LOOK__ROOT.json
+VERIFIED LOOK__ROOT_SENTRY.jpg | included image tool | receipt receipts/LOOK__ROOT_SENTRY.json

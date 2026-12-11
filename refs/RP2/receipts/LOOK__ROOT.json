@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__ROOT.jpg",
+  "aliases": [
+    "ROOT"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-21fee471-1498-44cb-919c-b0b9a7d305d6.png",
+  "saved_utc": "2026-12-11T13:41:33.230402+00:00",
+  "sha256": "64a35ccb6c2a6e23de417eb18d784ff6728f29135c0717512fffdba93f46d642",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against LOOKS: four grey cloaks plain unpainted wooden masks without animal features; two-hollow steel case; four still down with no blood. No text.",
+  "paid_fallback": false
+}

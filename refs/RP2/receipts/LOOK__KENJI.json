@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__KENJI.jpg",
+  "aliases": [
+    "KENJI"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-eaaafb41-8b20-46b5-8b3b-daf5f9f71e9e.png",
+  "saved_utc": "2026-12-11T13:41:33.143482+00:00",
+  "sha256": "bf1db17e072b7ac75e88af70a85d06eadf3bf4894d97694261fefb7a862908ec",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against LOOKS: green vest Leaf headband arms folded lamp panel no fan. No text.",
+  "paid_fallback": false
+}
