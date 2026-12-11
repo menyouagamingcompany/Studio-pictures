@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0929",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0929.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ad48a51f987f9e85e3b9f9d891aa317a755a589c98d4f8c1f5a6e2fe1795c0cc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-51da04f6-dea8-4f1a-a00f-c31c1bae5ffb",
+  "source_generation_receipt": {
+    "id": "exec-51da04f6-dea8-4f1a-a00f-c31c1bae5ffb",
+    "source": "/workspace/generated_images/exec-51da04f6-dea8-4f1a-a00f-c31c1bae5ffb.png",
+    "sha256": "6c335dc76371c8cd0bef96f2b9a582ea170a3126a02fa6da5fd17e7a35e45c7c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:53:17.855437+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 60,
+  "verification": "Visual pass: calm present voice then hypothetical blank gate-book insert at0930, pestle down, no print."
+}
