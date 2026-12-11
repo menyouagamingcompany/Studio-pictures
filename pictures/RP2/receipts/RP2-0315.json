@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0315",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0315.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "add2f9525887628b323b527f0f3d519b87775ffcc92ed76425a6e32a0b95e731",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bc39a2ae-c5bb-4e3c-86e3-071674a4f802",
+  "source_generation_receipt": {
+    "id": "exec-bc39a2ae-c5bb-4e3c-86e3-071674a4f802",
+    "path": "/workspace/generated_images/exec-bc39a2ae-c5bb-4e3c-86e3-071674a4f802.png",
+    "sha256": "152b5666190dc32cbfe8a49661141ed493ae1f7ed14bdb77b9f13d8d1a61239e"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 74,
+  "verified_utc": "2026-12-11T17:56:20.000126+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Three-digit left hand thumb/index/middle, exactly two crossed arms, final seal and beginning smoke, no goat/text.",
+    "print_free": true
+  }
+}

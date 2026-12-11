@@ -1,0 +1,38 @@
+{
+  "row": "RP2-0315",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0315_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "8ae5cfb3bdd71dd41d5cb92057e703a1e45bf34797a0df25be665336db3c1243",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-19bcddd4-8731-4c23-a255-981aada2db29",
+  "source_generation_receipt": {
+    "id": "exec-19bcddd4-8731-4c23-a255-981aada2db29",
+    "path": "/workspace/generated_images/exec-19bcddd4-8731-4c23-a255-981aada2db29.png",
+    "sha256": "94a2fc556fdf9466775e6edcb43a4997d21dea51da8fea3923f7560bf52c02ad"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 76,
+  "verified_utc": "2026-12-11T17:56:20.283720+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "First seal before smoke; three-digit left palm, same two crossed arms camera costume background props.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0315",
+  "motion_continuity_verified": true,
+  "corrections": [
+    {
+      "generation_receipt_id": "exec-d1fd1939-f83e-425f-849f-321f53f66212",
+      "reason": "Rejected extra forearm, minimal source edit restored two crossed arms",
+      "counted_toward_worker_cap": true
+    }
+  ]
+}

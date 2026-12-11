@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0315",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-0315_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "cd940778939fbb5f7e7daf904fc545a8839afbae87803b4b5ae2b52fb9e2e0b8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8bf5256c-8b46-4126-aa86-aa89607f541b",
+  "source_generation_receipt": {
+    "id": "exec-8bf5256c-8b46-4126-aa86-aa89607f541b",
+    "path": "/workspace/generated_images/exec-8bf5256c-8b46-4126-aa86-aa89607f541b.png",
+    "sha256": "990633ed105882e53efa2efeb15117530c42f46e93bcfa060c1cc52626d279f4"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 78,
+  "verified_utc": "2026-12-11T17:56:20.821865+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Third seal with soft smoke, three-digit left hand and same anatomy costume scale camera/background; no early goat.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0315_k2",
+  "motion_continuity_verified": true
+}

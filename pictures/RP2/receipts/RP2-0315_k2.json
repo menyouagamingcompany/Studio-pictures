@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0315",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0315_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "1612eb583a9475ca28544df0d54c7fd1bf850a46228864d2868e397ce06bae43",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0c874470-c001-4850-bb31-47b2f4d780d8",
+  "source_generation_receipt": {
+    "id": "exec-0c874470-c001-4850-bb31-47b2f4d780d8",
+    "path": "/workspace/generated_images/exec-0c874470-c001-4850-bb31-47b2f4d780d8.png",
+    "sha256": "a905738381673e10f47f98f1b974ef4938a3edd327676578733bbb8b265ac1b8"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 77,
+  "verified_utc": "2026-12-11T17:56:20.543723+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Second seal left fingers/wrist folded further inward, exactly three left digits, fixed camera and background.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0315_k1",
+  "motion_continuity_verified": true
+}

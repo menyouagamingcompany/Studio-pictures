@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0313",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0313.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "dd520d090cc5f6a448e22aac2b07c78211a95b16f685fd37d2175d784a460290",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-07e04f7c-5aad-4e3d-b55e-2b499298b127",
+  "source_generation_receipt": {
+    "id": "exec-07e04f7c-5aad-4e3d-b55e-2b499298b127",
+    "path": "/workspace/generated_images/exec-07e04f7c-5aad-4e3d-b55e-2b499298b127.png",
+    "sha256": "8c5fd5ddd9c271be7c5cd0adff2dce1e5c3fb2b61b92c1e5191946bde9393290"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 72,
+  "verified_utc": "2026-12-11T17:56:19.374342+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Daisuke looks over tea cup in normal right hand, left out of crop; same kitchen no text.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0314",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0314.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "41176ab9ca3d0b53ecd70b1ae5ac9014183061c5d5275752705f1ffe0701a69d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9c9e23ea-747a-4817-94c2-4d8c5d697fac",
+  "source_generation_receipt": {
+    "id": "exec-9c9e23ea-747a-4817-94c2-4d8c5d697fac",
+    "path": "/workspace/generated_images/exec-9c9e23ea-747a-4817-94c2-4d8c5d697fac.png",
+    "sha256": "a8212129ebc16505419d64da05a90d9c2b83c8a592a961cd1bacf53032e5d397"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 73,
+  "verified_utc": "2026-12-11T17:56:19.701978+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy deadpan answer, pale blue eyes, same kitchen reverse, no goat or text.",
+    "print_free": true
+  }
+}
