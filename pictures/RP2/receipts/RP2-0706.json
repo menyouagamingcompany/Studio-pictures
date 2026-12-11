@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0706",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0706.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "04199c31dcc5d4a954e4fed3946ca06e2caf7edaee6f70f109883dd67b3571fe",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6ef6962d-6657-4f93-8624-0723390c968b",
+  "source_generation_receipt": {
+    "id": "exec-6ef6962d-6657-4f93-8624-0723390c968b",
+    "source": "/workspace/generated_images/exec-6ef6962d-6657-4f93-8624-0723390c968b.png",
+    "sha256": "e3440e9d6983a64c6bf6b8a132423ae3f4110f21192fc4e622f1d14a4b0a6a9b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:16:47.755141+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 69,
+  "verification": "Visually reviewed: boy faraway recognition present room, blue eyes no active effects or future montage."
+}
