@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0644",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0644.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "aa4a778a0fd082f165fe0b6a32f4f5558a47e0a4fb3c7e92ddc5cb796f54167d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cc0923c9-99d2-4c0a-b9cf-a060807cb2da",
+  "source_generation_receipt": {
+    "id": "exec-cc0923c9-99d2-4c0a-b9cf-a060807cb2da",
+    "source": "/workspace/generated_images/exec-cc0923c9-99d2-4c0a-b9cf-a060807cb2da.png",
+    "sha256": "3a1958038e83f49efbf7cee5a2cda62a5a86e2e30bb1d6d1ddc92dfd84addcec",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:27:38.442590+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 6,
+  "verification": "Visually reviewed: single indistinct blue blur low beyond closed screen, subjective no extra signatures."
+}

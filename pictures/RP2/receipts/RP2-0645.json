@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0645",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0645.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9838eb25fecb3db30e8cbc5c21b7c99d7c23a811dc85ea901dc3aba8d032f9c7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2647563d-5f3a-4e14-b092-8a3435eef84c",
+  "source_generation_receipt": {
+    "id": "exec-2647563d-5f3a-4e14-b092-8a3435eef84c",
+    "source": "/workspace/generated_images/exec-2647563d-5f3a-4e14-b092-8a3435eef84c.png",
+    "sha256": "105b849fcaf0a2cde8367eb78ff06bc53a4bf86ee0f0ddab0139269497c2490f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:28:08.662299+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Visually reviewed: one grey resident cat asleep beside squat brazier in front room, opaque paper, no perception glow or print."
+}

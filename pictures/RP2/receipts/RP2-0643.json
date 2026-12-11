@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0643",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0643.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "035b7639dd99c79c5f3d0c84188d0365b741cdf2b1564344e8f70e6317eecd20",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7b38a677-2f9b-4367-8509-81f2a901cb99",
+  "source_generation_receipt": {
+    "id": "exec-7b38a677-2f9b-4367-8509-81f2a901cb99",
+    "source": "/workspace/generated_images/exec-7b38a677-2f9b-4367-8509-81f2a901cb99.png",
+    "sha256": "e570e07a6bd6c926f6acb977c1b90d2e00f0585550509d95307d96923d121a82",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:26:49.662283+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visually reviewed: anatomical right red single tomoe eye activates, left blue, no blood or lettering."
+}
