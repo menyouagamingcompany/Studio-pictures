@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0753",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0753.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "382fce560fd832ddbe2478c52eb54fae9a0ec0b3e7b10db8d8c93fedfca5f7c5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5f8dceef-f14a-4ba8-a7f8-6876bd7e6774",
+  "source_generation_receipt": {
+    "id": "exec-5f8dceef-f14a-4ba8-a7f8-6876bd7e6774",
+    "source": "/workspace/generated_images/exec-5f8dceef-f14a-4ba8-a7f8-6876bd7e6774.png",
+    "sha256": "31731b062730f2745bdb85ec0e328e57c5708bc7e27cfc947f295f307a8bd72c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:37:13.126259+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 3,
+  "verification": "Visual pass: youthful thin Itachi, low ponytail, ordinary eye, matched spring gate, print-free."
+}

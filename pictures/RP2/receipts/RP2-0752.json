@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0752",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0752.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0831977aba7c28b703ae6f8d8b2a41f9d7a11eb3ff323342d34efbf8a3dd53bb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8d3ddf9d-297a-40c3-9d14-b2019a87f260",
+  "source_generation_receipt": {
+    "id": "exec-8d3ddf9d-297a-40c3-9d14-b2019a87f260",
+    "source": "/workspace/generated_images/exec-8d3ddf9d-297a-40c3-9d14-b2019a87f260.png",
+    "sha256": "b02ddaee80ae477e3e0307855b741658677522fea88f9104eb36cfa73af7f5e2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:36:27.985117+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 2,
+  "verification": "Visual pass: present Rimuru watching, ordinary blue eye, gate and Itachi continuity, no literal page or future."
+}

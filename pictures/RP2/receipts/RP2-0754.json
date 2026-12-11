@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0754",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0754.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f89bc20f0b98eefbfd1190bcbd3a54c14f1d4b3b3edd73bb6d298e4a33dbb54a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8923d496-c5bb-4d09-9618-ab4ae504e379",
+  "source_generation_receipt": {
+    "id": "exec-8923d496-c5bb-4d09-9618-ab4ae504e379",
+    "source": "/workspace/generated_images/exec-8923d496-c5bb-4d09-9618-ab4ae504e379.png",
+    "sha256": "901917676c3763d7c38a58a961586e92c5bdef0bf4fb4c599c2cf1f17bc43264",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:38:00.298192+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 4,
+  "verification": "Visual pass: under-eye tired lines, youthful face, ordinary dark eyes and no lettering."
+}
