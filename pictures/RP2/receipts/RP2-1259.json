@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1259",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1259.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0373ea0f3d4f7a140ebe657cdd38ddb745148846e4abe081b784e5746e41cc62",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-af28f602-dd97-4ba9-bf80-7e5cb6d5341f",
+  "source_generation_receipt": {
+    "id": "exec-af28f602-dd97-4ba9-bf80-7e5cb6d5341f",
+    "source": "/workspace/generated_images/exec-af28f602-dd97-4ba9-bf80-7e5cb6d5341f.png",
+    "sha256": "3f755cd26a31d3c5da55920979d7ad2a98d3b3ee374bf423c5ef228da2d14a42",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:34:50.976855+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 57,
+  "verification": "Visual pass: Kiyo calmly addresses Daisuke grey shirt, level gaze cup cloth, night kitchen no print."
+}

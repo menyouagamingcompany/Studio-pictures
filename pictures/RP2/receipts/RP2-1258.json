@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1258",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1258.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4c2ba7597136581bc79f0331fc3f3f9c7c1ee92cf256ffa9f30e0d3fc29038a6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a41339f3-634e-4037-a5e8-3481bdb1ace5",
+  "source_generation_receipt": {
+    "id": "exec-a41339f3-634e-4037-a5e8-3481bdb1ace5",
+    "source": "/workspace/generated_images/exec-a41339f3-634e-4037-a5e8-3481bdb1ace5.png",
+    "sha256": "fbb7da4c822ed6e28ec96aaf8db22894ad8daad86f9ce2f1e2b987666ddff046",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:34:00.183082+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 56,
+  "verification": "Visual pass: composed veteran attention close side angle, no costume change or print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1260",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1260.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "00c6d78c060bb2099be4f3b9a0b372946562b2122a2130110d1d1be1080a6448",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-afa4599d-8aa7-43e8-ab13-3af49ae4b6db",
+  "source_generation_receipt": {
+    "id": "exec-afa4599d-8aa7-43e8-ab13-3af49ae4b6db",
+    "source": "/workspace/generated_images/exec-afa4599d-8aa7-43e8-ab13-3af49ae4b6db.png",
+    "sha256": "6ab8feda1a888d4cf0faf6d6726fa738a2e330816615425a1844a6f0b799d9cb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:35:41.175112+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Visual pass: Daisuke recognition reaction, right flat hand left hidden, Sachi asleep, no apron or print."
+}
