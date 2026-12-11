@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0411",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0411.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "c75976f6d9cdd6b0e09f893a2062a569d408dacf7f1413a9c7111bd88fbc7970",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b3202ff6-e7d6-4014-a2c1-13f88bd26742",
+  "source_generation_receipt": {
+    "id": "exec-b3202ff6-e7d6-4014-a2c1-13f88bd26742",
+    "path": "/workspace/generated_images/exec-b3202ff6-e7d6-4014-a2c1-13f88bd26742.png",
+    "sha256": "9d2520285ba23efab708817c282ec10ab6b255718acc322146899bae2baa5543"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 79,
+  "verified_utc": "2026-12-11T19:56:31.538640+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Exactly three gate officers under grey winter sky, blank ledger, same gate.",
+    "print_free": true
+  }
+}

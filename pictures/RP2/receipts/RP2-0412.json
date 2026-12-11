@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0412",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0412.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "09106f8a60ddc923c8d3fa4d03a45b431d3cb0cd6bf74a2af06fe2236fd5b33c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-37192b07-fe58-4a8f-a1eb-84d99bbdb868",
+  "source_generation_receipt": {
+    "id": "exec-37192b07-fe58-4a8f-a1eb-84d99bbdb868",
+    "path": "/workspace/generated_images/exec-37192b07-fe58-4a8f-a1eb-84d99bbdb868.png",
+    "sha256": "cc9a0be4c50ef851ec638efa3b6e8e42e1292f2a925cc343c5b63d20bac2fe70"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 80,
+  "verified_utc": "2026-12-11T19:57:30.855286+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Exactly two ordinary police patrol side by side on main road.",
+    "print_free": true
+  }
+}

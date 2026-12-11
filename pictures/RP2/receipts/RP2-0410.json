@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0410",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0410.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "3d336bb204fec78e1479fc5b160521ec30041aced06c7dbcc03e472c46f5454a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8513aedc-f8dd-4fd7-a9f4-60ce74db7272",
+  "source_generation_receipt": {
+    "id": "exec-8513aedc-f8dd-4fd7-a9f4-60ce74db7272",
+    "path": "/workspace/generated_images/exec-8513aedc-f8dd-4fd7-a9f4-60ce74db7272.png",
+    "sha256": "7c144b4bbc8b35ba8a73c78b55560ae61a3bf2fa1c626ce0d6a5c8bba294cb1f"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 78,
+  "verified_utc": "2026-12-11T19:55:34.602573+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy counts visible paired patrol, grey winter road and empty roofs.",
+    "print_free": true
+  }
+}
