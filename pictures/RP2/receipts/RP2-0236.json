@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0236",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0236.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2fb0e770a9f6b5bddfdaacaa95336bb41b16c59ecb5a153d6bee9b9f7c1fcf66",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4c20ee79-9350-4a1c-9baf-43fd9e7def23",
+  "source_generation_receipt": {
+    "id": "exec-4c20ee79-9350-4a1c-9baf-43fd9e7def23",
+    "source": "/workspace/generated_images/exec-4c20ee79-9350-4a1c-9baf-43fd9e7def23.png",
+    "sha256": "0f65287ad069d98bf2b66f7b59fce0f8d6aa4f688825215f3bc96143b70061e1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:34:01.432801+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 135,
+  "verification": "Decoded and dimensions verified; visually reviewed: Solemn Kiyo small candle fear anger grief metaphor no text."
+}

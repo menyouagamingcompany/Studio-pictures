@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0235",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0235.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2c80a0bf7ba4d10b78724a962b29b2a95fb649c8b96f57e28dc8013478a49154",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-879facc4-8420-4018-bcff-443eb8a73d30",
+  "source_generation_receipt": {
+    "id": "exec-879facc4-8420-4018-bcff-443eb8a73d30",
+    "source": "/workspace/generated_images/exec-879facc4-8420-4018-bcff-443eb8a73d30.png",
+    "sha256": "f2f03d8d82461744cfaa0bc7b8b15ec59edccfe21e2df6a70aec3a422c50f48c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:33:17.487485+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 134,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo sits back folded hands single candle fire metaphor blue outline no text."
+}

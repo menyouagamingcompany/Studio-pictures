@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0234",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0234.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d34f44d9156d2b3bcc12309df99d8e85e890abe02b507a96a1e739aa2644edfa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-14ea4e34-b75d-469c-89ed-2022cf200677",
+  "source_generation_receipt": {
+    "id": "exec-14ea4e34-b75d-469c-89ed-2022cf200677",
+    "source": "/workspace/generated_images/exec-14ea4e34-b75d-469c-89ed-2022cf200677.png",
+    "sha256": "f64e7810de0d3cdb0e2d3dcddd070b67636730e1d1f9fa8bc76db896efd360af",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:32:34.534878+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 133,
+  "verification": "Decoded and dimensions verified; visually reviewed: Upward palm climbing metaphor; Kiyo black eyes blue subjective outline single candle no text."
+}
