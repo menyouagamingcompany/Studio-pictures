@@ -80,3 +80,6 @@ DONE RP2-0273 required slots | scope C | exact-stem receipts verified | JPEG q90
 DONE RP2-0147 | scope B | receipt receipts/RP2-0147.json | JPEG q90 1920x1080 verified | included ImageGen generation 30
 DONE RP2-0148 | scope B | receipt receipts/RP2-0148.json | JPEG q90 1920x1080 verified | included ImageGen generation 32
 DONE RP2-0149 | scope B | receipt receipts/RP2-0149.json | JPEG q90 1920x1080 verified | included ImageGen generation 33
+DONE RP2-0023 base + k1 + k2 + k3 | matched midstep/buckle/right-knee landing; all slots verified JPEG 1920x1080 q90 and exact receipts | included ImageGen only | scope A
+DONE RP2-0024 base | first thin right-eye cheek trace at voice cue; verified JPEG 1920x1080 q90 and exact receipt | included ImageGen only | scope A
+DONE RP2-0025 base + k1 + k2 | matched stone emergence/rise/closed ankle cuffs; all slots verified JPEG 1920x1080 q90 and exact receipts | included ImageGen only | scope A

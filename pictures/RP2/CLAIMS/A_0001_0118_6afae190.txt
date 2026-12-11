@@ -1,5 +1,6 @@
 Scope A: RP2-0001–RP2-0118 inclusive
 Worker: Codex drawing thread 6afae190-1684-8191-8e4b-df19c3ca20ff / scope A delegated worker
 Start: 2026-12-11T16:39:05.320046+00:00
-Next required slot: RP2-0011 base; RP2-0001–0010 complete including 0008 k1–k3; generation count 14 (13 slots + 1 correction)
+Next required slot: RP2-0026 base + k1-k2; 0001-0025 complete including all required cels.
 Included ImageGen only; no paid fallback or credits.
+Generation count: 36 (35 saved slots + 1 correction).

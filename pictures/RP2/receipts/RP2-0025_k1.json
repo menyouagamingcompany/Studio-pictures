@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0025",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0025_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b584ea7647ed0c5a263a8fd9d9a1b01cc0c142b4f3e9201ca708745bc742c8ec",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6a26b936-5b1c-401a-ad2d-16d9d0fde095",
+  "source": "/workspace/generated_images/exec-6a26b936-5b1c-401a-ad2d-16d9d0fde095.png",
+  "source_sha256": "4d4e718a413ceb950395c990dd550c86f6477eff79335d6c2710ade5937bb335",
+  "saved_utc": "2026-12-11T17:11:44.946355+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Cel1 stone hands rise open toward ankles; locked feet anatomy costume scale background, no blood/text.",
+  "paid_fallback": false
+}
