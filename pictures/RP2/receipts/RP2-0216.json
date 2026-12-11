@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0216",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0216.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "febc64d36e4bbffc982ee0a37188719cf2f9cf94a23497c5d1ff7de935823364",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dabbaeb4-4bb0-40c3-87e7-8d6aa9e2e270",
+  "source_generation_receipt": {
+    "id": "exec-dabbaeb4-4bb0-40c3-87e7-8d6aa9e2e270",
+    "source": "/workspace/generated_images/exec-dabbaeb4-4bb0-40c3-87e7-8d6aa9e2e270.png",
+    "sha256": "e073f3485f8fbe64c49433992ce6c6d51d16678d642c8981b4e936adc4ea5ea3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:11:39.249842+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 108,
+  "verification": "Decoded and dimensions verified; visually reviewed: First seeing chakra eye wonder macro right one tomoe red left pale blue correct no text."
+}

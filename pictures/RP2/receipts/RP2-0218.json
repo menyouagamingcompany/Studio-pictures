@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0218",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0218.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e247560de5fea082ffe59678f055b54f70fbc1658a1c0b0a902d93e27c41a95c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d00dfc0c-dcb4-4328-8248-166c466f7695",
+  "source_generation_receipt": {
+    "id": "exec-d00dfc0c-dcb4-4328-8248-166c466f7695",
+    "source": "/workspace/generated_images/exec-d00dfc0c-dcb4-4328-8248-166c466f7695.png",
+    "sha256": "11c3d7afa37bdb8b0550941f63b05854f5eb00437437635f8f10ba381ec346d4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:13:14.796633+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 110,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo grave quiet one tomoe at six, ordinary black eyes thin blue aura no snap or text."
+}

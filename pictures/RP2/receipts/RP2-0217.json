@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0217",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0217.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ac7a4c5f7536b97abec625e8c433b0049a6da44996fea5cdc7e27d44533cf28f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a421a1e3-f869-4a45-8558-bdbf85ce8551",
+  "source_generation_receipt": {
+    "id": "exec-a421a1e3-f869-4a45-8558-bdbf85ce8551",
+    "source": "/workspace/generated_images/exec-a421a1e3-f869-4a45-8558-bdbf85ce8551.png",
+    "sha256": "2dde54a85a7dbd155a20a5c9259658e140d4715f3c4c1c28c3646033ffcdd904",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:12:19.116108+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 109,
+  "verification": "Decoded and dimensions verified; visually reviewed: Single sleeping grey cat west bottom shelf pale small blue glow, same jars and no snap yet print-free."
+}
