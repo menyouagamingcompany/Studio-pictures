@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0285",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0285.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "5e08f3263e3fe08e298bf711b63ce56075c349ce53f4e567581455af39abeed9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bb08d0e6-0fdf-4057-a3bd-96d1483cf059",
+  "source_generation_receipt": {
+    "id": "exec-bb08d0e6-0fdf-4057-a3bd-96d1483cf059",
+    "path": "/workspace/generated_images/exec-bb08d0e6-0fdf-4057-a3bd-96d1483cf059.png",
+    "sha256": "bfd344c687d314c2d798d99c080c252103ca40ce10977af9de860aa01c196e5a"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 44,
+  "verified_utc": "2026-12-11T17:21:47.051274+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Close sandal-fastening insert at same stone step, basket and Kiyo hem anchored, no text.",
+    "print_free": true
+  }
+}

@@ -105,3 +105,6 @@ DONE RP2-0026 base + k1 + k2 | matched stone crack/gravel fall; all slots verifi
 DONE RP2-0027 base + k1 + k2 + k3 | matched reach/chest lock/lift; all slots verified JPEG 1920x1080 q90 and exact receipts | included ImageGen only | scope A
 DONE RP2-0028 base | verified JPEG 1920x1080 q90 and exact receipt | included ImageGen only | scope A
 A generation count through 0028: 46 calls (43 saved slots, 2 corrections, 1 output moderation block). Next RP2-0029 base.
+DONE RP2-0283 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0284 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0285 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only

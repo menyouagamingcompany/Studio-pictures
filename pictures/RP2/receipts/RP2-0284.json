@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0284",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0284.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "9c8c8dc10b4c0bf265c116ea746795ce6fd5ba5b7e6dc350a02f4544245c6a60",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1f84bc9e-17e3-413b-823b-6ebae5ecb145",
+  "source_generation_receipt": {
+    "id": "exec-1f84bc9e-17e3-413b-823b-6ebae5ecb145",
+    "path": "/workspace/generated_images/exec-1f84bc9e-17e3-413b-823b-6ebae5ecb145.png",
+    "sha256": "503e8ebd0ef1d578cb1e083653b8cf448b70eed528ff4213c536298dda7aea05"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 43,
+  "verified_utc": "2026-12-11T17:21:46.795006+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Entrance transition: Kiyo higher on step dismisses boy and gestures to empty basket, afternoon, no text.",
+    "print_free": true
+  }
+}
