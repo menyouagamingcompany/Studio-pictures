@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0539",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0539.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f94b9d7ade9a63a12a8a9dc7b9808f8153705d815dc26f4bed32489004c8e3d4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5cd06805-84c9-4813-b84d-a7c2e80494ff",
+  "source_generation_receipt": {
+    "id": "exec-5cd06805-84c9-4813-b84d-a7c2e80494ff",
+    "source": "/workspace/generated_images/exec-5cd06805-84c9-4813-b84d-a7c2e80494ff.png",
+    "sha256": "652ba5c5cc0a73fbb225cf0c390dc5a405ede9c24b0193016b69f48086ccec55",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:05:34.169619+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru seated on roots, clean cheeks and pale blue eyes."
+}

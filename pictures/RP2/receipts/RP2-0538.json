@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0538",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0538.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "68d7b1f7afd425682c6299d50ebc3ca830e71027139c533958251f931f47ae93",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5dedb567-af7c-47c8-8850-06af2b2f9974",
+  "source_generation_receipt": {
+    "id": "exec-5dedb567-af7c-47c8-8850-06af2b2f9974",
+    "source": "/workspace/generated_images/exec-5dedb567-af7c-47c8-8850-06af2b2f9974.png",
+    "sha256": "b14b7c19899f1879f2ea1fc3bb789101310971cd3645e97788cd61ced461c11e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:05:49.255614+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 8,
+  "verification": "Decoded and dimensions verified; visually reviewed: Naruto watches generic brown-haired children depart; no invented family."
+}

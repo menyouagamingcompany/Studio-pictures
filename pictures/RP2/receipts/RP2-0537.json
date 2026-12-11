@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0537",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0537.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5b435da360aaecf134272695684ebf416bd64df238c8708133014dd66227d19a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3a5c7f56-cfd1-4ca8-bca2-65b9b5787ab9",
+  "source_generation_receipt": {
+    "id": "exec-3a5c7f56-cfd1-4ca8-bca2-65b9b5787ab9",
+    "source": "/workspace/generated_images/exec-3a5c7f56-cfd1-4ca8-bca2-65b9b5787ab9.png",
+    "sha256": "08e3b1e4c346afdfb3aaba799b455794cae596594a66c80cef21b5c11d231313",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:05:33.762009+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Decoded and dimensions verified; visually reviewed: Tight lonely Naruto swing portrait, print-free."
+}
