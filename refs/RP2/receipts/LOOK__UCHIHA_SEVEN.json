@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__UCHIHA_SEVEN.jpg",
+  "aliases": [
+    "UCHIHA_SEVEN"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-c7989f0c-c66a-444e-a315-5587be2f86d9.png",
+  "saved_utc": "2026-12-11T13:45:41.940872+00:00",
+  "sha256": "17669680f90d18d82349f69d42e57eb4ebe6a682b5013c0f1a889979a41507f4",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against guard rails: seven adult clan silhouettes red eyes dark clothes fan crests back; no clear faces. No text.",
+  "paid_fallback": false
+}

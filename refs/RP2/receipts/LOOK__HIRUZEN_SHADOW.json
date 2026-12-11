@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__HIRUZEN_SHADOW.jpg",
+  "aliases": [
+    "HIRUZEN_SHADOW"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-30f56277-0c4c-44ae-9e4b-0e0ec65d3e98.png",
+  "saved_utc": "2026-12-11T13:45:41.795504+00:00",
+  "sha256": "a9cc187ba716f7d94bb30bd5b7bf73b2273968ce5d8876f877d61ddceed8a145",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against guard rails: tired figure white robes wide blank hat at window; face fully shadowed. No text.",
+  "paid_fallback": false
+}

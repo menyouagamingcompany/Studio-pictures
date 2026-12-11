@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__MOTHER.jpg",
+  "aliases": [
+    "MOTHER"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-1feefd74-6ff8-44a4-ad50-ab625ebb6005.png",
+  "saved_utc": "2026-12-11T13:45:41.881586+00:00",
+  "sha256": "53222b15c37b60c1e676c837c0993fcdde707279c199e169abcd980e0ecd3f26",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against guard rails: long black hair medic clothes; back/hands or shadow only no clear face; red embroidery. No text.",
+  "paid_fallback": false
+}

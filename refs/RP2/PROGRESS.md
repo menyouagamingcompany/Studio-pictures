@@ -31,3 +31,6 @@ VERIFIED LOOK__ROOT_SENTRY.jpg | included image tool | receipt receipts/LOOK__RO
 VERIFIED LOOK__ZETSU_INK.jpg | included image tool | receipt receipts/LOOK__ZETSU_INK.json
 VERIFIED LOOK__TOBI.jpg | included image tool | receipt receipts/LOOK__TOBI.json
 VERIFIED LOOK__DANZO_SHADOW.jpg | included image tool | receipt receipts/LOOK__DANZO_SHADOW.json
+VERIFIED LOOK__HIRUZEN_SHADOW.jpg | included image tool | receipt receipts/LOOK__HIRUZEN_SHADOW.json
+VERIFIED LOOK__MOTHER.jpg | included image tool | receipt receipts/LOOK__MOTHER.json
+VERIFIED LOOK__UCHIHA_SEVEN.jpg | included image tool | receipt receipts/LOOK__UCHIHA_SEVEN.json
