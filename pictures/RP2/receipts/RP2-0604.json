@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0604",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0604.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "33997701d6a4187e93458fccac0e681891ce455938aba95c3303dcdb40b6abc8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-93b0e914-1f93-43dd-859c-202032c855bd",
+  "source_generation_receipt": {
+    "id": "exec-93b0e914-1f93-43dd-859c-202032c855bd",
+    "source": "/workspace/generated_images/exec-93b0e914-1f93-43dd-859c-202032c855bd.png",
+    "sha256": "c960efc52e5620c15fbda4091b39f58dd4e787ff691040288b6d27b132c4054f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:23:36.834615+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 85,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke keeps planing same board, three-digit left grip."
+}
