@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1266",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1266.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a846642129fdc74a6355c50e81df017aa2192a3eda194159eaed72079dc57884",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0931a142-77a8-473d-9213-90a3901e56be",
+  "source_generation_receipt": {
+    "id": "exec-0931a142-77a8-473d-9213-90a3901e56be",
+    "source": "/workspace/generated_images/exec-0931a142-77a8-473d-9213-90a3901e56be.png",
+    "sha256": "cc14b03e1fdbe514a429b1cea2fdcc27e692e2824082c7631e6a9fcf0c224cfe",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:40:14.341670+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 64,
+  "verification": "Visual pass: Daisuke searches boy face over white-haired shoulder, correct grey no apron navy boy, tight crop no print."
+}

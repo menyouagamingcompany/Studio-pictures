@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1264",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1264.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6a969ed045ec750bd46c40cbe581c3da9c656a5ae53c2dd5952c2fd208c40601",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-10bb42ab-095d-4471-a6f6-1bcb72814a9c",
+  "source_generation_receipt": {
+    "id": "exec-10bb42ab-095d-4471-a6f6-1bcb72814a9c",
+    "source": "/workspace/generated_images/exec-10bb42ab-095d-4471-a6f6-1bcb72814a9c.png",
+    "sha256": "ccdf9feb69bee4a81aacd9318095c7a9eb7e7ce82f7fbb72c481018551e36964",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:38:43.189989+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 62,
+  "verification": "Visual pass: protective Kiyo warning closer high angle, exact face grey bun black kimono no print."
+}

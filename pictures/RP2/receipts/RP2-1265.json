@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1265",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1265.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "71758ec08099a770c9484de5d5d6d27f22cd7be60d2113ee924e7d1fecf3ce25",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8d8560f0-94db-448a-946d-1154a1d09b12",
+  "source_generation_receipt": {
+    "id": "exec-8d8560f0-94db-448a-946d-1154a1d09b12",
+    "source": "/workspace/generated_images/exec-8d8560f0-94db-448a-946d-1154a1d09b12.png",
+    "sha256": "d6b94212dc0a0e82de88c16f196ca87cfac2d63ef7b555c8134a6589b1d0fe0e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:39:26.601961+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 63,
+  "verification": "Visual pass: Daisuke prolonged assessing look, no apron print. Editorial flag: right table area lacks sleeping Sachi; tighter crop suggested."
+}
