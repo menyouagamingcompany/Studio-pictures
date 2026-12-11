@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1218",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1218.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a8eed43f4b388c054feb83009842c0d925d3a17a8582019e049fb0a93b78528e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0ae5efc6-2af0-4185-a7d2-539942cc08b3",
+  "source_generation_receipt": {
+    "id": "exec-0ae5efc6-2af0-4185-a7d2-539942cc08b3",
+    "source": "/workspace/generated_images/exec-0ae5efc6-2af0-4185-a7d2-539942cc08b3.png",
+    "sha256": "ab30d3122c25756123597ab106de7e3059091a9f8b6f457d90357dbb86bd5425",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:00:12.102836+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 10,
+  "verification": "Visual pass: alert boy with steady hands and single blank pale-blue/gold Sage window, approved night kitchen, no print."
+}

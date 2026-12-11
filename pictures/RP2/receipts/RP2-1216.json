@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1216",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1216.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "23a971d3c07a90d0570b99010f8c75647a86bf144ea721bf4b2b86563cb11dc1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e7413e7a-0ed8-4857-9873-39dcad1181fb",
+  "source_generation_receipt": {
+    "id": "exec-e7413e7a-0ed8-4857-9873-39dcad1181fb",
+    "source": "/workspace/generated_images/exec-e7413e7a-0ed8-4857-9873-39dcad1181fb.png",
+    "sha256": "d5b38c1d070b181d1e5b75536f9c3370d86d3ac481170fb4d32c6585e032955e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:58:49.029127+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 8,
+  "verification": "Visual pass: small seven-year-old boy has water while adult has tea, approved costume and night kitchen, no print."
+}

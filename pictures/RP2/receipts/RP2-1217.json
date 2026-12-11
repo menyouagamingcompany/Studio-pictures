@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1217",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1217.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4f8a0321a85d6e721b27fb431603d5d413ca79528993a09a70949bf8b624d764",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-db3b601d-8648-4a7a-9eab-c42203beecba",
+  "source_generation_receipt": {
+    "id": "exec-db3b601d-8648-4a7a-9eab-c42203beecba",
+    "source": "/workspace/generated_images/exec-db3b601d-8648-4a7a-9eab-c42203beecba.png",
+    "sha256": "02870dbecc1dae4b005e601c61a742c574712028d74b033a83d486c60e2cdb4e",
+    "native_dimensions": [
+      1672,
+      940
+    ]
+  },
+  "saved_utc": "2026-12-11T22:59:18.449034+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Visual pass: distant boy eating rice without pleasure, pale blue eyes, water, night kitchen. Sparrow visible at collar in this frame."
+}
