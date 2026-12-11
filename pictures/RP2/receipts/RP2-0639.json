@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0639",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0639.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4dff10a9e988efee1e41031c4ec0b74063f879fcca05441d8a12d3d035624cd0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c9d3f0b0-0b0c-4c23-82ab-853898285435",
+  "source_generation_receipt": {
+    "id": "exec-c9d3f0b0-0b0c-4c23-82ab-853898285435",
+    "source": "/workspace/generated_images/exec-c9d3f0b0-0b0c-4c23-82ab-853898285435.png",
+    "sha256": "a55124be1f2e6dac00e234b2aeb40f1a0f7a2ed100306ad1f5a2b8a42a2c2510",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:22:35.688146+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Visually reviewed: breathing settles, both eyes asleep pale blue, single candle, correct Kiyo and boy, screen and blank tags; no cat visible."
+}

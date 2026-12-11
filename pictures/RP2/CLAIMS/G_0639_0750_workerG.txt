@@ -2,6 +2,6 @@ Scope G: RP2-0639–RP2-0750 inclusive; 112 bases + RP2-0746_k1–k3
 Worker: Codex scope G / environment f7e20cfd6d208191be40e03bf469c4ae
 Start: 2026-12-11T20:21:18.461930+00:00
 Status: active
-Next required slot: RP2-0639 base
-Generation count: 0
+Next required slot: RP2-0640
+Generation count: 1
 Included ImageGen only; no paid fallback or credits.

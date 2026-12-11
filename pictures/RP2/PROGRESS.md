@@ -478,3 +478,4 @@ SCOPE D VERIFIED COMPLETE 2026-12-11T20:16:19.796193+00:00: RP2-0353–0431 incl
 DONE RP2-0523 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 111
 DONE RP2-0524 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 113
 DONE RP2-0525 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 114
+DONE RP2-0639 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 1
