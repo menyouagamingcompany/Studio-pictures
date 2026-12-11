@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0367",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0367.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "11113a81507b574e52fdb1ed7f44e998c2854ac9d79e9b5004fea008bd49110c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-33e2ec45-23de-4db5-994b-2d954ec916cd",
+  "source_generation_receipt": {
+    "id": "exec-33e2ec45-23de-4db5-994b-2d954ec916cd",
+    "path": "/workspace/generated_images/exec-33e2ec45-23de-4db5-994b-2d954ec916cd.png",
+    "sha256": "016568bca3d9b848554375c09c40c60c28955922c81d236444e71f749c01f2c4"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 21,
+  "verified_utc": "2026-12-11T19:01:39.609578+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo instruction portrait with ordinary eyes and hands down.",
+    "print_free": true
+  }
+}

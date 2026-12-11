@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0366",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0366.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "9e8946348c39de80ed3606ad765a77c15d8d6796b000a6e2b8fbff3bf605f763",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bf0adb3d-075b-464f-be79-ed3c65b58416",
+  "source_generation_receipt": {
+    "id": "exec-bf0adb3d-075b-464f-be79-ed3c65b58416",
+    "path": "/workspace/generated_images/exec-bf0adb3d-075b-464f-be79-ed3c65b58416.png",
+    "sha256": "4c14c18d2fa721dd5990c21498dbc0f716675d634cb2fba37bf8a2989a848e44"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 20,
+  "verified_utc": "2026-12-11T19:01:07.197538+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo eye instruction; ordinary goat eye, cup still down, no cat.",
+    "print_free": true
+  }
+}

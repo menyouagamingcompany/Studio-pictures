@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0365",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0365.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "59efef297fe668859873d237f899262a0e8f1712f1fbdf1b4652901daa5e5327",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-500a5170-b244-4fda-b466-e409aa531370",
+  "source_generation_receipt": {
+    "id": "exec-500a5170-b244-4fda-b466-e409aa531370",
+    "path": "/workspace/generated_images/exec-500a5170-b244-4fda-b466-e409aa531370.png",
+    "sha256": "17e31bd9ffc6d08991a71213573259d64d3895072ddf518a65d0c58ac95e2b64"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 19,
+  "verified_utc": "2026-12-11T19:00:30.666997+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Instruction insert points at short hind hoof suspended above floor; three grounded legs.",
+    "print_free": true
+  }
+}
