@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0163",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0163.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4d3177b45851557fe55d1fcf962f7516c68807ec414bd16b96fdb60138732000",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fbb71809-a3e1-4b19-96a6-e56e7368514b",
+  "source_generation_receipt": {
+    "id": "exec-fbb71809-a3e1-4b19-96a6-e56e7368514b",
+    "source": "/workspace/generated_images/exec-fbb71809-a3e1-4b19-96a6-e56e7368514b.png",
+    "sha256": "53595e4488102421040aab473f50e3a2a037ee459a330713bab451ab8e3a8d05",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:23:31.846151+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 48,
+  "verification": "Decoded and dimensions verified; visually reviewed: Jar shelves on three walls blank tags single west shelf cat and candle, no text."
+}

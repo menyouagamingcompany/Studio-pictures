@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0162",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0162.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dda36b8d1383b754f1353cb21b121c1d02c126276c5e7cb409e87cfcca6aabeb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dbfb2da1-e30f-4978-9a49-a4e78143ed96",
+  "source_generation_receipt": {
+    "id": "exec-dbfb2da1-e30f-4978-9a49-a4e78143ed96",
+    "source": "/workspace/generated_images/exec-dbfb2da1-e30f-4978-9a49-a4e78143ed96.png",
+    "sha256": "e69afc65faddd6ccf8bc546635d7ba43cf7ae5893f57990122f8a9e6f5c279e4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:22:50.858448+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Decoded and dimensions verified; visually reviewed: Windowless back room north-facing shelves three walls candle table cat west bottom shelf, rear characters no portrait no text."
+}

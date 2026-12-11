@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0164",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0164.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "76d974469ff97e15145608b86e650476e2f43cd6400e260c9e299d459648e288",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-876b98ba-951d-4391-b83f-67a924145eda",
+  "source_generation_receipt": {
+    "id": "exec-876b98ba-951d-4391-b83f-67a924145eda",
+    "source": "/workspace/generated_images/exec-876b98ba-951d-4391-b83f-67a924145eda.png",
+    "sha256": "c9ddf9d5f8fdb16d65b085279bd400f57ac00b07455e06b7f546399b50b6bcbe",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:24:08.141083+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 49,
+  "verification": "Decoded and dimensions verified; visually reviewed: South-facing table screen single candle, east passage left west cat right, no text."
+}
