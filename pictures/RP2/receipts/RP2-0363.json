@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0363",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0363.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "e3f9e07d65b22f17f98d033a9fac485391d65e1d6df1ed7bd2251e5c86fbfa56",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-677d656e-93b3-4b50-823b-858ce9f8b520",
+  "source_generation_receipt": {
+    "id": "exec-677d656e-93b3-4b50-823b-858ce9f8b520",
+    "path": "/workspace/generated_images/exec-677d656e-93b3-4b50-823b-858ce9f8b520.png",
+    "sha256": "955dd6ac937ac53485c8c2f1de40e6b254cd9dbe3113ac04196c56cb6f69e5f6"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 15,
+  "verified_utc": "2026-12-11T18:57:08.678920+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Overhead exchange; cup down, horns crooked and leg short.",
+    "print_free": true
+  }
+}

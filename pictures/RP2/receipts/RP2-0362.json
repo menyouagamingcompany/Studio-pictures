@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0362",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0362.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "c56f7aaf7c8f4643499d58bdfe3c4e2de4e9f202cf75cf0647ab00ee99b09e3f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ba4db386-9351-4434-9031-58b6f6cca053",
+  "source_generation_receipt": {
+    "id": "exec-ba4db386-9351-4434-9031-58b6f6cca053",
+    "path": "/workspace/generated_images/exec-ba4db386-9351-4434-9031-58b6f6cca053.png",
+    "sha256": "2dbc8c89c23aa9085aa96faac20a0b87e2182c9aa5c38b8e6af5f414222930e7"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 14,
+  "verified_utc": "2026-12-11T18:56:28.440709+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Dry delivery with cup down; crooked goat foreground.",
+    "print_free": true
+  }
+}

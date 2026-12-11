@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0364",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0364.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "14844c6f7e8ad86bb2a859497443c851963113836cb2cfdce4a415a38551e881",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7fb3ef48-c8ae-4a71-ac2a-fc71ab52dc0d",
+  "source_generation_receipt": {
+    "id": "exec-7fb3ef48-c8ae-4a71-ac2a-fc71ab52dc0d",
+    "path": "/workspace/generated_images/exec-7fb3ef48-c8ae-4a71-ac2a-fc71ab52dc0d.png",
+    "sha256": "9067a0ef355ddd0bcbc855596af64fe52ca06406fa2ec01b89b0108e755b1c78"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 16,
+  "verified_utc": "2026-12-11T18:58:05.356731+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Empty cat shelf and exit; cat entirely gone.",
+    "print_free": true
+  }
+}

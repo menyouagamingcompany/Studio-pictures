@@ -1,6 +1,6 @@
 Scope D: RP2-0353–RP2-0431 inclusive
 Worker: Codex scope D delegated drawing worker / environment 494de5f1ab7c819186de07757d88ca32
 Start: 2026-12-11T18:46:18.125611+00:00
-Next required slot: RP2-0353 base
+Next required slot: RP2-0365 base
 Included ImageGen only; no paid fallback or credits.
-Generation count: 0
+Generation count: 16 (15 saved slots + 1 pupil correction)
