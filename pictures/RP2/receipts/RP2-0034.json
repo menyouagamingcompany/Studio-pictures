@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0034",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0034.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "15402e156158ff6b41a039709c51c9ca9e17f2960f4ef6ffef880563b9cb872a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7beced1f-d797-47ec-8686-884f302267ca",
+  "source": "/workspace/generated_images/exec-7beced1f-d797-47ec-8686-884f302267ca.png",
+  "source_sha256": "133b4dfb3f546507fa394627cc6f6a385328283c9675df46567ef9bd28b6e784",
+  "saved_utc": "2026-12-11T17:27:01.408740+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Close dead grey mint beside far fence, healthy green mint around dry frost-free soil, no people hands or print.",
+  "paid_fallback": false
+}
