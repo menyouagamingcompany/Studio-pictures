@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0419",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0419.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "ebef5b69f655fb94a5b47a85ea42a1237dfe66a709ede39c83035bc7b9959c86",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e817f144-9410-4f17-b930-13fa683357cf",
+  "source_generation_receipt": {
+    "id": "exec-e817f144-9410-4f17-b930-13fa683357cf",
+    "path": "/workspace/generated_images/exec-e817f144-9410-4f17-b930-13fa683357cf.png",
+    "sha256": "9c72ebc89d14594e98d9b6af83f0d9813fff5af1dce282c62874e17eb7083111"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 89,
+  "verified_utc": "2026-12-11T20:03:44.869474+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Empty-looking opposite roof, no hidden watcher revealed.",
+    "print_free": true
+  }
+}

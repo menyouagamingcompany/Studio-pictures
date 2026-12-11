@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0421",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0421.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "338ea7b447527cf03c1aae9d6a9f0b332a35d800894c143ffea7303b58c62d3b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c5a35638-a663-40dd-96de-20f9cbaf1d59",
+  "source_generation_receipt": {
+    "id": "exec-c5a35638-a663-40dd-96de-20f9cbaf1d59",
+    "path": "/workspace/generated_images/exec-c5a35638-a663-40dd-96de-20f9cbaf1d59.png",
+    "sha256": "2475b6fcbb5e8cc62649eebf94437b01c9963cb8cba43941b46279a2ebcf7c27"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 91,
+  "verified_utc": "2026-12-11T20:05:26.744899+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Present room after tipping, empty mortar set down, Kiyo explains morning care.",
+    "print_free": true
+  }
+}

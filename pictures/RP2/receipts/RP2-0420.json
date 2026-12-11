@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0420",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0420.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "81bb246cb5d036955d28c4c32e0333e9c9cd568942305a6ea041bd7610e5849e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-325e3d1b-c384-4eb2-98ac-105d32ca15e5",
+  "source_generation_receipt": {
+    "id": "exec-325e3d1b-c384-4eb2-98ac-105d32ca15e5",
+    "path": "/workspace/generated_images/exec-325e3d1b-c384-4eb2-98ac-105d32ca15e5.png",
+    "sha256": "da9162ae94a3bce7dcbc5fd135df4ac35dafa9dadcd21bfd9627e53a01a40533"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 90,
+  "verified_utc": "2026-12-11T20:04:25.661013+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "At exact cue two hands tip crushed leaves into same jar, pestle set down.",
+    "print_free": true
+  }
+}
