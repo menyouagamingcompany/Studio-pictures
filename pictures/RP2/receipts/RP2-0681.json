@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0681",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0681.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f9cc7bdd1f0ada5141d7c0e37e2fd3558a8ba439da2b25fefbde598a2ec42374",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6a95c4a9-313b-44a1-98a7-6aff9e26f690",
+  "source_generation_receipt": {
+    "id": "exec-6a95c4a9-313b-44a1-98a7-6aff9e26f690",
+    "source": "/workspace/generated_images/exec-6a95c4a9-313b-44a1-98a7-6aff9e26f690.png",
+    "sha256": "f8ad303170d158455dfeab1cef238145663cba7d1b1ec68982118ccf9e1047d0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:56:54.645442+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 44,
+  "verification": "Visually reviewed: daughter back only abstract hooked red curves nonlinguistic on cloth, no teacher identity."
+}

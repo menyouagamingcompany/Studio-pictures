@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0680",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0680.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6b366441f12fb0f24a785bf8a414969b815e8490c65c578dc99e5f91c25d52a4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c4709b57-ae54-4587-8cb1-9999eda73df3",
+  "source_generation_receipt": {
+    "id": "exec-c4709b57-ae54-4587-8cb1-9999eda73df3",
+    "source": "/workspace/generated_images/exec-c4709b57-ae54-4587-8cb1-9999eda73df3.png",
+    "sha256": "dfd2954335ed7645be8749a4c1f560df5194cffce0272b0a3635506a5237bc2e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:56:09.215327+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 43,
+  "verification": "Visually reviewed: first thread-box reveal in young hands, cream sleeves, hidden face, no readable marks."
+}

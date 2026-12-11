@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0679",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0679.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8e60182a7e2b5bbcad87eaaeb8f09ecd9aedf459bba4a56cc44faeb7a08521ec",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b0538786-4e18-4b76-a0ff-e9b24f20a76f",
+  "source_generation_receipt": {
+    "id": "exec-b0538786-4e18-4b76-a0ff-e9b24f20a76f",
+    "source": "/workspace/generated_images/exec-b0538786-4e18-4b76-a0ff-e9b24f20a76f.png",
+    "sha256": "c27bd91c3d04d980c59a6c570ded40c37b92ea5861bc74eca7eb6d8d05cc3b9d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:55:24.752723+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 42,
+  "verification": "Visually reviewed: reserved return at clinic threshold, daughter face hidden by hair, younger Kiyo, no print."
+}
