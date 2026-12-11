@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1120",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1120.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "af539bdec5134e957c7746bf6cb8bf7cb49c4fd8d707dbce13fe9700b37a3671",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-77ec58ab-cd5c-404a-bea1-6d2b1afe49e2",
+  "source_generation_receipt": {
+    "id": "exec-77ec58ab-cd5c-404a-bea1-6d2b1afe49e2",
+    "source": "/workspace/generated_images/exec-77ec58ab-cd5c-404a-bea1-6d2b1afe49e2.png",
+    "sha256": "93f0afad547738883577e9908937597c3ea40127111ba7d96fde155f9d695758",
+    "native_dimensions": [
+      1671,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:54:19.637789+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visual pass: corrected left thumb index middle only, Rimuru in doorway pale blue eyes and tucked sparrow; Daisuke looks up, apron remains on, no print."
+}

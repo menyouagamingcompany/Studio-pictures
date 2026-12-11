@@ -1017,3 +1017,9 @@ DONE RP2-1002 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 2026-12-11T22:50:56.238916+00:00 | Scope I 0871-1002 | 132/132 bases, 0 cels, decoded JPEG q90 1920x1080, exact image/receipt/source SHA-256 verified on fetched main 5a4871073e32f29d1628289d9a1df9b34266d096. 136 included ImageGen attempts:132 accepted +4 unaccepted corrections, no paid fallback or credits. Audit SCOPE_I_AUDIT_20261211.json includes continuity notes, not blanket artistic perfection. Next missing assigned slot NONE; stop1002,1003 outside scope.
 DONE RP2-1117 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 1
 Scope L first-row wiring: RP2-1209 base saved and visually verified, 1920x1080 JPEG q90, exact SHA/provenance receipt. Next RP2-1210. Included ImageGen count 1.
+
+DONE RP2-1118 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 2
+
+DONE RP2-1119 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 3
+
+DONE RP2-1120 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 5

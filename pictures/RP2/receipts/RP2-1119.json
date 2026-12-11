@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1119",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1119.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "89fe049e97b4e2b44d9bedf45457d47cff2209a000422a17e4de3bc8b4352c21",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c392b896-5f4e-4442-8a21-add99fbca753",
+  "source_generation_receipt": {
+    "id": "exec-c392b896-5f4e-4442-8a21-add99fbca753",
+    "source": "/workspace/generated_images/exec-c392b896-5f4e-4442-8a21-add99fbca753.png",
+    "sha256": "88573df57ec356662aaa4a193607f03d1f4a7fd4e1384058aa2df229e01ce105",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:53:27.403777+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 3,
+  "verification": "Visual pass: rear child crossing workshop, Daisuke at bench, same geometry, no print."
+}
