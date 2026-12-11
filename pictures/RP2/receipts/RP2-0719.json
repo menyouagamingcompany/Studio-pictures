@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0719",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0719.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "db7275c9942b76dc369a996d83316c716d9866b92d521d597f9c0465278be525",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d05f5e81-0fa7-43e0-bbb1-3b9c30de36b6",
+  "source_generation_receipt": {
+    "id": "exec-d05f5e81-0fa7-43e0-bbb1-3b9c30de36b6",
+    "source": "/workspace/generated_images/exec-d05f5e81-0fa7-43e0-bbb1-3b9c30de36b6.png",
+    "sha256": "e2a1ef213ded4940b05eb8cdb4201ba8e78ec3705393a1fcdbea6ed21cf7453a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:26:51.572629+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 82,
+  "verification": "Visually reviewed: medic hands resting empty present table, no premature treatment or new audience."
+}

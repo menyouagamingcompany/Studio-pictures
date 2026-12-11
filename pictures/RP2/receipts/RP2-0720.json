@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0720",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0720.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0a2741495daf192226350d8e8474bf9101369292808851aea6cd3dab6f967322",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-250dcb18-7df5-43e6-87b7-a5f5ab08e177",
+  "source_generation_receipt": {
+    "id": "exec-250dcb18-7df5-43e6-87b7-a5f5ab08e177",
+    "source": "/workspace/generated_images/exec-250dcb18-7df5-43e6-87b7-a5f5ab08e177.png",
+    "sha256": "71fa2fb338c1270936fe1e9d22adacbd7a8cb9f48cebab0c57f793dc2a0c324b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:27:43.544478+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 83,
+  "verification": "Visually reviewed: quiet wide pause, no action or extra figure, consistent single candle and blank jars."
+}

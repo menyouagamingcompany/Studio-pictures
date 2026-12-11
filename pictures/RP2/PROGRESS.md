@@ -751,3 +751,5 @@ DONE RP2-0812 | scope H | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 SCOPE H CHECKPOINT: Accepted RP2-0751–0812 bases plus RP2-0756_k1/k2 = 64 images and exact receipts. Included ImageGen calls 66 (one rejected premature-motif 0810, one user-interrupted unsaved 0813); no paid fallback. Next missing RP2-0813. Remaining 0813–0870 bases and 0830_k1/k2. Original sources retained in worker workspace. Visual continuity review notes in exact receipts: yard reverse tree position, 0782 doorway opening edge, 0775 diagonal shirt fold, 0763 subtle eye tomoe/exposed pendant. Scope H is NOT complete.
 DONE RP2-0717 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 80
 DONE RP2-0718 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 81
+DONE RP2-0719 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 82
+DONE RP2-0720 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 83
