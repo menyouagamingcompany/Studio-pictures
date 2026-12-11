@@ -1034,3 +1034,6 @@ DONE RP2-1123 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 
 DONE RP2-1124 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 9
 Scope L: 1213-1215; files decode 1920x1080 JPEG q90, visually checked, exact SHA/provenance receipts. Included ImageGen count 7. Next RP2-1216.jpg.
+DONE RP2-1316 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1316.json | included ImageGen generation 2
+DONE RP2-1317 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1317.json | included ImageGen generation 3
+DONE RP2-1318 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1318.json | included ImageGen generation 4

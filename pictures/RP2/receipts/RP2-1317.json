@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1317",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1317.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1f4fb43b13203104bbba0e3f8a5831a9ea79313a4ee346cffb5d668c58ea2dd0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-14b25270-5a5b-4afe-80bc-5fae1da587de",
+  "source_generation_receipt": {
+    "id": "exec-14b25270-5a5b-4afe-80bc-5fae1da587de",
+    "source": "/workspace/generated_images/exec-14b25270-5a5b-4afe-80bc-5fae1da587de.png",
+    "sha256": "1e1808fd04a3f0cd693d2d870dea5f142b1de4eeb3818338255b8e1e7ae815c1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:57:37.590533+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 3,
+  "verification": "Visual pass: present boy contemplating his open palm, five fingers, right one-tomoe eye and left blue; blue quilt and grey pajamas; no text."
+}

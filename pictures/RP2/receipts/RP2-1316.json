@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1316",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1316.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "326aeebddcefe6751655bbd09f4c83500fb8d9ebe028254430c52cc82075c472",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e22ff52c-bdff-4159-bbf7-f9d6028ef467",
+  "source_generation_receipt": {
+    "id": "exec-e22ff52c-bdff-4159-bbf7-f9d6028ef467",
+    "source": "/workspace/generated_images/exec-e22ff52c-bdff-4159-bbf7-f9d6028ef467.png",
+    "sha256": "a1a7ec289867b7fed0c7377b940cb976be9e8b755989ff7a90fb1f731ae449b3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:56:46.074856+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 2,
+  "verification": "Visual pass: awake boy in anchored room; one empty pale blue gold Sage window; correct eyes, grey clothes; no print."
+}
