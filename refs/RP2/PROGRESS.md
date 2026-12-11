@@ -40,3 +40,6 @@ VERIFIED PLACE__AKIYAMA_EXT.jpg | included image tool | receipt receipts/PLACE__
 VERIFIED PLACE__AKIYAMA_ROAD.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_ROAD.json
 VERIFIED PLACE__AKIYAMA_KITCHEN.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_KITCHEN.json
 VERIFIED PLACE__AKIYAMA_HALL.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_HALL.json
+VERIFIED PLACE__AKIYAMA_WORKSHOP.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_WORKSHOP.json
+VERIFIED PLACE__AKIYAMA_GARDEN.jpg | included image tool | receipt receipts/PLACE__AKIYAMA_GARDEN.json
+VERIFIED PLACE__RIMURU_ROOM.jpg | included image tool | receipt receipts/PLACE__RIMURU_ROOM.json

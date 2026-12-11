@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__AKIYAMA_GARDEN.jpg",
+  "aliases": [
+    "AKIYAMA_GARDEN"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-707d87e4-a3ce-46bd-811d-40f395cd5ad5.png",
+  "saved_utc": "2026-12-11T13:54:43.926247+00:00",
+  "sha256": "7f0c706ebe9b5e3886053add7e48ac4eed69c755fa7cb3f54a9e8dacab82f577",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: rear fenced herbs boy window path dead grey mint dog-size beside fence; reverse-view bed placement corrected. No text/people.",
+  "paid_fallback": false
+}

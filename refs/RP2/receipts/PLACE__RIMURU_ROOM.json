@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__RIMURU_ROOM.jpg",
+  "aliases": [
+    "RIMURU_ROOM"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-b3b67d7c-2af5-49ba-965c-d37dcb079599.png",
+  "saved_utc": "2026-12-11T13:54:44.007012+00:00",
+  "sha256": "9c43aaa6747e59db487e55a37268960963bbe55ff0107f15bb5eaecd733123bb",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: small tatami futon room low desk plain notebook, window onto same garden/dead patch. No text/people.",
+  "paid_fallback": false
+}

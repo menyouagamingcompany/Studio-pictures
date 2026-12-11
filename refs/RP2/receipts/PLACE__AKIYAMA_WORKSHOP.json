@@ -1,0 +1,16 @@
+{
+  "sheet": "PLACE__AKIYAMA_WORKSHOP.jpg",
+  "aliases": [
+    "AKIYAMA_WORKSHOP"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-fcc3e6a5-6345-4944-9554-bc39f81bf30f.png",
+  "saved_utc": "2026-12-11T13:54:43.723647+00:00",
+  "sha256": "f69329f8548c7ff71648679a5d0b3735894533e8659515877e0331f494b214b5",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: right attached road-facing open bay, bench left, tools shavings lamp low shelf rear chest. No text/people.",
+  "paid_fallback": false
+}
