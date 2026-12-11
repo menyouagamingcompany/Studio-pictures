@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0240",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0240.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2a2cba3359b291815849b2fa263cd748c307ee6fff269d80c1c3bd740f239cc2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d9c9ea4d-776f-497c-82e7-51973d058915",
+  "source_generation_receipt": {
+    "id": "exec-d9c9ea4d-776f-497c-82e7-51973d058915",
+    "source": "/workspace/generated_images/exec-d9c9ea4d-776f-497c-82e7-51973d058915.png",
+    "sha256": "99bc6511d7a142799ff6780948cc09398ff9829a9c05a43e4695ae14716ff0a4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:36:32.862156+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 139,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo still closed mouth hands folded no aura black eyes no text."
+}

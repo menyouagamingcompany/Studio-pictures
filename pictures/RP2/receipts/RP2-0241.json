@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0241",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0241.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1d73ec6ca252fdf92a5e91e0f1f8998b0b536b18476c8224399e1e2f920b3954",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6ba4f9c4-135b-4332-bc1a-e5078658c121",
+  "source_generation_receipt": {
+    "id": "exec-6ba4f9c4-135b-4332-bc1a-e5078658c121",
+    "source": "/workspace/generated_images/exec-6ba4f9c4-135b-4332-bc1a-e5078658c121.png",
+    "sha256": "b54d958659a838c76065fa18a407a45b0b63c3ea633d50436ed3e7f3fb873716",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:37:04.742193+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 140,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo speaking measured seal question hands folded no aura no text."
+}
