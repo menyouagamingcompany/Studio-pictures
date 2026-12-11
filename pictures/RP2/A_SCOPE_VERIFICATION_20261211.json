@@ -1,0 +1,841 @@
+{
+  "scope": "A RP2-0001 through RP2-0118 inclusive",
+  "verified_remote_commit": "5857334eebf1ef101257b212ed2a7776e45e589a",
+  "verified_utc": "2026-12-11T18:55:17.359128+00:00",
+  "bases": 118,
+  "required_cels": 19,
+  "exact_slots": 137,
+  "all_required_slots_present": true,
+  "generation_calls": 143,
+  "accepted_outputs": 137,
+  "correction_generations": 5,
+  "output_moderation_blocks": 1,
+  "generator": "included image_gen.imagegen only",
+  "paid_fallback": false,
+  "next_required_slot_in_scope": null,
+  "checks": "Each exact remote JPEG decodes at 1920x1080; SHA256 matches exact remote receipt; original included-generation PNG exists locally and source SHA256 matches. Artwork individually visually reviewed on generation; technical audit is not a separate art approval.",
+  "slots": [
+    {
+      "stem": "RP2-0001",
+      "sha256": "4854f167ceeb87233bfb3f2be300233ce8487d0e41a35c5edfe2ad3be1ac8595",
+      "generation_receipt_id": "exec-c2fb4f45-86b2-4901-8fdf-8deae3128f5b",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0002",
+      "sha256": "d6ef7f6f0f1d71245476b3a8c114945d5e0c299e20ff804f8c4b0fdff179e48e",
+      "generation_receipt_id": "exec-23ef2264-422d-4c19-a0a0-d8b7233b962e",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0003",
+      "sha256": "32a255f4aaddd2f999a5f04fc73ed61ad4485bf0d82a258cb540abe91e809c8f",
+      "generation_receipt_id": "exec-523f5537-b2b6-48a2-8189-8cf54933b59b",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0004",
+      "sha256": "5fe157c9aaa6c3faf30c883e16fdb4efdd60c5e7225488e5830b5769dbc87d28",
+      "generation_receipt_id": "exec-06cb5111-0ec9-4fc1-8c7f-bbafe188a712",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0005",
+      "sha256": "7bd0829e7356a5024ec2b87e88c8c7140dd35ae91e14c8969735e83b838c0736",
+      "generation_receipt_id": "exec-eca57209-0852-491a-9667-426c566e9fc8",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0006",
+      "sha256": "2d0306bac8162a90457a330bc15cbc27ade3d4147a3fa4bcd01858f973e9d2ee",
+      "generation_receipt_id": "exec-56e18f49-0c86-4c43-b6c2-c801d60e51df",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0007",
+      "sha256": "29089651b5585bfb8d43403019ffdba05d9ec1b91463de219f20e292c4fad943",
+      "generation_receipt_id": "exec-125cdcbc-6926-4a4d-aba1-5994f0b0818f",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0008",
+      "sha256": "889a016c10d0b96eb37f6ae24f6e7f919eaab9938c6d56f7bbb20399dc5fa7b5",
+      "generation_receipt_id": "exec-5d8bf747-aa75-48d1-ae91-15f6f518b7fd",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0008_k1",
+      "sha256": "db680c1166f577f649e068f3d9c36e560fcb5f6865bef2a8267c07fb73e5e05e",
+      "generation_receipt_id": "exec-67455cae-8e2e-47cd-a2e9-46d44e23e161",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0008_k2",
+      "sha256": "62add37601c51ecc38cbd66abace00844c2a5de174a8d07875f414a815639f9a",
+      "generation_receipt_id": "exec-71b1288e-6b09-42a5-86bb-7993a3fff067",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0008_k3",
+      "sha256": "d38621c1efaec29b73170204b807335ccaf163d450182759165c656854a2efad",
+      "generation_receipt_id": "exec-e38f2016-36e5-4bb0-8dc0-99e8093c1765",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0009",
+      "sha256": "f9714cc4bd07b640a9d05bdaefaf014d2726951e4eb69dcb308aacc2cd0ec101",
+      "generation_receipt_id": "exec-215fcc03-4393-4889-9cc3-b42a42862902",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0010",
+      "sha256": "81807bee1b5ac7e372ba05c5b0e10ab081762ca469c0e1449fc44cb7357e1963",
+      "generation_receipt_id": "exec-f249f251-c29f-40c0-865e-335b59a3f8cb",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0011",
+      "sha256": "59d002f48c54cdbfe491269e09cf0c7181347f42cc89bbfe0bea34caead7753a",
+      "generation_receipt_id": "exec-0c70b00e-ab43-4125-aed4-207008bbf966",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0012",
+      "sha256": "728c4d40dace11bf23646750c47205bf4067038aa1e15de040bfba99f704e534",
+      "generation_receipt_id": "exec-8d817ed5-331a-49bd-bce2-dbf560025158",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0013",
+      "sha256": "36a188f9bb04c584cfeef115373219d6abfe65b1cc37d49735d408001df468e6",
+      "generation_receipt_id": "exec-c5098017-f510-4ade-95b8-ce536a29f73b",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0014",
+      "sha256": "6a0ee4561160472b7b0e40c38d4d4359d5c32ffff8d005c4ad3ced34f9a1b0d5",
+      "generation_receipt_id": "exec-c597c83c-284a-40aa-9896-bdbfcb7cc6d7",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0015",
+      "sha256": "ebabe18d9f562fdb239f7487228ef0dd007992eab4cd629a08287db2adc9ecf8",
+      "generation_receipt_id": "exec-c6cc8eba-10ae-486b-b179-cd4670edc45c",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0016",
+      "sha256": "e3854827ae7bf6732d7e47235f7b1e73b04fbf7a63b69404b9eed44d3acd4b05",
+      "generation_receipt_id": "exec-81d3fe43-5ffe-492c-88cb-b51f4814d19e",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0017",
+      "sha256": "191e3f1ca51b3137762730f324123baf81dabe8f7d40e89bf5ae09d866022e53",
+      "generation_receipt_id": "exec-643d317c-7ee3-4117-888a-b308c00320b7",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0018",
+      "sha256": "be0c8a299e8fc88f5ecb743ae345bd77ea1aa617bd3effa5110326b3d27015da",
+      "generation_receipt_id": "exec-f31d4764-65d8-4009-b186-f24b30732320",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0019",
+      "sha256": "95ebc259b2ebbaac605fa3a4a109edce737941dcdc5340016878a039068e1d4c",
+      "generation_receipt_id": "exec-22b34854-8503-4755-a404-f9191a8dc4c0",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0020",
+      "sha256": "827413c1cb7af14e1add40c24080cd98b671735c6a86b6734ffbe3b05e0e58c9",
+      "generation_receipt_id": "exec-d950e1c2-46fe-476b-a73f-e5e1fd4deb50",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0021",
+      "sha256": "07710f4bd25d1206cd884faf6f120a3f1a3c99126e3a3b7a107d899bac1ed6e0",
+      "generation_receipt_id": "exec-5331e438-e5e0-481a-b551-1bf98d67d319",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0022",
+      "sha256": "80a70b62c467f6bcbca0271e15b08b4dcea52239fc2a894c9e3963ad3fa19fba",
+      "generation_receipt_id": "exec-a3c0990a-745a-4cd0-b7af-e1e14f29ec14",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0022_k1",
+      "sha256": "c18fe4043dac24875e32c8fec3ffabfee57a7602b79c1eac9f54527735d53247",
+      "generation_receipt_id": "exec-34eb54ed-ddeb-45aa-a463-e28f3723bcc0",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0022_k2",
+      "sha256": "db36d35ed479a9a2cb72ff84f3935c327d1d949021f8fccb43a7793cfd0004cf",
+      "generation_receipt_id": "exec-2ec44dff-b8cb-4c7a-b65b-86ce72a5e97e",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0023",
+      "sha256": "3d03232784d2cd11314f0d98f1e5fb0124731365b224d2684de7e62b020f7659",
+      "generation_receipt_id": "exec-0f592760-3d32-49bf-8a21-e34d930bd2fe",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0023_k1",
+      "sha256": "0f8e1a8d23130730779ee80cb1d7436155a62eda94f487ca2606d36a55b0fc22",
+      "generation_receipt_id": "exec-a6eba815-3513-4529-a2dc-2a1d2b2178f5",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0023_k2",
+      "sha256": "89fa07cc2843fdeea66b340c3b894448f39f9baa6771a71598d0c10c449b9a68",
+      "generation_receipt_id": "exec-5e3a20cb-8e3e-47dd-82b0-c96990deb9e2",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0023_k3",
+      "sha256": "a154181ff73b8b3319ba928f629b2795581ad86eb3b0ab0bdde313ebbe5a7de2",
+      "generation_receipt_id": "exec-d79999d7-d100-4f14-ac4f-09f845b9dbd6",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0024",
+      "sha256": "aaf5ffc0034d77a19a09554501f67b7cd6fdfc5ce1e75e99d5282955610ba0e2",
+      "generation_receipt_id": "exec-b544acfb-d282-4d47-b3a6-7378655eaf11",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0025",
+      "sha256": "47b816bf858bcaa7bd45ada7f12b9d2e8c30c5f8794c1da2518cb527c2c127e5",
+      "generation_receipt_id": "exec-0155d504-dfe4-410a-8489-e0f3233b15f0",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0025_k1",
+      "sha256": "b584ea7647ed0c5a263a8fd9d9a1b01cc0c142b4f3e9201ca708745bc742c8ec",
+      "generation_receipt_id": "exec-6a26b936-5b1c-401a-ad2d-16d9d0fde095",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0025_k2",
+      "sha256": "1539aa6773db8f1d2c804a17c8676143da5372402e85c8ed542ba55e2c807351",
+      "generation_receipt_id": "exec-f9f3a966-302f-4b66-bbd8-b357c5464131",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0026",
+      "sha256": "39df850f8eb71819267b3847a5ba35625eb7e693fbaab8ffbc15be8453714b88",
+      "generation_receipt_id": "exec-212b3b7e-3781-47d9-a48e-07f65acb7985",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0026_k1",
+      "sha256": "1a451910848d78a4574c78d56d8bf9eee020a8eb30955b2cf2676a45388e4592",
+      "generation_receipt_id": "exec-f1af27ad-f138-4750-82c9-7d0d6a18a80a",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0026_k2",
+      "sha256": "184c2681fb7d8b6840ddca7ce68d6f40f16bfb2e51c0197790fb82ffb5506b5d",
+      "generation_receipt_id": "exec-04a96bf9-a226-4639-8c26-82a771e281f1",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0027",
+      "sha256": "e6ef64a42f9be7af98da16fa6951b2b26161bc923f772bf3f5e4996c203c1a54",
+      "generation_receipt_id": "exec-167cb22e-fec9-4f6d-b972-413aa9878660",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0027_k1",
+      "sha256": "742021fd33c1ce0699bcac52d1d7e35bc78ab41eedfd7c71e9457609f7858518",
+      "generation_receipt_id": "exec-e9173238-ba9d-4817-8f42-2a934ebe369c",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0027_k2",
+      "sha256": "b6014b4855efd5945908e951bc0c5af76f9ebf7fcbfb51476648f3e0c667186a",
+      "generation_receipt_id": "exec-69f2c108-1549-4678-ac45-a6c8543fc62d",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0027_k3",
+      "sha256": "38d5239c2657dc635aa4748122e27ece14e6e39f8e6753c1ff50ad6e2dceb92c",
+      "generation_receipt_id": "exec-ce6244cd-f06a-4a60-b910-d60d0c55d7d2",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0028",
+      "sha256": "58649b14d44efb1d550d31d5b7061b5d62606968a830c4548e58c1ecdc62b881",
+      "generation_receipt_id": "exec-193c7bfd-4b8c-49d5-91a2-fe28b8589c24",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0029",
+      "sha256": "57c990cd59c137639d3a3144797dd32dfc8a204694d90a825fa50677f09df6e1",
+      "generation_receipt_id": "exec-3fb3978a-df46-4bab-ae85-e86667cea0b7",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0030",
+      "sha256": "36244389c3dcb7bea407315718a509f340c0b1c25b1278d4b4997c30d43de75f",
+      "generation_receipt_id": "exec-254c8e73-8d21-489e-b098-03df35a01d78",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0031",
+      "sha256": "8fb2725c478c6f6d880433c2d8379898083630ebff1128e5301d3893cd88f11c",
+      "generation_receipt_id": "exec-7e87101c-146b-45be-8205-a6b63bcb4650",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0032",
+      "sha256": "cdc8fa72a8c7e803bfab65c0af909b573d5a297f6f3369825481f2abb88e0a34",
+      "generation_receipt_id": "exec-2cab9291-4c6a-436d-a362-930c9c9a4218",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0033",
+      "sha256": "8d6870d209d909404971bcc9db326b2d428a2429c74cf60eeb746b02cc5f0ab4",
+      "generation_receipt_id": "exec-580425e9-c088-44d1-bde3-6486dcce205c",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0034",
+      "sha256": "15402e156158ff6b41a039709c51c9ca9e17f2960f4ef6ffef880563b9cb872a",
+      "generation_receipt_id": "exec-7beced1f-d797-47ec-8686-884f302267ca",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0035",
+      "sha256": "2bd0ed075fba9f0a834397981f7d501fb8d00efb36066c00103eba9881d9c72b",
+      "generation_receipt_id": "exec-a70fe733-aa7e-4dcc-8707-ace5034d529b",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0036",
+      "sha256": "d795c3fea340c162387fa6da0c76cf3a2be6af9ef5449379b66e4104e1801951",
+      "generation_receipt_id": "exec-6134021d-b2cc-47b8-96cd-5f5c94c1ff4a",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0036_k1",
+      "sha256": "4db5c9424fc88a1060cdcb08939bc927b59e5b2b78016e6a1fee3d6b23ce24c0",
+      "generation_receipt_id": "exec-d3ce4722-a4a5-4b72-a27e-a30d0b5b2519",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0036_k2",
+      "sha256": "031358147d27d9cff189cd1bdf3ba75af3a39038e79ca8634cad74116ed00600",
+      "generation_receipt_id": "exec-98623de4-4bef-4066-b57c-1559d57e013d",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0037",
+      "sha256": "1d78f62793fccc392ab5b45f58233464e1e127fc5adc83ef9145b8e5db09a15e",
+      "generation_receipt_id": "exec-15c08e2e-27b7-42d4-abb9-9dee742bd24a",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0037_k1",
+      "sha256": "187b07cfa915e1040a1aca5ecb5b23221305e8b569dd850f86c3e52c64fe9ee5",
+      "generation_receipt_id": "exec-2bb9ad68-a478-4258-9269-04d52e5eea5d",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0037_k2",
+      "sha256": "2c377e71f02bd463a21e33b8a601028a962feb2147b4cddd47103dd8fca14461",
+      "generation_receipt_id": "exec-6475cfb3-d448-4156-a0eb-878520b232f6",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0038",
+      "sha256": "f7c6178de33b35a54f0a8e3d03269b9ac101bcf8cb15fa8bdde4d45b49805252",
+      "generation_receipt_id": "exec-d4ea332e-0f17-4867-9995-83ff7365fd1a",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0039",
+      "sha256": "8ee542797225fb7064f41a6dccc584a565d2b491e23409714b376d33a97fd59b",
+      "generation_receipt_id": "exec-c2ffeeec-5259-411b-81cd-0b05f9db85cb",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0040",
+      "sha256": "24abc663b3c61c36c276e6820a6adb7955da25080add39d897aa8a6678d8028b",
+      "generation_receipt_id": "exec-85c5f0a2-8610-4b96-911e-7fbb780b4a91",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0041",
+      "sha256": "0d80e838351c78177fafd7f49d0a614f3065bb8e913d1e1e8d5a37943d473fe4",
+      "generation_receipt_id": "exec-e86ad01b-a60f-4fb2-a8ee-c62fdcc354dd",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0042",
+      "sha256": "9e0e1489d5d1d38e8cb0abecca04fafedb34509c7e3dfe7c4771eb8d6d3c53f7",
+      "generation_receipt_id": "exec-fd845f04-52ea-49f2-8444-3dcfbf8e5372",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0043",
+      "sha256": "35412b298895e8269547fe041c761e7ddcd42daa1990d2436eed922fc52b3326",
+      "generation_receipt_id": "exec-549fe870-5dce-47d5-9cd7-0b5cdc5c9a03",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0044",
+      "sha256": "2fdd4c70c6e1ecb24787c1e0a0f974dd954bd006413b8991f76a110078896e52",
+      "generation_receipt_id": "exec-d47cb1c8-4b81-4ecd-8d49-ec8f8bf98780",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0045",
+      "sha256": "5c3068b7a92a929617397f53551136ec56fb962583a36f92c154de6dde4fcc06",
+      "generation_receipt_id": "exec-2e93ded6-1d04-4540-a10b-be5b01e9614f",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0046",
+      "sha256": "354a0a51d96e4011aa9b21a5dd6ffd5c56adfd0daff3d2671303407995af98e7",
+      "generation_receipt_id": "exec-6574fbe6-36af-44de-bda0-5ce672864328",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0047",
+      "sha256": "6d41439e8f00cb532d4893d55b4e716a0142aae6cd919cb0d17cdd591b52da1f",
+      "generation_receipt_id": "exec-7618e340-4a45-4721-8ff9-f28dd0930039",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0048",
+      "sha256": "27c4a150cb5ec9edfb610d0634048f2da1e757b35eef1bb4001abe5f5913dc58",
+      "generation_receipt_id": "exec-7cb30cc3-97c7-4847-9000-bca34cbb1ade",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0049",
+      "sha256": "966529ff82ae91b45f976c63dd2e6a6c66c0c1254c91b43c0dd1252259bf0c94",
+      "generation_receipt_id": "exec-4887773e-3ccf-4ac3-9d07-d3def2f71b40",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0050",
+      "sha256": "05e6b18fa56677fbaec221ddaf0346234cb5645f0b544b29bf8dce12078c2b21",
+      "generation_receipt_id": "exec-d56f3b03-a19f-4784-a244-e0cbc49f42e6",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0051",
+      "sha256": "3c85362c7f50126baf6c43fd754abd23b8243c3ac7ce2f212136435e44990e96",
+      "generation_receipt_id": "exec-36a5fa37-7d17-4538-98c6-df5ca177244c",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0052",
+      "sha256": "be61f23cb0819c19c8594f85a464b916c6031e76cc001f3ba6bd1d0acc3af1e4",
+      "generation_receipt_id": "exec-59f6e98f-779f-41b3-bbba-7b47d45e1cb7",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0053",
+      "sha256": "7cb7f7289b5ced06fa1899d47c3a5139be3f811bd06f9e702ba455db501caa73",
+      "generation_receipt_id": "exec-7a3b27c5-8a54-4914-8c4f-3b07832c70e8",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0054",
+      "sha256": "69ef1dbb9d1fe60976308d4e3fab35437bd1a8dcbd97b97b433fe40c06635231",
+      "generation_receipt_id": "exec-64c4c271-2875-488d-9611-75523f72b1a6",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0055",
+      "sha256": "f3e0ab0e45d298ddb11e22bac086af04b8712702633951720b20aa095923f784",
+      "generation_receipt_id": "exec-173635d7-0f1c-4a1f-bec8-1b280e27e298",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0056",
+      "sha256": "8d6d5760751a47105c38d26a1b0f701cc80db4cad9303defce22e30276cb264a",
+      "generation_receipt_id": "exec-f1d288f9-0be5-4a07-a5d9-02fbf7d3a143",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0057",
+      "sha256": "26eb8b2c958a3feff47503b4bb288f572c26d1b2a015ccabde409fda4aaae39c",
+      "generation_receipt_id": "exec-04481ebb-cc0e-416d-8e58-1e451069c17d",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0058",
+      "sha256": "052ced0c12a5375645f5b8bde9e5a164d3ece01fe9b3ce2ed02cd21f6ae4ba5a",
+      "generation_receipt_id": "exec-da79a45c-39f2-4038-9b1c-a0c2333f3f55",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0059",
+      "sha256": "bc6f73560b3659035ee83fe83e89871d382e4d7c623b0dfd3f89c818be5d5d77",
+      "generation_receipt_id": "exec-d6c19324-091e-4ee2-9519-56649fb1933b",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0060",
+      "sha256": "35856b3b81d83f63f12c60dda17f5a17904caef5171f25536898161c1708c1bd",
+      "generation_receipt_id": "exec-27977c48-3f1a-4341-97aa-3cbca6fe955f",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0061",
+      "sha256": "083d45c650a22e4a17186732c8eb2227599d721f7008a97064081bbb46680452",
+      "generation_receipt_id": "exec-f82d2f28-ae74-46f4-9a6f-b8f76392985b",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0062",
+      "sha256": "e766e43e05c2be1443f0d4013c62a86e6b46ee8718f8513c785e0aee8f6c6c10",
+      "generation_receipt_id": "exec-9c921ab2-9c84-4045-b021-5a0c89eddb1b",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0063",
+      "sha256": "9a2d4ba0ed0252182ed9bf05a6e4e14e8abb1caa63eeec53cdbcbbb98a7eaf25",
+      "generation_receipt_id": "exec-9c95c728-4fe3-4594-baa3-5127c987277e",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0064",
+      "sha256": "eb8baaab0e7534e3c6fa519546588d87f7f35a8e5ed71f7e19090c4276e6759c",
+      "generation_receipt_id": "exec-ee751990-337f-4ec4-a377-3705954d4266",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0065",
+      "sha256": "283212f9147bac6c134fbfc67ceed2065b2bc9a7ad255415c7a8de61d44f4ddd",
+      "generation_receipt_id": "exec-a8c593a6-ee24-43c5-8ebc-70a2910d5cdb",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0066",
+      "sha256": "5b07ecd0d2732c5a077b7963ff2f047ac948ae1f6c6c659e2a98d68633b364fc",
+      "generation_receipt_id": "exec-4a89f4fb-b7f5-44c3-acd5-f788b2d764fe",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0067",
+      "sha256": "8ea276e98348e09ffe0604781731d0bb3c84d854bf846a0a239ba819fe53e385",
+      "generation_receipt_id": "exec-3a8b3e7a-ca62-41d8-b11a-56f727cd84f0",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0068",
+      "sha256": "1fffeab4f52e4d22ef32a501a47de5f33df37d66b279147f28b8124b25301161",
+      "generation_receipt_id": "exec-276d49a8-3d41-41af-a7ad-b36d505b5cdd",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0069",
+      "sha256": "8cd3b729ee62d1d88b67d51b1977c9aa4d9b81b90db7320a3a9ab707c414fa63",
+      "generation_receipt_id": "exec-baa0e02f-3d24-4e29-a6e1-8ea410b27f4c",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0070",
+      "sha256": "1c77da1997f4d629c4b92eca6f6d9405b0c9c798a3182387d333cbb2a2f1005e",
+      "generation_receipt_id": "exec-89857f7d-3708-4a70-9265-c8ca6a4e72d9",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0071",
+      "sha256": "09cd101f71593404e0a237cd6c6b5246eb75515e3f8b1fac8906220c9945d815",
+      "generation_receipt_id": "exec-8fc9d6cd-e00e-43e3-9c95-14066a0bf683",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0072",
+      "sha256": "712b9f964a5d8acf2d85b31c60fe409cce17c1e26fd77f55ccc3500593379b7b",
+      "generation_receipt_id": "exec-1cb39455-8c6f-45cf-814f-209fdd440359",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0073",
+      "sha256": "a96c33f58bd019da94ad613061585317e37af5f7e4b42f500a2cd2b8468abc02",
+      "generation_receipt_id": "exec-aff7b9be-69cc-408c-b7cd-08ea97c2b9b7",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0074",
+      "sha256": "ec1bc70bfed73387822e251f63e27bdfb3eeaedcb8a15278f90b42ac0ce8d754",
+      "generation_receipt_id": "exec-66f1e6c9-1420-4dee-9b36-0a01a3f82273",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0075",
+      "sha256": "78fea2a4fbac539bdf9905da84dfc0ebf40e7f7a448d003a71862d07b648eee1",
+      "generation_receipt_id": "exec-8560c343-0338-4bc9-b461-4e5deb736aac",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0076",
+      "sha256": "6d53eba351cb8729b6ad7bdd1379e622bf7a866f93e01d4627031cd5158bf2ca",
+      "generation_receipt_id": "exec-b2198c69-2f6c-46ef-bb32-9c9e2786cc0d",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0077",
+      "sha256": "64f52a2829deaddcf921284f26d77d3263502f750c1ac6f55cd707fa4b533bc0",
+      "generation_receipt_id": "exec-d1d3ce8c-d6fb-4c4b-b328-16a828ea6aba",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0078",
+      "sha256": "bf38a6ae693bdf18cc1edf5df9a7a82ae2c935d51a2f5d239c7fbadc5be4f979",
+      "generation_receipt_id": "exec-6b811b9f-d144-43b9-8be1-503e5b563572",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0079",
+      "sha256": "fd3f1c9ef66c42d878a2262e72265f75c299088f4497e0480718640f34391156",
+      "generation_receipt_id": "exec-f91f6799-78f4-47e8-81c1-ffdd08af6a13",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0080",
+      "sha256": "3cec644603ac5d39fd3f4d3d2f5cc8e2401d60d1dd86152db00aedb16fd046d5",
+      "generation_receipt_id": "exec-19ed3878-3a8f-4e5b-b120-ff77389e2d2b",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0081",
+      "sha256": "028142e1bf908615029ca8be64895adcafc7b05dbef336f960e4b991adee5ae3",
+      "generation_receipt_id": "exec-5c06b069-314c-43ea-aa08-c332788f5ff0",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0082",
+      "sha256": "77fd3ce98cfd485127f3cceb44348c7d88040386e0cc901872486e8f00687527",
+      "generation_receipt_id": "exec-d5fff564-d17b-4c5f-bfe3-0f17f697356f",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0083",
+      "sha256": "00a97c869bf2d6faa832fc6652291bcaf12603df6eafcf1e5394951bf100eb02",
+      "generation_receipt_id": "exec-7f1f37c7-c3d5-4dce-9c98-6237a9eefe18",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0084",
+      "sha256": "ef6d18c804dc146c8f64fe9f4327636e39e2e4a1f1558f0b92f124075f3423f3",
+      "generation_receipt_id": "exec-96af386d-0766-4a8d-bb2a-186a8fc58ecc",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0085",
+      "sha256": "7b09c774dab6c095dab374c160a19435698d46fe4a9c25c2107cf1f80c72da6f",
+      "generation_receipt_id": "exec-9982e28e-f362-4918-ae0c-655fb2f9f80b",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0086",
+      "sha256": "461be4b13e7992f0c51eb4af89c95745d4b4d58897f710bda02069f0e122313f",
+      "generation_receipt_id": "exec-3396a0ed-937a-4d58-8755-1ca9ea52b84f",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0087",
+      "sha256": "4fc2483358f4947a7f3a0527258dc59f7787a91ed3bac2440cb0dc73c2c52593",
+      "generation_receipt_id": "exec-b76d5594-01ab-47e1-8265-a7142ccd5b2f",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0088",
+      "sha256": "cf83dd61f7451cd98533d3a8e84e51b8299af2b0a7c90bd3fcb1d263274daf12",
+      "generation_receipt_id": "exec-b4c22103-89cd-49e1-b403-d2d437831bbd",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0089",
+      "sha256": "3483e4b06f366a7c8055c3436c57af4562283ef6b7f920bc3a8d80fb0a7a1e3d",
+      "generation_receipt_id": "exec-43dd9666-ecfc-4cdb-a21c-c52017fdf072",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0090",
+      "sha256": "f81cefae34f02a6f09f00d8210d7d02f6efd9235e06fc17ac363c1197000db57",
+      "generation_receipt_id": "exec-8d8c71ce-254b-41d6-8001-baf7f872fa35",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0091",
+      "sha256": "05d7d434b5db5b5e1d628e9eb4f78c64d88ff10cd8cbd505a2f3556e4638eeca",
+      "generation_receipt_id": "exec-d275ca09-22ad-4991-a41d-313e4dd882d3",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0092",
+      "sha256": "265781186e787acf54381d786294dca5a3b5ea89387d77d113b30d10c7d9ec0e",
+      "generation_receipt_id": "exec-ef3303f7-a8b2-4adf-a4f0-c4927caf775f",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0093",
+      "sha256": "73762e71d2f5726780827580d66bd2e32eb2ba72cdb41a242510cfa1581db5c2",
+      "generation_receipt_id": "exec-b6db9002-e1bf-4f20-9bce-1fbccad92a64",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0094",
+      "sha256": "b838c1915102acc283a45a2be86285d30e9efabacc2fcf6823a257d27a1d2e0e",
+      "generation_receipt_id": "exec-8e904339-dce4-434a-9fd1-6c097673747e",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0095",
+      "sha256": "1971d3bd6266fd109ce4826c021e1953d197402d9babe4205b3eae7299eb368f",
+      "generation_receipt_id": "exec-ae24119a-316d-4b44-a4b6-d1fc95a3b49d",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0096",
+      "sha256": "a60a6456b6a56a329fa8069bb4dfb4e9ace7d37756ddbbf72a78c66e7f54feac",
+      "generation_receipt_id": "exec-e1b1bd2a-f6a7-4514-8722-a740afec57be",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0097",
+      "sha256": "056eb06a77f0a0a4404983c2150898ba8bf1fa8aba95625115792f4645949871",
+      "generation_receipt_id": "exec-3dc968c3-beb1-4b09-ae82-507023b5f409",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0098",
+      "sha256": "1a376deae3ed8fc407ae44ed5d286b654d483956162a834aed8df93fa1f83f38",
+      "generation_receipt_id": "exec-adc9b08e-840e-480f-89c8-4a92abde4b5a",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0099",
+      "sha256": "8f874f7504e4547b00da62de0374eee7f6e0027eec711ef62bb4e1d643d1f4b7",
+      "generation_receipt_id": "exec-757d34fb-9faa-4082-be90-e536bb605c13",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0100",
+      "sha256": "ca75c81bf0d61444e6b491a76eba89c4deb415c1a8071f7d3121acd8c2bdf400",
+      "generation_receipt_id": "exec-01de3217-3d28-41e8-bb2c-0b96288774ee",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0101",
+      "sha256": "9a96fa377b1e1fa317c24d95b60fef7173db3631ed30265e0b1fef426b7843da",
+      "generation_receipt_id": "exec-412255a7-240a-4397-9f54-dadea1196176",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0102",
+      "sha256": "1ca6b5b6a0bd705ef8db513ac422d8b614067d1720e14baa92f5d869f81b7b4d",
+      "generation_receipt_id": "exec-9b68d699-d2ed-43ed-a776-44f2bfac5bc0",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0103",
+      "sha256": "6a59fac16c26b0401e6f2de9c7d31ab394d89c0cf44f1074c753d7ec677f9d4d",
+      "generation_receipt_id": "exec-2c0df00d-a9dd-4978-8ad0-ce8d1b1cfc4a",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0104",
+      "sha256": "0189759457fd35c8704215a301466c1a79bb2e2a7fb6087bf020585a4b16114a",
+      "generation_receipt_id": "exec-dfdfa2c3-901c-40a1-8ef5-70d06649164d",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0105",
+      "sha256": "a8d006d264910cb8b2364588e274dbf3d0770b99ffbf3ace81115abff32515e4",
+      "generation_receipt_id": "exec-8147c599-0e93-4f11-a328-88d0456ef8d0",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0106",
+      "sha256": "19b98a9e5fbb5a880efc862924b2bfd4ecb4d06ecd8c5d96c6c9b251816a7477",
+      "generation_receipt_id": "exec-c0231aa3-5444-4739-bbad-5dac1bc73db0",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0107",
+      "sha256": "de8f9e9bae1e18253646e17a043201f185836be7aff0d878954d3928185d3a01",
+      "generation_receipt_id": "exec-eebbb85c-e562-4237-b79a-440f86f09d97",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0108",
+      "sha256": "ea5f2314ace3859756427ee69497181fa88f52c0d17d6ff6062144a37e70d967",
+      "generation_receipt_id": "exec-de2f21c1-227d-4ed3-ac1e-550c6099e12c",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0109",
+      "sha256": "e174b5ae87a39a3d2a861e4c24a5e2f807b928d3b8204b2d9928a1ef3d4842f9",
+      "generation_receipt_id": "exec-1d873e52-04b3-4382-937f-68b56f7eca50",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0110",
+      "sha256": "68f3f933168dfd294f1e0c82048c5178b47f7dcc15b52fd3e02379fb1ff85d82",
+      "generation_receipt_id": "exec-7f42106e-7446-40e8-a94c-0cc88b25a382",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0111",
+      "sha256": "0808a8fb4ee2305e2ecf34d96604fe4cef1b54593013be56e03b9e0c6892ee3b",
+      "generation_receipt_id": "exec-f300de9c-872c-4973-b643-b33a9e7aab55",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0112",
+      "sha256": "5d03c9f0bb40f884b324adeacec59fad08d561476efade99f0e7e1a4a6863bfb",
+      "generation_receipt_id": "exec-52d79b13-c916-442e-965f-faaa2df1982d",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0113",
+      "sha256": "2b781a91af65f433d87017a54c4bd53e59f0eeddf1013390162789d3f48ab37b",
+      "generation_receipt_id": "exec-2e669554-e626-432b-b01c-2369974e5977",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0114",
+      "sha256": "5b5ab7a0a90e1bed511085f12e2d3072ddcafba6b9f79667f3b1a7d90590dfdd",
+      "generation_receipt_id": "exec-9a76f23e-8071-4473-9a70-7cd4f78d9415",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0115",
+      "sha256": "1bdd39c4e2a7110fd162a4e29b64cfd46075981e0f7fc5e93f7f856e35d916db",
+      "generation_receipt_id": "exec-8387b263-8048-4360-9f6f-2524d6542a90",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0116",
+      "sha256": "9aea3561ead853001391c4c580f8c1d1c6d5ce0ad962c1acf78b9e8d54f7f818",
+      "generation_receipt_id": "exec-439e6be9-be96-4283-80a7-ec4e397385a5",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0117",
+      "sha256": "451ce154cd743a20937120236eca3e48cdc41124c811e65d125a6347e015ad9b",
+      "generation_receipt_id": "exec-04ddafa7-785b-4d18-bd88-34745289f6eb",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    },
+    {
+      "stem": "RP2-0118",
+      "sha256": "9e7784a1662e8c0e58fcdce46c3f1fa2ff24e796e41a2b7d8596542f63bea6dc",
+      "generation_receipt_id": "exec-4b496b32-0937-4408-a14b-016b9dc88c24",
+      "remote_decode_dimensions_receipt_source_hash": "PASS"
+    }
+  ]
+}
