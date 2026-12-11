@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1346",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1346_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "22a8269dea1966e1cb5dd0d2fd35b6a3448ae31d894e2aaf9e5969ceabe0cfa2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-46a32e00-3ac0-46a8-b710-9531ce6c8ada",
+  "source_generation_receipt": {
+    "id": "exec-46a32e00-3ac0-46a8-b710-9531ce6c8ada",
+    "source": "/workspace/generated_images/exec-46a32e00-3ac0-46a8-b710-9531ce6c8ada.png",
+    "sha256": "7779de8ba5e9036e195d2bd9e0fde69772d75b64d746df83c0096f6a5c255f9c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:21:46.038981+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 37,
+  "verification": "Visual pass: one leg over same raised sill, hands support body, fixed exterior window garden camera and costume; no print."
+}

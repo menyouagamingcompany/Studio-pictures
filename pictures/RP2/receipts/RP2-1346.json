@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1346",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1346.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3964f7ad38b61c1aa9711815ed693d4ab0a0597091c6fc94a6bc80e34cbb7326",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f878a9fc-966b-4e30-9267-7404a1eb8d38",
+  "source_generation_receipt": {
+    "id": "exec-f878a9fc-966b-4e30-9267-7404a1eb8d38",
+    "source": "/workspace/generated_images/exec-f878a9fc-966b-4e30-9267-7404a1eb8d38.png",
+    "sha256": "cfa20aee98620c751dffd0881fe76a63c39086313990778333998c9ee1bd310d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:21:06.585431+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Visual pass: exterior fixed garden camera, boy preparing on raised sill, grey pajamas barefoot blue eyes, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1347",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1347_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "19ae5ad5a3131e170422abb63e3de46b13c1c74c53f85afc599fdc204d4c1804",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-219db22e-f44a-4f26-bef7-4af2fcf23ee1",
+  "source_generation_receipt": {
+    "id": "exec-219db22e-f44a-4f26-bef7-4af2fcf23ee1",
+    "source": "/workspace/generated_images/exec-219db22e-f44a-4f26-bef7-4af2fcf23ee1.png",
+    "sha256": "8cec02c78862285eba38b883364e3f700994b65135db15ac78a347d567d57c6e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:23:52.210679+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 40,
+  "verification": "Visual pass: first barefoot running stride advances right, fixed road camera background and boy scale held, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1346",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1346_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "642a051b3a7c761a9f39831157b10009afae22bd7015c6b8dad89d3d022a74e4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ec7427fb-944b-41f4-9238-e8a0e7e365dc",
+  "source_generation_receipt": {
+    "id": "exec-ec7427fb-944b-41f4-9238-e8a0e7e365dc",
+    "source": "/workspace/generated_images/exec-ec7427fb-944b-41f4-9238-e8a0e7e365dc.png",
+    "sha256": "2022d450b7edf2ff34caf803943fbee29160a9ff9554a4532553c177fa1f6c63",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:22:14.779637+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Visual pass: boy drops from same window feet down knees bent, window empty, exterior camera and background held; no print."
+}

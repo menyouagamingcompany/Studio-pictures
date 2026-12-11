@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1347",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1347.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "78383774a800e0778fbb9447808adf01a1491b2c8878b5e73860bc13d8f58865",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1d526b68-53ec-4af8-b980-c5d4fa05bd27",
+  "source_generation_receipt": {
+    "id": "exec-1d526b68-53ec-4af8-b980-c5d4fa05bd27",
+    "source": "/workspace/generated_images/exec-1d526b68-53ec-4af8-b980-c5d4fa05bd27.png",
+    "sha256": "fbaa6646e9c295970fa61ce23f23c1048ce9a413e22def1d683cfaf997d0f52a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:23:12.604819+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Visual pass: boy starts ordinary barefoot run in approved night road, grey pajamas blue eyes white hair, fixed camera; no print."
+}

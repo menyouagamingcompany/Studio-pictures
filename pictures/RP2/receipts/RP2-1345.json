@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1345",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1345.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a3eff636a840f47e092d5eaeadf7110d4f94f2d5b648b45a3f802b8d05e8e8e2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-92460189-0fc4-4d61-b7d9-e01f7f617ad6",
+  "source_generation_receipt": {
+    "id": "exec-92460189-0fc4-4d61-b7d9-e01f7f617ad6",
+    "source": "/workspace/generated_images/exec-92460189-0fc4-4d61-b7d9-e01f7f617ad6.png",
+    "sha256": "811e48f7d30c3323002c4a77ad498d661ee018524aae395ea9934d93074d63d4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:20:10.259024+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 35,
+  "verification": "Visual pass: rear view pause at sill with one empty blue gold Sage window; same room garden and costume, no print."
+}
