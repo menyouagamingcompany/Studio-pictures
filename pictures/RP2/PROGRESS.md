@@ -1172,3 +1172,8 @@ Scope L: 1252-1254-with-exact-1252-cels; files decode 1920x1080 JPEG q90, visual
 DONE RP2-1354 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1354.json | included ImageGen generation 49
 DONE RP2-1355 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1355.json | included ImageGen generation 50
 DONE RP2-1356 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1356.json | included ImageGen generation 51
+DONE RP2-1158 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 48
+
+DONE RP2-1159 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 49
+
+DONE RP2-1160 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 50

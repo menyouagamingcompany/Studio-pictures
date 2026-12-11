@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1158",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1158.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9cf2a5fa0556f60acdb18a6a8d7b130efcc038f026e04576c4d985a22595d756",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d95c5aa2-75ec-4698-99e5-929c30b88b2b",
+  "source_generation_receipt": {
+    "id": "exec-d95c5aa2-75ec-4698-99e5-929c30b88b2b",
+    "source": "/workspace/generated_images/exec-d95c5aa2-75ec-4698-99e5-929c30b88b2b.png",
+    "sha256": "7d11037da9086861d96dd77fbe2a500e52b187aed97bd42bb574d615d7fec450",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:31:35.814993+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 48,
+  "verification": "Visual pass: unsmiling Kiyo side view always packed reply at open door, same bundle shawl sandals, no print."
+}

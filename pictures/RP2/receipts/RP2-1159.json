@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1159",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1159.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bff44307fb5efeb92a71385b78231e64a074f8cda08ff605f66e6da53fe15c42",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-351e2993-587f-4e5e-b786-13f4b82e9873",
+  "source_generation_receipt": {
+    "id": "exec-351e2993-587f-4e5e-b786-13f4b82e9873",
+    "source": "/workspace/generated_images/exec-351e2993-587f-4e5e-b786-13f4b82e9873.png",
+    "sha256": "02b0e012d2ebd1829d5636e2b0eeb385a9c4ef9dbbebf1230a53a637ad2ba8d4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:32:07.596478+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 49,
+  "verification": "Visual pass: Kiyo stepping out and sliding door closed same shawl bundle pine yard, no locking gesture, print free."
+}

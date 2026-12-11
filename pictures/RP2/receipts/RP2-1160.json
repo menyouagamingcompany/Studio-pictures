@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1160",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1160.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5cbd4b9ae82b0cfa4c206d0b20f326e729fcb02002369139bd475c5cf742e1b0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7d0f1d21-02f1-4645-a155-2974f59fd8c8",
+  "source_generation_receipt": {
+    "id": "exec-7d0f1d21-02f1-4645-a155-2974f59fd8c8",
+    "source": "/workspace/generated_images/exec-7d0f1d21-02f1-4645-a155-2974f59fd8c8.png",
+    "sha256": "eb4ce70e1b3b1d37a1b7f17fe75596a256133be082db53257d2ffb896d90bbed",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:32:07.873775+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 50,
+  "verification": "Visual pass: closed door handle and withdrawing old hand, no key lock or bolt action, no print."
+}
