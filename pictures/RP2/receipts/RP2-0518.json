@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0518",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0518.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0aa395991708814394e20b736ac22bae6e70a420878dd5965e61f038c090b913",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8387c159-ea13-431e-ad62-11ea96b085f5",
+  "source_generation_receipt": {
+    "id": "exec-8387c159-ea13-431e-ad62-11ea96b085f5",
+    "source": "/workspace/generated_images/exec-8387c159-ea13-431e-ad62-11ea96b085f5.png",
+    "sha256": "2ae822450593c3ca1d5aa6194618e58a9dd455a8a81d15c26ea4ecbed0b0ce5a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:13:54.425970+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 106,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo spotted hand scissors trim same candle at exact cue."
+}

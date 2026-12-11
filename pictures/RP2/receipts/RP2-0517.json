@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0517",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0517.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4c7e922c1f06677a810560c15b09b5f29ff9b6ebce9db22b978cb1587c7f9445",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-71b53326-20cc-45cd-840a-72a51688c4eb",
+  "source_generation_receipt": {
+    "id": "exec-71b53326-20cc-45cd-840a-72a51688c4eb",
+    "source": "/workspace/generated_images/exec-71b53326-20cc-45cd-840a-72a51688c4eb.png",
+    "sha256": "7b7d16712df01d07b603607ae1f59c8e83f3fc1f5048d2e142c63b2067ab9afa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:13:54.182348+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 105,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy hiding-something answer normal pale blue eyes no smirk."
+}

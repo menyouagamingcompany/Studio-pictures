@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0519",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0519.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7a071326d657c30a827c165a5882fc35660a216950916d6db55bd9157684b4b9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cea6f3cf-b812-4418-89af-d6ce2315d1d5",
+  "source_generation_receipt": {
+    "id": "exec-cea6f3cf-b812-4418-89af-d6ce2315d1d5",
+    "source": "/workspace/generated_images/exec-cea6f3cf-b812-4418-89af-d6ce2315d1d5.png",
+    "sha256": "980d805d57822671e93320adde540e2bac49d4c1dcc3d895039b8630335ee431",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:13:54.693531+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 107,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo explains meetings scissors held low right hand trimmed candle no reset."
+}
