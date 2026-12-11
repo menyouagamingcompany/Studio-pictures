@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0442",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0442.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4155e071552944b94848aa67af50f01682ed26bec3aa9a85989b48c56dddaf94",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2e4ab2d2-7079-47d1-a14c-3a4cd04731d3",
+  "source_generation_receipt": {
+    "id": "exec-2e4ab2d2-7079-47d1-a14c-3a4cd04731d3",
+    "source": "/workspace/generated_images/exec-2e4ab2d2-7079-47d1-a14c-3a4cd04731d3.png",
+    "sha256": "3be9ec00eb200cf8ce745df40f377f9ac40af2a84e9bc54823b50fc2cbccc2f4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:59:22.212759+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer profile references shrine without live cutaway dark eyes."
+}

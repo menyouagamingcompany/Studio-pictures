@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0444",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0444.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9fca5607a6ad5007ec0cf1fc7284c39e0ab543f721806ab559ada478d52a6d1f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ae569d2f-cb0a-48b5-b45b-6ef121baf09d",
+  "source_generation_receipt": {
+    "id": "exec-ae569d2f-cb0a-48b5-b45b-6ef121baf09d",
+    "source": "/workspace/generated_images/exec-ae569d2f-cb0a-48b5-b45b-6ef121baf09d.png",
+    "sha256": "1f2a35936bf450b9fb64f8190ba79a13af12d4cc1cdaf260deccf0080cd777d9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:59:22.609761+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 13,
+  "verification": "Decoded and dimensions verified; visually reviewed: Level crouched conversation weekly visit dark officer eye blue child eye."
+}

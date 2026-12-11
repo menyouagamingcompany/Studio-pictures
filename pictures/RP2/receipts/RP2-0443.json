@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0443",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0443.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "94a6adc0bd5fea30c38fa03bf45e2b05168f3e110934621f92039c31ab71f140",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-731a2043-4ff8-45df-9a2f-71a853f05926",
+  "source_generation_receipt": {
+    "id": "exec-731a2043-4ff8-45df-9a2f-71a853f05926",
+    "source": "/workspace/generated_images/exec-731a2043-4ff8-45df-9a2f-71a853f05926.png",
+    "sha256": "8cae7e8c8ae8b47cef7edbef9d9ae92ec4d281bc6289efdf22758d6a4e5fa651",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:59:22.450029+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 12,
+  "verification": "Decoded and dimensions verified; visually reviewed: Reverse boy listening both eyes blue gate unchanged no contact."
+}

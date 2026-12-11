@@ -377,3 +377,6 @@ DONE RP2-0440 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0441 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 10
 
 Scope D checkpoint: RP2-0353–0364 complete including 0354 k1–k3; 15 JPEGs and matching source receipts. 16 included ImageGen calls including one pupil correction. Next RP2-0365 base. Crooked leg/horns retained; cup down 0359; cat gone 0364. No paid fallback.
+DONE RP2-0442 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 11
+DONE RP2-0443 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 12
+DONE RP2-0444 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 13
