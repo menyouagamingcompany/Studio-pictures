@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0204",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0204.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "17dcd378b91558def6e1d3a9eab91710b52347a15bc101064958c0f607bf0ba3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-74afb61e-6ed4-47a2-a566-50fabcf3e84e",
+  "source_generation_receipt": {
+    "id": "exec-74afb61e-6ed4-47a2-a566-50fabcf3e84e",
+    "source": "/workspace/generated_images/exec-74afb61e-6ed4-47a2-a566-50fabcf3e84e.png",
+    "sha256": "f5873686518d9370dd5f6ac96e985f30340bd0a0efe8c9aaefb2c83208b17dd3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:59:27.348397+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 94,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo show-me command same anchor face hands north table no text."
+}

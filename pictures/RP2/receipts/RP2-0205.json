@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0205",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0205.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d7e5045db3b624d86d38952bfe4bd245da67afd92c9aed11e9bbc61f8de1cf7c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bf98afd0-fff2-44be-8ac0-4864d049c969",
+  "source_generation_receipt": {
+    "id": "exec-bf98afd0-fff2-44be-8ac0-4864d049c969",
+    "source": "/workspace/generated_images/exec-bf98afd0-fff2-44be-8ac0-4864d049c969.png",
+    "sha256": "cb69c122e3f74d0d1c00d9d8f83411b33fb4a36b43729a8bbcbc0a88b7076f98",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:00:06.339845+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 95,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy cannot do on purpose open palms blue eyes preactivation correct no text."
+}

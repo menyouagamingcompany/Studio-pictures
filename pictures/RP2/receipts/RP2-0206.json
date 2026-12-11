@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0206",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0206.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "82fb75792851a23808bed90efcbbaf60d74835ba325e7a461ad822a4c0a6d13c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-49c16ed0-3d28-4d4e-b890-06b98838513d",
+  "source_generation_receipt": {
+    "id": "exec-49c16ed0-3d28-4d4e-b890-06b98838513d",
+    "source": "/workspace/generated_images/exec-49c16ed0-3d28-4d4e-b890-06b98838513d.png",
+    "sha256": "f3c6b3428b804da7379c698719070976f8248f3f6fbc0a80bf96c73ae8fa7104",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:01:01.084541+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 96,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo asks recall trigger quiet instruction compact table seat north no text."
+}
