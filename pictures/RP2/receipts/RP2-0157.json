@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0157",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0157.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5b4c50dfad79eb1b8228091aebf8a06954bacd9c4b93950cb14677b0e7345305",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-94ca5f63-8f8f-4568-94dd-940dfc33992d",
+  "source_generation_receipt": {
+    "id": "exec-94ca5f63-8f8f-4568-94dd-940dfc33992d",
+    "source": "/workspace/generated_images/exec-94ca5f63-8f8f-4568-94dd-940dfc33992d.png",
+    "sha256": "0d5a0702247b70b561846936ead57e658e1d46691e8cebe3509ac05c1f506182",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:18:12.361510+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 41,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo points to shoe threshold head excluded, boy still sandaled carrying basket, no text."
+}

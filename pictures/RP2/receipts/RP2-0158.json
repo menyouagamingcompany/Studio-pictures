@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0158",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0158.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7ec5e1b4854b3bc825832548f049fc7c116cf840f13e5e18eb8964a527b3aaa2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-94226689-4363-455f-b09d-62844e359a28",
+  "source_generation_receipt": {
+    "id": "exec-94226689-4363-455f-b09d-62844e359a28",
+    "source": "/workspace/generated_images/exec-94226689-4363-455f-b09d-62844e359a28.png",
+    "sha256": "9976caa16fa615d2e96cc9fbac59a91f7a824d4aea344a70d1ad50e3fc26c23b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:19:21.751156+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 43,
+  "verification": "Decoded and dimensions verified; visually reviewed: Shoe removal, exactly two sandals after correction. Original generation 42 exec-88317317-bead-4f5d-b7cd-7b2e014c8c3e; correction 43 counted. Kiyo face cropped no text."
+}
