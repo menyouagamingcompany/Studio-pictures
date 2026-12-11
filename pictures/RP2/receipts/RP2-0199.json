@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0199",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0199.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7ca414f440598657f65f1e35843938c1f1e5eb4d1ba637f1bd8f9f71eaecada1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d08e9801-15b9-42ce-9ee1-6a86917bf2c3",
+  "source_generation_receipt": {
+    "id": "exec-d08e9801-15b9-42ce-9ee1-6a86917bf2c3",
+    "source": "/workspace/generated_images/exec-d08e9801-15b9-42ce-9ee1-6a86917bf2c3.png",
+    "sha256": "ef3c9b194cdeb0de18c3a75ec065de8f6a7882a52f7ffa006ece5304159bdf27",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:55:11.811202+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 88,
+  "verification": "Decoded and dimensions verified; visually reviewed: Hands refolded naturally same spotted hands black sleeves grey obi table candle no text."
+}

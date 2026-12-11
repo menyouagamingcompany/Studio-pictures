@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0200",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0200.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cfff5eef299566be46d4ca77f7dea98997666adef7c87e750a878c8ab4eed0ac",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8560f297-8be9-4ff2-897d-4278afbd6814",
+  "source_generation_receipt": {
+    "id": "exec-8560f297-8be9-4ff2-897d-4278afbd6814",
+    "source": "/workspace/generated_images/exec-8560f297-8be9-4ff2-897d-4278afbd6814.png",
+    "sha256": "ce9ae13ddde153fe0666cd1159ab46e799b9f4567157a15ff5b2e6966b605302",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:56:33.208619+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 90,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo forty-year furniture metaphor present. Low table/tatami restored correction90; original89 exec-080bbd0b-4fad-4e0c-a93c-9c141f0a37f3 counted. No text."
+}

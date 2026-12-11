@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0198",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0198.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "72953cb2d59df8fb435289eb9f91d3c77653e670dc27c67e3dc4898a63cf0172",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ee1b54e8-759e-4926-92fd-260e21ba4484",
+  "source_generation_receipt": {
+    "id": "exec-ee1b54e8-759e-4926-92fd-260e21ba4484",
+    "source": "/workspace/generated_images/exec-ee1b54e8-759e-4926-92fd-260e21ba4484.png",
+    "sha256": "f746bb46fa2094cf363484f322c2ea0677eb47334c9c6a7145a6aa74113952d6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:54:26.766367+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 87,
+  "verification": "Decoded and dimensions verified; visually reviewed: Routine logged boy as furniture metaphor, bored gate officer blank book correct architecture no text."
+}
