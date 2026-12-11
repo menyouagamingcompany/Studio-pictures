@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0702",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0702.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4dc241fbab3a104732a9545a61dad8d0c9bc1261a51256ce57c7aeb8b7f38d2c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7aaac02b-67eb-43d7-9aad-3ec60ce8862a",
+  "source_generation_receipt": {
+    "id": "exec-7aaac02b-67eb-43d7-9aad-3ec60ce8862a",
+    "source": "/workspace/generated_images/exec-7aaac02b-67eb-43d7-9aad-3ec60ce8862a.png",
+    "sha256": "87d80b35bf615a2e059d4153be3fd5d6c190518ddb9fc0bf83d385b6bee48042",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:13:29.876772+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Visually reviewed: Kiyo gaze directed to same candle, still hands, no new memory outcome or text."
+}

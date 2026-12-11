@@ -663,3 +663,12 @@ DONE RP2-0875 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0876 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 6
 
 DONE RP2-0877 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 7
+DONE RP2-0700 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 63
+DONE RP2-0701 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 64
+DONE RP2-0702 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 65
+
+DONE RP2-0796 | scope H | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 48
+
+DONE RP2-0797 | scope H | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 49
+
+DONE RP2-0798 | scope H | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 50

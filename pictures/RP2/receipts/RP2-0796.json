@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0796",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0796.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1344bcb9233b5a2a50d98bc1d676d79e2d07bc158e256b0fe3175790485ff635",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ab2cd9e3-a24f-47b0-9c31-18b3bc9bdc76",
+  "source_generation_receipt": {
+    "id": "exec-ab2cd9e3-a24f-47b0-9c31-18b3bc9bdc76",
+    "source": "/workspace/generated_images/exec-ab2cd9e3-a24f-47b0-9c31-18b3bc9bdc76.png",
+    "sha256": "66ec2758312547702aa4f09278b4bdeb929ff61bd21b8ba69b11ac85d958f105",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:12:38.830203+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 48,
+  "verification": "Visual pass: wider quiet request, same seated wash blocking and utensils, no shrine cutaway/text."
+}

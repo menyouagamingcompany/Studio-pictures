@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0701",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0701.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b6c5826d57d503fc36a6492a3704f93ea8f18a9a28ffea0d73423d4d709992b7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0ec34cf7-aa98-4b52-9fa9-eeac8ecf0a90",
+  "source_generation_receipt": {
+    "id": "exec-0ec34cf7-aa98-4b52-9fa9-eeac8ecf0a90",
+    "source": "/workspace/generated_images/exec-0ec34cf7-aa98-4b52-9fa9-eeac8ecf0a90.png",
+    "sha256": "468f2d6e79641de24730c453ee87e1f6816a294656bdd6fff4768b44285c07e9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:12:44.901315+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 64,
+  "verification": "Visually reviewed: absence conveyed empty table beside candle, no invented destruction or culprit, print-free."
+}
