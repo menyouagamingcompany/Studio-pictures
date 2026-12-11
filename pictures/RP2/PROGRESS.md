@@ -392,3 +392,5 @@ DONE RP2-0453 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0454 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 23
 DONE RP2-0454_k1 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 24
 DONE RP2-0454_k2 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 25
+
+2026-12-11T19:10:09.828247+00:00 | Scope F | 0536-0543 bases saved and pushed with receipts; 0541 lower-body insert has seat/knee perspective to review, no missing slots through 0543 | Next RP2-0544 base | 14 included ImageGen calls incl. retries; no paid fallback.

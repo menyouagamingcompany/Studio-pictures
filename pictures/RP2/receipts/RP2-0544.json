@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0544",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0544.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3267e00bc27ede2f8f07df162bc71024094a45fc9ef55ed232420c861058dfd9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-20512efd-46f0-40d9-904b-91ead83f4c68",
+  "source_generation_receipt": {
+    "id": "exec-20512efd-46f0-40d9-904b-91ead83f4c68",
+    "source": "/workspace/generated_images/exec-20512efd-46f0-40d9-904b-91ead83f4c68.png",
+    "sha256": "1fd69964f52ea8cf2a98d07d6f573ff2230da7976810047d1c4c73246e022b53",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:11:47.957028+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Decoded and dimensions verified; visually reviewed: Seated Rimuru weighing the risk in profile."
+}

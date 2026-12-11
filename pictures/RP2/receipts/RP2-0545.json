@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0545",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0545.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0224da1646d79e6b2838d39683f0b38bab8b4b4e2a5d14748ff6dfb1da1add3d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-99943818-744c-48f5-a6c3-ffe8fbb68d5e",
+  "source_generation_receipt": {
+    "id": "exec-99943818-744c-48f5-a6c3-ffe8fbb68d5e",
+    "source": "/workspace/generated_images/exec-99943818-744c-48f5-a6c3-ffe8fbb68d5e.png",
+    "sha256": "f6a7da4cdbfc4ee0cd0d3dd2184428befa5f34d618925ce12ac472d37fb577c1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:11:48.269671+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 16,
+  "verification": "Decoded and dimensions verified; visually reviewed: Ordinary villagers glance toward seated boys, swing occupied."
+}
