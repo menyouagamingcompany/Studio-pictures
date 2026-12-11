@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0425",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0425.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "6496fbbbf21a576792c9b0812a2e6e040662d017b3926804fa6f6247e9ecc9b3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1b79aff2-1e63-47b2-b570-92754615abcc",
+  "source_generation_receipt": {
+    "id": "exec-1b79aff2-1e63-47b2-b570-92754615abcc",
+    "path": "/workspace/generated_images/exec-1b79aff2-1e63-47b2-b570-92754615abcc.png",
+    "sha256": "f94b115b967d0c06e2efff25000c69672fc474b5128c33eb295f3bbc8b68db37"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 95,
+  "verified_utc": "2026-12-11T20:08:33.087626+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo quiet final comment, ordinary dark eyes and empty mortar after transfer.",
+    "print_free": true
+  }
+}

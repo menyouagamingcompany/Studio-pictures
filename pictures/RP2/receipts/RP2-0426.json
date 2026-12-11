@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0426",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0426.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "294ca4a7ffdd9122c6922cd939b0700cbbb719193cb494f1f1fd3bc1300073c6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1ffde0c3-3ee0-40af-a1ac-d3b04a2471ab",
+  "source_generation_receipt": {
+    "id": "exec-1ffde0c3-3ee0-40af-a1ac-d3b04a2471ab",
+    "path": "/workspace/generated_images/exec-1ffde0c3-3ee0-40af-a1ac-d3b04a2471ab.png",
+    "sha256": "1e243640aa44f8e370192e196d210685dcc1b978badd8b3a027517ad2ef55b3e"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 96,
+  "verified_utc": "2026-12-11T20:09:32.093447+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy under empty district roofs with eyebright basket, no Root sighting.",
+    "print_free": true
+  }
+}

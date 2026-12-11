@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0427",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0427.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "04d037ce6f285474748546b0ae1d800aaa51456f79217dbca7dbded75cd17e6d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-63cc264d-5fb4-48f3-95af-84c469129826",
+  "source_generation_receipt": {
+    "id": "exec-63cc264d-5fb4-48f3-95af-84c469129826",
+    "path": "/workspace/generated_images/exec-63cc264d-5fb4-48f3-95af-84c469129826.png",
+    "sha256": "4734ab31ab0f08ac1f3332c5a6df26186072bc447191aa3f61db16a66693c557"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 97,
+  "verified_utc": "2026-12-11T20:10:10.229130+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Tangible eyebright basket insert on winter walk, empty road and roofs.",
+    "print_free": true
+  }
+}
