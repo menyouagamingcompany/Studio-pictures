@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1245",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1245.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "06b935dd715b26aa76a489df4c476d634aab0a2bb250ac95e520f98baa5c0128",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f35bdaa6-07ce-4c3d-a211-dbb67f0e33da",
+  "source_generation_receipt": {
+    "id": "exec-f35bdaa6-07ce-4c3d-a211-dbb67f0e33da",
+    "source": "/workspace/generated_images/exec-f35bdaa6-07ce-4c3d-a211-dbb67f0e33da.png",
+    "sha256": "6a4b3a0da4ca11746588cb0a34e50195c915f8d3b2283a908f31fcaf5375aefa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:21:26.536907+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Visual pass: Sachi even composed speaking face, warm light no tears or print."
+}

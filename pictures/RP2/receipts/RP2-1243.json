@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1243",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1243.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cc15aec5589c719c7aa259e41a2760f1cefe3446ccc2f6fa2b4a2da245656600",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4dd525e8-76bb-4fe4-97d2-6245296c2d88",
+  "source_generation_receipt": {
+    "id": "exec-4dd525e8-76bb-4fe4-97d2-6245296c2d88",
+    "source": "/workspace/generated_images/exec-4dd525e8-76bb-4fe4-97d2-6245296c2d88.png",
+    "sha256": "bd73719f5c2b888611563c234408fe99c29be61138564e07abaeda909aa3c85c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:19:52.609423+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 37,
+  "verification": "Visual pass: Sachi level certain reply, steady hands cup, approved identity night table, no print."
+}

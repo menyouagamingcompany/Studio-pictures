@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1244",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1244.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e6cc5ab63c348e6a69ce9ad1470793b13cc756167cd64707c475d67eec226821",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-60a9ec78-fbd6-4e23-9f39-9d82005da6b0",
+  "source_generation_receipt": {
+    "id": "exec-60a9ec78-fbd6-4e23-9f39-9d82005da6b0",
+    "source": "/workspace/generated_images/exec-60a9ec78-fbd6-4e23-9f39-9d82005da6b0.png",
+    "sha256": "6ed88aa8892f08459bcd5a57532717e49f7938c0c9b519bbe1704ed33f161631",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:20:42.032941+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Visual pass: Sachi old grief restrained in present conversation, no literal grave, approved costume night kitchen, no print."
+}
