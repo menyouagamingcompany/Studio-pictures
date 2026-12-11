@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0180",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0180.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5bb80887c9b3295f78b82355e8402724f2549dd00c00ae965a55af0951f168c8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7d03168f-ee8e-4949-bf04-867dfd23fd30",
+  "source_generation_receipt": {
+    "id": "exec-7d03168f-ee8e-4949-bf04-867dfd23fd30",
+    "source": "/workspace/generated_images/exec-7d03168f-ee8e-4949-bf04-867dfd23fd30.png",
+    "sha256": "5ee97d3d6733f2403d4df02cd207c6e8936e301592ac6bc53cc57e62fa5a839b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:37:48.564992+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 66,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo restrained acknowledgment, folded hands north jars model matched no text."
+}

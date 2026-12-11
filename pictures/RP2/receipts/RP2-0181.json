@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0181",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0181.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d76ad85551c91714affa142b35272b10045d4507d3f6185db4694ff439e747c8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6450fc1d-f64c-4bb6-a299-cf37840c2fae",
+  "source_generation_receipt": {
+    "id": "exec-6450fc1d-f64c-4bb6-a299-cf37840c2fae",
+    "source": "/workspace/generated_images/exec-6450fc1d-f64c-4bb6-a299-cf37840c2fae.png",
+    "sha256": "8f1c62dc33ecb50325dc0595ebebcdd04e48e6097eda42a6ee1f98d76e68cd86",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:38:34.368632+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 67,
+  "verification": "Decoded and dimensions verified; visually reviewed: Soft hypothetical cadet unwrapping herbs finds folded small note between stems blank outer side; no text."
+}

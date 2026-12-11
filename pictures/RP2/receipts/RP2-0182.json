@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0182",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0182.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fec85855b1e59a06eb409dc87b04a1e7ea4dae905d7a5f80ce54a3c98606a513",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f19214ce-f43a-4771-94e3-939aef978ca0",
+  "source_generation_receipt": {
+    "id": "exec-f19214ce-f43a-4771-94e3-939aef978ca0",
+    "source": "/workspace/generated_images/exec-f19214ce-f43a-4771-94e3-939aef978ca0.png",
+    "sha256": "38c624cb6b64cf116f16d4d167b6224f55907b6ae0057db2a10cbcf945aa5123",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:39:23.363192+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 68,
+  "verification": "Decoded and dimensions verified; visually reviewed: Hypothetical puzzled cadet considers blank folded note, loose herb twine soft tint no text."
+}
