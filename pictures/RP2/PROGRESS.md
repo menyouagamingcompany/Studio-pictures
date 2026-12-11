@@ -907,3 +907,4 @@ DONE RP2-0949 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0950 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 82
 
 DONE RP2-0951 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 83
+2026-12-11 scope J: RP2-1022–1024 exact bases and receipts verified. 23 included generations. Next RP2-1025.
