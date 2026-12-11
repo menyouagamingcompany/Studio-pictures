@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0674",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0674.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bd1643436a410ad90c8f76abb53d430cc49ba6512ec7c92eebc6b5f4dab7ae09",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7bcbcc5f-1cbb-4251-8651-71aaee867971",
+  "source_generation_receipt": {
+    "id": "exec-7bcbcc5f-1cbb-4251-8651-71aaee867971",
+    "source": "/workspace/generated_images/exec-7bcbcc5f-1cbb-4251-8651-71aaee867971.png",
+    "sha256": "c5b4e2b7018cdcee913ef2ffe3724245b7468c466daf9c8d3774554122244ff4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:51:44.560800+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 37,
+  "verification": "Visually reviewed: still spotted hands and held emotion, present room, no literal secret object or text."
+}

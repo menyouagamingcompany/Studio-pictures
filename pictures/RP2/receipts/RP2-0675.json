@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0675",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0675.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "73903bdb107eedf60bca2e30d100195109e04abfdb0bbd93f3b4ba0c1d5c792b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0d982d8d-cc89-46ca-842a-48fe656ccff3",
+  "source_generation_receipt": {
+    "id": "exec-0d982d8d-cc89-46ca-842a-48fe656ccff3",
+    "source": "/workspace/generated_images/exec-0d982d8d-cc89-46ca-842a-48fe656ccff3.png",
+    "sha256": "037a8a1303915036ba3d8186d96db9b04588dc4f334204afcac337f67e8f2e8c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:52:34.606451+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Visually reviewed: restrained telling empty loosening hands, present room unchanged, no text."
+}

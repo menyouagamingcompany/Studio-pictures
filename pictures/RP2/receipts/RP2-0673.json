@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0673",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0673.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c7b25eed54ba65eb3a8fd42fb2aedb650023113b59596c18f499c1f345d06ded",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f001e6b1-d985-4bc8-b1da-d431ed24c827",
+  "source_generation_receipt": {
+    "id": "exec-f001e6b1-d985-4bc8-b1da-d431ed24c827",
+    "source": "/workspace/generated_images/exec-f001e6b1-d985-4bc8-b1da-d431ed24c827.png",
+    "sha256": "cdcc03cde2312094acc2ad5150c6925581e05b2394b0594c6b6dfc0a7f964f03",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:50:51.700357+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Visually reviewed: present telling resumes, pale blue boy eye and Kiyo consistent, one candle."
+}
