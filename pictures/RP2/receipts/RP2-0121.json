@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0121",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0121.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "504f83cd5ed6eb66ddd19fa1e0127c1bf6bb098348aa0bfcc095744f2f73d405",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-89a1423f-df1f-47fa-ab7f-5f85c3597761",
+  "source_generation_receipt": {
+    "id": "exec-89a1423f-df1f-47fa-ab7f-5f85c3597761",
+    "source": "/workspace/generated_images/exec-89a1423f-df1f-47fa-ab7f-5f85c3597761.png",
+    "sha256": "42346ec43e3e0a8741e13a8b7fcf5d1112f6b16e7f1bc48b2d7046b156ee5d12",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:42:58.200293+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 3,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru thought reaction at same stall; white hair, blue eyes, tucked pendant and no text."
+}

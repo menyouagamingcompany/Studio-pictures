@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0120",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0120.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "19d8db13c5324e44072ed9d5c1b4e9aa1e71332d001c6fe8acc5f10ee15ec352",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-99949e0c-397a-4c58-8b3a-378fce80aba2",
+  "source_generation_receipt": {
+    "id": "exec-99949e0c-397a-4c58-8b3a-378fce80aba2",
+    "source": "/workspace/generated_images/exec-99949e0c-397a-4c58-8b3a-378fce80aba2.png",
+    "sha256": "cd3881426a9acce5315500557e5849ace761101edb3a071931593209200adf93",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:42:09.581002+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 2,
+  "verification": "Decoded and dimensions verified; visually reviewed: Cadet speaking about Kiyo; distinct close-up, same blank new order and morning stall; no text."
+}

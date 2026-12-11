@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0122",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0122.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "daff28f7f149bda1c956d6e4a485a25f822f102f2bea4e7f916fff3cc8bf2383",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-86e8b10d-6914-43fb-9375-27f96a95d7ca",
+  "source_generation_receipt": {
+    "id": "exec-86e8b10d-6914-43fb-9375-27f96a95d7ca",
+    "source": "/workspace/generated_images/exec-86e8b10d-6914-43fb-9375-27f96a95d7ca.png",
+    "sha256": "8f1cf25bb31406cc302d536293127b19cce226aae3cb2da8957deea5d9214539",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:43:49.551900+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 4,
+  "verification": "Decoded and dimensions verified; visually reviewed: Order and eye-wash herbs insert with natural hands, matching sleeve/apron and blank paper; print-free."
+}
