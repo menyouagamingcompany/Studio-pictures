@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1270",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1270.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5c783f3b90dab77240defcd48f09fdf9ed8c2bbdf28a72b67b7c5ebc889b6809",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e07206b7-68a9-444a-89d7-7c3f6abaa52a",
+  "source_generation_receipt": {
+    "id": "exec-e07206b7-68a9-444a-89d7-7c3f6abaa52a",
+    "source": "/workspace/generated_images/exec-e07206b7-68a9-444a-89d7-7c3f6abaa52a.png",
+    "sha256": "f4695fc321026998780775568096a9b4edb70e47065c7853dc6181d0996f3099",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:45:11.452730+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 70,
+  "verification": "Visual pass: Kiyo carefully drapes grey shawl over sleeping Sachi same arms table costume, no print."
+}

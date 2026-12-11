@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1272",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1272.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9c0f9ce64b5dc1c9e3275e88e7594f394ce43b7e2e6116d2a52d792edb82377a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4b5440fd-88ab-467f-98e9-06faf659284a",
+  "source_generation_receipt": {
+    "id": "exec-4b5440fd-88ab-467f-98e9-06faf659284a",
+    "source": "/workspace/generated_images/exec-4b5440fd-88ab-467f-98e9-06faf659284a.png",
+    "sha256": "39516489fef11cd824e717c57e5104c3ec1df9e7207579e3ae2e3494e8d4d6d9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:46:51.318857+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 72,
+  "verification": "Visual pass: Kiyo turns authoritative gaze down to boy, correct identities scale night hall screen, no print."
+}

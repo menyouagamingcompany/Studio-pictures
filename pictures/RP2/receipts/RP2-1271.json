@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1271",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1271.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "99d9109ce8759ecae7bb35ae6c93c800ff61e9d73c09b5709bd09a12c66b4612",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-25eae89b-82ff-4a38-b11a-f252029f2df6",
+  "source_generation_receipt": {
+    "id": "exec-25eae89b-82ff-4a38-b11a-f252029f2df6",
+    "source": "/workspace/generated_images/exec-25eae89b-82ff-4a38-b11a-f252029f2df6.png",
+    "sha256": "1d9b82104c1d7b413155cd409daa2d08c6026f2600a50cba32d773e69faa58de",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:45:48.237831+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 71,
+  "verification": "Visual pass: careful shawl settling close spotted hands, sleeping Sachi costume and ponytail match, no print."
+}
