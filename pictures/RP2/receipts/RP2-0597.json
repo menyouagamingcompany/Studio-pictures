@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0597",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0597.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6d38e04d35baa6aace15cb2fda5fc4e614575282eb4706f3b26491b6c62fb793",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-556e434e-496a-476b-ae58-e4638aaca07d",
+  "source_generation_receipt": {
+    "id": "exec-556e434e-496a-476b-ae58-e4638aaca07d",
+    "source": "/workspace/generated_images/exec-556e434e-496a-476b-ae58-e4638aaca07d.png",
+    "sha256": "4f93407a33a6b9bfecae8d4e3c3859203504e3576a59b3e07934b25e6ead9210",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:16:43.465417+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 79,
+  "verification": "Decoded and dimensions verified; visually reviewed: Same kitchen and tea, accepting final line."
+}

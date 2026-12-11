@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0598",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0598.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f7b60adf9deb7cd47eb92b536abc409b89c6b94ba1f9980987b444736d60840b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-36a9a35a-57a9-47e1-b19c-7588dea0697f",
+  "source_generation_receipt": {
+    "id": "exec-36a9a35a-57a9-47e1-b19c-7588dea0697f",
+    "source": "/workspace/generated_images/exec-36a9a35a-57a9-47e1-b19c-7588dea0697f.png",
+    "sha256": "3eefd21c0f5cb793557645d49590ebd145dc61f6ef90f69e989187d6e185c863",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:16:28.482889+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 78,
+  "verification": "Decoded and dimensions verified; visually reviewed: Spring workshop visit established, Daisuke planes, Rimuru sands at back."
+}
