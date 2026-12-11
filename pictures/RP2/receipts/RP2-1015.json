@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1015",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1015.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "866bfa229977eccc5808a2e3febfd730bbce88d63eb303a7366ac785cafd27da",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5f216195-6d52-4bc0-a88d-8dd1b84191ae",
+  "source_generation_receipt": {
+    "id": "exec-5f216195-6d52-4bc0-a88d-8dd1b84191ae",
+    "source": "/workspace/generated_images/exec-5f216195-6d52-4bc0-a88d-8dd1b84191ae.png",
+    "sha256": "32f92672eb644850829a933d5c03dfa5a0d65f2fb4fe8e5508a4168eee0cc3ce",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:02:22.781665+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 13,
+  "verification": "Visual pass: empty calm Naka River morning cutaway, no body blood or print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1014",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1014.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3297163d9a4c78c52618028a62736159b1f47e9b692e620d3e26fd71adcc40ef",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ecce2855-b4b3-4b29-a6cd-ec5c08aded9d",
+  "source_generation_receipt": {
+    "id": "exec-ecce2855-b4b3-4b29-a6cd-ec5c08aded9d",
+    "source": "/workspace/generated_images/exec-ecce2855-b4b3-4b29-a6cd-ec5c08aded9d.png",
+    "sha256": "ccd5da83e028d7c6e47a9caef73af4d5151f7eda958c3db1370a60ac696d9e3c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:01:53.250543+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 12,
+  "verification": "Visual pass: older students low conversation at pump with Rimuru listening at lunch, no premature outcome or print."
+}

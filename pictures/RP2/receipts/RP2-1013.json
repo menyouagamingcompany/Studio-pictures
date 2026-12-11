@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1013",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1013.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6cbb693edef64f5d5db9cc222331c7db2be1c759e4bd989a5992917b0a44158e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ce9cc128-64dc-4582-b7c5-a35fa9ef2b6d",
+  "source_generation_receipt": {
+    "id": "exec-ce9cc128-64dc-4582-b7c5-a35fa9ef2b6d",
+    "source": "/workspace/generated_images/exec-ce9cc128-64dc-4582-b7c5-a35fa9ef2b6d.png",
+    "sha256": "d8e0a77bf73c5120f2e5f28d7e56e5edce071e630ac03b6b182dba6bbfde077e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:00:57.106654+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Visual pass: Sasuke goes in alone after pause, forward yard geometry, no print."
+}
