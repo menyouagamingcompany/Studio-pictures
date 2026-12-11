@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0553",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0553.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1557664001cd01ceba973fff3493ddf20f3957a5bb90481f30f47ef87264dcf6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-91c33426-a01e-4a20-9973-cd07181515b4",
+  "source_generation_receipt": {
+    "id": "exec-91c33426-a01e-4a20-9973-cd07181515b4",
+    "source": "/workspace/generated_images/exec-91c33426-a01e-4a20-9973-cd07181515b4.png",
+    "sha256": "724951a9b199d658597a0acca3d68b19a35127ddf21c027b8c4b0b2c400e48f0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:17:41.711304+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Decoded and dimensions verified; visually reviewed: Naruto's enormous suspicious stare before commitment."
+}

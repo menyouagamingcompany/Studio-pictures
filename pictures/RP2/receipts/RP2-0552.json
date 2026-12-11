@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0552",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0552.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b0df6113a3e5bfd7314117264b1b32af6bbcdbda2576db00b41feebc5b9bd533",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cd7844bd-4362-4286-9654-88157c2b8500",
+  "source_generation_receipt": {
+    "id": "exec-cd7844bd-4362-4286-9654-88157c2b8500",
+    "source": "/workspace/generated_images/exec-cd7844bd-4362-4286-9654-88157c2b8500.png",
+    "sha256": "bdbaf9be512e2e90e402cee4978cebdd6bb6a966d7c2eb4358b9c851e4ebab4a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:17:41.383218+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Decoded and dimensions verified; visually reviewed: Practical reply over seated Naruto shoulder."
+}
