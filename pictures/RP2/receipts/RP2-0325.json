@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0325",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0325.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "7fd22acebb9434fb79829a39db426580f8ca4d7b37b123993fa6b8b34462acd3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8715045d-5437-45e9-b5af-7a6c8fdec9cd",
+  "source_generation_receipt": {
+    "id": "exec-8715045d-5437-45e9-b5af-7a6c8fdec9cd",
+    "path": "/workspace/generated_images/exec-8715045d-5437-45e9-b5af-7a6c8fdec9cd.png",
+    "sha256": "33751c35b9f229b61558da4e5dc8a3c45134bb142be982b01a2fe71a4c63b63e"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 90,
+  "verified_utc": "2026-12-11T18:08:10.299716+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Subjective close hands unlit in second seal, left three digits, no chakra in fingers or text.",
+    "print_free": true
+  }
+}

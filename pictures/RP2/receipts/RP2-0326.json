@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0326",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0326.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "287b10a59673fe3c3537cb0e8aa9f85c7670e24de9f3d4142d720c439c7a1000",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a20972c8-021b-4c76-9a61-3ecdc0e5c1b4",
+  "source_generation_receipt": {
+    "id": "exec-a20972c8-021b-4c76-9a61-3ecdc0e5c1b4",
+    "path": "/workspace/generated_images/exec-a20972c8-021b-4c76-9a61-3ecdc0e5c1b4.png",
+    "sha256": "7792c57af2d26f38664bb37b20e0cc8ce38a2f09f0a317abff5b6e2e5fb1795d"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 91,
+  "verified_utc": "2026-12-11T18:08:10.633519+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Tight insert glow beneath lower ribs through opaque apron, no exposed body/diagrams/text.",
+    "print_free": true
+  }
+}

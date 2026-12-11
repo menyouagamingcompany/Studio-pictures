@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0327",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0327.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "a73557d7bb93d17b20f41b44b37d9d83ee122db54d03d7fcc8c26a2c00ce3eae",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1e41aa78-b0d5-4462-bafe-8568d7b68c33",
+  "source_generation_receipt": {
+    "id": "exec-1e41aa78-b0d5-4462-bafe-8568d7b68c33",
+    "path": "/workspace/generated_images/exec-1e41aa78-b0d5-4462-bafe-8568d7b68c33.png",
+    "sha256": "cf85edaa9f1563cf0385031eeb83ea2987ca033d16af60171faa47aae9df41eb"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 92,
+  "verified_utc": "2026-12-11T18:08:10.888334+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Actual boy still at dark workshop threshold, right red left blue watching same kitchen, no new demonstration/text.",
+    "print_free": true
+  }
+}
