@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0037",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0037.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1d78f62793fccc392ab5b45f58233464e1e127fc5adc83ef9145b8e5db09a15e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-15c08e2e-27b7-42d4-abb9-9dee742bd24a",
+  "source": "/workspace/generated_images/exec-15c08e2e-27b7-42d4-abb9-9dee742bd24a.png",
+  "source_sha256": "86f651d5e1859cf5d7fd4b9a1b892d10667ac707552f138c39c9d7a9ce787194",
+  "saved_utc": "2026-12-11T17:35:33.653341+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Base normal pale blue eyes back-row startled boy navy top clean face plain desk blank paper, no text.",
+  "paid_fallback": false
+}

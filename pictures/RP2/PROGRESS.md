@@ -144,3 +144,6 @@ DONE RP2-0176 | scope B | receipt receipts/RP2-0176.json | JPEG q90 1920x1080 ve
 DONE RP2-0295 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
 DONE RP2-0296 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
 DONE RP2-0297 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0035 base | classroom reset, verified JPEG 1920x1080 q90 and exact receipt | included ImageGen only | scope A
+DONE RP2-0036 base + k1 + k2 | matched book raise/slam and students jolt; all slots verified JPEG 1920x1080 q90 and exact receipts | included ImageGen only | scope A
+DONE RP2-0037 base + k1 + k2 | matched normal eye/red single-tomoe duck; all slots verified JPEG 1920x1080 q90 and exact receipts | included ImageGen only | scope A

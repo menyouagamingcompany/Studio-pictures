@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0036",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0036_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "031358147d27d9cff189cd1bdf3ba75af3a39038e79ca8634cad74116ed00600",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-98623de4-4bef-4066-b57c-1559d57e013d",
+  "source": "/workspace/generated_images/exec-98623de4-4bef-4066-b57c-1559d57e013d.png",
+  "source_sha256": "ca30244b212b782c8e3fae3239f4fa8e8f23532bd79bf09283631f4cc94a56a4",
+  "saved_utc": "2026-12-11T17:32:30.644998+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Cel2 book slams students jolt; matched anatomy scale costume camera background props no text.",
+  "paid_fallback": false
+}
