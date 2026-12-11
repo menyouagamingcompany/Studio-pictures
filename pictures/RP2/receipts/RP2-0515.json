@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0515",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0515.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fcf18a1280f30d7f955543e8c172cec2b9cb23aad05730d1a05aa46697a67ffe",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d718f6a0-cc53-4b90-a629-07a88153861d",
+  "source_generation_receipt": {
+    "id": "exec-d718f6a0-cc53-4b90-a629-07a88153861d",
+    "source": "/workspace/generated_images/exec-d718f6a0-cc53-4b90-a629-07a88153861d.png",
+    "sha256": "7d2a3d2081f927a735ee26aa8299ab9a974601e04478d662c2eaa668bec11cc2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:11:38.845399+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 103,
+  "verification": "Decoded and dimensions verified; visually reviewed: Spotted folded hands scissors remain down no premature trim."
+}

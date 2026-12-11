@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0514",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0514.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6d92e95e9333d9f1e15122f3d477faa6de7147864c4af3ed3d3a0ed3563d08ea",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-eb7e612f-d33f-4201-9722-80fe7a03bff7",
+  "source_generation_receipt": {
+    "id": "exec-eb7e612f-d33f-4201-9722-80fe7a03bff7",
+    "source": "/workspace/generated_images/exec-eb7e612f-d33f-4201-9722-80fe7a03bff7.png",
+    "sha256": "1fd847696636e63c56c208f8519e87f754e841d9bbd3040a370399153778db9a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:11:38.577449+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 102,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo day close dry decent-officer delivery normal black eyes."
+}

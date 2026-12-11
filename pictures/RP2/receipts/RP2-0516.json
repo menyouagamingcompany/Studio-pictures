@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0516",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0516.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e3f06c172337f49edc1de07b6aedae2cff6864c6267b242025294accf1068afc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fdea3226-6c4d-4a13-8c46-21f064f2084b",
+  "source_generation_receipt": {
+    "id": "exec-fdea3226-6c4d-4a13-8c46-21f064f2084b",
+    "source": "/workspace/generated_images/exec-fdea3226-6c4d-4a13-8c46-21f064f2084b.png",
+    "sha256": "a20598bbcb6e26a077251e700490483aea9bc4bb7450b1ab32cc286a21c9d9b7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:11:39.032438+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 104,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo assessment hands on lap same table cup candle scissors."
+}
