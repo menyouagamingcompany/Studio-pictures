@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1354",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1354.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e99131dbd955296bb0bd24410d948ea4f55f62387f2d0991d7b3587016bb935e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-222d7b23-46ae-4688-88d5-62aa556a5d86",
+  "source_generation_receipt": {
+    "id": "exec-222d7b23-46ae-4688-88d5-62aa556a5d86",
+    "source": "/workspace/generated_images/exec-222d7b23-46ae-4688-88d5-62aa556a5d86.png",
+    "sha256": "9e24c19dcb99949fc36796561ce6db4bc77af062c825d3fed0125cbc42cf1326",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:30:06.410035+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 49,
+  "verification": "Visual pass: small boy rear view running alone in sleeping clothes barefoot down dark road; no effects or print."
+}

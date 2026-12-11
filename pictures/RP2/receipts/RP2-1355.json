@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1355",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1355.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "185b4461f2c39396b83a66f359c41a83d205518666367419ca885382d6de1487",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-62baada6-caad-490a-be92-3c90ef842bd2",
+  "source_generation_receipt": {
+    "id": "exec-62baada6-caad-490a-be92-3c90ef842bd2",
+    "source": "/workspace/generated_images/exec-62baada6-caad-490a-be92-3c90ef842bd2.png",
+    "sha256": "e148e51ac6eebedc8a3fc195fd0242f32b7b67822a02cc8f7432ecfdb7d5144f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:30:54.795107+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 50,
+  "verification": "Visual pass: extreme wide distance to district wall, single small ordinary runner, approved road style; no print."
+}

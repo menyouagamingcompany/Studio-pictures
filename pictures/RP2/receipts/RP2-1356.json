@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1356",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1356.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0722b680887dc32542a6ecf054bd5c8b44562e44ce9f3e9966f677ef0e9022de",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-40969dcb-c817-498a-9d7c-e95082f26640",
+  "source_generation_receipt": {
+    "id": "exec-40969dcb-c817-498a-9d7c-e95082f26640",
+    "source": "/workspace/generated_images/exec-40969dcb-c817-498a-9d7c-e95082f26640.png",
+    "sha256": "583419ee3aa3aacaf5f8de4a5f919ecfc47b513779fbcceb13904936d7822ef9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:31:25.014112+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 51,
+  "verification": "Visual pass: exhausted boy gasps with chest hand while continuing, sweaty grey pajamas blue eyes barefoot, no blood or print."
+}
