@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0961",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0961.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2edaeb14201f68a32f4b621662b0fad2ac85400c98b19344247c7653cddba49b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e4321153-bf39-4b47-8e9e-a9ed5a40950d",
+  "source_generation_receipt": {
+    "id": "exec-e4321153-bf39-4b47-8e9e-a9ed5a40950d",
+    "source": "/workspace/generated_images/exec-e4321153-bf39-4b47-8e9e-a9ed5a40950d.png",
+    "sha256": "c432d11e64358336137eccba412fef8333635a60ba0fa3f3db29763a79f6d20b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:19:27.044872+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 94,
+  "verification": "Visual pass: actual limited warning begins at0962, hands and room remain anchored, pestle down, no print."
+}
