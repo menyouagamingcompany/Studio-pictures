@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0943",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0943.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bb92ef8bb4c4e3f3f81164c838fd7fde02fcde7af9bab04493af8e639a822995",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c8cec807-b1c2-4272-a786-5a9934fef471",
+  "source_generation_receipt": {
+    "id": "exec-c8cec807-b1c2-4272-a786-5a9934fef471",
+    "source": "/workspace/generated_images/exec-c8cec807-b1c2-4272-a786-5a9934fef471.png",
+    "sha256": "e6520b9dcc576f684f4ee4526c2b7bce57b9e83f76a351c01654325aea8bd83e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:05:18.973000+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 74,
+  "verification": "Visual pass: actual candle-level conversation, pestle down, no print."
+}
