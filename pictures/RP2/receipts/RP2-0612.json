@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0612",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0612.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3bd72c6c9e636064c063b13a751afecdaec22e88eccbc840be84a9701b85d122",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-93c3e277-b79c-4025-8fd4-ee3f9b50a897",
+  "source_generation_receipt": {
+    "id": "exec-93c3e277-b79c-4025-8fd4-ee3f9b50a897",
+    "source": "/workspace/generated_images/exec-93c3e277-b79c-4025-8fd4-ee3f9b50a897.png",
+    "sha256": "13bbb7cac1123a1acd95ff4a73d69ea978dbac6ce8e003a47aa6bbe2c2c41849",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:32:11.224323+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 93,
+  "verification": "Decoded and dimensions verified; visually reviewed: Father's pointed demand to know why."
+}

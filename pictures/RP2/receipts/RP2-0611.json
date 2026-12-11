@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0611",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0611.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b71a18ab83557e0c0ebdd42b1ded797df780e4d209c74b5144f835b0cf4ded1f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-266e6832-eda6-4948-bb08-ab221afcc156",
+  "source_generation_receipt": {
+    "id": "exec-266e6832-eda6-4948-bb08-ab221afcc156",
+    "source": "/workspace/generated_images/exec-266e6832-eda6-4948-bb08-ab221afcc156.png",
+    "sha256": "90e5cd94c11b67ff0c5d202631f5c64e9c174eb59f8fd47edc357733daa4b5a9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:32:10.830204+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 92,
+  "verification": "Decoded and dimensions verified; visually reviewed: Overhead emphasizes small child while adults discuss size."
+}
