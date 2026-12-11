@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0306",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0306.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "5a34e8df3ebc886a0e71eaa9ba0c9515982e4d280f04d0ecec3dfe07cf2d7a28",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-579a35c4-05e7-4d27-949e-d75847c37205",
+  "source_generation_receipt": {
+    "id": "exec-579a35c4-05e7-4d27-949e-d75847c37205",
+    "path": "/workspace/generated_images/exec-579a35c4-05e7-4d27-949e-d75847c37205.png",
+    "sha256": "3120751ec502c4ca68ab5a24915f6a51f62b32aeade783570e26b3f166158019"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 65,
+  "verified_utc": "2026-12-11T17:44:19.044956+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Present six-year-old boy at kitchen table studies own attached normal hands, library metaphor handled as thought, no text.",
+    "print_free": true
+  }
+}

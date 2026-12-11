@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0304",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0304.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "beea0795619d933458fce48a67cc300ca2651a49e6a30fea4a39fb7d0e6820d4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0f399798-016b-459a-8d3e-37b1aba72d45",
+  "source_generation_receipt": {
+    "id": "exec-0f399798-016b-459a-8d3e-37b1aba72d45",
+    "path": "/workspace/generated_images/exec-0f399798-016b-459a-8d3e-37b1aba72d45.png",
+    "sha256": "f0e2d7fa1111fef46c6408c572106db4f9ee3319711c3b9bdee7d5c690febf8a"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 63,
+  "verified_utc": "2026-12-11T17:44:18.392943+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy studies own normal five-finger hand, learns limit, Kiyo/mortar behind, no text.",
+    "print_free": true
+  }
+}
