@@ -2,6 +2,6 @@ Scope F: RP2-0536–RP2-0638 inclusive
 Worker: Codex scope F delegated drawing worker / environment 8c70b684c91c8191899d098ea6fa415f
 Start: 2026-12-11T18:58:59.100517+00:00
 Status: active
-Next required slot: RP2-0589 base
+Next required slot: RP2-0605 base
 Included ImageGen only; no paid fallback or credits.
-Generation count: 68 (includes 2 interrupted attempts without saved outputs)
+Generation count: 85 (includes 2 interrupted attempts without saved outputs)
