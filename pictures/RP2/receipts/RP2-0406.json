@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0406",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0406.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "92cf28b3bd3acb6e77d53555f1f124295fbd6dbc600ab1e55e7e44393c95e58b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4df471a7-ddeb-40bf-b079-ee05356235d5",
+  "source_generation_receipt": {
+    "id": "exec-4df471a7-ddeb-40bf-b079-ee05356235d5",
+    "path": "/workspace/generated_images/exec-4df471a7-ddeb-40bf-b079-ee05356235d5.png",
+    "sha256": "c65a0fdf7c782f0f8b337f08782e5d79916bd39b66c9bd78dfde76e72c7e2fc5"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 73,
+  "verified_utc": "2026-12-11T19:50:54.077597+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Both blue eyes, damp collar, cross-legged tatami and one completely empty Sage pane.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0405",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0405.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "a9e1ed4fa79168e5664fab2baa9227592f6ee4443749fbe9d545619a550487e2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ba5ad6d5-7143-442a-a2a6-5d99c31d1cde",
+  "source_generation_receipt": {
+    "id": "exec-ba5ad6d5-7143-442a-a2a6-5d99c31d1cde",
+    "path": "/workspace/generated_images/exec-ba5ad6d5-7143-442a-a2a6-5d99c31d1cde.png",
+    "sha256": "a6e08a1af6b9fb6e12acf8f84dce3d14f93ee76a07b081a43ad1909dd6bc0672"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 71,
+  "verified_utc": "2026-12-11T19:49:21.022548+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Again instruction close shot retains same wet collar, no additional pour.",
+    "print_free": true
+  }
+}

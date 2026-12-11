@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0404",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0404.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "d537dc81d9f2f0ed3a22bee9e4c92391979c540c3b1d664331d6268e27ca4611",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bff06fbd-4970-4696-ab7f-2dd4213df4dc",
+  "source_generation_receipt": {
+    "id": "exec-bff06fbd-4970-4696-ab7f-2dd4213df4dc",
+    "path": "/workspace/generated_images/exec-bff06fbd-4970-4696-ab7f-2dd4213df4dc.png",
+    "sha256": "1625a7e1cf11089f6cc5444d047a28683e9691cde5956b6e63cc0d599adfe821"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 70,
+  "verified_utc": "2026-12-11T19:48:28.218297+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Wet collar after pour, Kiyo talks with hands lowered and single cup down.",
+    "print_free": true
+  }
+}
