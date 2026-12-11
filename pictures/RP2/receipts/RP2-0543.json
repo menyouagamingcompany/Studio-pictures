@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0543",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0543.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9677950e6fa8439b5328adef7942394689a66c0ba0f31fc896e5d3c6bd778bde",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-353f0de8-de4b-44db-a444-f66180603f03",
+  "source_generation_receipt": {
+    "id": "exec-353f0de8-de4b-44db-a444-f66180603f03",
+    "source": "/workspace/generated_images/exec-353f0de8-de4b-44db-a444-f66180603f03.png",
+    "sha256": "f0371a8aa7fc3bb0308c5729e3ad348d1741407c989644a5f4a0dc7b8382ef77",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:10:06.165747+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru hands on knees while seated, Naruto and swing outside crop."
+}
