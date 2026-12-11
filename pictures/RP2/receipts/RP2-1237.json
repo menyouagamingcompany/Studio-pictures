@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1237",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1237.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f2a8a033560a0f600c3384e48b70321d7d254f24fb11a8a6355770bd555bcbf1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3102dd0f-0244-44ec-a8e2-10c3495e2aa5",
+  "source_generation_receipt": {
+    "id": "exec-3102dd0f-0244-44ec-a8e2-10c3495e2aa5",
+    "source": "/workspace/generated_images/exec-3102dd0f-0244-44ec-a8e2-10c3495e2aa5.png",
+    "sha256": "2067a647df7d93c9c5bb9e06c2b5643068a32280f47b4efb0f8da6cb882a26d3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:15:29.916522+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 31,
+  "verification": "Visual pass: soft-tinted needle comparison memory, Kiyo identity and spotted fingers, no wounds or print."
+}

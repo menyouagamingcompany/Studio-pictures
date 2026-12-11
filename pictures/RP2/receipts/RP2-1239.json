@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1239",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1239.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b455b67409db67dd1c25acabfc9692c92d2cf660dce7f83757b4f397de37f4f1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5b615053-89e7-40a0-b487-b62c5cc8af69",
+  "source_generation_receipt": {
+    "id": "exec-5b615053-89e7-40a0-b487-b62c5cc8af69",
+    "source": "/workspace/generated_images/exec-5b615053-89e7-40a0-b487-b62c5cc8af69.png",
+    "sha256": "48192aa08f178d651c3cafca03e8edc75e4145a52589e96200cf22f51acf8675",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:16:56.250237+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 33,
+  "verification": "Visual pass: warm memory departure with lantern baby bundle and earlier Kiyo back, no face on baby or writing."
+}

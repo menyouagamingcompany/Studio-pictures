@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1238",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1238.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b91eaee8e47459c2dd99c4b7606d8b8fdfc27113c3fecb86b82ae7a56cbb0054",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b1c6f144-f9c2-4dcd-8a04-b39d4fcaa8d7",
+  "source_generation_receipt": {
+    "id": "exec-b1c6f144-f9c2-4dcd-8a04-b39d4fcaa8d7",
+    "source": "/workspace/generated_images/exec-b1c6f144-f9c2-4dcd-8a04-b39d4fcaa8d7.png",
+    "sha256": "1f0f98ab86b4da96091adbd0544523ae007c3b9f345eb7240ba5c03ece187c02",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:16:17.913516+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Visual pass: Sachi receives admission, women cup seating and kitchen consistent, no print."
+}
