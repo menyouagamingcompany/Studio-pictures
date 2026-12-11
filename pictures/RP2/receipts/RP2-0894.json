@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0894",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0894.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5c037372eed100f87535c736ebc6d8f8554600ce038abb8f2207e90183384732",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4f5b248f-6183-444a-8ce2-873600eba753",
+  "source_generation_receipt": {
+    "id": "exec-4f5b248f-6183-444a-8ce2-873600eba753",
+    "source": "/workspace/generated_images/exec-4f5b248f-6183-444a-8ce2-873600eba753.png",
+    "sha256": "78e49c61538a31584a04d908162252a895f2c11dc1de92c9af2599c909c1671d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:26:48.086284+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Visual pass: current sleepless face then distinctly violet hypothetical shrine, silhouettes only, no print."
+}
