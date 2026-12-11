@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0456",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0456.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f5b64be160f9a8813d806c2ccc46518d52faa27a26696d58b001c4d63dbd5957",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-24da2456-7109-4fee-a5da-19caffd1b0fe",
+  "source_generation_receipt": {
+    "id": "exec-24da2456-7109-4fee-a5da-19caffd1b0fe",
+    "source": "/workspace/generated_images/exec-24da2456-7109-4fee-a5da-19caffd1b0fe.png",
+    "sha256": "83520fc931f0c33d8c7a643d7a38bd46d99e89c2d16605e528ed0c7f8c2517d5",
+    "native_dimensions": [
+      1930,
+      815
+    ]
+  },
+  "saved_utc": "2026-12-11T19:16:23.272856+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 33,
+  "verification": "Decoded and dimensions verified; visually reviewed: Extreme two-eye three-tomoe red detail no child activation."
+}
