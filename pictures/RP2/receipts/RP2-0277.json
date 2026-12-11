@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0277",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0277.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "78d0fc3e432dda24b53359b28bed88a2a6ac546f12b4eb5083e0201e3c1ef9f4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9e1371a5-8ecf-4df8-b3c4-9aef89c38b4e",
+  "source_generation_receipt": {
+    "id": "exec-9e1371a5-8ecf-4df8-b3c4-9aef89c38b4e",
+    "path": "/workspace/generated_images/exec-9e1371a5-8ecf-4df8-b3c4-9aef89c38b4e.png",
+    "sha256": "e510ddf385bf2e1818c8567777c00ea9d3f06923e7344fae2e8ae8e6c0ea01f6"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 36,
+  "verified_utc": "2026-12-11T17:16:00.665642+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Standing Kiyo describes medic relationship, one supporting hand on table, boy kneels, basket by partition, no text.",
+    "print_free": true
+  }
+}

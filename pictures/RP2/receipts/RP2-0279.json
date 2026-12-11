@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0279",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0279.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "f9de4b0691464081da8e2632960d1e717f707e773164b739416b5c5ccd31a87f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-89e052f8-d64e-4185-b00f-fdd7b0890f03",
+  "source_generation_receipt": {
+    "id": "exec-89e052f8-d64e-4185-b00f-fdd7b0890f03",
+    "path": "/workspace/generated_images/exec-89e052f8-d64e-4185-b00f-fdd7b0890f03.png",
+    "sha256": "8b5aa67aeb8ebe2d1fb76bf094a0fb10f52b9011ac9bb5ee6b43a70c8cbcda35"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 38,
+  "verified_utc": "2026-12-11T17:16:01.294943+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo asks understanding, still standing supported at same table, close low angle, no text.",
+    "print_free": true
+  }
+}

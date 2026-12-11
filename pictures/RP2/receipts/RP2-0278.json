@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0278",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0278.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "204ac0ad5a1ef289db93800df82a043d617004f11157f77f0e49d2372ca2d542",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-daba33ad-7120-47d2-b3b1-4d207db4fb71",
+  "source_generation_receipt": {
+    "id": "exec-daba33ad-7120-47d2-b3b1-4d207db4fb71",
+    "path": "/workspace/generated_images/exec-daba33ad-7120-47d2-b3b1-4d207db4fb71.png",
+    "sha256": "bbbd97d6147e5b05128b0c68ddf3a65ac9f8de08ebe0e4d0a2093894ed50b66d"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 37,
+  "verified_utc": "2026-12-11T17:16:00.989119+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Oath in exact candlelit back room at low table; one hand takes Kiyo weight; no threshold/road or text.",
+    "print_free": true
+  }
+}

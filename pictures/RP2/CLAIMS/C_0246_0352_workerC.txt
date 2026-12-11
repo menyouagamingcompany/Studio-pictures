@@ -1,5 +1,5 @@
 Scope C: RP2-0246–RP2-0352 inclusive
 Worker: Codex scope C delegated drawing worker / environment eced5cefb3f88191a8d3fddc78ad9969
 Start: 2026-12-11T16:40:39.754429+00:00
-Next required slot: RP2-0277 base
+Next required slot: RP2-0280 base
 Included ImageGen only; no paid fallback or credits.
