@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1142",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1142.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b2597473a307357c245c597256ae1dced41dccb8ab4afd07d8e48ee023a665b9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-045c4af8-2afb-40dd-a296-97fcf36eb321",
+  "source_generation_receipt": {
+    "id": "exec-045c4af8-2afb-40dd-a296-97fcf36eb321",
+    "source": "/workspace/generated_images/exec-045c4af8-2afb-40dd-a296-97fcf36eb321.png",
+    "sha256": "1ac86ad2f7679f73854f91ff234f8a983b66e25b7949bc85ad1ef4c0adf00ca2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:16:31.890224+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Visual pass: protective conversation in workshop, jacket worn no apron, no invented followers, print free."
+}

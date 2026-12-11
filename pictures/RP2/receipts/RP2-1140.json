@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1140",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1140.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d5ec274e572e9dff068e9f2f13e8879c031cbb18f299da27758d0bd81e32dba3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a95fcc6a-d69b-4847-88df-eb83787e7bd2",
+  "source_generation_receipt": {
+    "id": "exec-a95fcc6a-d69b-4847-88df-eb83787e7bd2",
+    "source": "/workspace/generated_images/exec-a95fcc6a-d69b-4847-88df-eb83787e7bd2.png",
+    "sha256": "4e01e4b0168dd1ac9398396e2d4340e354099638ba4e557b7b596cee3dcd1fc5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:15:03.749183+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Visual pass: dark jacket being donned over grey shirt, apron stays folded bench, left hand hidden in sleeve, no print."
+}

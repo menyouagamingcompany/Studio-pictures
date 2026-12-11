@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1141",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1141.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f058884e5b91290bf88837c825f7fee3b6cd6bb6a7d8114a7bcc3fa0f388b31c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5b58af6b-0f03-429f-b461-27b244c002de",
+  "source_generation_receipt": {
+    "id": "exec-5b58af6b-0f03-429f-b461-27b244c002de",
+    "source": "/workspace/generated_images/exec-5b58af6b-0f03-429f-b461-27b244c002de.png",
+    "sha256": "c7d09c7b2287e9c3fd36189131060bfe6a1722a5f4c3436fe13ba3fca65d79d2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:16:31.604393+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 31,
+  "verification": "Visual pass: jacket on grey shirt no apron, left pocketed normal right gesture, folded apron bench, plan stays present workshop, no print."
+}
