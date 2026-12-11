@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0482",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0482.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f1c578e530cd513a4ab0e278e52d562fb6e8d838a5405457aac718fbd4a970a0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ef18946a-f27a-4044-9b96-2db40f73736e",
+  "source_generation_receipt": {
+    "id": "exec-ef18946a-f27a-4044-9b96-2db40f73736e",
+    "source": "/workspace/generated_images/exec-ef18946a-f27a-4044-9b96-2db40f73736e.png",
+    "sha256": "e60b5c42be33347190bf3058c8ec7650caa522561a17d8c218820657ee23a6f4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:34:48.696401+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 61,
+  "verification": "Decoded and dimensions verified; visually reviewed: Observing Sharingan macro child reflection no outward chakra."
+}

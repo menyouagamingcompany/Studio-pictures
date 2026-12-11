@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0480",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0480.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f9880465f2c6de42436608bbc9426bafabef177114d4026610673fdc69b78cd3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-59f3672d-d34d-42aa-ac93-5f62ef68423d",
+  "source_generation_receipt": {
+    "id": "exec-59f3672d-d34d-42aa-ac93-5f62ef68423d",
+    "source": "/workspace/generated_images/exec-59f3672d-d34d-42aa-ac93-5f62ef68423d.png",
+    "sha256": "bcb9d8ce2b24cda1b1d44cd48123ed01d4d39e3554320c5163341788f9828091",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:34:48.228950+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 59,
+  "verification": "Decoded and dimensions verified; visually reviewed: Face proximity same grip child blue officer red."
+}

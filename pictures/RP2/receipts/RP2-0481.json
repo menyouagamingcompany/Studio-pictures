@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0481",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0481.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6e1ba0d4c6d23dbb65b055b70ce5b14964dece5cade2afea7456b18c28d3955e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f0710bcb-277f-47b9-8d2a-6a79ef9397e1",
+  "source_generation_receipt": {
+    "id": "exec-f0710bcb-277f-47b9-8d2a-6a79ef9397e1",
+    "source": "/workspace/generated_images/exec-f0710bcb-277f-47b9-8d2a-6a79ef9397e1.png",
+    "sha256": "bf14cdeaba0b8b897e6e6ece3d68407839b19ce1311e09352b639599e2d459fa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:34:48.458631+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 60,
+  "verification": "Decoded and dimensions verified; visually reviewed: Two steady officer red three-tomoe eyes centered."
+}
