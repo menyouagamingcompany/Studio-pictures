@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0663",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0663.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d5bd7d7a0e4cd20578f44ecff83dff5ef4edb00935a514bb02a58a684468b82e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cc212939-a941-4cc1-9fb0-15f3608fce7f",
+  "source_generation_receipt": {
+    "id": "exec-cc212939-a941-4cc1-9fb0-15f3608fce7f",
+    "source": "/workspace/generated_images/exec-cc212939-a941-4cc1-9fb0-15f3608fce7f.png",
+    "sha256": "e2901bdb17c6b7e2638c019e75126be1adfef1640ae02d2cdcc679e97cd1a135",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:43:10.492810+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Visually reviewed: relaxed shut lids and resting hand, no effect or lettering."
+}

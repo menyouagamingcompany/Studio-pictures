@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0661",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0661.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "11e19b08c2afd1a2800f4ca00dae598dc3cbfc34f74fa584c93e3e85e5ea8585",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d00521d7-fbc1-497a-849a-5b244473218b",
+  "source_generation_receipt": {
+    "id": "exec-d00521d7-fbc1-497a-849a-5b244473218b",
+    "source": "/workspace/generated_images/exec-d00521d7-fbc1-497a-849a-5b244473218b.png",
+    "sha256": "8bfd9be159f618c352d06bcdc58efdae31dc1f457fc8833c8a571c1824083fe5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:41:46.910720+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Visually reviewed: Kiyo gaze turns to opaque screen, hands still, no new figure or text."
+}

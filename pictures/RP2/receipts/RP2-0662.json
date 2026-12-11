@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0662",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0662.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6a23bd63cc48f2a513e5d6eeb720c99ee43d180cabcce9e923b691c42000c33c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-57e629f6-126d-4b68-8f1c-89e0f86c5cf5",
+  "source_generation_receipt": {
+    "id": "exec-57e629f6-126d-4b68-8f1c-89e0f86c5cf5",
+    "source": "/workspace/generated_images/exec-57e629f6-126d-4b68-8f1c-89e0f86c5cf5.png",
+    "sha256": "c18d4d54d997891f567a2e767c3362fc3c97b9713c0c5b91ca24c5d439a10a37",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:42:30.673786+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Visually reviewed: closed-eyed boy listening across candle, no hypothetical red eyes or text."
+}
