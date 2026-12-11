@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0717",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0717.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cb140c6773b03336dd4673b9a0aab75b6c28ea5f663be60999ab2c934c538cdc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-37908ac5-00d9-4579-a96f-b454b604da4a",
+  "source_generation_receipt": {
+    "id": "exec-37908ac5-00d9-4579-a96f-b454b604da4a",
+    "source": "/workspace/generated_images/exec-37908ac5-00d9-4579-a96f-b454b604da4a.png",
+    "sha256": "3e586e666a693a566637cc9d64b1e928cace835f57415e76a3006d4cfd1b4be8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:25:17.968037+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 80,
+  "verification": "Visually reviewed: surprised quiet listening boy pale blue eyes, single candle, no violence."
+}
