@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0422",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0422.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "e328b4ab1dc1c98a098a97b417f996f4c1695eeb5e9a7cede698e78b58ebeafa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1265caa0-5ba5-4de7-b845-cc2a88e9050a",
+  "source_generation_receipt": {
+    "id": "exec-1265caa0-5ba5-4de7-b845-cc2a88e9050a",
+    "path": "/workspace/generated_images/exec-1265caa0-5ba5-4de7-b845-cc2a88e9050a.png",
+    "sha256": "f02a807b3fca28e2d5cf005261309c36ae06cf1c1f1b28c2d8ed8dd31dd5e1e9"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 92,
+  "verified_utc": "2026-12-11T20:06:18.574794+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Muted vignette morning memory of gate eye care, cloth over closed eyes, no boy.",
+    "print_free": true
+  }
+}

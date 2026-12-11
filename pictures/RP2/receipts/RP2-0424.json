@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0424",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0424.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "19c66d0ef17a92e0a576ca465e5f964b295ee5bf8c906dcab80c991879e0d469",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1fae37fc-0cf4-43ee-8110-6817c7590660",
+  "source_generation_receipt": {
+    "id": "exec-1fae37fc-0cf4-43ee-8110-6817c7590660",
+    "path": "/workspace/generated_images/exec-1fae37fc-0cf4-43ee-8110-6817c7590660.png",
+    "sha256": "79be7e0e7d5313b0bd19684500de5ad3f00250fbbdf07affce6e2229cfc58e46"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 94,
+  "verified_utc": "2026-12-11T20:07:55.309197+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy silently processes warning, blue eyes; present empty mortar and filled jar.",
+    "print_free": true
+  }
+}

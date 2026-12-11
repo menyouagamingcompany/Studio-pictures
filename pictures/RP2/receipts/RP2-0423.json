@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0423",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0423.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "62d0cd7a6d85046d374a5141e89719bfcebffd4eccf1ad8e6760772051f15c11",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f03f9508-9f03-481a-a57a-a0e9ce867bca",
+  "source_generation_receipt": {
+    "id": "exec-f03f9508-9f03-481a-a57a-a0e9ce867bca",
+    "path": "/workspace/generated_images/exec-f03f9508-9f03-481a-a57a-a0e9ce867bca.png",
+    "sha256": "35c948202a44b442a6aea1063fb4dca291afd37cade15552f862d1ef7756e8bd"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 93,
+  "verified_utc": "2026-12-11T20:07:13.207197+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Present Kiyo ordinary dark eyes, empty mortar filled jar after transfer.",
+    "print_free": true
+  }
+}
