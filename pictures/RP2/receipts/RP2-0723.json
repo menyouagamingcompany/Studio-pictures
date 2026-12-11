@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0723",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0723.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5bc84570702da4806937aa54ad8c51a5de41ef1831b770eb3e876c943a88e412",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2c1505d4-c88b-4b04-a83e-2d1f4ba13956",
+  "source_generation_receipt": {
+    "id": "exec-2c1505d4-c88b-4b04-a83e-2d1f4ba13956",
+    "source": "/workspace/generated_images/exec-2c1505d4-c88b-4b04-a83e-2d1f4ba13956.png",
+    "sha256": "85bf1b9245d70cec5173ed8e29621bd0d84d189db2cda95e4b7a65d07a9d45be",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:30:07.011291+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 86,
+  "verification": "Visually reviewed: Kiyo sustained ordinary gaze, closed mouth folded hands single candle, no early treatment."
+}
