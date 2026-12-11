@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0298",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0298.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "b20880ac33dcb019f065c15b29164cb632211aa2e64c7db47a85ae400d489f2c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1ffa877a-3c9d-4b1c-93fc-15c32160f4ec",
+  "source_generation_receipt": {
+    "id": "exec-1ffa877a-3c9d-4b1c-93fc-15c32160f4ec",
+    "path": "/workspace/generated_images/exec-1ffa877a-3c9d-4b1c-93fc-15c32160f4ec.png",
+    "sha256": "da9ad5b324247a08cbb6718fa9f3f8cf5b097d382e79680fa1f471461a875565"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 57,
+  "verified_utc": "2026-12-11T17:38:05.208487+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Crisp recollection of exact spotted wrist/pestle angle, muted memory haze no labels or text.",
+    "print_free": true
+  }
+}

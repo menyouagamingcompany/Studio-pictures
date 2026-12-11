@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0300",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0300.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "587c29e9fa7d1f03d8d94445e6b1dbc0ac2623050c92dd4151edde86cfab08a8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b45704b8-f31a-478d-82ca-3da154f71781",
+  "source_generation_receipt": {
+    "id": "exec-b45704b8-f31a-478d-82ca-3da154f71781",
+    "path": "/workspace/generated_images/exec-b45704b8-f31a-478d-82ca-3da154f71781.png",
+    "sha256": "9a3b5074e7388828182c9e5ce66e9e8609bb5392a0e02bf6cc7c3e0111798640"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 59,
+  "verified_utc": "2026-12-11T17:38:05.795810+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo warns while paused at mortar, kneeling same back-room blocking, no window or printed text.",
+    "print_free": true
+  }
+}

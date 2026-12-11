@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0299",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0299.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "0d45add7a468c82879dc701183a86505a07d2a34fdbe366025b007e16b8d624d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-505d838a-463a-47fe-92f1-c8c380c4a2c5",
+  "source_generation_receipt": {
+    "id": "exec-505d838a-463a-47fe-92f1-c8c380c4a2c5",
+    "path": "/workspace/generated_images/exec-505d838a-463a-47fe-92f1-c8c380c4a2c5.png",
+    "sha256": "57a233c83b1638ef8e36b55cc85cc3facb150058f6a5f17928ebf0d5659ef179"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 58,
+  "verified_utc": "2026-12-11T17:38:05.458624+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "SAGE row: exactly one empty pale blue and gold glass window beside boy; both blue eyes, blank tags, no text.",
+    "print_free": true
+  }
+}

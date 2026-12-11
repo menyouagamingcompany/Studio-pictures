@@ -150,3 +150,6 @@ DONE RP2-0037 base + k1 + k2 | matched normal eye/red single-tomoe duck; all slo
 DONE RP2-0177 | scope B | receipt receipts/RP2-0177.json | JPEG q90 1920x1080 verified | included ImageGen generation 63
 DONE RP2-0178 | scope B | receipt receipts/RP2-0178.json | JPEG q90 1920x1080 verified | included ImageGen generation 64
 DONE RP2-0179 | scope B | receipt receipts/RP2-0179.json | JPEG q90 1920x1080 verified | included ImageGen generation 65
+DONE RP2-0298 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0299 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0300 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
