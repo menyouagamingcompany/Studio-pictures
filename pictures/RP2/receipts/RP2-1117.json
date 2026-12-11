@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1117",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1117.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bbbcce248eff874fb31175252636f111aa5f77e6c4bf9750f90a8ce31fbfd773",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8359ff20-a409-41e4-9208-197350e4ff40",
+  "source_generation_receipt": {
+    "id": "exec-8359ff20-a409-41e4-9208-197350e4ff40",
+    "source": "/workspace/generated_images/exec-8359ff20-a409-41e4-9208-197350e4ff40.png",
+    "sha256": "bba138cc03dcfb15991781121d488eff9b041dfad65eedcb65165dded63bdf11",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:51:03.789928+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Visual pass: Sachi identity and referenced herb stall, afternoon, single scene, no print."
+}
