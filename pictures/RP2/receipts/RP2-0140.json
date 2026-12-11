@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0140",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0140.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ffb4bdeaa2a8c283473f9e4d9ea695e44147c375335f28004403e5754a0fd94d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6130f228-6ba2-412e-a1e7-050d1d86ad16",
+  "source_generation_receipt": {
+    "id": "exec-6130f228-6ba2-412e-a1e7-050d1d86ad16",
+    "source": "/workspace/generated_images/exec-6130f228-6ba2-412e-a1e7-050d1d86ad16.png",
+    "sha256": "86f2e2fc47b49bcba9f8b270d653993fc71c04a45684ee32b7175d01d7652436",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:00:47.384707+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Decoded and dimensions verified; visually reviewed: Painted fan on lantern and curtains; reference gate street shrine geometry and no text."
+}
