@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0888",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0888.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2a6adf3df744de06b12e93f24db8824f7841af7af4b9107b2a5c890909fcc611",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-edbfab5b-9a2e-4bfa-908d-accc5686c50e",
+  "source_generation_receipt": {
+    "id": "exec-edbfab5b-9a2e-4bfa-908d-accc5686c50e",
+    "source": "/workspace/generated_images/exec-edbfab5b-9a2e-4bfa-908d-accc5686c50e.png",
+    "sha256": "eceedde6ac5b77a8d65c78def584881316cfa775f39a62e4ba7d71fc0fc00acb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:22:55.631417+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Visual pass: boy alone weighing failed warning; no visit presented as fact, distinct composition, no print."
+}
