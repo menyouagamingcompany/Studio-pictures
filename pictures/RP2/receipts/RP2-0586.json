@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0586",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0586.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "34c3743a89c950bebac7e6045c7f56e7db3788a62fc0f4fe6b6b28e07bd9b2da",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8b78df77-ca48-4778-84dd-f7b9a8c2f34b",
+  "source_generation_receipt": {
+    "id": "exec-8b78df77-ca48-4778-84dd-f7b9a8c2f34b",
+    "source": "/workspace/generated_images/exec-8b78df77-ca48-4778-84dd-f7b9a8c2f34b.png",
+    "sha256": "602397a51054b3ea650a45ad136821dbde95b0d2c6b5dea0192b399669e17a2f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:03:24.317660+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 66,
+  "verification": "Decoded and dimensions verified; visually reviewed: Base closer running shot; open home behind Naruto."
+}

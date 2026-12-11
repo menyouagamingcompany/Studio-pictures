@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0586",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0586_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "391e97acd64af7b8172a54523f61b8a3713f954b3ac9379fec624a2be716639c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-844e841d-1846-4808-957a-08a251fe8738",
+  "source_generation_receipt": {
+    "id": "exec-844e841d-1846-4808-957a-08a251fe8738",
+    "source": "/workspace/generated_images/exec-844e841d-1846-4808-957a-08a251fe8738.png",
+    "sha256": "d17643aa7f956da6847348dc2aa22f69eab824d4ad07fefc9a8388e6c39491f9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:03:25.117920+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Decoded and dimensions verified; visually reviewed: Cel2 small Naruto far down road arms up, exact camera/background."
+}

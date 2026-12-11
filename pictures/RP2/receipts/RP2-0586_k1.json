@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0586",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0586_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8675cb734ac8acfff480b2943b1280a83cac51ae05ca5a816b0f150b947d8895",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-779d0f2e-96f2-4e60-8af3-8301db9fef16",
+  "source_generation_receipt": {
+    "id": "exec-779d0f2e-96f2-4e60-8af3-8301db9fef16",
+    "source": "/workspace/generated_images/exec-779d0f2e-96f2-4e60-8af3-8301db9fef16.png",
+    "sha256": "f50e6a2ab92c23ba69a6681bf2ac1cbbefba9fe93e52b268792eda29a582b524",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:03:24.735280+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 64,
+  "verification": "Decoded and dimensions verified; visually reviewed: Cel1 Naruto sprints along road from open house, camera anchor."
+}
