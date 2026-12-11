@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0676",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0676.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a02f0a9f0e68a3fbd53041ed43ecd85860a2011c7526c741bbaef84746c29bf9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f4a73764-9ab7-4e93-9222-ac8059089371",
+  "source_generation_receipt": {
+    "id": "exec-f4a73764-9ab7-4e93-9222-ac8059089371",
+    "source": "/workspace/generated_images/exec-f4a73764-9ab7-4e93-9222-ac8059089371.png",
+    "sha256": "a79aba81541e4459b3085f96123848c0d284a0e92a272bc3585485cdfe615851",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:53:12.886136+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Visually reviewed: sepia private medic recollection, daughter back only, younger Kiyo, medical bandages distinct from later thread."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0677",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0677.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a6c986de58c1ffcadc5f752ea7b8b6259512b3471ff2f4bcc32e2b8801f5f294",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3f7308e4-c65f-47c6-a961-d3d43ff18ef3",
+  "source_generation_receipt": {
+    "id": "exec-3f7308e4-c65f-47c6-a961-d3d43ff18ef3",
+    "source": "/workspace/generated_images/exec-3f7308e4-c65f-47c6-a961-d3d43ff18ef3.png",
+    "sha256": "b8545e9a630e81791b877c1320373fd7e8e1dfebc757c8afdaa088393c8af707",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:53:42.825659+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 40,
+  "verification": "Visually reviewed: adult unspotted medic hands folding bandage, face cropped, sepia memory, no red embroidery."
+}
