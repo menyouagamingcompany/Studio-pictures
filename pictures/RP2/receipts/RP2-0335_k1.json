@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0335",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0335_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "01592bf1d51e8ba45977eca7158e8640022424eee269ee04fcde77c03227b6aa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1ea41a3f-9f7d-4515-8ebb-d8b09330bbec",
+  "source_generation_receipt": {
+    "id": "exec-1ea41a3f-9f7d-4515-8ebb-d8b09330bbec",
+    "path": "/workspace/generated_images/exec-1ea41a3f-9f7d-4515-8ebb-d8b09330bbec.png",
+    "sha256": "cde33a2395859bcc1f98a57e52902f12af303fb1a878937542c6eec5a16c55ff"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 104,
+  "verified_utc": "2026-12-11T18:20:06.921299+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Same camera goat-face boy feels muzzle, reflection follows hand/head, background/anatomy/costume anchored.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0335",
+  "motion_continuity_verified": true
+}

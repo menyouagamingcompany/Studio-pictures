@@ -1,0 +1,36 @@
+{
+  "row": "RP2-0334",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0334.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "47eef8ab7e0dfabcb44559ea6873a8be62c0815518dde7a3ffbace6d2e58a46c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9f0d3b9b-761a-4d5b-bd05-1ff748f57c7b",
+  "source_generation_receipt": {
+    "id": "exec-9f0d3b9b-761a-4d5b-bd05-1ff748f57c7b",
+    "path": "/workspace/generated_images/exec-9f0d3b9b-761a-4d5b-bd05-1ff748f57c7b.png",
+    "sha256": "999e6c0180bbcdf617530ba6a8829de710818e4a5b1d8f8d30ffb87452ce11d7"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 100,
+  "verified_utc": "2026-12-11T18:16:48.697138+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy human body with only two goat ears, no human pinnae; mild smoke, fixed stump forest, no text.",
+    "print_free": true
+  },
+  "corrections": [
+    {
+      "generation_receipt_id": "exec-753580ce-b26f-40bc-a215-cf4c9e4f3d0b",
+      "reason": "Covered extra human ear shapes with white side hair so only goat ear pair remains",
+      "counted_toward_worker_cap": true
+    }
+  ]
+}

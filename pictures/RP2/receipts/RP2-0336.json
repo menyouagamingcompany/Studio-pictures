@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0336",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0336.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "73347db8ad3f6756bc0c7595885c7d7d744e4c4f7b82080109aafe7597be0641",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ff64fe9c-9f45-488d-a096-50c8eb7b48e3",
+  "source_generation_receipt": {
+    "id": "exec-ff64fe9c-9f45-488d-a096-50c8eb7b48e3",
+    "path": "/workspace/generated_images/exec-ff64fe9c-9f45-488d-a096-50c8eb7b48e3.png",
+    "sha256": "061183925bf761d98853640b419b5ad30c9531f0abb94c4f6d3229d4e8988366"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 106,
+  "verified_utc": "2026-12-11T18:20:07.559600+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Close puddle reflection of same goat face on boy body, actual sandals edge anchor, no extra creature/text.",
+    "print_free": true
+  }
+}

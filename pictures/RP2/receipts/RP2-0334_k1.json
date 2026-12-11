@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0334",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0334_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "3911193aacff6d534acd3ea4a25382fa31a5bef66cda396e3219cc09a531f859",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-51dbd105-9d46-42a2-a37e-83f5ed467910",
+  "source_generation_receipt": {
+    "id": "exec-51dbd105-9d46-42a2-a37e-83f5ed467910",
+    "path": "/workspace/generated_images/exec-51dbd105-9d46-42a2-a37e-83f5ed467910.png",
+    "sha256": "4359485f3b7164213fc3877ad2731f0a7b678b8f084c3e9ac409f4624cfb6976"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 101,
+  "verified_utc": "2026-12-11T18:16:49.050589+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Smoke stage obscures ear change, camera/body/costume/stump/puddle/shed remain anchored.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0334",
+  "motion_continuity_verified": true
+}

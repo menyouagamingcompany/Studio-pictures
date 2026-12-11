@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0335",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0335.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "7b2e37382644824a2d2a7dc6946298fb04749b573c089962a66b838b771c8d3e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b540e5e7-6473-4170-9ee7-75be96bcca82",
+  "source_generation_receipt": {
+    "id": "exec-b540e5e7-6473-4170-9ee7-75be96bcca82",
+    "path": "/workspace/generated_images/exec-b540e5e7-6473-4170-9ee7-75be96bcca82.png",
+    "sha256": "e1a4ff750b9689ed629ff949705f9e0f44bb6c665a57ef592356e2df25fb1be0"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 103,
+  "verified_utc": "2026-12-11T18:20:06.575720+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Goat face/head on human boy body seated stump edge; correct costume/human hands and legs; no text.",
+    "print_free": true
+  }
+}

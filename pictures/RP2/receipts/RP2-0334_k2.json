@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0334",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0334_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "51c4cd757252a6a353357fcb85000c8a89e35b1328970aac5d34b65dbc6bf63a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e4647c7a-5398-4aae-b55f-714fa1e5f114",
+  "source_generation_receipt": {
+    "id": "exec-e4647c7a-5398-4aae-b55f-714fa1e5f114",
+    "path": "/workspace/generated_images/exec-e4647c7a-5398-4aae-b55f-714fa1e5f114.png",
+    "sha256": "399354382f043a2841143caf8ed4a9ea9f9819b1b34b3f6cc810b7f80c32df92"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 102,
+  "verified_utc": "2026-12-11T18:16:49.363754+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Smoke clears revealing same human boy with goat ears only; no extra ears/animal parts, continuity verified.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0334_k1",
+  "motion_continuity_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0335",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0335_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "f7076953a5da078c91ed0d28e30beaf56df2028c8ea09360cd3993f628488237",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-86d7ba9d-d132-4dd0-a490-7b6daf0bcfdd",
+  "source_generation_receipt": {
+    "id": "exec-86d7ba9d-d132-4dd0-a490-7b6daf0bcfdd",
+    "path": "/workspace/generated_images/exec-86d7ba9d-d132-4dd0-a490-7b6daf0bcfdd.png",
+    "sha256": "f5fa6134be5ddbb10472d45dc9a70c6e2736e86e833159e0c81020c0e032d85d"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 105,
+  "verified_utc": "2026-12-11T18:20:07.271316+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Same camera figure leans to puddle, hands return knees and reflection matches, continuity verified.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0335_k1",
+  "motion_continuity_verified": true
+}
