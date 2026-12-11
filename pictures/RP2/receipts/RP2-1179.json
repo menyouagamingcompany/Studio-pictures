@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1179",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1179.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "040ca00469ec259c1a34134be36972dc84200b66013673a17a6060cba7f1c0cc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-01250027-abae-4b83-bd33-c66c052629e2",
+  "source_generation_receipt": {
+    "id": "exec-01250027-abae-4b83-bd33-c66c052629e2",
+    "source": "/workspace/generated_images/exec-01250027-abae-4b83-bd33-c66c052629e2.png",
+    "sha256": "6da78ef53b8bd51ac603fcbfaeb397320600c23179d21d9c84ffc5c52f0f028c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:52:38.207974+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 72,
+  "verification": "Visual pass: warm memory toddler first steps on same road, daughter face entirely unseen, no print."
+}

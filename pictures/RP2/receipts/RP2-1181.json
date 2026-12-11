@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1181",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1181.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "72831d7ab0b2f060457883aa47f6c0de7e42e631966eba065955f249868e3506",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2d61fb46-b74f-470a-8873-9c86abc15451",
+  "source_generation_receipt": {
+    "id": "exec-2d61fb46-b74f-470a-8873-9c86abc15451",
+    "source": "/workspace/generated_images/exec-2d61fb46-b74f-470a-8873-9c86abc15451.png",
+    "sha256": "6062432862b6d55e4523328ee00d25679f8d2cef1cb280750c4763fd627799df",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:53:27.584738+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 74,
+  "verification": "Visual pass: elevated silent pair under gate bundle retained, thought via stillness no overlays, no print."
+}

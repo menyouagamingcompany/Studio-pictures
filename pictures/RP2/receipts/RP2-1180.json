@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1180",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1180.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ee07b6256ca587e4b8a35c21e923bc3ccc2ff9030e840411544248759ac1c67a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8d131473-d67c-4908-ba75-887a3fb39017",
+  "source_generation_receipt": {
+    "id": "exec-8d131473-d67c-4908-ba75-887a3fb39017",
+    "source": "/workspace/generated_images/exec-8d131473-d67c-4908-ba75-887a3fb39017.png",
+    "sha256": "a3cf23a21ce16e0419ea63d1f18983af7716ed9dc545a02813441b23ee1e5ea2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:52:38.504975+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 73,
+  "verification": "Visual pass: present silent Rimuru mouth closed bundle retained eyes pale blue, no print."
+}
