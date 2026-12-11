@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0355",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0355.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "ecaa62b39c2de15ad77b7d98f73a682f653693e1777bf1d2b5dc6dc3983d9c05",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-58636abd-fef3-4915-af28-410d8e852523",
+  "source_generation_receipt": {
+    "id": "exec-58636abd-fef3-4915-af28-410d8e852523",
+    "path": "/workspace/generated_images/exec-58636abd-fef3-4915-af28-410d8e852523.png",
+    "sha256": "919bdc6207d19826e624d93d204c631750225a96a8913a3bd72fd264867eb71c"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 6,
+  "verified_utc": "2026-12-11T18:50:56.160254+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo looks over held teacup at crooked horns; single tabby.",
+    "print_free": true
+  }
+}

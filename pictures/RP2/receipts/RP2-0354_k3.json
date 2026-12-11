@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0354",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-0354_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "fe9e8e53428d6304e80d626baa2ad02d1dd36a1fafd09a0b118688ec293a220e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4e712095-ce33-42bd-a65c-e9c8dfe20143",
+  "source_generation_receipt": {
+    "id": "exec-4e712095-ce33-42bd-a65c-e9c8dfe20143",
+    "path": "/workspace/generated_images/exec-4e712095-ce33-42bd-a65c-e9c8dfe20143.png",
+    "sha256": "ca289af16f6bd690874002c6bcdc3752c7cac4004bf5d37fd9dace01ef6523ba"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 5,
+  "verified_utc": "2026-12-11T18:50:06.421387+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Same camera; crooked horn goat with shortened hind leg, ordinary eyes; cup held.",
+    "print_free": true
+  }
+}

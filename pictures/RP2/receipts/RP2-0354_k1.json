@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0354",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0354_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "7c051e8e25d49fae4aa126ab4c473113f4eebb92aace41cd120e441a11007f06",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2267c8d6-382c-48a2-a875-c01550b385a1",
+  "source_generation_receipt": {
+    "id": "exec-2267c8d6-382c-48a2-a875-c01550b385a1",
+    "path": "/workspace/generated_images/exec-2267c8d6-382c-48a2-a875-c01550b385a1.png",
+    "sha256": "caf78337a66c15e9696a6e3dfda0fc3121dcdbee8458b8b08d7b5a537abbee8e"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 3,
+  "verified_utc": "2026-12-11T18:49:02.085889+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Matched locked camera and hand seal before transformation.",
+    "print_free": true
+  }
+}

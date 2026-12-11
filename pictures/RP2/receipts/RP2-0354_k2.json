@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0354",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0354_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "840727b2e1bb1c3bcec91bc214534140b1280106a734cc7d5157812abe5d7725",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8476a2fd-44a2-499a-a395-0174cc71af80",
+  "source_generation_receipt": {
+    "id": "exec-8476a2fd-44a2-499a-a395-0174cc71af80",
+    "path": "/workspace/generated_images/exec-8476a2fd-44a2-499a-a395-0174cc71af80.png",
+    "sha256": "3ea2faaa473fe752c0f136f23e9a244ecbbe50e0ca03c6eaf505e6c4ebb9afb6"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 4,
+  "verified_utc": "2026-12-11T18:49:33.078687+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Locked camera; compact transformation smoke at boy position only.",
+    "print_free": true
+  }
+}

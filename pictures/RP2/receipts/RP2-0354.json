@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0354",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0354.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "c58c73a42b94f730420c7ae3160bbe44f0da601673addfb27ff6b90eb59a5630",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-232c7f9d-e429-4a62-b69d-fd1d3213cc38",
+  "source_generation_receipt": {
+    "id": "exec-232c7f9d-e429-4a62-b69d-fd1d3213cc38",
+    "path": "/workspace/generated_images/exec-232c7f9d-e429-4a62-b69d-fd1d3213cc38.png",
+    "sha256": "02584abeb900bdd63f0e807a9d05478c98e80eab5a3f9fe84a67ef97af43ed7d"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 2,
+  "verified_utc": "2026-12-11T18:48:19.091543+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Bare feet floor and sandals established; hand seal, held cup, single candle and tabby.",
+    "print_free": true
+  }
+}
