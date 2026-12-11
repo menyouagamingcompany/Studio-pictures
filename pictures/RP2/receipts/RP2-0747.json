@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0747",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0747.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "906fca7f8061c476b64402456d21aa9dc192745b93f2c233006b16aef723d7b9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-50cd42a1-c06a-417e-a0dd-fe918a25531f",
+  "source_generation_receipt": {
+    "id": "exec-50cd42a1-c06a-417e-a0dd-fe918a25531f",
+    "source": "/workspace/generated_images/exec-50cd42a1-c06a-417e-a0dd-fe918a25531f.png",
+    "sha256": "161eec10367812fe398920c8255d1a3e7cfbd497a7e95157fc5e99b4380192e8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:53:45.813140+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 114,
+  "verification": "Visually reviewed: original grey cat hisses down from top shelf close crop, no new duplicate or human."
+}

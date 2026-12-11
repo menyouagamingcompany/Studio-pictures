@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0748",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0748.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7816f55b3f86e634b48ae214223c6139ffb48a48218070a657a0b3a754545f75",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-181035ae-5aed-41b1-8456-c201cc95bfcd",
+  "source_generation_receipt": {
+    "id": "exec-181035ae-5aed-41b1-8456-c201cc95bfcd",
+    "source": "/workspace/generated_images/exec-181035ae-5aed-41b1-8456-c201cc95bfcd.png",
+    "sha256": "a01b500c1a9911cb04b3c6cf428714784a9d6ca00b8646ec64e3410791828807",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:54:30.958847+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 115,
+  "verification": "Visually reviewed: later winter practice two cats, original still guarded top shelf transformed floor, Kiyo observes single candle."
+}

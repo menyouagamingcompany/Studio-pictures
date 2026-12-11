@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0749",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0749.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "37bfa14972fff787137f4302ccb6e8f504efdb95d50d1797018e7515324d8c8b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b3748dc0-0e6c-4d83-bc0c-2e72d8d19a0c",
+  "source_generation_receipt": {
+    "id": "exec-b3748dc0-0e6c-4d83-bc0c-2e72d8d19a0c",
+    "source": "/workspace/generated_images/exec-b3748dc0-0e6c-4d83-bc0c-2e72d8d19a0c.png",
+    "sha256": "9dbc1bc8ec45c756ada1ba0a05e134079a04e6e4422290a1e85bc3be10fe081a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:55:24.211907+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 116,
+  "verification": "Visually reviewed: later spring original grooming ignoring floor copy, exactly two cats, no immediate winter reversal."
+}

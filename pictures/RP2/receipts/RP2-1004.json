@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1004",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1004.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1d908de77a830e594395c3dccdea875748be56953f3537da2ba5be24964e8c40",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-23c79aaf-19d1-4104-9d4d-3a1f5256acc7",
+  "source_generation_receipt": {
+    "id": "exec-23c79aaf-19d1-4104-9d4d-3a1f5256acc7",
+    "source": "/workspace/generated_images/exec-23c79aaf-19d1-4104-9d4d-3a1f5256acc7.png",
+    "sha256": "3b6a3efefaee1c4c1038ce2e522549c86f6de214964cb34b537bb27fa4027c9d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:53:06.008233+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 2,
+  "verification": "Visual pass: distinct Naruto dinner close-up in approved kitchen, calm eyes, no print."
+}
