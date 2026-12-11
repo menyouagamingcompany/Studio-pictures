@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0112",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0112.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5d03c9f0bb40f884b324adeacec59fad08d561476efade99f0e7e1a4a6863bfb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-52d79b13-c916-442e-965f-faaa2df1982d",
+  "source": "/workspace/generated_images/exec-52d79b13-c916-442e-965f-faaa2df1982d.png",
+  "source_sha256": "14a094ea9d6763ff9fc855c346feb1977b94b32afb99b767b2119be5cac90575",
+  "saved_utc": "2026-12-11T18:48:30.270012+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Kiyo holds tied closed package head toward Sachi boy empty hands no eyecontact or read.",
+  "paid_fallback": false
+}

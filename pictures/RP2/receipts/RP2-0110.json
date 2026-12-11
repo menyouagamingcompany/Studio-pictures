@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0110",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0110.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "68f3f933168dfd294f1e0c82048c5178b47f7dcc15b52fd3e02379fb1ff85d82",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7f42106e-7446-40e8-a94c-0cc88b25a382",
+  "source": "/workspace/generated_images/exec-7f42106e-7446-40e8-a94c-0cc88b25a382.png",
+  "source_sha256": "194d07c0fcb5c4d3bad03e0c042523a06f66204ea6ab215c7a606bc34ea0f70b",
+  "saved_utc": "2026-12-11T18:46:49.191372+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Folded blank verso note inserted middle thick stems before tie no readable word.",
+  "paid_fallback": false
+}
