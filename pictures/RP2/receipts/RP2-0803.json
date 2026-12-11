@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0803",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0803.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c9a1a0d369d9144f9d6cb347e28f400bdef7a9d0726a38019da1831d467262a4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f6969900-7ed0-4301-ac54-3dbb1be52eb0",
+  "source_generation_receipt": {
+    "id": "exec-f6969900-7ed0-4301-ac54-3dbb1be52eb0",
+    "source": "/workspace/generated_images/exec-f6969900-7ed0-4301-ac54-3dbb1be52eb0.png",
+    "sha256": "da55655be4d28d702fbbcd7e9fbdce94bed3b038bb72bab3c6ac56839df4f783",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:18:07.017211+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Visual pass: quiet warning, held tools through final pre-setdown row, eyes closed patient and no future action/text."
+}
