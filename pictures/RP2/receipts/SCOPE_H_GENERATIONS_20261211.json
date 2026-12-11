@@ -6,5 +6,15 @@
       "intended": "RP2-0810",
       "reason": "Premature tower river and bandaged-man motifs before voice cues; not accepted."
     }
-  ]
+  ],
+  "interrupted_generations": [
+    {
+      "count": 66,
+      "intended": "RP2-0813",
+      "status": "Tool aborted by user; no new source file found in generated_images; no accepted slot."
+    }
+  ],
+  "included_calls": 66,
+  "accepted_image_count": 64,
+  "paid_fallback": false
 }
