@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0944",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0944.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "30ddb0c94c68318ad5e64406163e16364b33079d9b256f37220e03cc4b17403e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7f1876b3-c22e-438a-8af9-b33f640c3cf9",
+  "source_generation_receipt": {
+    "id": "exec-7f1876b3-c22e-438a-8af9-b33f640c3cf9",
+    "source": "/workspace/generated_images/exec-7f1876b3-c22e-438a-8af9-b33f640c3cf9.png",
+    "sha256": "ca6b883e482c72aed0940444c026a04577677da856af24c0daa4c5c50a0d72f4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:06:07.286026+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 77,
+  "verification": "Visual pass: distinct hands insert then silent boy portrait, pestle untouched, print-free."
+}
