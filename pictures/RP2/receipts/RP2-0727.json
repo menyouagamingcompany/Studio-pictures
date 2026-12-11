@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0727",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0727.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5fdab129d3456c5c68b86419a2c2fff7537e343c2f28571d442f81e2c395bbb6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fc0a0f33-18b2-4b73-baa0-6f64f7e463b4",
+  "source_generation_receipt": {
+    "id": "exec-fc0a0f33-18b2-4b73-baa0-6f64f7e463b4",
+    "source": "/workspace/generated_images/exec-fc0a0f33-18b2-4b73-baa0-6f64f7e463b4.png",
+    "sha256": "4a3177f7e508fb7bb16946d6e4ae59edf8d8018de2f03802dcce8993cd448eb4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:33:43.146451+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 90,
+  "verification": "Visually reviewed: Kiyo stands using one tabletop hand, boy stays kneeling, same candle safe and no print."
+}
