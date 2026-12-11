@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0590",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0590.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3863d5a39ca6b7d410471cdd82dfecfceba46a33bbadf20d4a779c5b31de27ed",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7866a782-dfe9-4c02-9e8c-8dda653c4165",
+  "source_generation_receipt": {
+    "id": "exec-7866a782-dfe9-4c02-9e8c-8dda653c4165",
+    "source": "/workspace/generated_images/exec-7866a782-dfe9-4c02-9e8c-8dda653c4165.png",
+    "sha256": "f9fcab6aec097b8bbbc6759385a40807c319a8db0674fb37420ee79665e94433",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:07:27.538016+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 70,
+  "verification": "Decoded and dimensions verified; visually reviewed: Quick light touch over intact bangs, horn stays hidden."
+}

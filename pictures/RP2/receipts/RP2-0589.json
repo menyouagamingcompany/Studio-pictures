@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0589",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0589.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cebb0a3b43af788df639bc62706df01d7247a8ff6ed98e7336ba5c8a7e9971c7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c6e0d0c0-18d9-4a33-a9fc-6dad715bd5df",
+  "source_generation_receipt": {
+    "id": "exec-c6e0d0c0-18d9-4a33-a9fc-6dad715bd5df",
+    "source": "/workspace/generated_images/exec-c6e0d0c0-18d9-4a33-a9fc-6dad715bd5df.png",
+    "sha256": "b3bf18aa816240598e64e127b610d809ddf2b73ef3ee51600fdbef9a368306fb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:07:27.216026+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 69,
+  "verification": "Decoded and dimensions verified; visually reviewed: Silent Sachi beside Rimuru before brief touch."
+}
