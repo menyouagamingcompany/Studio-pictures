@@ -1,0 +1,20 @@
+{
+  "sheet": "LOOK__KIYO_NIGHT.jpg",
+  "aliases": [
+    "KIYO_NIGHT"
+  ],
+  "generator": "included image_gen.imagegen",
+  "saved_utc": "2026-12-11T16:36:33.168Z",
+  "sha256": "d813ee194453b4477658799c177e556b2da2c340b85a917a35122e4dc8888e31",
+  "source_sha256": "6655182f1b12f7ea76c4d5e42d52bbbe76fe053d416b3bf99a1d1d3f48650528",
+  "git_blob_sha": "42e8f9c7e4c17695d35cd00e89a70543f4affea9",
+  "bytes": 220428,
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Same day geometry and exact back emblem placement; each eye closed with one small black seal; no blood or injury.",
+  "paid_fallback": false,
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-4f4cebbd-9a3b-4689-b65d-f0a73b4ced00"
+}

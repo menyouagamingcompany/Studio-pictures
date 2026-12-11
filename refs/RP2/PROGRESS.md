@@ -64,3 +64,7 @@ VERIFIED PLACE__UCHIHA_WALL_NIGHT.jpg | included image tool | receipt receipts/P
 VERIFIED PLACE__DISTRICT_NIGHT.jpg | included image tool | receipt receipts/PLACE__DISTRICT_NIGHT.json
 VERIFIED PLACE__FIELD_NIGHT.jpg | included image tool | receipt receipts/PLACE__FIELD_NIGHT.json
 VERIFIED PLACE__MOON_TITLE.jpg | included image tool | receipt receipts/PLACE__MOON_TITLE.json
+
+VERIFIED LOOK__KIYO_DAY.jpg | included image tool | receipt receipts/LOOK__KIYO_DAY.json
+VERIFIED LOOK__KIYO_NIGHT.jpg | included image tool | receipt receipts/LOOK__KIYO_NIGHT.json
+VERIFIED LOOK__KIYO_MEMORY.jpg | included image tool | receipt receipts/LOOK__KIYO_MEMORY.json

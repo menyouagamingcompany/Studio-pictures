@@ -1,0 +1,20 @@
+{
+  "sheet": "LOOK__KIYO_MEMORY.jpg",
+  "aliases": [
+    "KIYO_MEMORY"
+  ],
+  "generator": "included image_gen.imagegen",
+  "saved_utc": "2026-12-11T16:36:33.168Z",
+  "sha256": "df1e1ac39d1ab38f17fa4a16b1425380358d63618b5e5e4ca2556ab226ef1926",
+  "source_sha256": "fdddb518fdb36569c79095d4c8f927b7d770f2b1725a97d679ef39feae6c2dd9",
+  "git_blob_sha": "c3f9e93e04e0fafcf54db211eb543639b0dca7d7",
+  "bytes": 188218,
+  "size": [
+    1671,
+    941
+  ],
+  "verification": "Same eyes, nose, bony cheek and jaw at earlier mature age; dark grey-streaked low bun and crest on upper back.",
+  "paid_fallback": false,
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-97d0bd9e-b6dd-46cd-8650-f391c0e10291"
+}

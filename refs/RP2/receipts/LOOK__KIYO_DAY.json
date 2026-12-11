@@ -1,0 +1,20 @@
+{
+  "sheet": "LOOK__KIYO_DAY.jpg",
+  "aliases": [
+    "KIYO_DAY"
+  ],
+  "generator": "included image_gen.imagegen",
+  "saved_utc": "2026-12-11T16:36:33.168Z",
+  "sha256": "1ee009b2c8b0bcb4a6f64a1bc25ddbb10644d608e7b831348b119e4d36f8237d",
+  "source_sha256": "660d47f63eb2cc2183147164c11839bcb6b8e0a78b5413b02b5a7e531ccb2aae",
+  "git_blob_sha": "6501fbab0c942c2896cf16be3152dbfcf310977a",
+  "bytes": 231792,
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Approved left face, black eyes with cool edges, grey low bun, spotted hands, black kimono and small fan on upper back.",
+  "paid_fallback": false,
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-45a3b447-31aa-41cc-835d-146a32c9248d"
+}
