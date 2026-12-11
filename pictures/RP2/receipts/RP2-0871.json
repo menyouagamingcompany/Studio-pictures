@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0871",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0871.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d4f6083c2a8f6cd18962cec3a9354e9839499bd592c0d38ac897f2284e8441dd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5717d4ef-5896-4770-a007-67fb60dff017",
+  "source_generation_receipt": {
+    "id": "exec-5717d4ef-5896-4770-a007-67fb60dff017",
+    "source": "/workspace/generated_images/exec-5717d4ef-5896-4770-a007-67fb60dff017.png",
+    "sha256": "4153c2d617e1af9a7251bb0dfcce48c6b3c0ff597fb275d1175026ecdb7f2c2b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:10:29.086892+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Visual pass: present retelling, no Shisui, candle/jars/cat, identity and print-free output."
+}
