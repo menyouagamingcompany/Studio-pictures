@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0556",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0556.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "94cba353f977000a09446d6b48e9554750ba9e0eb210f0f46286f42ed866e2cb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5d869bf6-e21c-44cc-9758-d58ca8a1644a",
+  "source_generation_receipt": {
+    "id": "exec-5d869bf6-e21c-44cc-9758-d58ca8a1644a",
+    "source": "/workspace/generated_images/exec-5d869bf6-e21c-44cc-9758-d58ca8a1644a.png",
+    "sha256": "97565d3d9ffbcc9795e1240f7db7969ed5f301d7faf20d696417a2790175dcd0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:24:12.065301+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Decoded and dimensions verified; visually reviewed: Naruto defensive chin-up expectation at door."
+}
