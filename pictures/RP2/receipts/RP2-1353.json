@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1353",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1353.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6bee32a79edf8f0a5ec01e9a3876f4479bc8583151983dda58d2ed3844ee8d0e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cfa42f36-84a7-403b-abe6-c5d8c6a3d69a",
+  "source_generation_receipt": {
+    "id": "exec-cfa42f36-84a7-403b-abe6-c5d8c6a3d69a",
+    "source": "/workspace/generated_images/exec-cfa42f36-84a7-403b-abe6-c5d8c6a3d69a.png",
+    "sha256": "ee2403c84ff331ee22d69a99d9329947ecf91b04657959e702662c71ea1e1912",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:29:21.635514+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 48,
+  "verification": "Visual pass: present boy visibly breathes hard running, blue eyes grey pajamas barefoot, normal speed no aura; print-free."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1352",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1352.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3f86a081029857047384202d6ea64106fc4a202be2a058fff9021c1d05155f77",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d5c52d0b-50e2-4e37-ab4d-552489197501",
+  "source_generation_receipt": {
+    "id": "exec-d5c52d0b-50e2-4e37-ab4d-552489197501",
+    "source": "/workspace/generated_images/exec-d5c52d0b-50e2-4e37-ab4d-552489197501.png",
+    "sha256": "319e6b7c00a1ee33519897bd13f1496ce2aa488ca28b122d00f982680e880219",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:28:51.164953+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Visual pass: imagined muted vignette of approved carpenter house, workshop right, no actual arrivals or chakra exposure; print-free."
+}

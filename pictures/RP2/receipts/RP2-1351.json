@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1351",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1351.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f19f6b4ec72a33cc7359a5f5c4821706ba3ebfa544a1fc69112f059b40313853",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7eac39a5-fa6b-48bf-a712-4a934658e178",
+  "source_generation_receipt": {
+    "id": "exec-7eac39a5-fa6b-48bf-a712-4a934658e178",
+    "source": "/workspace/generated_images/exec-7eac39a5-fa6b-48bf-a712-4a934658e178.png",
+    "sha256": "1e09224a4de9c7912dcdd8ee40165eef3bd3febda7f04714ece49f6613ae2da8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:28:06.459306+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Visual pass: hypothetical desaturated vignette of sensor and pale-eyed Hyuga turning, no actual chase or power release, no print."
+}
