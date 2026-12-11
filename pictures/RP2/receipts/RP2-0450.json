@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0450",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0450.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d33ded1c20cf9b958389b663cac42428c5572858da09d3f4845afe929949b320",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a4de231a-ffd9-45a2-8267-21b244eb8cc8",
+  "source_generation_receipt": {
+    "id": "exec-a4de231a-ffd9-45a2-8267-21b244eb8cc8",
+    "source": "/workspace/generated_images/exec-a4de231a-ffd9-45a2-8267-21b244eb8cc8.png",
+    "sha256": "6a1b68269e69896b3389b0bae5eaceca0b3082dd0ad4392e08dd34b9a785c573",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:04:29.736304+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Decoded and dimensions verified; visually reviewed: Restrained professional smile dark eye no contact."
+}

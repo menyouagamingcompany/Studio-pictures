@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0449",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0449.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "862f2854866db999766506246ba5a0723511090b1ab749ee7c6ce40d4fe0ac71",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c45b3fba-6667-4796-96a4-225bf009a903",
+  "source_generation_receipt": {
+    "id": "exec-c45b3fba-6667-4796-96a4-225bf009a903",
+    "source": "/workspace/generated_images/exec-c45b3fba-6667-4796-96a4-225bf009a903.png",
+    "sha256": "cfe8eb261770a77638311e36ea7ff3187410fcf907cdc158e3d3742a789b0bd5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:04:29.523966+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy sorts-herbs reply same empty basket blue eyes."
+}

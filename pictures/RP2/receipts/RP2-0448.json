@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0448",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0448.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fd84ba2f2944c7f2533e758c2bcdb4ecc7b1a4ccc1d6b6388e232b573f049a3b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-01a23697-5aba-4283-9359-d1f662b980c6",
+  "source_generation_receipt": {
+    "id": "exec-01a23697-5aba-4283-9359-d1f662b980c6",
+    "source": "/workspace/generated_images/exec-01a23697-5aba-4283-9359-d1f662b980c6.png",
+    "sha256": "16754978f60412850cff06b7e57b957d2ce8938afebdf04491166e8bd71debc1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:04:29.278223+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 17,
+  "verification": "Decoded and dimensions verified; visually reviewed: Attentive officer dark-eye close-up no activation."
+}
