@@ -839,3 +839,6 @@ DONE RP2-0925 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0926 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 57
 
 DONE RP2-0927 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 58
+DONE RP2-0743 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 107
+DONE RP2-0744 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 108
+DONE RP2-0745 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 109
