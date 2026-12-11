@@ -29,7 +29,7 @@ order	id	time	part	voice
 28	OR1-005-n1	1:26	3	and short, and the hands at the ends of my arms are small and grey with grit and scraped across the knuckles.
 29	OR1-006	1:35	1	There's a weight on my face.
 30	OR1-006-n1	1:38	3	Goggles. Orange goggles. Both of my eyes are open.
-31	OR1-006-n2	1:41	3	Both of them are mine. "Obito!" That voice.
+31	OR1-006-n2	1:41	3	"Both of them are mine. ""Obito!"" That voice."
 32	OR1-007	1:45	1	Wet stone. Old blood.
 33	OR1-007-n1	1:46	3	The burnt-hair smell of a jutsu just finished.
 34	OR1-007-n2	1:50	3	Light coming in sideways from the mouth of a cave.
@@ -75,7 +75,7 @@ order	id	time	part	voice
 74	OR1-014-n2	4:20	3	green light pouring out of them into stone that doesn't need healing.
 75	OR1-014b	4:25	2	She pushes at it with her whole body.
 76	OR1-014-n3	4:29	3	It doesn't move. It was never going to move.
-77	OR1-015	4:33	1	"Kakashi! Kakashi, answer me!"
+77	OR1-015	4:33	1	Kakashi! Kakashi, answer me!
 78	OR1-015-n1	4:34	3	There's a hand sticking out from under the edge.
 79	OR1-015-n2	4:38	3	Just the fingers. They don't do anything.
 80	OR1-015b	4:41	2	Rin finds them and holds them,
@@ -89,17 +89,18 @@ order	id	time	part	voice
 88	OR1-016-n4	5:00	3	and I keep looking at her,
 89	OR1-016-n5	5:03	3	and I can't make the two things sit together in my head.
 90	OR1-016-n6	5:08	3	That she's here. That this is what she's doing with it.
-91	OR1-017	5:13	1	The ceiling groans. "Rin."
+91	OR1-017	5:13	1	"The ceiling groans. ""Rin."""
 92	OR1-017-n1	5:14	3	My voice comes out high.
 93	OR1-017-n2	5:16	3	I'd forgotten it was ever this high.
-94	OR1-017-n3	5:19	3	"We have to go."
-95	OR1-017-n4	5:21	3	"He's under there." "I know." "Then help me!"
+94	OR1-017-n3	5:19	3	We have to go.
+95	OR1-017-n4	5:21	3	"He's under there. ""I know."" ""Then help me!"""
 96	OR1-018	5:25	1	I take her arm above the elbow.
 97	OR1-018-n1	5:27	3	She pulls it away without looking at me.
 98	OR1-018-n2	5:31	3	I take it again, harder, and she turns,
 99	OR1-018-n3	5:34	3	and her eyes are wet and wide and furious.
 100	OR1-019	5:38	1	"He's alive. I can feel it.
-101	OR1-019-n1	5:41	3	His chakra's still..." It isn't.
+101	OR1-019-n1	5:41	3	His chakra's still... It isn't."
+101	OR1-019-n1	5:41	3	"""His chakra's still..."" It isn't."""
 102	OR1-019-n2	5:43	3	The fingers haven't moved since the slab came down.
 103	OR1-019b	5:46	2	Not once. Whatever she's feeling is her own light coming back to her off the stone.
 104	OR1-020	5:53	1	I don't tell her.
@@ -184,8 +185,8 @@ order	id	time	part	voice
 183	OR1-032-n1	10:19	3	Why would they? They're on top of the hill with their hands on the rock, crushing whatever's left.
 184	OR1-032b	10:27	2	The ceiling starts to come down in pieces.
 185	OR1-032-n2	10:30	3	Gravel first, then stones the size of fists.
-186	OR1-033	10:34	1	"Rin." I get her under the arms.
-187	OR1-033-n1	10:37	3	"Rin, now." She fights me.
+186	OR1-033	10:34	1	Rin. I get her under the arms.
+187	OR1-033-n1	10:37	3	Rin, now. She fights me.
 188	OR1-033-n2	10:39	3	She actually fights me.
 189	OR1-033-n3	10:41	3	An elbow into my ribs, her heel into my shin,
 190	OR1-033-n4	10:45	3	her hands still reaching back for the slab.
@@ -212,9 +213,11 @@ order	id	time	part	voice
 211	OR1-037-n1	12:05	3	and the light is coming out of them.
 212	OR1-037-n2	12:08	3	Green. The same green that went into his fingers.
 213	OR1-038	12:12	1	"Obito. Obito, no. Look at me.
-214	OR1-038-n1	12:15	3	Look at me." I look at her.
+214	OR1-038-n1	12:15	3	Look at me. I look at her."
+214	OR1-038-n1	12:15	3	"""Look at me."" I look at her."""
 215	OR1-038-n2	12:18	3	"Not you too. Not you.
 216	OR1-038-n3	12:20	3	You can't, you can't, not both of you, please..."
+216	OR1-038-n3	12:20	3	"""You can't, you can't, not both of you, please..."""""
 217	OR1-038b	12:24	2	Her face is wet.
 218	OR1-038-n4	12:25	3	She's pushing the light into me so hard her arms shake.
 219	OR1-038-n5	12:30	3	I can feel it go in and not stay.
@@ -286,15 +289,15 @@ order	id	time	part	voice
 285	OR1-053-n2	16:43	3	Dust rolls over us.
 286	OR1-053-n3	16:44	3	Kakashi twists round on top of me,
 287	OR1-053-n4	16:47	3	his good eye an inch from mine.
-288	OR1-054	16:50	1	"How did you..." "Later."
+288	OR1-054	16:50	1	"How did you... ""Later."""
 289	OR1-054-n1	16:52	3	He's already up. Whatever's happening, Kakashi is up before he's finished thinking about it.
 290	OR1-054b	16:58	2	He has the short sword back in his hand and his eye on the mouth of the cave,
 291	OR1-054-n2	17:05	3	and I'm still on my back, wheezing.
 292	OR1-054-n3	17:08	3	Something in my side grinds where he landed on me.
 293	OR1-055	17:13	1	Rin is on her knees beside me with her hands on my chest,
 294	OR1-055-n1	17:18	3	green, before I've even sat up.
-295	OR1-055b	17:21	2	"I'm fine." "You're not," she says.
-296	OR1-055-n2	17:23	3	"You're shaking." I am.
+295	OR1-055b	17:21	2	"I'm fine. ""You're not,"" she says."
+296	OR1-055-n2	17:23	3	You're shaking. I am.
 297	OR1-055-n3	17:25	3	Both hands, all the way to the elbows. I hadn't noticed.
 298	OR1-056	17:30	1	I let her do it for two seconds,
 299	OR1-056-n1	17:33	3	and then I sit up, because Kakko isn't gone.
@@ -309,11 +312,11 @@ order	id	time	part	voice
 308	OR1-058	18:09	1	The floor starts to lift under our feet.
 309	OR1-058-n1	18:13	3	A shard of it comes up past Rin and opens her forearm from wrist to elbow.
 310	OR1-058-n2	18:19	3	She doesn't look at it.
-311	OR1-059	18:22	1	"Rin, behind me," Kakashi says.
-312	OR1-059-n1	18:24	3	"Obito, take the left."
+311	OR1-059	18:22	1	Rin, behind me, Kakashi says.
+312	OR1-059-n1	18:24	3	Obito, take the left.
 313	OR1-059-n2	18:25	3	His left. The side he can't see anymore.
-314	OR1-059-n3	18:29	3	"He'll come at your blind side,"
-315	OR1-059-n4	18:31	3	I say. "Low. Don't..."
+314	OR1-059-n3	18:29	3	He'll come at your blind side,
+315	OR1-059-n4	18:31	3	"I say. ""Low. Don't..."""
 316	OR1-059b	18:33	2	His hands are already in the seals.
 317	OR1-059-n5	18:36	3	Ox, Hare, Monkey. The light comes into his right hand,
 318	OR1-059-n6	18:40	3	white and screaming, the sound of a thousand birds in a box.
@@ -332,7 +335,7 @@ order	id	time	part	voice
 331	OR1-062-n1	19:24	3	and the floor comes up behind his step in a spike of stone,
 332	OR1-062-n2	19:30	3	low, as long as my arm,
 333	OR1-062-n3	19:32	3	angled up into the place where Kakashi is about to be.
-334	OR1-063	19:37	1	"Left!" Kakashi hears it.
+334	OR1-063	19:37	1	Left! Kakashi hears it.
 335	OR1-063-n1	19:38	3	He twists. Not enough.
 336	OR1-063-n2	19:40	3	The spike opens his side through the vest instead of going through him.
 337	OR1-063b	19:46	2	The Chidori goes into the wall where Kakko's chest was half a second ago and blows a hole in it the size of a door.
@@ -366,26 +369,30 @@ order	id	time	part	voice
 365	OR1-068-n3	21:30	3	ringing where it fell out of him.
 366	OR1-069	21:33	1	He isn't dead. He's gone for help.
 367	OR1-069-n1	21:36	3	I know what help looks like.
-368	OR1-069-n2	21:38	3	"Kakashi!" Rin is across the cave before I've moved.
+368	OR1-069-n2	21:38	3	Kakashi! Rin is across the cave before I've moved.
 369	OR1-069b	21:42	2	She has him on his back and her hands in the hole in his vest.
 370	OR1-069-n3	21:49	3	The light comes up green and bright.
-371	OR1-069-n4	21:52	3	"Hold still. Hold still, you idiot."
+371	OR1-069-n4	21:52	3	Hold still. Hold still, you idiot.
 372	OR1-070	21:54	1	He's grey. He's holding still.
 373	OR1-070-n1	21:56	3	I'm on my knees.
 374	OR1-070-n2	21:58	3	I don't remember kneeling.
-375	OR1-070-n3	22:00	3	"We have to get out,"
-376	OR1-070-n4	22:02	3	I say. "I'm working!" "Work outside."
+375	OR1-070-n3	22:00	3	We have to get out,
+376	OR1-070-n4	22:02	3	"I say. ""I'm working!"" ""Work outside."""
 377	OR1-070b	22:04	2	Kakashi turns his head toward me.
 378	OR1-070-n5	22:07	3	His eye is clear, even now.
 379	OR1-070-n6	22:09	3	"He's gone to bring the rest.
 380	OR1-070-n7	22:12	3	We wait for Sensei. The cave's defensible..."
-381	OR1-071	22:15	1	"It isn't." "One entrance.
-382	OR1-071-n1	22:16	3	Walls on three sides."
-383	OR1-071-n2	22:18	3	"And a roof." I point up.
+380	OR1-070-n7	22:12	3	"""We wait for Sensei. The cave's defensible..."""""
+381	OR1-071	22:15	1	"It isn't. ""One entrance."
+382	OR1-071-n1	22:16	3	"Walls on three sides."""
+383	OR1-071-n2	22:18	3	And a roof. I point up.
 384	OR1-071-n3	22:21	3	"He's Earth Release. So are they.
 385	OR1-071-n4	22:23	3	They won't come in here after us.
 386	OR1-071b	22:26	2	Why would they? They'll stand on top of the hill with their hands on the rock and close the cave like a fist.
 387	OR1-071-n5	22:36	3	We won't even see who kills us."
+385	OR1-071-n4	22:23	3	"""They won't come in here after us."""
+386	OR1-071b	22:26	2	"""Why would they? They'll stand on top of the hill with their hands on the rock and close the cave like a fist. We won't even see who kills us."""""
+387	OR1-071-n5	22:36	3	"""We won't even see who kills us."""""
 388	OR1-072	22:39	1	Kakashi looks at the ceiling.
 389	OR1-072-n1	22:41	3	Then at the hole his Chidori made in the wall.
 390	OR1-072-n2	22:45	3	Then at me. He's thirteen.
@@ -395,8 +402,8 @@ order	id	time	part	voice
 394	OR1-072-n5	22:59	3	I can see him thinking that, too.
 395	OR1-073	23:02	1	And then I see him put it down.
 396	OR1-073-n1	23:05	3	Because he's Kakashi, and he can count.
-397	OR1-073-n2	23:08	3	"Rin," he says. "Can I be moved?"
-398	OR1-073-n3	23:11	3	"No. But you're going to be anyway."
+397	OR1-073-n2	23:08	3	"Rin, he says. ""Can I be moved?"""
+398	OR1-073-n3	23:11	3	No. But you're going to be anyway.
 399	OR1-074	23:14	1	We get him up between us,
 400	OR1-074-n1	23:17	3	his arm over my shoulders and over hers.
 401	OR1-074b	23:20	2	He's heavier than he looks, and I'm lighter than I remember,
@@ -409,10 +416,11 @@ order	id	time	part	voice
 408	OR1-076-n1	23:49	3	because that's where their line is.
 409	OR1-076b	23:52	2	I know that because the man who killed me came into the light from the east side of the mouth,
 410	OR1-076-n2	24:00	3	and he came down, not up.
-411	OR1-077	24:03	1	"Down," I say. "To the river."
-412	OR1-077-n1	24:05	3	"That's open ground," Kakashi says.
+411	OR1-077	24:03	1	"Down, I say. ""To the river."""
+412	OR1-077-n1	24:05	3	That's open ground, Kakashi says.
 413	OR1-077-n2	24:07	3	"That's the point. No roof.
 414	OR1-077-n3	24:09	3	And we'll see them coming."
+414	OR1-077-n3	24:09	3	"""And we'll see them coming."""""
 415	OR1-077-n4	24:11	3	He doesn't argue. He's too busy staying awake.
 416	OR1-078	24:15	1	We go down through the trees, half falling.
 417	OR1-078b	24:18	2	There's a place where a stream comes into the river over a shelf of flat rock with water running across it,
@@ -437,25 +445,25 @@ order	id	time	part	voice
 436	OR1-082	25:51	1	The ground he's reading is wet stone with water running over it the whole time.
 437	OR1-082-n1	25:57	3	I'm betting that slows him down.
 438	OR1-082-n2	26:00	3	I don't know that it does.
-439	OR1-082-n3	26:02	3	"How many?" Kakashi says from the ground.
-440	OR1-083	26:05	1	"Four." He tries to sit up.
+439	OR1-082-n3	26:02	3	How many? Kakashi says from the ground.
+440	OR1-083	26:05	1	Four. He tries to sit up.
 441	OR1-083-n1	26:08	3	Rin pushes him back down with one hand without looking.
-442	OR1-083-n2	26:12	3	"I can fight," he says.
-443	OR1-083-n3	26:14	3	"You can't see your left," I say.
-444	OR1-084	26:17	1	"I'd noticed." "So I'll see it."
+442	OR1-083-n2	26:12	3	I can fight, he says.
+443	OR1-083-n3	26:14	3	You can't see your left, I say.
+444	OR1-084	26:17	1	"I'd noticed. ""So I'll see it."""
 445	OR1-084-n1	26:19	3	He turns his head and looks at me,
 446	OR1-084-n2	26:23	3	flat and annoyed and calculating, the way he looked at me for years,
 447	OR1-084-n3	26:28	3	like a sum that won't come out.
 448	OR1-084b	26:31	2	I'd forgotten how much I hated that look.
-449	OR1-085	26:35	1	"You'll call it," he says.
-450	OR1-085-n1	26:37	3	"I'll call it." He sits up.
+449	OR1-085	26:35	1	You'll call it, he says.
+450	OR1-085-n1	26:37	3	I'll call it. He sits up.
 451	OR1-085-n2	26:39	3	Rin lets him this time.
 452	OR1-085b	26:41	2	Her hands stay on his side as long as they can.
 453	OR1-085-n3	26:46	3	The first one comes across the water fast,
 454	OR1-085-n4	26:49	3	and I see him go before he goes.
-455	OR1-086	26:53	1	"Right, high!" Kakashi is already turning.
+455	OR1-086	26:53	1	Right, high! Kakashi is already turning.
 456	OR1-086-n1	26:55	3	Kunai meets kunai. That one's his; he can see it.
-457	OR1-086-n2	27:00	3	"Left. Left, low!" Kakashi drops and the earth spear goes over his head.
+457	OR1-086-n2	27:00	3	Left. Left, low! Kakashi drops and the earth spear goes over his head.
 458	OR1-086b	27:05	2	He comes up inside the second man's guard and his sword goes in,
 459	OR1-086-n3	27:11	3	and he twists it, and takes it out.
 460	OR1-087	27:14	1	That's how it goes, for as long as it lasts.
@@ -501,8 +509,8 @@ order	id	time	part	voice
 500	OR1-094-n2	29:39	3	He has a cut on his jaw from somewhere today and he hasn't noticed it.
 501	OR1-094c	29:45	2	The last time I saw this face it was on a boy holding this man's technique,
 502	OR1-094-n3	29:52	3	an hour ago, in a place nobody else could reach.
-503	OR1-095	29:56	1	"You did well," he says, quietly.
-504	OR1-095-n1	29:59	3	"All of you. Well done."
+503	OR1-095	29:56	1	You did well, he says, quietly.
+504	OR1-095-n1	29:59	3	All of you. Well done.
 505	OR1-095-n2	30:01	3	Rin starts to cry.
 506	OR1-095-n3	30:03	3	Kakashi doesn't. He's unconscious.
 507	OR1-095-n4	30:04	3	Sensei crosses the water to me.
@@ -510,10 +518,10 @@ order	id	time	part	voice
 509	OR1-095-n5	30:14	3	and I watch the hand the whole way in.
 510	OR1-095-n6	30:18	3	It's a hand. It's wet from the river.
 511	OR1-096	30:21	1	I don't move. I wait for it, the way I waited for Kakko's hand in the dust.
-512	OR1-096-n1	30:28	3	"Obito. Are you hurt?"
+512	OR1-096-n1	30:28	3	Obito. Are you hurt?
 513	OR1-096-n2	30:30	3	I open my mouth.
 514	OR1-096-n3	30:32	3	Nothing I have is the right size.
-515	OR1-097	30:35	1	"Sensei," I say. That's all that comes out.
+515	OR1-097	30:35	1	Sensei, I say. That's all that comes out.
 516	OR1-097-n1	30:38	3	He waits a moment, in case there's more.
 517	OR1-097-n2	30:41	3	Then he squeezes my shoulder once and goes to Kakashi.
 518	OR1-097-n3	30:46	3	I sit down in the water.
@@ -535,10 +543,10 @@ order	id	time	part	voice
 534	OR1-101-n2	31:54	3	I did that, I think.
 535	OR1-101-n3	31:56	3	I don't mean the bridge.
 536	OR1-102	31:58	1	Kakashi wakes up on the second day of the walk home,
-537	OR1-102-n1	32:03	3	on Sensei's back, and the first thing he says is "Put me down."
+537	OR1-102-n1	32:03	3	"on Sensei's back, and the first thing he says is ""Put me down."""
 538	OR1-102-n2	32:08	3	Sensei doesn't. He shifts him a little higher and keeps walking.
-539	OR1-103	32:13	1	"I can walk." "You can't,"
-540	OR1-103-n1	32:15	3	Rin says. "I'm the team leader." "You were,"
+539	OR1-103	32:13	1	"I can walk. ""You can't,"""
+540	OR1-103-n1	32:15	3	"Rin says. ""I'm the team leader."" ""You were,"""
 541	OR1-103b	32:19	2	Rin says, and then her face goes red,
 542	OR1-103-n2	32:22	3	because she didn't mean it the way it came out,
 543	OR1-103-n3	32:26	3	and she looks at the road.
@@ -549,33 +557,33 @@ order	id	time	part	voice
 548	OR1-104-n3	32:46	3	and he lies there and lets her,
 549	OR1-104-n4	32:49	3	and watches the rafters with his one eye.
 550	OR1-104c	32:52	2	I sit in the doorway and watch the dark.
-551	OR1-105	32:56	1	"Obito." I don't turn round.
-552	OR1-105-n1	32:58	3	"What." "In the cave.
-553	OR1-105-n2	33:00	3	Before the slab." His voice is very level.
+551	OR1-105	32:56	1	Obito. I don't turn round.
+552	OR1-105-n1	32:58	3	"What. ""In the cave."
+553	OR1-105-n2	33:00	3	"Before the slab."" His voice is very level."
 554	OR1-105-n3	33:03	3	It always is when he's trying hard.
-555	OR1-105-n4	33:06	3	"You moved before it fell."
-556	OR1-106	33:08	1	"I saw the crack."
-557	OR1-106-n1	33:10	3	"Everyone saw the crack."
-558	OR1-106-n2	33:12	3	"I saw where it was going."
-559	OR1-106-n3	33:14	3	He's quiet. Then: "You had your eyes on."
-560	OR1-106-n4	33:18	3	"Yes." "They show you that?
-561	OR1-106-n5	33:20	3	Where a crack in a ceiling is going?"
+555	OR1-105-n4	33:06	3	You moved before it fell.
+556	OR1-106	33:08	1	I saw the crack.
+557	OR1-106-n1	33:10	3	Everyone saw the crack.
+558	OR1-106-n2	33:12	3	I saw where it was going.
+559	OR1-106-n3	33:14	3	"He's quiet. Then: ""You had your eyes on."""
+560	OR1-106-n4	33:18	3	"Yes. ""They show you that?"
+561	OR1-106-n5	33:20	3	"Where a crack in a ceiling is going?"""
 562	OR1-107	33:23	1	They don't. They show you chakra and movement,
 563	OR1-107-n1	33:27	3	the next half-second of a man's body.
 564	OR1-107-n2	33:30	3	Stone isn't a man.
-565	OR1-107-n3	33:31	3	"They show you a lot,"
+565	OR1-107-n3	33:31	3	They show you a lot,
 566	OR1-107b	33:33	2	I say. Behind me I can hear him not believing it,
 567	OR1-107-n4	33:38	3	and not disbelieving it either.
 568	OR1-107-n5	33:40	3	He'll keep it somewhere and take it out later.
-569	OR1-108	33:44	1	"And the river," he says.
-570	OR1-108-n1	33:46	3	"You knew they'd come over the top."
-571	OR1-108-n2	33:49	3	"They're Earth Release. It's what I'd do."
-572	OR1-108-n3	33:52	3	"You'd crush a cave with people still in it."
-573	OR1-109	33:56	1	"If I were them."
+569	OR1-108	33:44	1	And the river, he says.
+570	OR1-108-n1	33:46	3	You knew they'd come over the top.
+571	OR1-108-n2	33:49	3	They're Earth Release. It's what I'd do.
+572	OR1-108-n3	33:52	3	You'd crush a cave with people still in it.
+573	OR1-109	33:56	1	If I were them.
 574	OR1-109-n1	33:57	3	Rin's hands have stopped moving on his bandage.
 575	OR1-109-n2	34:01	3	I can feel her looking at the back of my head.
-576	OR1-109b	34:05	2	"Well," Kakashi says finally, to the rafters.
-577	OR1-109-n3	34:08	3	"You'd make a good Iwa jonin."
+576	OR1-109b	34:05	2	Well, Kakashi says finally, to the rafters.
+577	OR1-109-n3	34:08	3	You'd make a good Iwa jonin.
 578	OR1-110	34:11	1	I'd forgotten he could do that at this age.
 579	OR1-110-n1	34:15	3	I sit in the doorway with my back to him so he can't see my face,
 580	OR1-110-n2	34:22	3	and grin at the dark like an idiot.
@@ -595,9 +603,9 @@ order	id	time	part	voice
 594	OR1-113-n3	35:18	3	who looks up as we pass and sees Sensei and lifts his broom in salute and smiles.
 595	OR1-114	35:25	1	I keep looking at him after we've gone by.
 596	OR1-114-n1	35:29	3	At the awning, and the broom,
-597	OR1-114-n2	35:32	3	and the roof over it, which is just a roof. "Obito?" Rin says.
-598	OR1-115	35:37	1	"Mm." "You're crying." I touch my face.
-599	OR1-115-n1	35:40	3	My fingers come away wet. "Dust," I say.
+597	OR1-114-n2	35:32	3	"and the roof over it, which is just a roof. ""Obito?"" Rin says."
+598	OR1-115	35:37	1	"Mm. ""You're crying."" I touch my face."
+599	OR1-115-n1	35:40	3	"My fingers come away wet. ""Dust,"" I say."
 600	OR1-116	35:44	1	The debrief is in a room in the Hokage's building with a long table and windows down one side.
 601	OR1-116-n1	35:52	3	The Third is there, with his pipe.
 602	OR1-116b	35:55	2	Sensei. A man from intelligence with a pad of paper.
@@ -606,21 +614,25 @@ order	id	time	part	voice
 605	OR1-117-n1	36:05	3	He gives it straight, as if he's reading it off the inside of his own skull.
 606	OR1-117-n2	36:12	3	The scout in the forest.
 607	OR1-117-n3	36:14	3	Rin taken. His order to complete the mission first.
-608	OR1-118	36:18	1	Then: "I was wrong.
+608	OR1-118	36:18	1	"Then: ""I was wrong."
 609	OR1-118-n1	36:19	3	Obito disagreed. He went after her alone.
-610	OR1-118-n2	36:22	3	I followed." The man from intelligence looks up from his pad.
+610	OR1-118-n2	36:22	3	"I followed."" The man from intelligence looks up from his pad."
 611	OR1-118b	36:27	2	Kakashi goes on without any change in his voice.
 612	OR1-118-n3	36:31	3	Taiseki. The eye. The cave.
 613	OR1-118-n4	36:33	3	"The ceiling came down.
 614	OR1-118-n5	36:35	3	Obito pulled me clear of a slab.
 615	OR1-118-n6	36:38	3	He saw it before it fell."
-616	OR1-118c	36:40	2	Then Kakko. "I used Chidori.
-617	OR1-118-n7	36:42	3	Against Sensei's instruction." His jaw moves under the mask.
+614	OR1-118-n5	36:35	3	"""Obito pulled me clear of a slab."""
+615	OR1-118-n6	36:38	3	"""He saw it before it fell."""""
+616	OR1-118c	36:40	2	"Then Kakko. ""I used Chidori."
+617	OR1-118-n7	36:42	3	"Against Sensei's instruction."" His jaw moves under the mask."
 618	OR1-118-n8	36:46	3	"He countered on my blind side.
 619	OR1-118-n9	36:49	3	Obito called it. I didn't move fast enough.
 620	OR1-118d	36:52	2	Obito wounded him. He withdrew into the rock."
-621	OR1-118-n10	36:55	3	The river. "Obito chose the ground.
-622	OR1-118-n11	36:58	3	He said they'd crush the cave from above. They did."
+619	OR1-118-n9	36:49	3	"""Obito called it. I didn't move fast enough."""
+620	OR1-118d	36:52	2	"""Obito wounded him. He withdrew into the rock."" The river. ""Obito chose the ground. He said they'd crush the cave from above. They did."""""
+621	OR1-118-n10	36:55	3	"The river. ""Obito chose the ground."
+622	OR1-118-n11	36:58	3	"He said they'd crush the cave from above. They did."""
 623	OR1-119	37:02	1	Then the four. Then Sensei.
 624	OR1-119-n1	37:04	3	Every word of it is true.
 625	OR1-119-n2	37:07	3	He doesn't make me sound clever.
@@ -636,14 +648,14 @@ order	id	time	part	voice
 635	OR1-121b	37:38	2	He was a long way from that cave when the ceiling came down,
 636	OR1-121-n2	37:44	3	and he's working out, from Kakashi's stones, how long.
 637	OR1-121-n3	37:47	3	I could tell him to the second.
-638	OR1-122	37:50	1	"Obito," the Third says.
-639	OR1-122-n1	37:52	3	"Your Sharingan woke during this mission."
-640	OR1-122-n2	37:55	3	"Yes, Lord Hokage." "Both eyes?"
-641	OR1-122-n3	37:57	3	"Yes." He draws on his pipe and lets the smoke out slowly.
-642	OR1-122-n4	38:02	3	"Your clan will want to know."
-643	OR1-123	38:04	1	"Yes, Lord Hokage." "And you'll want to rest."
+638	OR1-122	37:50	1	Obito, the Third says.
+639	OR1-122-n1	37:52	3	Your Sharingan woke during this mission.
+640	OR1-122-n2	37:55	3	"Yes, Lord Hokage. ""Both eyes?"""
+641	OR1-122-n3	37:57	3	Yes. He draws on his pipe and lets the smoke out slowly.
+642	OR1-122-n4	38:02	3	Your clan will want to know.
+643	OR1-123	38:04	1	"Yes, Lord Hokage. ""And you'll want to rest."""
 644	OR1-123-n1	38:08	3	He smiles at all four of us.
-645	OR1-123-n2	38:11	3	"That's an order. Three days, and then we'll talk about what comes next."
+645	OR1-123-n2	38:11	3	That's an order. Three days, and then we'll talk about what comes next.
 646	OR1-124	38:16	1	On the way out, the man from intelligence holds the door for me and looks at my eyes,
 647	OR1-124-n1	38:24	3	and I look at the floor,
 648	OR1-124-n2	38:26	3	like a tired boy, and go past him.
@@ -695,20 +707,20 @@ order	id	time	part	voice
 694	OR1-135b	41:24	2	He has a bandage under his vest and a white patch over his left eye,
 695	OR1-135-n2	41:30	3	and he stands at the edge of training ground three with his hands in his pockets as if he just happened to be passing.
 696	OR1-135c	41:41	2	Nobody just happens to pass training ground three.
-697	OR1-136	41:44	1	"Show me," he says.
-698	OR1-136-n1	41:46	3	"Show you what?" "Whatever you did."
+697	OR1-136	41:44	1	Show me, he says.
+698	OR1-136-n1	41:46	3	"Show you what? ""Whatever you did."""
 699	OR1-136-n2	41:48	3	I'm sitting on the middle post.
 700	OR1-136-n3	41:51	3	I'd forgotten I used to sit on this one.
 701	OR1-136b	41:55	2	I'd forgotten the whole field, the way the grass gets long against the posts and the river noise comes up from below the trees.
-702	OR1-137	42:05	1	"You're injured," I say.
-703	OR1-137-n1	42:06	3	"So are you." He means my ribs.
+702	OR1-137	42:05	1	You're injured, I say.
+703	OR1-137-n1	42:06	3	So are you. He means my ribs.
 704	OR1-137-n2	42:09	3	He noticed. Of course he did.
-705	OR1-137-n3	42:12	3	"Sensei said rest." "I'm resting. You're not."
+705	OR1-137-n3	42:12	3	"Sensei said rest. ""I'm resting. You're not."""
 706	OR1-137b	42:15	2	He looks at the scuffs in the dirt round the posts.
 707	OR1-137-n4	42:19	3	I've been out here every morning since we got back.
-708	OR1-137-n5	42:24	3	"Your stance is different."
-709	OR1-138	42:25	1	"My stance." "You stand like you're waiting for someone to hit you.
-710	OR1-138-n1	42:30	3	You used to stand like you were going to hit someone first."
+708	OR1-137-n5	42:24	3	Your stance is different.
+709	OR1-138	42:25	1	"My stance. ""You stand like you're waiting for someone to hit you."
+710	OR1-138-n1	42:30	3	"You used to stand like you were going to hit someone first."""
 711	OR1-138-n2	42:35	3	I get down off the post.
 712	OR1-139	42:38	1	No jutsu. No kunai.
 713	OR1-139-n1	42:40	3	Neither of us has the chakra to waste,
@@ -740,17 +752,18 @@ order	id	time	part	voice
 739	OR1-143b	44:33	2	It's not a win.
 740	OR1-143-n3	44:35	3	He'd have had me on the next breath.
 741	OR1-143-n4	44:38	3	We both know it.
-742	OR1-144	44:40	1	"You've been watching me," he says.
-743	OR1-144-n1	44:42	3	"For a long time,"
+742	OR1-144	44:40	1	You've been watching me, he says.
+743	OR1-144-n1	44:42	3	For a long time,
 744	OR1-144-n2	44:44	3	I say, before I can stop it.
 745	OR1-144-n3	44:47	3	He tilts his head.
-746	OR1-144-n4	44:49	3	"You're different," he says. Not a question.
+746	OR1-144-n4	44:49	3	You're different, he says. Not a question.
 747	OR1-145	44:52	1	"You nearly died. I nearly died.
-748	OR1-145-n1	44:54	3	Everybody's different." "Rin isn't."
+748	OR1-145-n1	44:54	3	Everybody's different. ""Rin isn't."""
+748	OR1-145-n1	44:54	3	"""Everybody's different."" ""Rin isn't."""""
 749	OR1-145-n2	44:56	3	I don't have an answer for that.
 750	OR1-145-n3	44:59	3	He watches me a moment longer.
 751	OR1-145-n4	45:01	3	Then he puts his hands back in his pockets.
-752	OR1-146	45:05	1	"Same time tomorrow," he says, and walks off.
+752	OR1-146	45:05	1	Same time tomorrow, he says, and walks off.
 753	OR1-146-n1	45:08	3	Smug. Thirteen years old, one eye, a hole in his side, and smug.
 754	OR1-146b	45:14	2	I stand there in the long grass with dirt down my back and watch him go.
 755	OR1-147	45:21	1	Rin's arm heals with a scar.
@@ -762,36 +775,37 @@ order	id	time	part	voice
 761	OR1-147-n4	45:45	3	My ribs are fine.
 762	OR1-148	45:47	1	She's in a corridor with a basket of folded bandages on her hip.
 763	OR1-148-n1	45:52	3	She sees me, and her whole face opens.
-764	OR1-148-n2	45:56	3	"You're supposed to be resting." "So are you."
-765	OR1-149	45:59	1	"I'm a medic. Resting is for other people."
+764	OR1-148-n2	45:56	3	"You're supposed to be resting. ""So are you."""
+765	OR1-149	45:59	1	I'm a medic. Resting is for other people.
 766	OR1-149-n1	46:03	3	She shifts the basket.
-767	OR1-149-n2	46:04	3	"Are your ribs all right?"
-768	OR1-149-n3	46:06	3	"They're fine." "Let me see."
-769	OR1-149b	46:08	2	"They're fine, Rin." She looks at me the way her hands look for things,
+767	OR1-149-n2	46:04	3	Are your ribs all right?
+768	OR1-149-n3	46:06	3	"They're fine. ""Let me see."""
+769	OR1-149b	46:08	2	They're fine, Rin. She looks at me the way her hands look for things,
 770	OR1-149-n4	46:14	3	warm and patient, going looking for whatever's broken.
-771	OR1-150	46:18	1	"Kakashi says you've been training every morning," she says.
-772	OR1-150-n1	46:22	3	"Kakashi talks a lot for someone who never talks."
-773	OR1-150-n2	46:25	3	"He's worried about you."
+771	OR1-150	46:18	1	Kakashi says you've been training every morning, she says.
+772	OR1-150-n1	46:22	3	Kakashi talks a lot for someone who never talks.
+773	OR1-150-n2	46:25	3	He's worried about you.
 774	OR1-150b	46:27	2	That makes me laugh.
 775	OR1-150-n3	46:29	3	Out loud, in the corridor, so that a nurse going past gives us a look.
-776	OR1-151	46:35	1	"He's not," I say.
-777	OR1-151-n1	46:37	3	"He is. He just doesn't know how to say it."
+776	OR1-151	46:35	1	He's not, I say.
+777	OR1-151-n1	46:37	3	He is. He just doesn't know how to say it.
 778	OR1-151-n2	46:41	3	She shifts the basket again.
-779	OR1-151b	46:43	2	"Neither do you." She puts the basket down on a windowsill and puts her hand on my arm.
-780	OR1-152	46:51	1	"You saved us," she says.
+779	OR1-151b	46:43	2	Neither do you. She puts the basket down on a windowsill and puts her hand on my arm.
+780	OR1-152	46:51	1	You saved us, she says.
 781	OR1-152-n1	46:53	3	"Both of us. I don't know how you knew any of it.
 782	OR1-152-n2	46:58	3	I don't care. I just want you to know that I know."
+782	OR1-152-n2	46:58	3	"""I don't care. I just want you to know that I know."""""
 783	OR1-153	47:03	1	Her hand is warm through my sleeve.
 784	OR1-153-n1	47:06	3	The scar runs out from under her cuff,
 785	OR1-153-n2	47:09	3	white, from her wrist toward her elbow.
 786	OR1-153b	47:12	2	In the cave, the first time,
 787	OR1-153-n3	47:15	3	she held Kakashi's fingers and poured light into them until there was nothing left in her.
-788	OR1-154	47:22	1	"Okay," I say. She smiles, and picks up her basket,
+788	OR1-154	47:22	1	Okay, I say. She smiles, and picks up her basket,
 789	OR1-154-n1	47:26	3	and goes back to work.
 790	OR1-154-n2	47:28	3	I stand in the corridor after she's gone.
 791	OR1-154b	47:31	2	A hospital corridor, and Rin with a basket of bandages,
 792	OR1-154-n3	47:35	3	and her hand on my arm,
-793	OR1-154-n4	47:38	3	and the word "saved".
+793	OR1-154-n4	47:38	3	"and the word ""saved""."
 794	OR1-154-n5	47:40	3	It's what I wanted.
 795	OR1-154-n6	47:41	3	It's exactly what I wanted.
 796	OR1-155	47:44	1	I go back to training ground three and hit the post until my knuckles split.
@@ -839,25 +853,25 @@ order	id	time	part	voice
 838	OR1-163	50:18	1	Sensei looks at me across his desk.
 839	OR1-163-n1	50:21	3	He's in the war room most days now,
 840	OR1-163-n2	50:25	3	the Third's right hand, with maps on every wall.
-841	OR1-163-n3	50:28	3	He's thinner. "You're a chunin," he says. "Not a medic."
-842	OR1-164	50:33	1	"Medical teams need escorts."
-843	OR1-164-n1	50:34	3	"They have escorts." "They need better ones."
+841	OR1-163-n3	50:28	3	"He's thinner. ""You're a chunin,"" he says. ""Not a medic."""
+842	OR1-164	50:33	1	Medical teams need escorts.
+843	OR1-164-n1	50:34	3	"They have escorts. ""They need better ones."""
 844	OR1-164-n2	50:37	3	He looks at me a little longer than he needs to.
 845	OR1-164b	50:42	2	He always did that.
 846	OR1-164-n3	50:44	3	As if there was something behind your face he was waiting to come out on its own.
-847	OR1-165	50:51	1	"Kakashi's going too," he says finally.
-848	OR1-165-n1	50:53	3	"As escort lead. You'll be under him."
-849	OR1-165-n2	50:56	3	"Fine." "Obito." He puts his brush down.
-850	OR1-165-n3	50:59	3	"Is there something you want to tell me?"
+847	OR1-165	50:51	1	Kakashi's going too, he says finally.
+848	OR1-165-n1	50:53	3	As escort lead. You'll be under him.
+849	OR1-165-n2	50:56	3	"Fine. ""Obito."" He puts his brush down."
+850	OR1-165-n3	50:59	3	Is there something you want to tell me?
 851	OR1-166	51:03	1	Where were you. Not this time.
 852	OR1-166-n1	51:05	3	This time he was nearly on time.
 853	OR1-166-n2	51:08	3	The time before, he was somewhere else while she died.
 854	OR1-166b	51:12	2	I could say that.
 855	OR1-166-n3	51:14	3	I could say it right now,
 856	OR1-166-n4	51:16	3	across his desk, and watch his face try to understand it.
-857	OR1-167	51:21	1	"No, Sensei." He nods.
+857	OR1-167	51:21	1	No, Sensei. He nods.
 858	OR1-167-n1	51:23	3	He doesn't believe me.
-859	OR1-167-n2	51:25	3	"Look after each other," he says.
+859	OR1-167-n2	51:25	3	Look after each other, he says.
 860	OR1-168	51:27	1	It's a bad ten days and a worse ten back.
 861	OR1-168-n1	51:31	3	The medical post is a ruined temple on a hill with forty wounded on the floor and more coming every day.
 862	OR1-168b	51:40	2	Rin works without sleeping.
@@ -889,10 +903,10 @@ order	id	time	part	voice
 888	OR1-172-n2	53:15	3	He'll tell his captain exactly what he saw.
 889	OR1-172-n3	53:19	3	A boy with red eyes and a hill full of wounded.
 890	OR1-173	53:23	1	I go and find Kakashi.
-891	OR1-173-n1	53:25	3	"We have to move them,"
-892	OR1-173-n2	53:27	3	I say. "Tonight." He looks at me.
-893	OR1-173-n3	53:30	3	"How many?" "One scout.
-894	OR1-173-n4	53:32	3	He saw me. He got away."
+891	OR1-173-n1	53:25	3	We have to move them,
+892	OR1-173-n2	53:27	3	"I say. ""Tonight."" He looks at me."
+893	OR1-173-n3	53:30	3	"How many? ""One scout."
+894	OR1-173-n4	53:32	3	"He saw me. He got away."""
 895	OR1-173-n5	53:35	3	He doesn't ask how.
 896	OR1-173b	53:36	2	He looks at me for one second longer,
 897	OR1-173-n6	53:40	3	and then he turns and starts giving orders in that flat,
@@ -920,28 +934,28 @@ order	id	time	part	voice
 919	OR1-177-n1	54:52	3	He lets it go and stands there breathing.
 920	OR1-177-n2	54:56	3	Then he does it again.
 921	OR1-177-n3	54:58	3	The same thing. Exactly the same.
-922	OR1-177-n4	55:00	3	"You're doing it wrong," I say.
+922	OR1-177-n4	55:00	3	You're doing it wrong, I say.
 923	OR1-178	55:03	1	He doesn't turn round.
-924	OR1-178-n1	55:05	3	"I know." "You won't see the counter.
+924	OR1-178-n1	55:05	3	"I know. ""You won't see the counter."
 925	OR1-178-n2	55:08	3	Not at that speed.
-926	OR1-178-n3	55:09	3	Not with one eye."
-927	OR1-178-n4	55:11	3	"I know." "So stop trying to see it." Now he turns.
-928	OR1-179	55:16	1	"You can't see it coming,"
-929	OR1-179-n1	55:18	3	I say. "So don't let it come.
+926	OR1-178-n3	55:09	3	"Not with one eye."""
+927	OR1-178-n4	55:11	3	"I know. ""So stop trying to see it."" Now he turns."
+928	OR1-179	55:16	1	You can't see it coming,
+929	OR1-179-n1	55:18	3	"I say. ""So don't let it come."
 930	OR1-179-n2	55:21	3	Don't run straight in.
 931	OR1-179-n3	55:22	3	Make him move first.
 932	OR1-179-n4	55:24	3	Make him commit. Then go.
-933	OR1-179-n5	55:26	3	That technique's fast enough to beat anything he's already started."
+933	OR1-179-n5	55:26	3	"That technique's fast enough to beat anything he's already started."""
 934	OR1-180	55:30	1	He thinks about it.
 935	OR1-180-n1	55:32	3	It takes him about four seconds.
-936	OR1-180-n2	55:35	3	"So I always go second," he says.
-937	OR1-180-n3	55:38	3	"Yes." "I've never gone second." "I know."
+936	OR1-180-n2	55:35	3	So I always go second, he says.
+937	OR1-180-n3	55:38	3	"Yes. ""I've never gone second."" ""I know."""
 938	OR1-180b	55:41	2	For eighteen years I fought by letting things go through me.
 939	OR1-180-n4	55:45	3	Everything anyone threw. I'd stand in it and let it pass, and answer after.
 940	OR1-181	55:51	1	He looks at his hand.
 941	OR1-181-n1	55:53	3	The light starts to come back into it, quieter this time.
-942	OR1-181-n2	55:58	3	"Where did you learn that?" he says.
-943	OR1-181-n3	56:01	3	"I thought about it," I say.
+942	OR1-181-n2	55:58	3	Where did you learn that? he says.
+943	OR1-181-n3	56:01	3	I thought about it, I say.
 944	OR1-182	56:03	1	The clan sends for me on the thirty-fourth day. Not a summons.
 945	OR1-182b	56:08	2	A boy from the police headquarters comes to the noodle shop at lunch and says Fugaku-sama would be pleased if I could find a moment that afternoon.
 946	OR1-182-n1	56:20	3	I find the moment.
@@ -953,20 +967,24 @@ order	id	time	part	voice
 952	OR1-184-n1	56:43	3	A desk, a scroll with the crest,
 953	OR1-184-n2	56:46	3	a window looking at a wall.
 954	OR1-184-n3	56:49	3	He isn't old yet.
-955	OR1-184-n4	56:50	3	He's hard. "Obito," he says. "Sit."
-956	OR1-185	56:53	1	I sit. "Your eyes woke in the field."
-957	OR1-185-n1	56:56	3	"Yes." "Both. Two tomoe each, from the first."
+955	OR1-184-n4	56:50	3	"He's hard. ""Obito,"" he says. ""Sit."""
+956	OR1-185	56:53	1	"I sit. ""Your eyes woke in the field."""
+957	OR1-185-n1	56:56	3	"Yes. ""Both. Two tomoe each, from the first."""
 958	OR1-185-n2	57:00	3	The intelligence man's report.
 959	OR1-185-n3	57:01	3	The clan has its own people in the building. It always did.
-960	OR1-186	57:06	1	"Yes, Fugaku-sama." "And in the same week you put a kunai in an Iwa jonin in his own element and kept a Hatake alive."
+960	OR1-186	57:06	1	"Yes, Fugaku-sama. ""And in the same week you put a kunai in an Iwa jonin in his own element and kept a Hatake alive."""
 961	OR1-186b	57:16	2	He says the name like a fact about the weather.
 962	OR1-186-n1	57:21	3	"The council talks about the Hatake boy.
 963	OR1-186-n2	57:24	3	Jonin at thirteen. They'll talk about him for years.
 964	OR1-186-n3	57:27	3	I'd like them to talk about you."
-965	OR1-187	57:30	1	I say nothing. "The Military Police has room for a man like that," he says.
+963	OR1-186-n2	57:24	3	"""Jonin at thirteen. They'll talk about him for years."""
+964	OR1-186-n3	57:27	3	"""I'd like them to talk about you."""""
+965	OR1-187	57:30	1	"I say nothing. ""The Military Police has room for a man like that,"" he says."
 966	OR1-187-n1	57:37	3	"When you're older, it would have more.
 967	OR1-187b	57:40	2	We look after our own, Obito.
 968	OR1-187-n2	57:42	3	You've had nobody looking after you for a long time."
+967	OR1-187b	57:40	2	"""We look after our own, Obito. You've had nobody looking after you for a long time."""""
+968	OR1-187-n2	57:42	3	"""You've had nobody looking after you for a long time."""""
 969	OR1-188	57:46	1	He's not lying.
 970	OR1-188b	57:48	2	In my first life nobody from this office came looking for the orphan with the goggles until he was a name on a stone,
 971	OR1-188-n1	57:58	3	and then they put flowers there with the rest.
@@ -974,19 +992,19 @@ order	id	time	part	voice
 973	OR1-189-n1	58:04	3	I know the meetings this clan will hold nine years from now,
 974	OR1-189-n2	58:09	3	with the doors shut.
 975	OR1-189-n3	58:11	3	I know how it ends, and whose hand helped end it.
-976	OR1-190	58:16	1	"Thank you, Fugaku-sama," I say.
-977	OR1-190-n1	58:18	3	"But I'd like to stay under Minato-sensei."
+976	OR1-190	58:16	1	Thank you, Fugaku-sama, I say.
+977	OR1-190-n1	58:18	3	But I'd like to stay under Minato-sensei.
 978	OR1-190-n2	58:21	3	His face shuts. Not angry.
 979	OR1-190b	58:23	2	Fugaku doesn't get angry in front of people.
 980	OR1-190-n3	58:26	3	It just closes, like a door you hear shut in another part of the house.
-981	OR1-191	58:33	1	"Minato is a fine shinobi," he says.
-982	OR1-191-n1	58:35	3	"He'll go far." "He'll be Hokage."
-983	OR1-191-n2	58:38	3	"Perhaps." He watches me.
-984	OR1-191-n3	58:40	3	"And what will you be, under him?"
+981	OR1-191	58:33	1	Minato is a fine shinobi, he says.
+982	OR1-191-n1	58:35	3	"He'll go far. ""He'll be Hokage."""
+983	OR1-191-n2	58:38	3	Perhaps. He watches me.
+984	OR1-191-n3	58:40	3	And what will you be, under him?
 985	OR1-191-n4	58:43	3	I don't answer that.
 986	OR1-192	58:44	1	He lets it sit.
 987	OR1-192-n1	58:46	3	Then he nods once, as if something has been decided that he'll come back to.
-988	OR1-192-n2	58:52	3	"The offer stands," he says.
+988	OR1-192-n2	58:52	3	The offer stands, he says.
 989	OR1-193	58:55	1	Sixty days. Then eighty.
 990	OR1-193-n1	58:56	3	Then a hundred. The notches go all the way down the inside of the wardrobe door and start again at the top.
 991	OR1-193-n2	59:05	3	My hair grows. I cut it.
@@ -999,8 +1017,8 @@ order	id	time	part	voice
 998	OR1-194d	59:28	2	The day I get back I go straight to the hospital without changing,
 999	OR1-194-n4	59:33	3	with mud to the knees, and she's in the same corridor with a different basket,
 1000	OR1-194-n5	59:40	3	and she looks at my legs and says,
-1001	OR1-194-n6	59:43	3	"Did you run here?"
-1002	OR1-195	59:45	1	"No." "You did." "I walked fast."
+1001	OR1-194-n6	59:43	3	Did you run here?
+1002	OR1-195	59:45	1	"No. ""You did."" ""I walked fast."""
 1003	OR1-195-n1	59:47	3	She laughs at me.
 1004	OR1-195-n2	59:49	3	I let her. Nobody from the Mist comes.
 1005	OR1-195b	59:52	2	I read every report that passes through a chunin's hands,
@@ -1034,11 +1052,11 @@ order	id	time	part	voice
 1033	OR1-202-n2	1:01:44	3	Rin finds me there.
 1034	OR1-202b	1:01:46	2	She climbs the drainpipe in her hospital clothes and sits down next to me,
 1035	OR1-202-n3	1:01:52	3	close but not touching, and we watch the sky go red and gold over the faces on the cliff.
-1036	OR1-203	1:02:00	1	"It's over," she says.
-1037	OR1-203-n1	1:02:01	3	"This one is." She turns to look at me.
-1038	OR1-203-n2	1:02:05	3	"There'll be others," I say.
+1036	OR1-203	1:02:00	1	It's over, she says.
+1037	OR1-203-n1	1:02:01	3	This one is. She turns to look at me.
+1038	OR1-203-n2	1:02:05	3	There'll be others, I say.
 1039	OR1-203-n3	1:02:07	3	She's quiet. Then she bumps my shoulder with hers.
-1040	OR1-203-n4	1:02:11	3	"You sound like an old man," she says.
+1040	OR1-203-n4	1:02:11	3	You sound like an old man, she says.
 1041	OR1-204	1:02:14	1	I laugh.
 1042	OR1-205	1:02:15	1	A month later the Third steps down,
 1043	OR1-205-n1	1:02:18	3	and the village has a fourth face to carve.
@@ -1077,38 +1095,38 @@ order	id	time	part	voice
 1076	OR1-210-n3	1:04:26	3	I burn the paper in the basin and wash the ash down.
 1077	OR1-211	1:04:31	1	Kakashi tells me on a Tuesday,
 1078	OR1-211-n1	1:04:34	3	on training ground three, between drills.
-1079	OR1-211-n2	1:04:36	3	"Sensei's giving me a squad."
+1079	OR1-211-n2	1:04:36	3	Sensei's giving me a squad.
 1080	OR1-211-n3	1:04:38	3	He says it the way he says everything.
 1081	OR1-211-n4	1:04:42	3	Flat. As if it might rain.
-1082	OR1-212	1:04:44	1	"What squad?" "Border. The Rain side.
-1083	OR1-212-n1	1:04:47	3	Four of us, out of the northern post."
+1082	OR1-212	1:04:44	1	"What squad? ""Border. The Rain side."
+1083	OR1-212-n1	1:04:47	3	"Four of us, out of the northern post."""
 1084	OR1-212-n2	1:04:50	3	He wipes his hands on his trousers.
-1085	OR1-212b	1:04:53	2	"Mine." His first command since the one he lost in two days at Kannabi.
+1085	OR1-212b	1:04:53	2	Mine. His first command since the one he lost in two days at Kannabi.
 1086	OR1-212-n3	1:04:59	3	He's been waiting for it since he woke up on Sensei's back.
 1087	OR1-212c	1:05:04	2	He's not going to say that.
 1088	OR1-212-n4	1:05:07	3	He doesn't have to; he's been standing differently all morning.
-1089	OR1-213	1:05:11	1	"With one eye," I say.
-1090	OR1-213-n1	1:05:13	3	"With one eye." "They'll put you on the left of everything."
-1091	OR1-213-n2	1:05:18	3	"I'll put myself on the right."
+1089	OR1-213	1:05:11	1	With one eye, I say.
+1090	OR1-213-n1	1:05:13	3	"With one eye. ""They'll put you on the left of everything."""
+1091	OR1-213-n2	1:05:18	3	I'll put myself on the right.
 1092	OR1-213b	1:05:20	2	I nearly laugh. I don't.
-1093	OR1-213-n3	1:05:22	3	"You'll be fine," I say.
-1094	OR1-213-n4	1:05:25	3	"You'll be insufferable, but you'll be fine."
+1093	OR1-213-n3	1:05:22	3	You'll be fine, I say.
+1094	OR1-213-n4	1:05:25	3	You'll be insufferable, but you'll be fine.
 1095	OR1-214	1:05:27	1	He looks at me.
 1096	OR1-214-n1	1:05:29	3	One eye. The white patch over the other,
 1097	OR1-214-n2	1:05:33	3	which he's stopped replacing; it's just a strip of cloth now,
 1098	OR1-214-n3	1:05:37	3	faded, tied round his head.
-1099	OR1-215	1:05:39	1	"Sensei asked if you wanted one," he says.
-1100	OR1-215-n1	1:05:43	3	"A squad. He asked me if you'd take it."
+1099	OR1-215	1:05:39	1	Sensei asked if you wanted one, he says.
+1100	OR1-215-n1	1:05:43	3	A squad. He asked me if you'd take it.
 1101	OR1-215-n2	1:05:46	3	I didn't know that.
-1102	OR1-215-n3	1:05:48	3	"What did you tell him?"
-1103	OR1-215-n4	1:05:50	3	"That you wouldn't." He waits. "Would you?"
+1102	OR1-215-n3	1:05:48	3	What did you tell him?
+1103	OR1-215-n4	1:05:50	3	"That you wouldn't. He waits. ""Would you?"""
 1104	OR1-216	1:05:53	1	A squad on the Rain border,
 1105	OR1-216-n1	1:05:56	3	eleven days at a time.
 1106	OR1-216-n2	1:05:58	3	Four people who need me to be where they are.
 1107	OR1-216b	1:06:02	2	The coast road. The October night.
 1108	OR1-216-n3	1:06:05	3	The hundred and something notches on the wardrobe door.
-1109	OR1-217	1:06:09	1	"I'm busy," I say.
-1110	OR1-217-n1	1:06:11	3	He makes a sound in his throat that might be a laugh. "Doing what?" "Things."
+1109	OR1-217	1:06:09	1	I'm busy, I say.
+1110	OR1-217-n1	1:06:11	3	"He makes a sound in his throat that might be a laugh. ""Doing what?"" ""Things."""
 1111	OR1-217b	1:06:17	2	He looks at me a moment longer.
 1112	OR1-217-n2	1:06:20	3	Then he picks up his kunai and goes back to the drill,
 1113	OR1-217-n3	1:06:25	3	and so do I.
