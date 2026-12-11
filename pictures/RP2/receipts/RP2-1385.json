@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1385",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1385.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9c0a82a0e5b2330b0622ebccc8043a1b5f8a480b3734e0fbf556d8f5b7512860",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-963cea96-7001-4c67-ae5b-48f5fc9cd076",
+  "source_generation_receipt": {
+    "id": "exec-963cea96-7001-4c67-ae5b-48f5fc9cd076",
+    "source": "/workspace/generated_images/exec-963cea96-7001-4c67-ae5b-48f5fc9cd076.png",
+    "sha256": "7039db208ba83000a75045980b9966a2d502247cd793e2ced5069ed572df8f52",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:57:23.996828+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 86,
+  "verification": "Visual pass: prone boy considers sensing concealment with plain blue eye, no aura or overlay, print-free."
+}

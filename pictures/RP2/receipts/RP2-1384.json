@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1384",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1384.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9496ab1cd871fc8956d9688acf3308534c3c9aa02a42163734b6f34f6bda01e2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ceafd888-85db-4fec-8088-48f0b6b86dea",
+  "source_generation_receipt": {
+    "id": "exec-ceafd888-85db-4fec-8088-48f0b6b86dea",
+    "source": "/workspace/generated_images/exec-ceafd888-85db-4fec-8088-48f0b6b86dea.png",
+    "sha256": "3b2d276a505362482cc3aa4431138e9ee5c5c7112a1f389da06231d3a47f1b29",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:56:50.297922+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 85,
+  "verification": "Visual pass: single small grey shape on wall under moon ordinary view, no sensing markers or print."
+}

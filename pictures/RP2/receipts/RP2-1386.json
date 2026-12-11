@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1386",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1386.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6f2466060b7af782c2d2f31b36a12752aa7f0eba3f4ac0fd8dba02540f98d6a8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9be7b4e0-02af-433e-8398-3bb43e34f714",
+  "source_generation_receipt": {
+    "id": "exec-9be7b4e0-02af-433e-8398-3bb43e34f714",
+    "source": "/workspace/generated_images/exec-9be7b4e0-02af-433e-8398-3bb43e34f714.png",
+    "sha256": "c1f2b50100efbb984fd4c5c3c5b16bd92ec81739d3dcfb187bb7906c8f6b981f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:58:35.861621+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 88,
+  "verification": "Visual pass: prone rear boy observes single sentry above, no Sage pane or sensing effect, no print."
+}
