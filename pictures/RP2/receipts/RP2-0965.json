@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0965",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0965.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6bbdac64c77574038b561da4d958c6105a8308e3b72c2c3fb1ca6e7e49733339",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b7ed0e6f-7cc1-4351-a0ea-b4e679e009fb",
+  "source_generation_receipt": {
+    "id": "exec-b7ed0e6f-7cc1-4351-a0ea-b4e679e009fb",
+    "source": "/workspace/generated_images/exec-b7ed0e6f-7cc1-4351-a0ea-b4e679e009fb.png",
+    "sha256": "679254b20436716d9f223331f658b695f3658c40416e5201a1b7621de240ec3f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:21:20.088698+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 98,
+  "verification": "Visual pass: warning finishes then still Kiyo and minimal reply, no future violence, no print."
+}
