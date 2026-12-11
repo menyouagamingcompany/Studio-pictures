@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0342",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0342_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "0f76555d86c590ac8dcadc576e4587c59c88c7b104de363def2742fa1204e11c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-899fc2da-3669-48ce-bcf1-869410352bb1",
+  "source_generation_receipt": {
+    "id": "exec-899fc2da-3669-48ce-bcf1-869410352bb1",
+    "path": "/workspace/generated_images/exec-899fc2da-3669-48ce-bcf1-869410352bb1.png",
+    "sha256": "89ffc0378ca77dac8fec49a1276fae6a79ea3df9417b2ba7d9b769fe05b62699"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 113,
+  "verified_utc": "2026-12-11T18:27:15.975133+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Hands finish final seal, fully human boy, fixed camera anatomy costume forest anchor.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0340",
+  "motion_continuity_verified": true
+}

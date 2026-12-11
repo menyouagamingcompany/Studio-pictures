@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0341",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0341.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "7680bd24b065aa544e26eaee5b3e81a85a5576afc106344006a565e539276489",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1a859899-998c-41d4-993f-b9f63d44dd63",
+  "source_generation_receipt": {
+    "id": "exec-1a859899-998c-41d4-993f-b9f63d44dd63",
+    "path": "/workspace/generated_images/exec-1a859899-998c-41d4-993f-b9f63d44dd63.png",
+    "sha256": "28cc207d94d3873be86d13f84332c737446ca03fe0c3618846bed8cd8f776e9d"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 111,
+  "verified_utc": "2026-12-11T18:27:15.253529+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Careful fingertip seal insert, contract metaphor as action, no actual paperwork/text.",
+    "print_free": true
+  }
+}

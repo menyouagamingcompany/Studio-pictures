@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0342",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0342.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "839927fe9935ee439c77c4ac54f78fb324cf1b4f72016b889c10233c0d0a81e7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b798d562-8e24-47b3-9e51-54f9e03e97db",
+  "source_generation_receipt": {
+    "id": "exec-b798d562-8e24-47b3-9e51-54f9e03e97db",
+    "path": "/workspace/generated_images/exec-b798d562-8e24-47b3-9e51-54f9e03e97db.png",
+    "sha256": "0fd9e224844339ae07dedc8cdd83372a8345e4e808b0994e88797611f73a1327"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 112,
+  "verified_utc": "2026-12-11T18:27:15.588601+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Dense harmless transformation smoke hides result in anchored standing shot, no goat yet/text.",
+    "print_free": true
+  }
+}

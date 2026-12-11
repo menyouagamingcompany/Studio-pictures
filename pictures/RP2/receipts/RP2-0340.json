@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0340",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0340.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "b6463dc1a212dd51919c9eda5f58ac040ad6e45258a2bdecbd17f6cb71c8deff",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0c1acea4-30f0-40c3-9094-5c512f985e2c",
+  "source_generation_receipt": {
+    "id": "exec-0c1acea4-30f0-40c3-9094-5c512f985e2c",
+    "path": "/workspace/generated_images/exec-0c1acea4-30f0-40c3-9094-5c512f985e2c.png",
+    "sha256": "b1da008768b385d4ba45885d6db7cd3ede9e8851eccf15df55a6b1838eeb84e1"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 110,
+  "verified_utc": "2026-12-11T18:27:14.835500+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Eleventh afternoon boy stands in snow beside same stump, deliberate normal hands, no result/text.",
+    "print_free": true
+  }
+}

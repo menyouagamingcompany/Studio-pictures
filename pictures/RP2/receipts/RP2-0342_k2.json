@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0342",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0342_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "f71f3d5943431f06797c79d00b61d7e58a9e0fca751897e366ed42f904d396ac",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-273f3e94-783b-473f-abfa-e0d9a8e35b23",
+  "source_generation_receipt": {
+    "id": "exec-273f3e94-783b-473f-abfa-e0d9a8e35b23",
+    "path": "/workspace/generated_images/exec-273f3e94-783b-473f-abfa-e0d9a8e35b23.png",
+    "sha256": "1d3329893ea85261be6325cf688a5e29c3bdfa4a95653bfd46e1f861b7bdea10"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 114,
+  "verified_utc": "2026-12-11T18:27:16.270016+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Smoke bursts over same standing figure, hides result, no camera/background changes, continuity verified.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0342_k1",
+  "motion_continuity_verified": true
+}
