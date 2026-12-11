@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__RIMURU7_NIGHT_EYE.jpg",
+  "aliases": [
+    "RIMURU7_NIGHT_EYE"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-02c243b8-123a-41d0-aa79-fa350900fe50.png",
+  "saved_utc": "2026-12-11T13:19:01.021957+00:00",
+  "sha256": "1bb8550709b8defc6a20cd455d37e0447939c59ba31950e21ef5ab54cbf23ff8",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against lane look/place specification and continuity references; no text. Night variants: pale grey sleep clothes, barefoot; right-only red awakened eye, left pale blue; MS close detail counted seven hooked blades and white rim; blood restricted to thin right-eye line and small nose trace.",
+  "paid_fallback": false
+}
