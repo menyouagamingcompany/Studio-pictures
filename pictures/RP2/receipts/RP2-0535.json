@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0535",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0535.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "641343d223f35632d250d3d65a995238cb233b2fa8cfca905c88ff23cfe273d6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e728dcc3-77f2-4d21-9441-9304af63a629",
+  "source_generation_receipt": {
+    "id": "exec-e728dcc3-77f2-4d21-9441-9304af63a629",
+    "source": "/workspace/generated_images/exec-e728dcc3-77f2-4d21-9441-9304af63a629.png",
+    "sha256": "177585d9cf4956b71e08725bc46368bb717a43e4e3d8a5396f016951aad1b809",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:29:45.187309+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 125,
+  "verification": "Decoded and dimensions verified; visually reviewed: Final four then stop quiet medium Kiyo day normal eyes scissors down same table no reveal."
+}
