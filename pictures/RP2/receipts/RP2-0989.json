@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0989",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0989.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6962b4b9b7be8a9e6724409d0ac01d67ef8861382ffa96f0133cef4d1222c2b1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cef42b9c-ed93-4064-8c0e-0c5fea1e7e09",
+  "source_generation_receipt": {
+    "id": "exec-cef42b9c-ed93-4064-8c0e-0c5fea1e7e09",
+    "source": "/workspace/generated_images/exec-cef42b9c-ed93-4064-8c0e-0c5fea1e7e09.png",
+    "sha256": "7d995670c156fb3756117c9394c67f8a8e78d134b6d8e65239557142c2769fe2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:40:13.112478+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 123,
+  "verification": "Visual pass: if-they-come stays question, old woman in own room no attackers, same tool and candle, print-free."
+}
