@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0793",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0793.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2ad56f625c70404cbc6a09d59f5f5a0ee0c58671249c8ace0ec219aca8ea5ed7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-23ce4481-edd3-4276-b38e-db4983affbc2",
+  "source_generation_receipt": {
+    "id": "exec-23ce4481-edd3-4276-b38e-db4983affbc2",
+    "source": "/workspace/generated_images/exec-23ce4481-edd3-4276-b38e-db4983affbc2.png",
+    "sha256": "a34d3bf4e8746a02f2b46e04567822f3ff89245dbbac5b5638103b1e9e7aa3e8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:10:20.690154+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Visual pass: small rueful agreement with closed eyes, no grin, Kiyo still holds dropper and bowl."
+}

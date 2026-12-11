@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0795",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0795.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "abd2eb610decd2fcf0055bd5615d69a1f694e66417182b8d19f7af136d5a2036",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ab720cf0-14ca-48c2-99cb-2fde44103e4c",
+  "source_generation_receipt": {
+    "id": "exec-ab720cf0-14ca-48c2-99cb-2fde44103e4c",
+    "source": "/workspace/generated_images/exec-ab720cf0-14ca-48c2-99cb-2fde44103e4c.png",
+    "sha256": "a2781f1f2ea222c316edc2e8aaef6f55b775cdf9937b69415b6a0a6ee552b7be",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:11:53.013760+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Visual pass: even composed speech, closed eyelids and same held treatment tools, no text."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0699",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0699.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c1c195802a561aebb152677e53a8d9fbeace1d1e9f708b2efbf6af80f1c07ad9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5fa7aa52-be86-43ef-b328-8eb85ae6bc8a",
+  "source_generation_receipt": {
+    "id": "exec-5fa7aa52-be86-43ef-b328-8eb85ae6bc8a",
+    "source": "/workspace/generated_images/exec-5fa7aa52-be86-43ef-b328-8eb85ae6bc8a.png",
+    "sha256": "914e714f207b77129b5608926c6c9b6531df07118e277ff6fe82f6d453eefb80",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:11:09.638240+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 62,
+  "verification": "Visually reviewed: boy thinks through account in present, no Fourth writing or invented fight, blue eyes."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0698",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0698.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "34c25e8646e8ec0f543dd8a2c99af0042ff97cea6dd0b58c6d079537f3877ca5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7fee30c6-f5f7-4ff9-9a20-d4ec2b848146",
+  "source_generation_receipt": {
+    "id": "exec-7fee30c6-f5f7-4ff9-9a20-d4ec2b848146",
+    "source": "/workspace/generated_images/exec-7fee30c6-f5f7-4ff9-9a20-d4ec2b848146.png",
+    "sha256": "6921f8177dc5181af75b5ca99d05e3c5845731b3a80f7e2e8a8fe91af1d6394f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:10:25.660677+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 61,
+  "verification": "Visually reviewed: Kiyo reports seal without identifying writer, stable still hands room, no readable marks."
+}
