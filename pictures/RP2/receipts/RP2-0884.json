@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0884",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0884.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d3d54867c985f103df1415e7c3835e740c807262735b8b8d2763f21ff8bec854",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1059e2a9-c4ff-465a-bc95-83d42032c364",
+  "source_generation_receipt": {
+    "id": "exec-1059e2a9-c4ff-465a-bc95-83d42032c364",
+    "source": "/workspace/generated_images/exec-1059e2a9-c4ff-465a-bc95-83d42032c364.png",
+    "sha256": "431f4dcc189542189dd55a2107dc06d0b97238d3a5fdf7b62a881c85de1d0c25",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:21:02.659967+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Visual pass: insomniac boy alone, pale eyes and quilt continuity, distinct face/hand framing, print-free."
+}
