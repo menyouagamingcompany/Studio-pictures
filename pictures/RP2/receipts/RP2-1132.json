@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1132",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1132.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "83caa4239f70adb2509f56cfc1792bbffb60cec5c13ed64e608d0e14e226040a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ce5136b6-7034-4730-bddf-3ac5fd07b4db",
+  "source_generation_receipt": {
+    "id": "exec-ce5136b6-7034-4730-bddf-3ac5fd07b4db",
+    "source": "/workspace/generated_images/exec-ce5136b6-7034-4730-bddf-3ac5fd07b4db.png",
+    "sha256": "a701894d8767b4712c5176a58b7e8f1a61d90e731f42b788ea5af752af7f9def",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:07:41.140040+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Visual pass: child profile gathering resolve in present workshop, pale blue eye, cord, no print."
+}

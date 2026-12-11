@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1131",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1131.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "840d622ad004525f46b1b47d672e7cfa15f43b43e0eb9ad930efcb11647b3da1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-44191902-a371-4be1-8c37-639f92b1d76d",
+  "source_generation_receipt": {
+    "id": "exec-44191902-a371-4be1-8c37-639f92b1d76d",
+    "source": "/workspace/generated_images/exec-44191902-a371-4be1-8c37-639f92b1d76d.png",
+    "sha256": "0c056f087b6065a06e158f0f7ee8a32548252c4dbb4e4cd2634f76e9bc71d232",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:07:40.875278+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Visual pass: exact thumb index middle three digits and three nails only on folded apron, old healed edge no wound, print free."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1133",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1133.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4d61469b056fca9cb303c4f21b64c685c8fa0b95a76437e069847a4431c37dc2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5a3a7df7-6d2b-4271-8aeb-2fe8ce13faa2",
+  "source_generation_receipt": {
+    "id": "exec-5a3a7df7-6d2b-4271-8aeb-2fe8ce13faa2",
+    "source": "/workspace/generated_images/exec-5a3a7df7-6d2b-4271-8aeb-2fe8ce13faa2.png",
+    "sha256": "31b0c5aec54d02dbf95408db9e12c59a49f562dc5cb5b63dbfad5a9b9953e81e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:08:20.205900+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Visual pass: child names medic, over grey-shirt shoulder no straps, pale blue eyes, no print."
+}
