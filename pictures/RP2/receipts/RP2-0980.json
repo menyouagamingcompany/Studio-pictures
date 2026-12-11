@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0980",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0980.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "aff435902fb7335b1a0a673939ece7b85e6bd22c3fcf4331e7c9935e1aae1092",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bec77268-0ee2-4cb8-b18e-c8f49a91bbe5",
+  "source_generation_receipt": {
+    "id": "exec-bec77268-0ee2-4cb8-b18e-c8f49a91bbe5",
+    "source": "/workspace/generated_images/exec-bec77268-0ee2-4cb8-b18e-c8f49a91bbe5.png",
+    "sha256": "40b4242a13369e5e9fdf6822390322e411312ef0001c98cc2b4a925689d28aba",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:33:18.495348+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 114,
+  "verification": "Visual pass: separate refusal/question then resumed ordinary grinding at0981, same tool/jar/candle, no print."
+}
