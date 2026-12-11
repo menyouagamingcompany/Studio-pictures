@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0549",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0549.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "23b85e18d1eedf3776d5441efdc950711c9ccc2af49e2f15e16d9d70d3699751",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8838bef9-7c7e-4418-980e-5acd9af6fa36",
+  "source_generation_receipt": {
+    "id": "exec-8838bef9-7c7e-4418-980e-5acd9af6fa36",
+    "source": "/workspace/generated_images/exec-8838bef9-7c7e-4418-980e-5acd9af6fa36.png",
+    "sha256": "d61ad9355036cc929f81cd36681e733672b356d9a64ca570cf1de0fbe8939b81",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:14:43.324916+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 20,
+  "verification": "Decoded and dimensions verified; visually reviewed: Past-life adult alone at office as coworkers leave."
+}
