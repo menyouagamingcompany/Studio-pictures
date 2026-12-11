@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0713",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0713.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dd429e970d209ec2d8c1c58699a4ce204a8c7855e6e8d74bfd7e4bc68d6b3390",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a0eac662-2060-463f-8f30-82e0d329b235",
+  "source_generation_receipt": {
+    "id": "exec-a0eac662-2060-463f-8f30-82e0d329b235",
+    "source": "/workspace/generated_images/exec-a0eac662-2060-463f-8f30-82e0d329b235.png",
+    "sha256": "496095d568f1428e1f0035783d576f7728d2f262ba5d004bcaa4a78380e073b9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:22:16.188731+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 76,
+  "verification": "Visually reviewed: Kiyo even calm explanation, still hands, no angry action or text."
+}

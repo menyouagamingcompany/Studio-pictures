@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0807",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0807.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "53fc48e696d733b78a424de537f70771b084a09dc665b6a02f42d04feef3eb01",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-255cd45b-1f44-4a8b-a7ab-85ae39b2b0e5",
+  "source_generation_receipt": {
+    "id": "exec-255cd45b-1f44-4a8b-a7ab-85ae39b2b0e5",
+    "source": "/workspace/generated_images/exec-255cd45b-1f44-4a8b-a7ab-85ae39b2b0e5.png",
+    "sha256": "ab7afd6454652753ccd2015702de18f1198a0d1bf5a2a24bd03bd68a87a85669",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:21:06.118206+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 59,
+  "verification": "Visual pass: quiet resolve eyes closed, tool down on tray, bowl held and front room stable, no text."
+}

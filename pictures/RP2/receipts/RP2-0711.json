@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0711",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0711.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9a4b145dae6a5c83d4fb73dc7036f1c9c81eeb611d36e2863618a688d56e7c2e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5616475f-ccd1-4c4e-8fc1-ea11168fa918",
+  "source_generation_receipt": {
+    "id": "exec-5616475f-ccd1-4c4e-8fc1-ea11168fa918",
+    "source": "/workspace/generated_images/exec-5616475f-ccd1-4c4e-8fc1-ea11168fa918.png",
+    "sha256": "38252615dd3af1ac5e1b0b6ee3ea4926547c0d3103e1134260deb4c72cc705e1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:20:44.116926+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 74,
+  "verification": "Visually reviewed: present boy clenched hand reasoning, no actual spies or text."
+}

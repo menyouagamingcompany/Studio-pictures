@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0805",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0805.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "20de5f4c46c12466cc558d8ced59f0f876ff893fc12691f706dcda6cc47b0666",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ac530c96-4ef4-4eec-98a9-e361d350d173",
+  "source_generation_receipt": {
+    "id": "exec-ac530c96-4ef4-4eec-98a9-e361d350d173",
+    "source": "/workspace/generated_images/exec-ac530c96-4ef4-4eec-98a9-e361d350d173.png",
+    "sha256": "6e8402242c49d450ae0f88dadbbe14492903a26dd8f50d33425365951c8dc5e4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:19:31.908820+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 57,
+  "verification": "Visual pass: dropper remains on cloth tray, Kiyo right hand empty, bowl in left, warning present no text."
+}
