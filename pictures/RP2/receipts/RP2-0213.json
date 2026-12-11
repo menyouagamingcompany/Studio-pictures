@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0213",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0213.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "62fd2657a5fa1a397a754e6f9d37796413db79203ad27b3ac671cb331882a0ac",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-592b7fb2-48f0-4c91-b1f4-1255bbaf9bb8",
+  "source_generation_receipt": {
+    "id": "exec-592b7fb2-48f0-4c91-b1f4-1255bbaf9bb8",
+    "source": "/workspace/generated_images/exec-592b7fb2-48f0-4c91-b1f4-1255bbaf9bb8.png",
+    "sha256": "370c514b9eb7d5650df2866e0a1de2eb416fe9b300359298c4ce697a59fdf959",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:08:26.691643+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 105,
+  "verification": "Decoded and dimensions verified; visually reviewed: Thin blue chakra outline Kiyo across table ordinary black eyes elongated candle north jars print-free."
+}

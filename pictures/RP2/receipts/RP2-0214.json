@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0214",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0214.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5f098db666f286035ac964c1f89f042cb07bcf03deac22a7a650e712e49724aa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f1da0a84-b8c5-4fa4-935b-3b98da4dd269",
+  "source_generation_receipt": {
+    "id": "exec-f1da0a84-b8c5-4fa4-935b-3b98da4dd269",
+    "source": "/workspace/generated_images/exec-f1da0a84-b8c5-4fa4-935b-3b98da4dd269.png",
+    "sha256": "4ee350339468f3d4edb3b6584b9311e54bf66383bcd52654788a93ab85f4096b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:09:22.664432+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 106,
+  "verification": "Decoded and dimensions verified; visually reviewed: Thin blue fitted chakra layer close to Kiyo skin wrists torso, no actual coat replacement, print-free."
+}

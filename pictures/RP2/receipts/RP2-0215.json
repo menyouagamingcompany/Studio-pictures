@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0215",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0215.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0d528b541097bf2669a42cfd2d42a4bf17453b484c65079a05946fe02aac2891",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d8c614f6-5a90-4db1-8484-39f3d7a9eb80",
+  "source_generation_receipt": {
+    "id": "exec-d8c614f6-5a90-4db1-8484-39f3d7a9eb80",
+    "source": "/workspace/generated_images/exec-d8c614f6-5a90-4db1-8484-39f3d7a9eb80.png",
+    "sha256": "49a80d17d9b9bcfda1ced2fec153e47a9e7adb7cb7a5bda5db65f4e734fcf59b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:10:55.262420+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 107,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy first seeing blue chakra right red one tomoe left pale blue white hair hand sparrow correct no text."
+}
