@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0709",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0709.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e0c04120cf29523ac181c9e45a477b0a2555aa84caf98aec89f9ea10edb425f2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7af0b040-3ac3-45c6-84be-71eee17d4993",
+  "source_generation_receipt": {
+    "id": "exec-7af0b040-3ac3-45c6-84be-71eee17d4993",
+    "source": "/workspace/generated_images/exec-7af0b040-3ac3-45c6-84be-71eee17d4993.png",
+    "sha256": "543e53281b575e17d9b0442abdd977144e093837a5bf668f5ed87203860ecc9a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:19:07.829462+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 72,
+  "verification": "Visually reviewed: desaturated soft-edged district thought insert, empty approved road geography, no new event or lettering."
+}
