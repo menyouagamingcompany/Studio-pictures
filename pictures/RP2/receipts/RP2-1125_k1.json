@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1125",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1125_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "237abf5f4c9d56b83cd4f37fe14a90eb28f0fb541a94613959b558b5e2b673f2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a6f37a76-93e2-4dd7-be32-c231cab483ee",
+  "source_generation_receipt": {
+    "id": "exec-a6f37a76-93e2-4dd7-be32-c231cab483ee",
+    "source": "/workspace/generated_images/exec-a6f37a76-93e2-4dd7-be32-c231cab483ee.png",
+    "sha256": "846389bafd2dff0f8c185590ba44d092518c6a841d82c7a927755e206bccd3ad",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:00:59.629251+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 12,
+  "verification": "Visual pass: apron removed held loose, grey shirt exposed no worn straps, fixed camera and cast, no print."
+}

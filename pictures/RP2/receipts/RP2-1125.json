@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1125",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1125.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dbd93d477c98ec0d7a0270abcdb07afcbd6796736b223ad9767c05799e933c74",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-875ea8f4-3dc6-4921-9696-90eed8a19bc2",
+  "source_generation_receipt": {
+    "id": "exec-875ea8f4-3dc6-4921-9696-90eed8a19bc2",
+    "source": "/workspace/generated_images/exec-875ea8f4-3dc6-4921-9696-90eed8a19bc2.png",
+    "sha256": "35b101d26f7747976922796594c964555192b3468d374a890d0883160a549bc1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:59:38.797374+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Visual pass: corrected three-digit left hand at apron knot, bird tucked, locked workshop camera begins removal, print free."
+}

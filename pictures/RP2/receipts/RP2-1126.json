@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1126",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1126.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "14d4bd84319323c1933a537aa5fb9ea7f7159e1cabf2af116be67aaa75c7cfba",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c4b9e3dd-089b-4a23-92c0-4146660e94dd",
+  "source_generation_receipt": {
+    "id": "exec-c4b9e3dd-089b-4a23-92c0-4146660e94dd",
+    "source": "/workspace/generated_images/exec-c4b9e3dd-089b-4a23-92c0-4146660e94dd.png",
+    "sha256": "f4c62759a02ec0927e67bac66ae3a44ecc995da92b9665078b295049539a1178",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:03:19.161406+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Visual pass: attentive Daisuke speaking, grey shirt no apron straps, folded apron remains on bench, no print."
+}

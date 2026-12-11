@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1125",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1125_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b7b3be373d435df34d82cf3462b5c4aeb69872dc6bbf4e5b530351a632eedfda",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a71321ba-0e3a-4ae1-b286-52baf684e39f",
+  "source_generation_receipt": {
+    "id": "exec-a71321ba-0e3a-4ae1-b286-52baf684e39f",
+    "source": "/workspace/generated_images/exec-a71321ba-0e3a-4ae1-b286-52baf684e39f.png",
+    "sha256": "b9eaa4ef1f16108746373545ff09dc4d5bb71c2781f36ec1acdca6fcffd00488",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:01:42.305702+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 13,
+  "verification": "Visual pass: single apron folded held, grey shirt without straps, locked workshop and boy, no print."
+}

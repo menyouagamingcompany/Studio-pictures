@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1125",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-1125_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "34ee7b9865095eb3ee04b1cb2ad8691d01c1d0e7f36b65333ff21ac51bc9e7b9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d371917f-6344-4c1a-bf92-7a68df69e627",
+  "source_generation_receipt": {
+    "id": "exec-d371917f-6344-4c1a-bf92-7a68df69e627",
+    "source": "/workspace/generated_images/exec-d371917f-6344-4c1a-bf92-7a68df69e627.png",
+    "sha256": "859747ef648d2f20bb3d495ce5f2a247dfed8be2c795af545c44c712cbfd3f18",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:01:55.015526+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Visual pass: folded apron placed on bench beside plane, torso fully strap free, child and camera held, no print."
+}

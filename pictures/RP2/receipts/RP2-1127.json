@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1127",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1127.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4f39627ac5a1024bfa8ad0503bf1df1e5421876fd8122251c7b1b7ca0362f6b3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1a2c0424-5327-4914-b227-16c44b33096b",
+  "source_generation_receipt": {
+    "id": "exec-1a2c0424-5327-4914-b227-16c44b33096b",
+    "source": "/workspace/generated_images/exec-1a2c0424-5327-4914-b227-16c44b33096b.png",
+    "sha256": "1ff69c1352231a79aed218ab60bad7c49ceea902b382fee0c70eab6d5ff3789a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:03:19.408571+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 16,
+  "verification": "Visual pass: small child speaking request at doorway, pale blue eyes, folded apron foreground, print free."
+}
