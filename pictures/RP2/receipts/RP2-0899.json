@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0899",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0899.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3de12fb965dac6edc9bebd0778ab9be64c4bf923bf3a80947b36aae4e7e39ffd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c830b1ab-50ef-4504-8ded-677c21391f8d",
+  "source_generation_receipt": {
+    "id": "exec-c830b1ab-50ef-4504-8ded-677c21391f8d",
+    "source": "/workspace/generated_images/exec-c830b1ab-50ef-4504-8ded-677c21391f8d.png",
+    "sha256": "2f5a854332f9a97f15c26d36e4e1a1d2207d98a2dfd04d10d6997f915838bc67",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:30:50.396458+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Visual pass: hypothetical clan option, return to current bedroom at0900; tower remains violet imagined silhouette, no print."
+}
