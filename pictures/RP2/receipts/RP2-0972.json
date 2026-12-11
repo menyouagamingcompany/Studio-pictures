@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0972",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0972.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7690bc97b028ad02a0b045f4fd78a6f50282e42bdb95f116cd00f7269e75e77b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a9f415ab-ffed-46e8-9772-2f0278ece6ac",
+  "source_generation_receipt": {
+    "id": "exec-a9f415ab-ffed-46e8-9772-2f0278ece6ac",
+    "source": "/workspace/generated_images/exec-a9f415ab-ffed-46e8-9772-2f0278ece6ac.png",
+    "sha256": "71edf56526b8a964d4c245b9f4084244a88301b39a5d1effe3ca0a68f6584f49",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:26:03.289747+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 105,
+  "verification": "Visual pass: Kiyo prior knowledge, tool remains down in tabletop insert, no writer or order depicted, print-free."
+}
