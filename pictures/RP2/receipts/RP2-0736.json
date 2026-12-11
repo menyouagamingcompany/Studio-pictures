@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0736",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0736.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f7a052aafdc241e0cafdaf50553a7b84c356cf406467e327f40c29cb207859a7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4b4e076e-eb9d-456d-877d-2ec0af39eefd",
+  "source_generation_receipt": {
+    "id": "exec-4b4e076e-eb9d-456d-877d-2ec0af39eefd",
+    "source": "/workspace/generated_images/exec-4b4e076e-eb9d-456d-877d-2ec0af39eefd.png",
+    "sha256": "0b231a24fe9281e997771eae21fa78c66b8e448340d67ed3fb4924c02e751dff",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:42:19.342695+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 100,
+  "verification": "Visually reviewed: seated Kiyo observes later dry milestone, seven-year-old boy blue eye, no early water cat."
+}
