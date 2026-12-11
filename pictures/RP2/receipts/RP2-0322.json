@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0322",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0322.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "b4c27d7cef00adf23ec34c0f9bfe74b6e7986ece6034e449398761061405fa69",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c92fdd6b-e5f8-4773-9874-68853047e62a",
+  "source_generation_receipt": {
+    "id": "exec-c92fdd6b-e5f8-4773-9874-68853047e62a",
+    "path": "/workspace/generated_images/exec-c92fdd6b-e5f8-4773-9874-68853047e62a.png",
+    "sha256": "1dfdb1ff41379fcfa2e02f9b3642884e2ae1c8583cbcaa9d47bdcd35953e05ed"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 87,
+  "verified_utc": "2026-12-11T18:05:59.414944+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Tight three-quarter second seal insert, left thumb/index/middle only folded inward, normal right grip, no text.",
+    "print_free": true
+  }
+}

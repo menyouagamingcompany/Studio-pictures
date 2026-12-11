@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0323",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0323.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "8f3c2d0ae89415a23d715d75c72e8f5af5bf86381cd8aa6778deabe121e6c5a3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-76235add-2aa8-43b6-8087-71b398a1c29f",
+  "source_generation_receipt": {
+    "id": "exec-76235add-2aa8-43b6-8087-71b398a1c29f",
+    "path": "/workspace/generated_images/exec-76235add-2aa8-43b6-8087-71b398a1c29f.png",
+    "sha256": "317f864f8b2d1fca3a376ce6f771660ea5bd35d7dd182a58a100ffbf5e85eb3e"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 88,
+  "verified_utc": "2026-12-11T18:05:59.798141+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Pause held at second seal before third; same two crossed arms and existing kitchen props, no glow/result/text yet.",
+    "print_free": true
+  }
+}

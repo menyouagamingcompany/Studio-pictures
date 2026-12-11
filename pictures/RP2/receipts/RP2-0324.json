@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0324",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0324.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "3a1178ff0ea00de5db36775cb3d23723989de06970de1caf2e8e79b942713d03",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-190df007-79fa-4440-927d-a535725eb138",
+  "source_generation_receipt": {
+    "id": "exec-190df007-79fa-4440-927d-a535725eb138",
+    "path": "/workspace/generated_images/exec-190df007-79fa-4440-927d-a535725eb138.png",
+    "sha256": "c36739ae713fa5d9dd0ce00f87a99357d621e23200a176a6f222a4372caabee0"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 89,
+  "verified_utc": "2026-12-11T18:06:00.059105+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Subjective chakra glow beneath ribs through opaque apron during same second-seal pause, hands unlit; no text.",
+    "print_free": true
+  }
+}
