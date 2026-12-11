@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0591",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0591.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f204c704b1ccafa0ebe55dfc574b700b0231119ddcfbdbae4bcf6fa4bbf40c00",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-203e00b2-fed3-47d8-a6f4-9b5afaddcffa",
+  "source_generation_receipt": {
+    "id": "exec-203e00b2-fed3-47d8-a6f4-9b5afaddcffa",
+    "source": "/workspace/generated_images/exec-203e00b2-fed3-47d8-a6f4-9b5afaddcffa.png",
+    "sha256": "d3a5494205c61256e84883dee9d7086d840c4b14cfb33c7935aadee04867ef76",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:09:57.114536+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 71,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sachi washes emptied bowls, head touch ended; Daisuke tea set down."
+}
