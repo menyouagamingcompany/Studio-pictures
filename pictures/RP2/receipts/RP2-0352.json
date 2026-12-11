@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0352",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0352.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "a9bd0674a388c5128c72919c2db7d7d7212e31136d1873487b661254610cd199",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-127ed1d6-5b75-428e-8e82-693cceffbbd3",
+  "source_generation_receipt": {
+    "id": "exec-127ed1d6-5b75-428e-8e82-693cceffbbd3",
+    "path": "/workspace/generated_images/exec-127ed1d6-5b75-428e-8e82-693cceffbbd3.png",
+    "sha256": "cddaaf6e5cac1058398c2fc0be7ccb13e00bbb259adcaea8d4eacd0294e7e2f3"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 131,
+  "verified_utc": "2026-12-11T18:40:28.122060+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Final joyful bleat close-up; goat remains in snow, two asymmetric horns and goat anatomy, no print.",
+    "print_free": true
+  }
+}
