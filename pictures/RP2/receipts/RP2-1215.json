@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1215",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1215.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "97c5b07439f83c150199cd66732262378795f5b86b78d207426f792fd4444136",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-457d660d-be9b-4861-9645-7c4d60d22187",
+  "source_generation_receipt": {
+    "id": "exec-457d660d-be9b-4861-9645-7c4d60d22187",
+    "source": "/workspace/generated_images/exec-457d660d-be9b-4861-9645-7c4d60d22187.png",
+    "sha256": "13635c4d78f3a28e2b28ed432d7fd72aa3687eadb84604c514605004c2373f06",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:58:03.029694+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Visual pass: boy has clear water, small hands, navy shirt, cord and tucked sparrow, no print."
+}

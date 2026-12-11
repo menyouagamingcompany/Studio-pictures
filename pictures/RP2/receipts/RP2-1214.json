@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1214",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1214.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "35982298df381a69ed842606f22302af4a0e3649ad0855e7e70c77870bad78c5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c30d2e8c-5bab-42b2-9f2f-741adb229d87",
+  "source_generation_receipt": {
+    "id": "exec-c30d2e8c-5bab-42b2-9f2f-741adb229d87",
+    "source": "/workspace/generated_images/exec-c30d2e8c-5bab-42b2-9f2f-741adb229d87.png",
+    "sha256": "3c7c674be159779303519f92e41815cd2201094a1451a877f7ba0164e8f46676",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:57:24.643034+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 6,
+  "verification": "Visual pass: Kiyo pours adult tea beside own herb bundle, spotted hands, no print. Editorial continuity review: pouring vessel resembles prior kettle rather than smaller steeping pot."
+}

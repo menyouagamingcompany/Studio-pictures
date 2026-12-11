@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1213",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1213.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "77e3307db8cffe75b231d8f4c97d8124a0cfcacbc2e1eb98e88a59edcac8a17f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1a965c63-1974-4ea3-bf90-e92398275de5",
+  "source_generation_receipt": {
+    "id": "exec-1a965c63-1974-4ea3-bf90-e92398275de5",
+    "source": "/workspace/generated_images/exec-1a965c63-1974-4ea3-bf90-e92398275de5.png",
+    "sha256": "2c2e65d7766cef3b49da4df6a5db3952d496e11e8e0c945419942fabe7f21704",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:56:35.153030+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visual pass: Kiyo makes second tea pot, approved identity and night kitchen, no print."
+}
