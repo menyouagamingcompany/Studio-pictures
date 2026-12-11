@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1332",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1332.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ff7457c62090190953e7fbe690828baf25f3bcb2f54410cf480e06fdc04b12bb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ebb5c287-a4aa-48d6-b3f6-5e04e0f83fdf",
+  "source_generation_receipt": {
+    "id": "exec-ebb5c287-a4aa-48d6-b3f6-5e04e0f83fdf",
+    "source": "/workspace/generated_images/exec-ebb5c287-a4aa-48d6-b3f6-5e04e0f83fdf.png",
+    "sha256": "7419fbd4a1160ded5859d9dd1eddb62ff9c32b238dd039b339b1cc97f3212231",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:08:11.259499+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Visual pass: boy listens beside empty futon holding cloth; one blank blue gold Sage window, correct sleep clothes and blue eyes; print-free."
+}

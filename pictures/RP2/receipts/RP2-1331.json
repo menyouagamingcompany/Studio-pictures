@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1331",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1331.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7b9a48556d0e3d75328b9b7279bc80206eb5101ae3c28210d6150711c7d34031",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-61158e08-0aa5-403a-9277-b693ca25bd4f",
+  "source_generation_receipt": {
+    "id": "exec-61158e08-0aa5-403a-9277-b693ca25bd4f",
+    "source": "/workspace/generated_images/exec-61158e08-0aa5-403a-9277-b693ca25bd4f.png",
+    "sha256": "4d623d339e47c9b520ccc58117f2c60408b67f021b66dc22b4fd37fe9332d3e8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:07:32.518196+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Visual pass: neat folded quilt and tucked corner detail of empty futon; no person, same white bedding and warm/cool light, no print."
+}
