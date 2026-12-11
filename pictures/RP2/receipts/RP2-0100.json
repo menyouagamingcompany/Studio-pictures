@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0100",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0100.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ca75c81bf0d61444e6b491a76eba89c4deb415c1a8071f7d3121acd8c2bdf400",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-01de3217-3d28-41e8-bb2c-0b96288774ee",
+  "source": "/workspace/generated_images/exec-01de3217-3d28-41e8-bb2c-0b96288774ee.png",
+  "source_sha256": "41216eed1f3c1dc385bcb35d3b497939b8d5a54acd03a5c866a196e6ed6126bc",
+  "saved_utc": "2026-12-11T18:37:33.436599+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Boy observes street ordinary distant civilians no widow encounter or readable writing.",
+  "paid_fallback": false
+}
