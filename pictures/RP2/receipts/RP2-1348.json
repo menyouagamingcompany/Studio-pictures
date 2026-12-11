@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1348",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1348.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a4e01777a8e4bdad6d2444b7241dcc5938a95daabfb4291f1740bfa3ebbd77aa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8444b843-f384-4da9-a71b-24295852fac5",
+  "source_generation_receipt": {
+    "id": "exec-8444b843-f384-4da9-a71b-24295852fac5",
+    "source": "/workspace/generated_images/exec-8444b843-f384-4da9-a71b-24295852fac5.png",
+    "sha256": "c03553f63c81b0b3f4d0b952390318bff62121536d8a1fa22e1fa575374e1d87",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:25:20.593055+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 42,
+  "verification": "Visual pass: normal child running front angle, correct white hair blue eyes grey pajamas barefoot, no chakra or print."
+}

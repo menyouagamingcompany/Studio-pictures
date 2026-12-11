@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1350",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1350.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7a954b0dd68520c1905dc4d9e99f3c01bde9b6e6e246296357b568e353f9fb1e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e9d35f92-c5b9-490f-917e-abfd8c9d963c",
+  "source_generation_receipt": {
+    "id": "exec-e9d35f92-c5b9-490f-917e-abfd8c9d963c",
+    "source": "/workspace/generated_images/exec-e9d35f92-c5b9-490f-917e-abfd8c9d963c.png",
+    "sha256": "2b717f1bcf9257670efff1e7a64d74142a5db11434f644da37670d59cb61f667",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:27:25.702746+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Visual pass: high wide road distance with one ordinary boy runner, no power release or thought bubble, print-free."
+}

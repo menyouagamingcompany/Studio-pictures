@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1349",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1349.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c14819da39a639c3640db80fe00884be28b2292e589db1b40f9daa2d039dc192",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f1d91718-f8da-4262-8d08-8a4e81a668b4",
+  "source_generation_receipt": {
+    "id": "exec-f1d91718-f8da-4262-8d08-8a4e81a668b4",
+    "source": "/workspace/generated_images/exec-f1d91718-f8da-4262-8d08-8a4e81a668b4.png",
+    "sha256": "4e3ba04bacbe2e1c765d21e7ac0aac10fe8a46d4cf72bd7b109b04d3c68a55c3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:25:55.190987+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 43,
+  "verification": "Visual pass: running chest and fist insert, plain shirt keeps seal covered; effort and cord, no aura or print."
+}
