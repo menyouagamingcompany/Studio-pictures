@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1230",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1230.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e5d0c7f76b2f03b1626d97670be21d85cbe2c84a10ef5ebaf0e88615ae999ebe",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b30ceb8c-0260-4f25-af72-52bf8559eeea",
+  "source_generation_receipt": {
+    "id": "exec-b30ceb8c-0260-4f25-af72-52bf8559eeea",
+    "source": "/workspace/generated_images/exec-b30ceb8c-0260-4f25-af72-52bf8559eeea.png",
+    "sha256": "8c67b95d99eb4b4567bbd85082700195389c497f22498ee6ee56036efd46fff4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:10:28.123375+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Visual pass: quiet Sachi reply tight profile, correct costume and light, no print."
+}

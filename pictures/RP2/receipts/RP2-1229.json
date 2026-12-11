@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1229",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1229.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4286cb0bfa1612583b0773a9c8f2ec49d406ee8b0cadfcd81e5329d1141ac43d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4a9f2e72-5f86-44f6-aecd-2557c4ad4733",
+  "source_generation_receipt": {
+    "id": "exec-4a9f2e72-5f86-44f6-aecd-2557c4ad4733",
+    "source": "/workspace/generated_images/exec-4a9f2e72-5f86-44f6-aecd-2557c4ad4733.png",
+    "sha256": "3cdfbbf30cad3064822c580085b9c530cecacbb529ec9a53701d2b8152d3f12c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:09:44.749874+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Visual pass: Kiyo still spotted hands beside cup, no pointing, black sleeves dark obi, no print."
+}

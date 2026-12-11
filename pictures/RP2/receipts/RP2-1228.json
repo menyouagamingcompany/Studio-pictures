@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1228",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1228.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ead83206559b14853ea0b7a098f7c8836bd3db0cb7c928b9f0598c939338df5e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3bd9aad8-e3da-443a-82a1-8ddc1652a550",
+  "source_generation_receipt": {
+    "id": "exec-3bd9aad8-e3da-443a-82a1-8ddc1652a550",
+    "source": "/workspace/generated_images/exec-3bd9aad8-e3da-443a-82a1-8ddc1652a550.png",
+    "sha256": "14bcce05122e8214710fa8223ac3260511ab35ca95e36033dbcdf7ec3dfcc313",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:09:08.612359+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Visual pass: exact shelf lantern insert with bowl cup jar, no text."
+}
