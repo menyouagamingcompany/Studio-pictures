@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0431",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0431.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "2ed08f047ca2be6df633023151c4a592278725c4c8a427c97bda2a2ffb700dea",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1044c01e-18d6-4810-bb09-38f50e1ed415",
+  "source_generation_receipt": {
+    "id": "exec-1044c01e-18d6-4810-bb09-38f50e1ed415",
+    "path": "/workspace/generated_images/exec-1044c01e-18d6-4810-bb09-38f50e1ed415.png",
+    "sha256": "77b284b97ecf7ac3c0d573b379dfca94e96aec03ecdbd0033b047a462629f087"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 102,
+  "verified_utc": "2026-12-11T20:15:31.072390+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Same Kiyo eye-sign doorway, ordinary basket approach observed by two police, empty roofs.",
+    "print_free": true
+  }
+}
