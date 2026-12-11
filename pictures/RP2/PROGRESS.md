@@ -20,3 +20,6 @@ A generation count through RP2-0007: 8 included calls (7 accepted slots, 1 backg
 DONE RP2-0250 base | scope C | receipt receipts/RP2-0250.json | verified JPEG q90 1920x1080 | included ImageGen only
 DONE RP2-0251 base | scope C | receipt receipts/RP2-0251.json | verified JPEG q90 1920x1080 | included ImageGen only
 DONE RP2-0252 base | scope C | receipt receipts/RP2-0252.json | verified JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0126 | scope B | receipt receipts/RP2-0126.json | JPEG q90 1920x1080 verified | included ImageGen generation 8
+DONE RP2-0127 | scope B | receipt receipts/RP2-0127.json | JPEG q90 1920x1080 verified | included ImageGen generation 9
+DONE RP2-0128 | scope B | receipt receipts/RP2-0128.json | JPEG q90 1920x1080 verified | included ImageGen generation 10

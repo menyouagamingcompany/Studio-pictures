@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0128",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0128.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7b9c597cc5882808b87ff1feba9e64eebb3a400452ad2862072567045e7bb83e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3e3ff881-7baa-4ffc-b1b1-a0e84e42e004",
+  "source_generation_receipt": {
+    "id": "exec-3e3ff881-7baa-4ffc-b1b1-a0e84e42e004",
+    "source": "/workspace/generated_images/exec-3e3ff881-7baa-4ffc-b1b1-a0e84e42e004.png",
+    "sha256": "5eb09cb7ba9e17acaf22dff6b339387d3d6c441ebf5f4ded9edce888d2b23e5e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:48:52.571145+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 10,
+  "verification": "Decoded and dimensions verified; visually reviewed: Silent side two-shot Sachi lowers order and regards Rimuru; correct hair/eyes/costumes, no text."
+}

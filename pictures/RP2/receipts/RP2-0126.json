@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0126",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0126.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "20b8bd65fc22795064de762dbe663f59c6e2daa698da584e12d954db48499bf5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3159a8c6-2a9d-4f45-9f42-88e9d3f9b7b3",
+  "source_generation_receipt": {
+    "id": "exec-3159a8c6-2a9d-4f45-9f42-88e9d3f9b7b3",
+    "source": "/workspace/generated_images/exec-3159a8c6-2a9d-4f45-9f42-88e9d3f9b7b3.png",
+    "sha256": "cf8e69340e28a520f7fcb56ae2f0fcb9043c705f086ba2afce58333514d6f582",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:47:14.859349+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 8,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sachi reads order carefully; Rimuru watches; new angle, no cadet and no visible writing."
+}

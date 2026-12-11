@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0127",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0127.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a01ce17c13b85f3429ef324b597f7848feab5c96b3093dea7bf34388b1ba99ff",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-88571fc1-a37d-432d-b8e1-86e6e06f368d",
+  "source_generation_receipt": {
+    "id": "exec-88571fc1-a37d-432d-b8e1-86e6e06f368d",
+    "source": "/workspace/generated_images/exec-88571fc1-a37d-432d-b8e1-86e6e06f368d.png",
+    "sha256": "9c65cb7213af0ed8aeccd2259484b000878656cc3b7b95fbc5bd295208bbae3e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:48:01.593495+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sachi looks over order toward Rimuru; close worried brown eyes, blank paper and no text."
+}
