@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0461",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0461.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0938f055ed90dbb7d8b165f99ffa06914e38692fe7c127f41749e0c52329f981",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a7b078b2-2e51-4475-9b02-be52c9e52ee2",
+  "source_generation_receipt": {
+    "id": "exec-a7b078b2-2e51-4475-9b02-be52c9e52ee2",
+    "source": "/workspace/generated_images/exec-a7b078b2-2e51-4475-9b02-be52c9e52ee2.png",
+    "sha256": "36cdf4562564a5611b87b3f6914a295bf36331ed043214afc23df1c0879575c6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:18:14.145161+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Decoded and dimensions verified; visually reviewed: Exactly one empty blue gold Sage window boy aware blue eyes same contact."
+}
