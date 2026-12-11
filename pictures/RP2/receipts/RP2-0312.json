@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0312",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0312.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "69f88184c4ed48f188f8795750deb6779ae801ef79ede2129827e6dae786adbf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a5cfe283-9ca6-4333-91ed-a5257ee3d938",
+  "source_generation_receipt": {
+    "id": "exec-a5cfe283-9ca6-4333-91ed-a5257ee3d938",
+    "path": "/workspace/generated_images/exec-a5cfe283-9ca6-4333-91ed-a5257ee3d938.png",
+    "sha256": "5c09b0b79d24a8ebd3e546c92b34ef90c31b0b535559522df27316cafa1fcf2f"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 71,
+  "verified_utc": "2026-12-11T17:49:36.445993+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy asks Daisuke at kitchen table; father tea in right hand, three-digit left at edge, Sachi at sink, no goat yet/text.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0311",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0311.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "236e8d35099aedd2f1ea7aa13fb76f8bcaa373c73c255f2facdc3896e6d98788",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3640c664-4f0f-4662-bcdb-0fb7d4b42e42",
+  "source_generation_receipt": {
+    "id": "exec-3640c664-4f0f-4662-bcdb-0fb7d4b42e42",
+    "path": "/workspace/generated_images/exec-3640c664-4f0f-4662-bcdb-0fb7d4b42e42.png",
+    "sha256": "3195ad4c8118d8b5746ebe7cdbd9d68254648f940e8a923f52821bcc81a91e73"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 70,
+  "verified_utc": "2026-12-11T17:49:36.193279+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Close insert of boy normal five-finger hands awkwardly arranging seal, no extra digits/text.",
+    "print_free": true
+  }
+}

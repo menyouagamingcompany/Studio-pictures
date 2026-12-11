@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0310",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0310.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "0496ff10da778b217ad0593db63cb68fa8c0c42c250dfae52021e0e458bd7f1a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3f27f8b1-adeb-4119-827d-46f2970fbf2b",
+  "source_generation_receipt": {
+    "id": "exec-3f27f8b1-adeb-4119-827d-46f2970fbf2b",
+    "path": "/workspace/generated_images/exec-3f27f8b1-adeb-4119-827d-46f2970fbf2b.png",
+    "sha256": "a37150bf5fa1d1282d0cf7ed8ca03342aa2ab0b0f87590e82671d6ef7150ce64"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 69,
+  "verified_utc": "2026-12-11T17:49:35.870050+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Present boy attempts seal awkwardly at kitchen low table, blue eyes, no result or smoke, no text.",
+    "print_free": true
+  }
+}
