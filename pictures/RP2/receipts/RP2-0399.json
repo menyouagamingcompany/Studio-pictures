@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0399",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0399.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "7eb981ee20a4c7dcc7f168f5374029fc5d36f84c4ce7087db2e5d89ba3f7f8a3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5fb29ea1-1cf1-44fc-abdd-4a7b08250f13",
+  "source_generation_receipt": {
+    "id": "exec-5fb29ea1-1cf1-44fc-abdd-4a7b08250f13",
+    "path": "/workspace/generated_images/exec-5fb29ea1-1cf1-44fc-abdd-4a7b08250f13.png",
+    "sha256": "23d9feb7372d95c5f895541366adba03c2cba5f86cb042e68b1b26c7cb04ed99"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 62,
+  "verified_utc": "2026-12-11T19:41:45.557519+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Later midwinter suppression completed; both eyes blue, dry collar, no distraction yet.",
+    "print_free": true
+  }
+}

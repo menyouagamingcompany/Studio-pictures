@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0400",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0400.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "9c03d2ae5a570bcbec2ee9c805022e26572b1100da9b7283a9e6e7323270cec8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-25fa9b51-2b97-4847-a648-c5ec9f412b45",
+  "source_generation_receipt": {
+    "id": "exec-25fa9b51-2b97-4847-a648-c5ec9f412b45",
+    "path": "/workspace/generated_images/exec-25fa9b51-2b97-4847-a648-c5ec9f412b45.png",
+    "sha256": "04047ad64e1ea5a50ae34332cd9286842fbe92083ac7f98ca041f776f0b7fc66"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 63,
+  "verified_utc": "2026-12-11T19:42:31.287207+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo dry criticism before distractions, approved day face.",
+    "print_free": true
+  }
+}

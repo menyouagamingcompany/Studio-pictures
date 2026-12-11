@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0398",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0398.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "83935be7da20340b442d4439c6fb1a148d5d0f9ba7cf6878adcb81302fabeb2e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-13af5a36-402d-49dc-9539-cdfaaa1a9db3",
+  "source_generation_receipt": {
+    "id": "exec-13af5a36-402d-49dc-9539-cdfaaa1a9db3",
+    "path": "/workspace/generated_images/exec-13af5a36-402d-49dc-9539-cdfaaa1a9db3.png",
+    "sha256": "0d65e9482d6f043e545a161e41721f9d24f104464666a44a58b1533ae66212fd"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 61,
+  "verified_utc": "2026-12-11T19:40:46.013318+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Road-facing front bench routine, boy returns with basket; quiet father presence.",
+    "print_free": true
+  }
+}
