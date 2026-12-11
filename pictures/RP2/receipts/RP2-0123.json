@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0123",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0123.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e389261d619c03aeaa4332762c01c37e2c68c5ca1c7faa1210f36365d26d24c0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-22791209-8879-4c23-b735-770a45220cc1",
+  "source_generation_receipt": {
+    "id": "exec-22791209-8879-4c23-b735-770a45220cc1",
+    "source": "/workspace/generated_images/exec-22791209-8879-4c23-b735-770a45220cc1.png",
+    "sha256": "cb9d8206931f0d80eae76164a24bb25cc16b62da426ae27531699ca511a01e8e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:44:52.560736+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Decoded and dimensions verified; visually reviewed: Cadet speaking and gesturing toward road about delivery; reverse angle with same stall/cast and blank order."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0125",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0125.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "24ed90206c998ef3a2333d9c84755d0548417d875c0c4f42b2d53c98021e0b75",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-749d161e-1616-4a17-9262-1f357f4c40da",
+  "source_generation_receipt": {
+    "id": "exec-749d161e-1616-4a17-9262-1f357f4c40da",
+    "source": "/workspace/generated_images/exec-749d161e-1616-4a17-9262-1f357f4c40da.png",
+    "sha256": "344d81c5cc5ff55468bb853759e79a73699c0831136eabf560fb87ed88435477",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:46:17.565356+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Decoded and dimensions verified; visually reviewed: Cadet indicates Rimuru while speaking; Sachi holding blank order, same morning stall and print-free output."
+}

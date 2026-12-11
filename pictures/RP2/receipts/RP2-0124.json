@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0124",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0124.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ca548db50c81997ae14160bddf2c73757e66d892cc4c7586599d495bf6c1badd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1f5c02ad-b194-4676-9426-6e2f5d5fd0fe",
+  "source_generation_receipt": {
+    "id": "exec-1f5c02ad-b194-4676-9426-6e2f5d5fd0fe",
+    "source": "/workspace/generated_images/exec-1f5c02ad-b194-4676-9426-6e2f5d5fd0fe.png",
+    "sha256": "208f8fd3e78af6118f6ec1d402d938ce30bf0379f59c6f98b86c0bb4e3aba87b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T16:45:24.213304+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 6,
+  "verification": "Decoded and dimensions verified; visually reviewed: Bored cadet looking down toward Rimuru, low subjective angle; print-free."
+}
