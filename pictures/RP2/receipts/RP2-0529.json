@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0529",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0529.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f531280ea0b11738b35e15cea77792ddd2521b1c0bf8475ac55a891c55a57ebc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d5bfe5c8-0538-4c09-a0f6-18c9fa00638f",
+  "source_generation_receipt": {
+    "id": "exec-d5bfe5c8-0538-4c09-a0f6-18c9fa00638f",
+    "source": "/workspace/generated_images/exec-d5bfe5c8-0538-4c09-a0f6-18c9fa00638f.png",
+    "sha256": "f23660c957124f0d5004bec37ea36c2e2fcec34e0032c865d967de406386c847",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:26:12.933393+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 119,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy says should stop coming eyes normal table between characters; carving briefly exposed note."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0531",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0531.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b2c63a9b5b308274f00d7f219531b745e59d3980372c661b74911cd2d6896faf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-46669354-befe-4101-9098-10852c2e7752",
+  "source_generation_receipt": {
+    "id": "exec-46669354-befe-4101-9098-10852c2e7752",
+    "source": "/workspace/generated_images/exec-46669354-befe-4101-9098-10852c2e7752.png",
+    "sha256": "b469b4265c21208a429cefab5992b6f1fe5478875698ed3ff9d663f57f4adda0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:26:13.388995+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 121,
+  "verification": "Decoded and dimensions verified; visually reviewed: Silent held look wide same room table candle cup scissors no reveal."
+}

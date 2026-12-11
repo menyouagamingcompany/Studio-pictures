@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0530",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0530.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d55c793b46cfe9b1e8e3417648cb36de0972b6bde618ca7557c07ebfaf12c734",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9b4e6b49-dd0e-4fd6-8d86-32402aa4c837",
+  "source_generation_receipt": {
+    "id": "exec-9b4e6b49-dd0e-4fd6-8d86-32402aa4c837",
+    "source": "/workspace/generated_images/exec-9b4e6b49-dd0e-4fd6-8d86-32402aa4c837.png",
+    "sha256": "a58072ec0cb5bff1b467b66fea179b7927a8f4c14f0a2036f60633756916de4e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:26:13.169099+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 120,
+  "verification": "Decoded and dimensions verified; visually reviewed: Plain yes Kiyo day no smile normal eyes."
+}
