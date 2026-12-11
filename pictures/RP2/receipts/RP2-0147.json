@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0147",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0147.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bcb34d7faed0970756be770a1da9ad2ae8aa510d1b971f65db0766b9a043741c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a1084260-c80f-409c-982e-a46f583a4c0a",
+  "source_generation_receipt": {
+    "id": "exec-a1084260-c80f-409c-982e-a46f583a4c0a",
+    "source": "/workspace/generated_images/exec-a1084260-c80f-409c-982e-a46f583a4c0a.png",
+    "sha256": "f112b8bc1c0d326abb53f3052cf9faea01fe10e0d6484c7dec343b8773f119a5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:09:11.908021+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer speaking Akiyama approval, matching face/order/ledger no text."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0149",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0149.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ce6f8b15039a053c7ef0bacee7d6e73159634b418e02a006b41ae1c37e33a997",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ac85d6ec-d1bd-434b-9f6f-be62eaf43ca6",
+  "source_generation_receipt": {
+    "id": "exec-ac85d6ec-d1bd-434b-9f6f-be62eaf43ca6",
+    "source": "/workspace/generated_images/exec-ac85d6ec-d1bd-434b-9f6f-be62eaf43ca6.png",
+    "sha256": "e22c61a0390af0b042d14a159856512501360b20dd6eabf1e8f417388ad774e5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:11:17.337082+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 33,
+  "verification": "Decoded and dimensions verified; visually reviewed: SAGE empty pale blue gold window, right-eye warmth hint both irises blue, same boy basket and no text."
+}

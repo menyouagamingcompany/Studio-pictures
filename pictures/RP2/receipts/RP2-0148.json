@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0148",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0148.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0b5a3fe126a61d5963ce271879e5e4d15863b39cd78c54a857d484e6d0951ce8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-230257ab-a2a8-40b6-bb64-c9960321a513",
+  "source_generation_receipt": {
+    "id": "exec-230257ab-a2a8-40b6-bb64-c9960321a513",
+    "source": "/workspace/generated_images/exec-230257ab-a2a8-40b6-bb64-c9960321a513.png",
+    "sha256": "d04f6fc3a99b6430fe679af9b3f9aa2e38b595247cc60182fa9e6a0e72828a8f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:10:40.622569+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer directs along road. Pendant corrected concealed, original generation 31 exec-d675a895-b6a3-4dc2-87c7-75452eb710a7; correction generation 32 counted. Print-free."
+}
