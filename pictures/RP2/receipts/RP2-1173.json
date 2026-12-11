@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1173",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1173.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e1f3839e42cca234d2694182a24afd90bbf3c25b5402c639c473e5924296517f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-08781615-7ab8-4126-a5d3-a6513ea2b794",
+  "source_generation_receipt": {
+    "id": "exec-08781615-7ab8-4126-a5d3-a6513ea2b794",
+    "source": "/workspace/generated_images/exec-08781615-7ab8-4126-a5d3-a6513ea2b794.png",
+    "sha256": "775e2580b2bbf17c66dcbee23d6207fe474999de899e91c76a2aa3ed3985dd04",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:48:11.976870+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 66,
+  "verification": "Visual pass: Kiyo boy and bundle under empty gate looking uphill, approved dusk gate ledger blank, no print."
+}

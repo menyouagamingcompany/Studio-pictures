@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1174",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1174.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "887433639c895ddd695daedef2e87b991a0310201448fdcc8385ec209bcfd1be",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-88e1cf32-dfd7-4cc1-b975-fadb8a29ba2a",
+  "source_generation_receipt": {
+    "id": "exec-88e1cf32-dfd7-4cc1-b975-fadb8a29ba2a",
+    "source": "/workspace/generated_images/exec-88e1cf32-dfd7-4cc1-b975-fadb8a29ba2a.png",
+    "sha256": "05dc4b3a456d9ae302506e9f7c1889f462ce9881119c6288b3c7ec3870197cd1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:48:12.265902+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 67,
+  "verification": "Visual pass: Kiyo stops and looks back uphill under gate, final identity shawl and bundle continuation, no print."
+}

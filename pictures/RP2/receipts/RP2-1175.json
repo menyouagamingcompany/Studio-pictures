@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1175",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1175.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ebe332cebd976f19a0a9b5c7e925f9e21483e0eed084007a725645163546f599",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-28c41a2d-ad89-4a4a-a121-12d408f89789",
+  "source_generation_receipt": {
+    "id": "exec-28c41a2d-ad89-4a4a-a121-12d408f89789",
+    "source": "/workspace/generated_images/exec-28c41a2d-ad89-4a4a-a121-12d408f89789.png",
+    "sha256": "af3214daa23b64aea6b885ace05f13afa77c683f73889f353ba4d6b90de6ed1b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:48:46.389273+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 68,
+  "verification": "Visual pass: lamps paper windows shrine steps uphill cutaway, intact district dusk, no print."
+}
