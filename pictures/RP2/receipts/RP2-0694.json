@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0694",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0694.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "75f850997c4ce8d0dd94ecdb1b7187df9e283fc22eff971c520f55cfa9d9af83",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6e3fdadc-23ef-4173-a2c2-8fb5394a8e24",
+  "source_generation_receipt": {
+    "id": "exec-6e3fdadc-23ef-4173-a2c2-8fb5394a8e24",
+    "source": "/workspace/generated_images/exec-6e3fdadc-23ef-4173-a2c2-8fb5394a8e24.png",
+    "sha256": "2573a0b777f25ecbf12b43900907fc7ade4744a4c87148782dce55c3cc166942",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:07:18.399754+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 57,
+  "verification": "Visually reviewed: present Kiyo old spotted hands folded absolutely still on tabletop, no thread or order."
+}

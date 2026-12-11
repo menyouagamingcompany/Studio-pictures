@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0696",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0696.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f3d6538baa1a825e81776f857fe7e4dc0a07fdcb1c9f512f00e99f02de747b0a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1d62b007-658f-4b8c-b127-5d81c512cbcf",
+  "source_generation_receipt": {
+    "id": "exec-1d62b007-658f-4b8c-b127-5d81c512cbcf",
+    "source": "/workspace/generated_images/exec-1d62b007-658f-4b8c-b127-5d81c512cbcf.png",
+    "sha256": "466497955c1cca9216b906d4038f4f39fc60d65b3276664c31d4c338aa767e38",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:08:52.203676+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 59,
+  "verification": "Visually reviewed: boy quietly absorbs mothers reason, both blue eyes, no premature death image or print."
+}

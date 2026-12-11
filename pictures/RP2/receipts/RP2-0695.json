@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0695",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0695.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0a6b6118ffed5564a5920732f0cfb124d26da8bac7740e3054c84a0ea574e338",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-56eb6553-7732-47b3-9c6c-0bc7df12deab",
+  "source_generation_receipt": {
+    "id": "exec-56eb6553-7732-47b3-9c6c-0bc7df12deab",
+    "source": "/workspace/generated_images/exec-56eb6553-7732-47b3-9c6c-0bc7df12deab.png",
+    "sha256": "ebceba4c198937b8b33313c3b5cf0977a8306613bb8819c23a25c8151f061b68",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:08:03.434189+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Visually reviewed: present warning recollected verbally, hands stay folded, no invented outcome or print."
+}
