@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0212",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0212_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "43123d6bd322b4153c794cfbd9312558e3414d3e089b3502e505cea8d64d2916",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-02d73e62-0666-44ad-a5f3-e6c874bd1e53",
+  "source_generation_receipt": {
+    "id": "exec-02d73e62-0666-44ad-a5f3-e6c874bd1e53",
+    "source": "/workspace/generated_images/exec-02d73e62-0666-44ad-a5f3-e6c874bd1e53.png",
+    "sha256": "2c8a919165f6bac7c226e5ab00b771e2da308bccec651b284e8fc506541c25d6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:07:32.217874+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 104,
+  "verification": "Decoded and dimensions verified; visually reviewed: Motion cel2 stretched suspended flame thin blue coat outline appears, anchored anatomy costume hands table wax background verified."
+}

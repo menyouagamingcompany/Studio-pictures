@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0210",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0210.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "74872f294a41cb29fcd7f4ffb1f8b3384239ead6b979689484d702f907ca2d7b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-557b745e-7228-42ef-8dbd-ba273590542c",
+  "source_generation_receipt": {
+    "id": "exec-557b745e-7228-42ef-8dbd-ba273590542c",
+    "source": "/workspace/generated_images/exec-557b745e-7228-42ef-8dbd-ba273590542c.png",
+    "sha256": "715a9f590d34c7484931ad47c90ac81806f82f9d870744cccdc7b31a4237b586",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:04:19.396585+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 100,
+  "verification": "Decoded and dimensions verified; visually reviewed: Heat rising right eye preactivation blue irises hand on correct cedar bird, present room no text."
+}

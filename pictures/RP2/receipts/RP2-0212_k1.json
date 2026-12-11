@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0212",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0212_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "efdcbce0bec320ce4b3e25bf866fb4e5da1c6fab12d384c9ee0e7948c91cddef",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ca74ad47-f70a-468f-a349-9cc3130f3709",
+  "source_generation_receipt": {
+    "id": "exec-ca74ad47-f70a-468f-a349-9cc3130f3709",
+    "source": "/workspace/generated_images/exec-ca74ad47-f70a-468f-a349-9cc3130f3709.png",
+    "sha256": "6af846f4976cc2967ec63e0a1e5fbc646b1572ab59b9593fed279fd7839b8d24",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:06:36.195499+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 103,
+  "verification": "Decoded and dimensions verified; visually reviewed: Motion cel1 normal short candle no aura, same anchored camera Kiyo anatomy hands costume scale table jar positions."
+}

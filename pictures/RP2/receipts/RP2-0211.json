@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0211",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0211.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b4483683a48d57aef8b6ee6bac2975c9da255e4b67e8bbdfd318db2eafa2da92",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-58bc58c8-e662-4df3-8850-1c5bb1066062",
+  "source_generation_receipt": {
+    "id": "exec-58bc58c8-e662-4df3-8850-1c5bb1066062",
+    "source": "/workspace/generated_images/exec-58bc58c8-e662-4df3-8850-1c5bb1066062.png",
+    "sha256": "3d698e3f9a9b8ba278bb2c89c6c2aa6e2f73705e4e05dc3491fbdefca438220e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:05:12.542156+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 101,
+  "verification": "Decoded and dimensions verified; visually reviewed: SAGE surge empty pane right warmth transitioning rim left blue, hand on wooden bird same interior no text."
+}

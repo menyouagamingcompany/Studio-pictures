@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0212",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0212.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f53df7b25f38b0118025b22a1330ca5bbc0450897ddd4092ef0513298ee86db7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-eb59f5e7-ae0b-4dbd-bf0a-4e96142beaa3",
+  "source_generation_receipt": {
+    "id": "exec-eb59f5e7-ae0b-4dbd-bf0a-4e96142beaa3",
+    "source": "/workspace/generated_images/exec-eb59f5e7-ae0b-4dbd-bf0a-4e96142beaa3.png",
+    "sha256": "1055aecf62929f4cdebeea5eeadfc7c8ad83ebb622ef3cc40b40c7ae23259c2c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:06:02.355617+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 102,
+  "verification": "Decoded and dimensions verified; visually reviewed: Motion row base suspended elongated candle faint blue Kiyo outline, fixed table/jars/pose no text."
+}
