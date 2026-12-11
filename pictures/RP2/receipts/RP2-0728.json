@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0728",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0728.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "50c03662f82b5d15d2e74d62e53e74f8d2a3a92ab0b8751416c7653c7c1dbf0d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-21a59e8f-3022-4e93-9c0b-9ce3cec32676",
+  "source_generation_receipt": {
+    "id": "exec-21a59e8f-3022-4e93-9c0b-9ce3cec32676",
+    "source": "/workspace/generated_images/exec-21a59e8f-3022-4e93-9c0b-9ce3cec32676.png",
+    "sha256": "1b451a033c09f35daeb81dd2c2d1ac96949190167c534876e1149a27f2fe816d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:34:32.308531+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 91,
+  "verification": "Visually reviewed: both boy eyelids closed, Kiyo standing one supporting hand, single candle no figures yet."
+}

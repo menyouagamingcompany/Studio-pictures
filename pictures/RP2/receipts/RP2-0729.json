@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0729",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0729.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "81e52ad32dfcde43dd2f32563ec9455f94937a07415b7f3b60d06de8790782bc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-105260f0-c903-4247-a799-142b67dbf55e",
+  "source_generation_receipt": {
+    "id": "exec-105260f0-c903-4247-a799-142b67dbf55e",
+    "source": "/workspace/generated_images/exec-105260f0-c903-4247-a799-142b67dbf55e.png",
+    "sha256": "f4a7a13755eb19e50c27d396568f5bdad7646961a5825137c89155dfe6cbf059",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:35:26.471006+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 92,
+  "verification": "Visually reviewed: standing Kiyo instruction with supporting hand, boy eyes shut, no outdoor figures yet."
+}
