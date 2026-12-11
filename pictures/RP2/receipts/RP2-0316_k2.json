@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0316",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0316_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "afa15dc1a0743b3edfcb0649a4314a5b9145229c2ec73a9979c7c2912e7f43e4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-83b02ef7-d66f-4a8e-8521-9245ca1d129e",
+  "source_generation_receipt": {
+    "id": "exec-83b02ef7-d66f-4a8e-8521-9245ca1d129e",
+    "path": "/workspace/generated_images/exec-83b02ef7-d66f-4a8e-8521-9245ca1d129e.png",
+    "sha256": "eba554ee5fc1a205e4608c5ff55043afb15d8c164e27508e8b4d8650e3b11f37"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 81,
+  "verified_utc": "2026-12-11T18:00:39.238872+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Smoke gone revealing same dignified goat, folded limbs/cushion/table/tea/background anchored.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0316_k1",
+  "motion_continuity_verified": true
+}

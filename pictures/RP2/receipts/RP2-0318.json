@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0318",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0318.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "63f585d7f2f05eebb5f2a53990f78ae37cbec1bd974faa673cb030b472de73b3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-18d72cb3-c39f-4a61-aee2-5a04a63c3b32",
+  "source_generation_receipt": {
+    "id": "exec-18d72cb3-c39f-4a61-aee2-5a04a63c3b32",
+    "path": "/workspace/generated_images/exec-18d72cb3-c39f-4a61-aee2-5a04a63c3b32.png",
+    "sha256": "dc6ca4ef172c633b4cb251e9690aed9a7617f53dcb3edcbd76e879c91fb0a6b7"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 83,
+  "verified_utc": "2026-12-11T18:00:39.757100+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy in dark attached workshop threshold views into existing warm kitchen; no relocated demonstration; blue eyes before activation cue; no text.",
+    "print_free": true
+  }
+}

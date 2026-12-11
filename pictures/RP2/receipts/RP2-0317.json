@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0317",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0317.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "285e81510ff75959fad1c16f452b633b512410e6c91f3b4e5a1a71e4a81f2258",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3db11d1b-188d-48e1-8e76-e517ab994743",
+  "source_generation_receipt": {
+    "id": "exec-3db11d1b-188d-48e1-8e76-e517ab994743",
+    "path": "/workspace/generated_images/exec-3db11d1b-188d-48e1-8e76-e517ab994743.png",
+    "sha256": "afbdcec5734b1e69e14d472702835e2b24db3e04970393cc1766432642aa9ac6"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 82,
+  "verified_utc": "2026-12-11T18:00:39.498181+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Present Sachi laughs into green sleeve at sink, goat at frame edge, no baby or human Daisuke/text.",
+    "print_free": true
+  }
+}

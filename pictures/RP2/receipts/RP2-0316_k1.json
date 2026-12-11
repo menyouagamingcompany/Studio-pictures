@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0316",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0316_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "4ea7e9e4a238d7e352d11535e24c9aa91fca7229d908c4962ac2fe64e74d3927",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a6a3475e-d92e-48cd-bf61-462f35389cfd",
+  "source_generation_receipt": {
+    "id": "exec-a6a3475e-d92e-48cd-bf61-462f35389cfd",
+    "path": "/workspace/generated_images/exec-a6a3475e-d92e-48cd-bf61-462f35389cfd.png",
+    "sha256": "79be96bbe26bb57ec4c81068acdf5a8f28410e82359417ccb453e7b61cc1bddc"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 80,
+  "verified_utc": "2026-12-11T18:00:38.910153+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Smoke clearing over same goat at same scale and camera/background, continuity verified.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0316",
+  "motion_continuity_verified": true
+}

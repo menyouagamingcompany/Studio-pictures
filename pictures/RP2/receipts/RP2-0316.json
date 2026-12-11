@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0316",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0316.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "9e746dbcc451236550d3030227ad754a8c4b979d8d26b752bf855190bc6c8693",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3d3e6794-cf59-4185-a823-5b92015ab2b6",
+  "source_generation_receipt": {
+    "id": "exec-3d3e6794-cf59-4185-a823-5b92015ab2b6",
+    "path": "/workspace/generated_images/exec-3d3e6794-cf59-4185-a823-5b92015ab2b6.png",
+    "sha256": "be8bbc1fc86c887640a071c44531d694c1b1ee25eae47a69b6608fff21f6fbb8"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 79,
+  "verified_utc": "2026-12-11T18:00:38.623836+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Dignified grey-white goat replaces Daisuke at same kitchen table, props/camera fixed, no human remains, no text.",
+    "print_free": true
+  }
+}
