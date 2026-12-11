@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1371",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1371.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "50a5139dcd639d5c04bdfa189e5b73e8553ee06a75d2ca9f5a1ef5cdaf3246f2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9df374ed-557e-47fd-bd23-555395ff19fb",
+  "source_generation_receipt": {
+    "id": "exec-9df374ed-557e-47fd-bd23-555395ff19fb",
+    "source": "/workspace/generated_images/exec-9df374ed-557e-47fd-bd23-555395ff19fb.png",
+    "sha256": "995b63a54d2d04d9be728018b0f0108cef98e8133f309298008f007ac2b1b890",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:42:15.892048+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 66,
+  "verification": "Visual pass: localized smoke starts only at cue around boy lower body; fixed shadow wall and costume held, no cat yet, no print."
+}

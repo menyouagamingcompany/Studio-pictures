@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1371",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1371_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2469f5edc1d5d2f3858f420e9ae816e12605f4d2dd1e6b62158acaaa74435d22",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ff330467-6e72-41bb-a5c1-8bedf03c139d",
+  "source_generation_receipt": {
+    "id": "exec-ff330467-6e72-41bb-a5c1-8bedf03c139d",
+    "source": "/workspace/generated_images/exec-ff330467-6e72-41bb-a5c1-8bedf03c139d.png",
+    "sha256": "731b26aadbef80895f78a759f897531dd9c9c7717ce3712490bfb20d67012d2d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:42:46.125238+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 67,
+  "verification": "Visual pass: final third seal in same camera wall and costume, minimal ankle smoke, no cat or print."
+}

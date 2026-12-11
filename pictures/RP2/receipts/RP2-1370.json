@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1370",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1370.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0d191472c37b893e39ad1054178333ce03965077ecd4588c4bd8c14ca9516934",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-52cb6595-dd4c-435f-98f6-aef09ba5e5fa",
+  "source_generation_receipt": {
+    "id": "exec-52cb6595-dd4c-435f-98f6-aef09ba5e5fa",
+    "source": "/workspace/generated_images/exec-52cb6595-dd4c-435f-98f6-aef09ba5e5fa.png",
+    "sha256": "9e72557eb04e9bec8fefdd48e85c4514f5e0e7ff59a7b067fd5cd53d2ca8dece",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:41:46.175163+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Visual pass: slow deliberate hands in shadow, focused child blue eye white hair grey pajamas, no premature smoke or print."
+}

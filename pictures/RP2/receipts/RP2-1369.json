@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1369",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1369.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b93c567e339f7fef3fa12b7634e89fbbb3c5d94c72861dc3880ac709016a6fe7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4e61f55f-45db-43ad-bd7c-482cd09a3f9d",
+  "source_generation_receipt": {
+    "id": "exec-4e61f55f-45db-43ad-bd7c-482cd09a3f9d",
+    "source": "/workspace/generated_images/exec-4e61f55f-45db-43ad-bd7c-482cd09a3f9d.png",
+    "sha256": "3143432a70210aeb89088400ae90ee21dde5c52409e6374cf0bdd3361c35dcd0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:41:14.246419+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 64,
+  "verification": "Visual pass: two child hands deliberate seal in house shadow blue eyes grey pajamas, no smoke or print."
+}

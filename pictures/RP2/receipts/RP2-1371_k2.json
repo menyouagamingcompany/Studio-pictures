@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1371",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1371_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b4d3779db867ec4f5f9cc172d47c701c32f960a70623443a2e05ba49d071bde0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f62cab6f-a226-47a0-80ce-aea4b6bc7901",
+  "source_generation_receipt": {
+    "id": "exec-f62cab6f-a226-47a0-80ce-aea4b6bc7901",
+    "source": "/workspace/generated_images/exec-f62cab6f-a226-47a0-80ce-aea4b6bc7901.png",
+    "sha256": "4ee40e8b8482701adcdbe6f14cbdb569f31e96b12a6f169ea7c2582068a0ebff",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:43:13.787913+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 68,
+  "verification": "Visual pass: localized opaque transformation smoke at held boy position, camera background lighting fixed, no premature cat or print."
+}
