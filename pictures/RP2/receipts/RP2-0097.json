@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0097",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0097.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "056eb06a77f0a0a4404983c2150898ba8bf1fa8aba95625115792f4645949871",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3dc968c3-beb1-4b09-ae82-507023b5f409",
+  "source": "/workspace/generated_images/exec-3dc968c3-beb1-4b09-ae82-507023b5f409.png",
+  "source_sha256": "e118bcd2f534de3716cd75276cfc8179e82fdfe03a5afdb25c47c4308dc45d7c",
+  "saved_utc": "2026-12-11T18:34:40.172945+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Four-year-old memory response at counter no supernatural activation Kiyo cropped.",
+  "paid_fallback": false
+}
