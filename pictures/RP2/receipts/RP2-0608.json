@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0608",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0608.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "792f2b83fcfeda8255b15913f8921c847a64c447b9d5e2b91ca2b923b32d08ac",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fa76606f-3e7a-4b4e-80c9-c25e8706f4dc",
+  "source_generation_receipt": {
+    "id": "exec-fa76606f-3e7a-4b4e-80c9-c25e8706f4dc",
+    "source": "/workspace/generated_images/exec-fa76606f-3e7a-4b4e-80c9-c25e8706f4dc.png",
+    "sha256": "c25b5116c2553cc7e4c0cebabcf7da5102ae62e44e6ef7c9626e8264fbcfad53",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:27:51.059084+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 89,
+  "verification": "Decoded and dimensions verified; visually reviewed: Visitor looks past working Daisuke toward boy at back."
+}

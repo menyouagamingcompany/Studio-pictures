@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0607",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0607.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8091cf53e42418473321478f279b1aee227d58661d0957b6e830a0c2358e919d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d0815308-b54a-41d2-b929-907d122fa5d3",
+  "source_generation_receipt": {
+    "id": "exec-d0815308-b54a-41d2-b929-907d122fa5d3",
+    "source": "/workspace/generated_images/exec-d0815308-b54a-41d2-b929-907d122fa5d3.png",
+    "sha256": "f36ee6283e6ed04de895a718f0ae903499750a580937720d6d5460cef6db3598",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:27:50.624429+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 88,
+  "verification": "Decoded and dimensions verified; visually reviewed: Present Rimuru remains uninjured and composed while sanding."
+}
