@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0291",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0291.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "9ea4bc985dd57d1cd195f1ea08a295cc019343aaad1e342aaf75b4007fb056cd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3e55b12f-c1f6-4b82-b462-1151a39e455f",
+  "source_generation_receipt": {
+    "id": "exec-3e55b12f-c1f6-4b82-b462-1151a39e455f",
+    "path": "/workspace/generated_images/exec-3e55b12f-c1f6-4b82-b462-1151a39e455f.png",
+    "sha256": "804b98dd485e34a65f7be0a2aa94348298429d71071faa8e2880cd3713e34814"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 50,
+  "verified_utc": "2026-12-11T17:27:53.080410+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Ledger reflection insert at night, small hands on worn blank page, white-haired child and room reference; no text.",
+    "print_free": true
+  }
+}

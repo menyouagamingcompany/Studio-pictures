@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0290",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0290.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "ab7289920c2eb8d6a62346d83b5b4a0a47e2f2dad0aa0c618c7391ee33b78a36",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-944d7f1c-4193-4961-9b26-f9f976328f1b",
+  "source_generation_receipt": {
+    "id": "exec-944d7f1c-4193-4961-9b26-f9f976328f1b",
+    "path": "/workspace/generated_images/exec-944d7f1c-4193-4961-9b26-f9f976328f1b.png",
+    "sha256": "e58328dc0e28548777fb840e566863f2d6399f5962a4e43c5b29ddef21ee7591"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 49,
+  "verified_utc": "2026-12-11T17:27:52.841774+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy walks south along district road at dusk carrying empty basket, shrine behind, both eyes blue; no text.",
+    "print_free": true
+  }
+}
