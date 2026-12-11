@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0627",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0627.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5e50508530479bf9ff734ca0cbd8862fc271d0dfec27612354ee91aec147b353",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d7070344-10e3-40df-a085-6ea726979563",
+  "source_generation_receipt": {
+    "id": "exec-d7070344-10e3-40df-a085-6ea726979563",
+    "source": "/workspace/generated_images/exec-d7070344-10e3-40df-a085-6ea726979563.png",
+    "sha256": "a8bf66ff6916ffb0b4af15bdc3851c47d8220ad55b9067a853a9493b2355558d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:53:52.204114+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 108,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke resumes planing before visitor leaves."
+}

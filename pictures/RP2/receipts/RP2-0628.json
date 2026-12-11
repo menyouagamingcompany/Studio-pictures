@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0628",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0628.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "52beb53c4cce08cde1cb30edd41f345e361eda4600eacc0a5f4a23cd2b640988",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fbb6ce72-48e0-4bf7-bf6b-4138ae7d6c97",
+  "source_generation_receipt": {
+    "id": "exec-fbb6ce72-48e0-4bf7-bf6b-4138ae7d6c97",
+    "source": "/workspace/generated_images/exec-fbb6ce72-48e0-4bf7-bf6b-4138ae7d6c97.png",
+    "sha256": "b13b9e91e8268306303d49f93841c9448c180de8a9b1febca01aab32e33b47a8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:53:52.602524+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 109,
+  "verification": "Decoded and dimensions verified; visually reviewed: Visitor leaves while Daisuke keeps working."
+}
