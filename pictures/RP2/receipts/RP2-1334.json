@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1334",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1334.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6cc4896e5e4a4ef004e119fc5419056e7f3cf539216eebfbfcee90aa07428e70",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-986e2c78-2f6f-48e6-910c-b90fc3965698",
+  "source_generation_receipt": {
+    "id": "exec-986e2c78-2f6f-48e6-910c-b90fc3965698",
+    "source": "/workspace/generated_images/exec-986e2c78-2f6f-48e6-910c-b90fc3965698.png",
+    "sha256": "cc1cc66f86f636a2e1965a363103cd660ab9872863744d82bc50384bae5580b0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:09:54.426257+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Visual pass: Daisuke asleep in chair key in right fist, left hand hidden; Sachi asleep under shawl; anchored kitchen, no print."
+}

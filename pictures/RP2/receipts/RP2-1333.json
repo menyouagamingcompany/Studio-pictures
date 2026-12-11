@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1333",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1333.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f7a4ffe866a523681616a3c702147c0ec2868948ad657b9ee5fd48602d8792ba",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2e720b8e-6942-4ba3-8ed6-db6022648d44",
+  "source_generation_receipt": {
+    "id": "exec-2e720b8e-6942-4ba3-8ed6-db6022648d44",
+    "source": "/workspace/generated_images/exec-2e720b8e-6942-4ba3-8ed6-db6022648d44.png",
+    "sha256": "a202739ee1f4e0d7db76ac0ed5ce20db941498576b33f6451c74279af7b3a7c7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:09:06.725604+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 20,
+  "verification": "Visual pass: approved Sachi asleep at low table under grey shawl, lamp and kitchen layout held, no text."
+}

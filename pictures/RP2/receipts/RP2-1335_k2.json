@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1335",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1335_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c339e3a5607429ea109c28ac9c5d3c1ecf04ccd88ebe2d807e897bfb551bf1f9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2ae87258-683e-4e9b-9192-c5ce9f7a638a",
+  "source_generation_receipt": {
+    "id": "exec-2ae87258-683e-4e9b-9192-c5ce9f7a638a",
+    "source": "/workspace/generated_images/exec-2ae87258-683e-4e9b-9192-c5ce9f7a638a.png",
+    "sha256": "081ced3c0cad061fd9a4f0d7c371abdc111fa810d176bc7db03fb60ad1ed83d3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:12:08.472466+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Visual pass: anchored shake cel, boy pulls shoulder cloth, father head bobs eyes closed, key retained, Sachi and camera held; no print."
+}

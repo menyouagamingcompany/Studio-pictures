@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1335",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1335.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "11385c94edc4b208d8d6677c09723f82324db290abd5280b66cc7049379f4603",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ab9d1b1e-472f-409d-ad3b-6c60f637dd33",
+  "source_generation_receipt": {
+    "id": "exec-ab9d1b1e-472f-409d-ad3b-6c60f637dd33",
+    "source": "/workspace/generated_images/exec-ab9d1b1e-472f-409d-ad3b-6c60f637dd33.png",
+    "sha256": "036b7bcecb90a3a35161c90f7779fd4e3442e019748719a300b4f99ec4db0a56",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:10:41.421626+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Visual pass: fixed kitchen camera, boy reaches toward sleeping Daisuke shoulder; right key fist left hand hidden, Sachi remains asleep; no print."
+}

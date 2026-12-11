@@ -1089,3 +1089,8 @@ DONE RP2-1134 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-1135 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 25
 
 DONE RP2-1136 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 26
+DONE RP2-1333 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1333.json | included ImageGen generation 20
+DONE RP2-1334 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1334.json | included ImageGen generation 21
+DONE RP2-1335 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1335.json | included ImageGen generation 22
+DONE RP2-1335_k1 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1335_k1.json | included ImageGen generation 23
+DONE RP2-1335_k2 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1335_k2.json | included ImageGen generation 24
