@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0338",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0338.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "69a775333a232103aa4cc48ee76bd3ffa55ce410914cb508feaff9bbd4f5b8b4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ed37b76c-1c61-4a98-b3d1-1f6e15016bc8",
+  "source_generation_receipt": {
+    "id": "exec-ed37b76c-1c61-4a98-b3d1-1f6e15016bc8",
+    "path": "/workspace/generated_images/exec-ed37b76c-1c61-4a98-b3d1-1f6e15016bc8.png",
+    "sha256": "27ede1aa27b5b9d6a2147783090175fad1125034c3e55384e012d56c8e42a8be"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 108,
+  "verified_utc": "2026-12-11T18:23:02.679840+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Fully human boy practices beside faint replay of Daisuke hands with left three digits; no live adult/text.",
+    "print_free": true
+  }
+}

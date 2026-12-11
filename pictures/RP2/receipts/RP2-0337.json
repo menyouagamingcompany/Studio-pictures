@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0337",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0337.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "107da257c66b95c261abc69ec88c1e00f118409c9cbde554e123468f34efe9d9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5c4ef191-23ba-4012-904c-1a331bc28482",
+  "source_generation_receipt": {
+    "id": "exec-5c4ef191-23ba-4012-904c-1a331bc28482",
+    "path": "/workspace/generated_images/exec-5c4ef191-23ba-4012-904c-1a331bc28482.png",
+    "sha256": "7f14dca7d00076c1e8be0e7b2c4d60e76da528b0086c28d1b0763a4e9c517a67"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 107,
+  "verified_utc": "2026-12-11T18:23:02.390995+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Embarrassed close reaction of goat-face boy after reflection, human hand/costume, no text.",
+    "print_free": true
+  }
+}

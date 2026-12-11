@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0339",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0339.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "ddddec99c697c7b11e823cc5981779db854ecc1bb4825df46c03da07e176051c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6f5b1996-9cb1-4b62-837b-959623c06aa6",
+  "source_generation_receipt": {
+    "id": "exec-6f5b1996-9cb1-4b62-837b-959623c06aa6",
+    "path": "/workspace/generated_images/exec-6f5b1996-9cb1-4b62-837b-959623c06aa6.png",
+    "sha256": "47a0e393929b23e5478a49ab4d65a38d14ed4bb06170d47c4c12e699ac4b6a57"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 109,
+  "verified_utc": "2026-12-11T18:23:02.977645+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy repeats seal with normal hands and blue eyes, same snowy stump, no early success/text.",
+    "print_free": true
+  }
+}
