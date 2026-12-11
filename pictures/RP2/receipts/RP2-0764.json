@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0764",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0764.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8d8d4eb7d85fc098d87b8a2d75fe5b43f5c259948b93f507a93461f957d8c0b2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ec4be147-5a04-456d-a2d7-766f1641861d",
+  "source_generation_receipt": {
+    "id": "exec-ec4be147-5a04-456d-a2d7-766f1641861d",
+    "source": "/workspace/generated_images/exec-ec4be147-5a04-456d-a2d7-766f1641861d.png",
+    "sha256": "4f46d414d32ea3dc6678caf584518652db50f3e80f4ff0431b25202b5c930513",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:47:32.408417+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 16,
+  "verification": "Visual pass: right red single comma eye left blue, no other effects, matches approved eye motif."
+}

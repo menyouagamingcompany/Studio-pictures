@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0766",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0766.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8f9b1f3874c7609360f7daeabfcf74c78a9d8543b1ed40a4b4687fde244ea3d7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-53bb7a33-21f2-4551-87e8-19962be5cf6a",
+  "source_generation_receipt": {
+    "id": "exec-53bb7a33-21f2-4551-87e8-19962be5cf6a",
+    "source": "/workspace/generated_images/exec-53bb7a33-21f2-4551-87e8-19962be5cf6a.png",
+    "sha256": "649c4d9d20f3af03e228725b34069b152d1f18aef969093acaf8cd046cf88a7d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:48:40.821336+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Visual pass: present classroom troubled reaction only, closed eyes and still hand, no future violence or print."
+}

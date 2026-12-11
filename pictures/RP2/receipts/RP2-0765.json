@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0765",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0765.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dac4ba88212ed70a7b62a15a7d32b3ddf3b93e294f2f8ae31c045012eb2e7129",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-abfbb4b4-7c90-46d2-9f6e-6d3256415f7c",
+  "source_generation_receipt": {
+    "id": "exec-abfbb4b4-7c90-46d2-9f6e-6d3256415f7c",
+    "source": "/workspace/generated_images/exec-abfbb4b4-7c90-46d2-9f6e-6d3256415f7c.png",
+    "sha256": "1a5391aa679621de0daa797377acf7ae0c0311ba51843e04abb33ca76445b6c9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:48:04.992260+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 17,
+  "verification": "Visual pass: calm closed-eye breathing, relaxed hands, same classroom and blank materials."
+}
