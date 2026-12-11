@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0946",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0946.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0d16efeecf2ef04c556c6c86ada434dbfd107f3a243da6f6ddc81ad7c463c62a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-be6bcc0e-7001-4a21-90c1-b276166542dc",
+  "source_generation_receipt": {
+    "id": "exec-be6bcc0e-7001-4a21-90c1-b276166542dc",
+    "source": "/workspace/generated_images/exec-be6bcc0e-7001-4a21-90c1-b276166542dc.png",
+    "sha256": "be4730043a54450d0b9d9df3b107470a3a3cfe837aa30998e37d1ecdfa4877c5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:08:13.533207+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 78,
+  "verification": "Visual pass: name cue then listening response and plain collar insert, no printed name; closeup backgrounds simplify candle/table placement."
+}
