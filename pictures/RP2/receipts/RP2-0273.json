@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0273",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0273.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "33cddbf36f0b027e7d595898ece22b13c4dde9deb7a399bb3ee718ddd5b73d33",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d963cc16-953c-47d1-9dc4-9260860b45bb",
+  "source_generation_receipt": {
+    "id": "exec-d963cc16-953c-47d1-9dc4-9260860b45bb",
+    "path": "/workspace/generated_images/exec-d963cc16-953c-47d1-9dc4-9260860b45bb.png",
+    "sha256": "9f30cae9e8c1b96907d13a49a4fe99fe07e484d81ec7dd9a107dbfe46adbe7e4"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 32,
+  "verified_utc": "2026-12-11T17:10:30.264420+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo replies firmly in profile, remains seated; correct identity/costume, no text.",
+    "print_free": true
+  }
+}

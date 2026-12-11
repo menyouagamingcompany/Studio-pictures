@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0271",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0271.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "0dd7b372aac7b9c2879fea3d7c9c9c26806ff782425c31b8ab1b743729a4c82c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-13e1ae3f-4303-4da4-89d2-080185296573",
+  "source_generation_receipt": {
+    "id": "exec-13e1ae3f-4303-4da4-89d2-080185296573",
+    "path": "/workspace/generated_images/exec-13e1ae3f-4303-4da4-89d2-080185296573.png",
+    "sha256": "718a3f31c83e284b745e43dbfee5afef6a3d4ce57bd031f297eaa839a5b17e40"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 30,
+  "verified_utc": "2026-12-11T17:10:29.680893+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo sets four-breath target with four fingers raised, still seated in same back room; no text.",
+    "print_free": true
+  }
+}

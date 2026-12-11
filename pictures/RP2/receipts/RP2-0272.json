@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0272",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0272.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "749ab286ff3d57488485fe47a5704aabe36482cb34afd0757cd64e1214fab97a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a18ea93a-d38b-436c-b285-2140a442b257",
+  "source_generation_receipt": {
+    "id": "exec-a18ea93a-d38b-436c-b285-2140a442b257",
+    "path": "/workspace/generated_images/exec-a18ea93a-d38b-436c-b285-2140a442b257.png",
+    "sha256": "9a2ce084c541deea84b86d3242987bc4d4c3799607d1e0b0876777747624a701"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 31,
+  "verified_utc": "2026-12-11T17:10:30.002520+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy asks follow-up, pale blue eyes, folded cloth in lap; no text.",
+    "print_free": true
+  }
+}
