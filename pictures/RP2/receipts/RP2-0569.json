@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0569",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0569.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8ebee503eae15f0b49322faf7b5f88ed94c8eb476edbc5917eeb1d07ceb35fbb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-67dc1fa5-fb1c-42db-93c1-16d2fe3ae346",
+  "source_generation_receipt": {
+    "id": "exec-67dc1fa5-fb1c-42db-93c1-16d2fe3ae346",
+    "source": "/workspace/generated_images/exec-67dc1fa5-fb1c-42db-93c1-16d2fe3ae346.png",
+    "sha256": "a18385a922f1421e53ecf2b9beb8af9e4dd1cfe21c42c4c2745bef38a9cb2ea3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:43:31.597601+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Decoded and dimensions verified; visually reviewed: Naruto blunt curious question about missing fingers."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0570",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0570.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b2d7e7ea0bce3ce81bf7dbacfeb233ee8e72266ce55f51716f49e0f3a7f20c83",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-da73db7e-5258-441a-90c1-f95f15c98058",
+  "source_generation_receipt": {
+    "id": "exec-da73db7e-5258-441a-90c1-f95f15c98058",
+    "source": "/workspace/generated_images/exec-da73db7e-5258-441a-90c1-f95f15c98058.png",
+    "sha256": "0ad03706b144a26e9c6de4f392154fa31d2b12866cfcc461fb435f48c506fbeb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:43:31.917607+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 48,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke calmly answers about old injury; no present attack."
+}
