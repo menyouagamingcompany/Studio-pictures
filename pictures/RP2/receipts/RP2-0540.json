@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0540",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0540.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4a510e0daf0bf15c8741b7f0019d7267ccd2ae189288e680d37a486d3fb96bc1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-32338cb9-6c45-4228-aabf-ad94214a4097",
+  "source_generation_receipt": {
+    "id": "exec-32338cb9-6c45-4228-aabf-ad94214a4097",
+    "source": "/workspace/generated_images/exec-32338cb9-6c45-4228-aabf-ad94214a4097.png",
+    "sha256": "106f729800729fa982474367434c70b5ad88863abb2e2f95427e82acafb00b56",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:07:19.928934+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru offers dinner while both seated, Sachi absent."
+}

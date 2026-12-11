@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0541",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0541.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1579291b77eaa75b01db4cac489144135bab080761f55f4d8e6971e0a7489397",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f6c97b4e-9840-4b2d-bd98-cfd3742043c0",
+  "source_generation_receipt": {
+    "id": "exec-f6c97b4e-9840-4b2d-bd98-cfd3742043c0",
+    "source": "/workspace/generated_images/exec-f6c97b4e-9840-4b2d-bd98-cfd3742043c0.png",
+    "sha256": "32cffe4c4c5c3ac7ed410cd61efd77d1eea7ed8e8fadfa9e8b13294109bc9474",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:07:20.335903+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 10,
+  "verification": "Decoded and dimensions verified; visually reviewed: Naruto plants feet and stops swing."
+}
