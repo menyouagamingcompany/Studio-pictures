@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0577",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0577.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "91a63f389ff46698ce63f4c77fe87928090db0055e77b12b2e20044e588500a9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8e4e926c-f362-43a0-ad31-23c264567d0c",
+  "source_generation_receipt": {
+    "id": "exec-8e4e926c-f362-43a0-ad31-23c264567d0c",
+    "source": "/workspace/generated_images/exec-8e4e926c-f362-43a0-ad31-23c264567d0c.png",
+    "sha256": "0243b379911544bd2ef8cf8a2c8e2c748e0c90fe2822709a31a82617a1f5bdf1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:53:18.918971+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Decoded and dimensions verified; visually reviewed: Naruto confidently declares ambition while seated."
+}

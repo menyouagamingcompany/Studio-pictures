@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0578",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0578.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9b433942922b6b887de5612cfedc5c135d7e2d4286473e373c5327acbf08485b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-565a7e3e-067c-4d5b-be0a-fe9dbc787298",
+  "source_generation_receipt": {
+    "id": "exec-565a7e3e-067c-4d5b-be0a-fe9dbc787298",
+    "source": "/workspace/generated_images/exec-565a7e3e-067c-4d5b-be0a-fe9dbc787298.png",
+    "sha256": "31820d9a5871886260463b05e09195c5df9730c8481a61264da3657fba968e20",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:53:19.375833+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 56,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sachi and Daisuke give Naruto full attention."
+}
