@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0978",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0978.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4aa09ae9e971353cfb915a9a3a8e66e7390eaf0c7b7f4b57e952c7c9c1dfa67c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7c59a67b-f3c8-4c4e-bb32-eecf6c8ab60b",
+  "source_generation_receipt": {
+    "id": "exec-7c59a67b-f3c8-4c4e-bb32-eecf6c8ab60b",
+    "source": "/workspace/generated_images/exec-7c59a67b-f3c8-4c4e-bb32-eecf6c8ab60b.png",
+    "sha256": "9006ca8b1a86fe4ee800f3daa94cc25baf448c12c3abc292c3f4afa39e8b76e5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:30:20.494091+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 112,
+  "verification": "Visual pass: same pestle pickup at0976 then held at rest, renewed plea no departure, print-free."
+}
