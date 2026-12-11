@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0001",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0001.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4854f167ceeb87233bfb3f2be300233ce8487d0e41a35c5edfe2ad3be1ac8595",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c2fb4f45-86b2-4901-8fdf-8deae3128f5b",
+  "source": "/workspace/generated_images/exec-c2fb4f45-86b2-4901-8fdf-8deae3128f5b.png",
+  "source_sha256": "bb874939d633efdd32fbbc8f0366da2cad198b7d483811ebf482b713d431618a",
+  "saved_utc": "2026-12-11T16:40:24.064281+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: exactly four wooden masks and grey cloaks, steel case, gate-view pine left and step lamp left, Kiyo folded side posture open palm face obscured, no blood/wound, no text. Matches row voice and refs.",
+  "paid_fallback": false
+}
