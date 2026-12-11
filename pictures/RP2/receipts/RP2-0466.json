@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0466",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0466.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9cab5c9430e621704e0fd3c132d2427bd721af9bf2839f092635cb1694ef44d3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4f662fce-cf3c-43e6-b320-30419ee219b8",
+  "source_generation_receipt": {
+    "id": "exec-4f662fce-cf3c-43e6-b320-30419ee219b8",
+    "source": "/workspace/generated_images/exec-4f662fce-cf3c-43e6-b320-30419ee219b8.png",
+    "sha256": "b06d13c9e2ac7475bbbf73980709afb9be829adea36bca49e2d9296da212f8dc",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:22:55.394153+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 43,
+  "verification": "Decoded and dimensions verified; visually reviewed: Fear pressure pale blue eye fingers continue no activation."
+}

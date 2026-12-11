@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0467",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0467.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f42f9664f59d831594abcc3c734377b18108933a80ff66527a7e1287c6aa5016",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fb894f15-6773-48f5-a87c-fe4eda013bd8",
+  "source_generation_receipt": {
+    "id": "exec-fb894f15-6773-48f5-a87c-fe4eda013bd8",
+    "source": "/workspace/generated_images/exec-fb894f15-6773-48f5-a87c-fe4eda013bd8.png",
+    "sha256": "f66a93f5cad9274ce8a0f58dc7938c23b83355793316e9795d78823eb5b08adf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:22:55.571704+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sage warning exactly one blank window blue eyes contact intact."
+}

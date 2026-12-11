@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0465",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0465.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "09fc7bbbdba9cb3dd923bb070e8b3b90f441aa964b814faebd6160defc923781",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-62de004f-257a-41b0-8a0b-39f32abcf1e2",
+  "source_generation_receipt": {
+    "id": "exec-62de004f-257a-41b0-8a0b-39f32abcf1e2",
+    "source": "/workspace/generated_images/exec-62de004f-257a-41b0-8a0b-39f32abcf1e2.png",
+    "sha256": "6daae8a18441f704ee357f60d899914fdc0633cad99469faa39284b679a53fbe",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:22:55.180539+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 44,
+  "verification": "Decoded and dimensions verified; visually reviewed: Corrected basket tension insert right arm maintains contact above crop; original42 rejected hand reset."
+}

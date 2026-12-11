@@ -409,3 +409,6 @@ DONE RP2-0463 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0464 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 41
 
 2026-12-11T19:21:23.193777+00:00 | Scope F | 0536-0554 complete incl. 0554 k1-k3; review notes: 0541 seat/knee perspective; 0548 repeated-afternoon insert has greener foliage than current winter | Next RP2-0555 base | 28 included ImageGen calls incl. retries; no paid fallback.
+DONE RP2-0465 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 44
+DONE RP2-0466 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 43
+DONE RP2-0467 | scope E | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 45
