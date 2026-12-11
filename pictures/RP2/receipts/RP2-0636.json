@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0636",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0636.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cd8f510c2710accda528d6523970da324de6628fa43537713c941cf3d491526f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f949a73c-66e6-4a56-94f3-092b23498e72",
+  "source_generation_receipt": {
+    "id": "exec-f949a73c-66e6-4a56-94f3-092b23498e72",
+    "source": "/workspace/generated_images/exec-f949a73c-66e6-4a56-94f3-092b23498e72.png",
+    "sha256": "dc3b0dc0a5fa91cbc1c454a52bc5245647078160247130970241923e6788aed3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:01:11.349994+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 119,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke's final caution without turning; boy continues sanding."
+}
