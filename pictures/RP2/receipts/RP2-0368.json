@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0368",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0368.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "2fa8bfdf0f054d83d961a7fdc508e2e1093d26da4ff64993ec730bc83ef672bc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-514f563a-70ec-4cb0-8c27-e6b56e2c730a",
+  "source_generation_receipt": {
+    "id": "exec-514f563a-70ec-4cb0-8c27-e6b56e2c730a",
+    "path": "/workspace/generated_images/exec-514f563a-70ec-4cb0-8c27-e6b56e2c730a.png",
+    "sha256": "b7fb96d61e9b736fad28cd2003ac657f035f988ab433f37d8a2b2c4c0c7cdc39"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 22,
+  "verified_utc": "2026-12-11T19:02:17.162267+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Sober lesson, tired crooked goat with ordinary eyes.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0369",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0369.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "33d6a18f707063c6eace74c25cea727c910557cf38468b51e8faccba6d878c3b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dc3b4c4b-3794-49b3-818d-af2ab67aea2b",
+  "source_generation_receipt": {
+    "id": "exec-dc3b4c4b-3794-49b3-818d-af2ab67aea2b",
+    "path": "/workspace/generated_images/exec-dc3b4c4b-3794-49b3-818d-af2ab67aea2b.png",
+    "sha256": "19d18d9e7a3551b3aca5c39eb0db6c3a53bbcf0d568f0d13dfc151fc3f62d857"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 23,
+  "verified_utc": "2026-12-11T19:02:52.032387+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Corrected four even grounded legs after instruction, fading retry smoke.",
+    "print_free": true
+  }
+}

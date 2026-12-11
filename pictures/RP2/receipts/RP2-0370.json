@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0370",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0370.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "ab4d559fa102cae7ec174e3c3be262326a985ffafd103998939df17ca4754b8c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8e02d9e8-d59a-4351-9a71-c4bc01e459fa",
+  "source_generation_receipt": {
+    "id": "exec-8e02d9e8-d59a-4351-9a71-c4bc01e459fa",
+    "path": "/workspace/generated_images/exec-8e02d9e8-d59a-4351-9a71-c4bc01e459fa.png",
+    "sha256": "525613414101fcc5541c86b3575ee416c5a406c560bcc4ebf2963880ab4e3dd7"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 24,
+  "verified_utc": "2026-12-11T19:03:43.428818+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Tired human between retries, both blue eyes, hand seal, no cat.",
+    "print_free": true
+  }
+}
