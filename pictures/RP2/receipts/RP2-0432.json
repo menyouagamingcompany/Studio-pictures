@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0432",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0432.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c2056ad55f54d57685e353dd0c40a79b6c71a99d7ba00e6d6a723395d972c876",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-df33ab49-bd42-476b-8913-68ac1b4b3245",
+  "source_generation_receipt": {
+    "id": "exec-df33ab49-bd42-476b-8913-68ac1b4b3245",
+    "source": "/workspace/generated_images/exec-df33ab49-bd42-476b-8913-68ac1b4b3245.png",
+    "sha256": "05973f3ea6afeb52aa7ae6ad00fb461656202f8b21b42a5c4196484fd2f013e3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:49:00.675122+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Decoded and dimensions verified; visually reviewed: Grey gate, empty basket exit, dark-eyed Tekka at right, boy blue eyes; no print."
+}
