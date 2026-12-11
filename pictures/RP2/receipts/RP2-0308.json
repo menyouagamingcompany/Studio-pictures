@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0308",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0308.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "23d3cc0b34cb9865c2da33aa7d4e124fb71820de154063a19dfd0a9e425d462d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7902c1e2-4ec5-463b-8b1d-39ce13ea4786",
+  "source_generation_receipt": {
+    "id": "exec-7902c1e2-4ec5-463b-8b1d-39ce13ea4786",
+    "path": "/workspace/generated_images/exec-7902c1e2-4ec5-463b-8b1d-39ce13ea4786.png",
+    "sha256": "829c67ed4837456a08e0cf284731757801e37fa4e4582e4162bb4dfaca6dafae"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 67,
+  "verified_utc": "2026-12-11T17:47:00.841402+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Memory goat Daisuke at kitchen table, Sachi laughing holding baby, correct goat/reference room, no text.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0307",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0307.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "97413ce3d759f5fad8f1f68a2d5984decf6619beb40e8be029ed59a591e32f55",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2f83bf85-b850-42d5-81d5-f82dd74fae35",
+  "source_generation_receipt": {
+    "id": "exec-2f83bf85-b850-42d5-81d5-f82dd74fae35",
+    "path": "/workspace/generated_images/exec-2f83bf85-b850-42d5-81d5-f82dd74fae35.png",
+    "sha256": "b6a930535433b8c6604e87fa7e6a35be48bce2cc3e6caaddcdfd23d6150735af"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 66,
+  "verified_utc": "2026-12-11T17:47:00.482431+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Three-month-old white-haired baby in Sachi arms reaches with tiny hand, warm kitchen memory, no text.",
+    "print_free": true
+  }
+}

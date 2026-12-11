@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0309",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0309.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "038e847e0ba8840285a8a13b9ca9a0384ab9fd35deb34e022384ff38b02ba87f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e495e218-ea65-4866-89b4-668ce4a289ec",
+  "source_generation_receipt": {
+    "id": "exec-e495e218-ea65-4866-89b4-668ce4a289ec",
+    "path": "/workspace/generated_images/exec-e495e218-ea65-4866-89b4-668ce4a289ec.png",
+    "sha256": "8bb5abb0945e69f6d6586c81ac771d6bd2374135c684c5723654b0604b760c67"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 68,
+  "verified_utc": "2026-12-11T17:47:01.072776+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Baby watches single empty pale blue gold analysis window, kitchen memory no icons or text.",
+    "print_free": true
+  }
+}
