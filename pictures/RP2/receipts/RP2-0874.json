@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0874",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0874.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3156a74223ed3162614700b4fd902c44f4a890ada1c01073c8da73c623c2bd7f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6daaae58-0a1f-413a-9594-e90f79cc64b7",
+  "source_generation_receipt": {
+    "id": "exec-6daaae58-0a1f-413a-9594-e90f79cc64b7",
+    "source": "/workspace/generated_images/exec-6daaae58-0a1f-413a-9594-e90f79cc64b7.png",
+    "sha256": "fd0ea223d37f77746dc170e84b75bde308017b4fc4cb1efab4924b9e08bdf38a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:12:49.611439+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 4,
+  "verification": "Visual pass: present retelling, matched identities, distinct framing, no print."
+}
