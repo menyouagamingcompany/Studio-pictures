@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1263",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1263.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fdd64867abbfa9d3431c311de9df1dbab3fab6be8f594e8a0f3b9bdcc1221ef5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1f09d977-bc11-4f04-a633-fa606024adb4",
+  "source_generation_receipt": {
+    "id": "exec-1f09d977-bc11-4f04-a633-fa606024adb4",
+    "source": "/workspace/generated_images/exec-1f09d977-bc11-4f04-a633-fa606024adb4.png",
+    "sha256": "0a341bd28bbc09fe503e76f09d14ac86b33c1ff33cf759fb133d31084e34529c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:37:55.901048+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 61,
+  "verification": "Visual pass: Kiyo direct road warning, Daisuke plain grey shoulder no apron, night table no print."
+}

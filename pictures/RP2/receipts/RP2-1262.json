@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1262",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1262.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7e2e233f1be675379264ba86ddf8389b8dfed153c971254bc0128c6052c5564b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6f397b8a-7de7-44d4-bd35-ec46b32af841",
+  "source_generation_receipt": {
+    "id": "exec-6f397b8a-7de7-44d4-bd35-ec46b32af841",
+    "source": "/workspace/generated_images/exec-6f397b8a-7de7-44d4-bd35-ec46b32af841.png",
+    "sha256": "cd1693c75274abe1c0666ab1e88c18365199c2d841530cda291d4468141c54ca",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:37:03.424234+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 60,
+  "verification": "Visual pass: unwavering black cloud-edged eyes Kiyo extreme close, no red or print."
+}
