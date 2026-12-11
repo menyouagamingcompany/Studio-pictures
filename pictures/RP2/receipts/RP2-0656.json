@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0656",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0656.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "324d4234e2857221c1f0d109a4beac72654016b907ad674161f34591145e16df",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7f504797-4b83-490e-946c-58dc873b757f",
+  "source_generation_receipt": {
+    "id": "exec-7f504797-4b83-490e-946c-58dc873b757f",
+    "source": "/workspace/generated_images/exec-7f504797-4b83-490e-946c-58dc873b757f.png",
+    "sha256": "fe6db731864964179e382c0c85f2331912ff1f29aa98e198dbbb1173ac744d93",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:38:00.140512+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Visually reviewed: strained closed-eye listening close profile at table, no literal voices or hidden figures."
+}

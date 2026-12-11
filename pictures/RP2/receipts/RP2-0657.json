@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0657",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0657.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9acc3ddf7475f3f5d0629809cbe279668c391750191b00a4be5d70124e8cfa64",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8e68b793-ac26-4efa-8a34-4808ee7c09ec",
+  "source_generation_receipt": {
+    "id": "exec-8e68b793-ac26-4efa-8a34-4808ee7c09ec",
+    "source": "/workspace/generated_images/exec-8e68b793-ac26-4efa-8a34-4808ee7c09ec.png",
+    "sha256": "d9b4306534f6a970944de33e6dcddc3572fec742bb3953d83241620c11f40234",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:38:49.209704+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 20,
+  "verification": "Visually reviewed: two adult lane signatures in subjective vignette, boy closed eyes, one blank glass window, no hidden watchers or lettering."
+}

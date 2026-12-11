@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0655",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0655.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3237386fa8b856b58a8d5f97bbf92fd5c1245b0255a20987e98b7fcfff5e1b9b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cb8df8f6-6e54-40e0-8444-ac02585d17cd",
+  "source_generation_receipt": {
+    "id": "exec-cb8df8f6-6e54-40e0-8444-ac02585d17cd",
+    "source": "/workspace/generated_images/exec-cb8df8f6-6e54-40e0-8444-ac02585d17cd.png",
+    "sha256": "2447ce41f665f7c432adc8bcf5ebb0965fb9afc6ff246bc5b8e48503ae4c87e5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:37:15.378093+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Visually reviewed: high wide boy closed eyes listening toward partition, no hidden signatures or text."
+}
