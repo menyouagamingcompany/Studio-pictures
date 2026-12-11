@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0392",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0392.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "2ab52086a7f095ec69d6bd51b82115c1517a0ce103ffd8ea90065375424015d6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-40263ab2-9d57-4b9f-9772-b695ad11bc7e",
+  "source_generation_receipt": {
+    "id": "exec-40263ab2-9d57-4b9f-9772-b695ad11bc7e",
+    "path": "/workspace/generated_images/exec-40263ab2-9d57-4b9f-9772-b695ad11bc7e.png",
+    "sha256": "0f3948de2267884c8e68b8707b94f2f759158c358c46d66188f2c0a9b565e276"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 53,
+  "verified_utc": "2026-12-11T19:27:10.071080+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Daisuke resumes same board; corrected exact three-digit left hand.",
+    "print_free": true
+  }
+}

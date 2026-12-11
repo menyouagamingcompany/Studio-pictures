@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0394",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0394.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "3d567270e214dbf79c98f256ce17682a4eff51badc88bf87c528ae6d26321ce1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0d38f8d4-87a8-4c2e-971a-442deef5abec",
+  "source_generation_receipt": {
+    "id": "exec-0d38f8d4-87a8-4c2e-971a-442deef5abec",
+    "path": "/workspace/generated_images/exec-0d38f8d4-87a8-4c2e-971a-442deef5abec.png",
+    "sha256": "feb8010919bff9e2d7ba8058f0b68d6557f8049926222440a5241665c5a04616"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 55,
+  "verified_utc": "2026-12-11T19:28:44.320444+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Silent boy profile receives statement as warning, no reply.",
+    "print_free": true
+  }
+}

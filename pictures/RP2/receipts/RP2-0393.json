@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0393",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0393.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "bbec4a8ec0e2b0a2fab893d0408e55490176ef0536292d954d5eefbd98d0f86c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c7b6099e-6031-4817-b210-8ce656e8c7a2",
+  "source_generation_receipt": {
+    "id": "exec-c7b6099e-6031-4817-b210-8ce656e8c7a2",
+    "path": "/workspace/generated_images/exec-c7b6099e-6031-4817-b210-8ce656e8c7a2.png",
+    "sha256": "464a119213f5ae506fb07048c973c15388283349f6212a5741932102bedffab3"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 54,
+  "verified_utc": "2026-12-11T19:27:55.745979+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Quiet firm warning while looking down, same workshop plane and lamp.",
+    "print_free": true
+  }
+}
