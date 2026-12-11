@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0689",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0689.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d66344474621c13c0732cc0e70d4f7af7969be8ed4082e0db240fd4353342716",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-30d3235f-b7b8-4277-a036-bb60e7389e22",
+  "source_generation_receipt": {
+    "id": "exec-30d3235f-b7b8-4277-a036-bb60e7389e22",
+    "source": "/workspace/generated_images/exec-30d3235f-b7b8-4277-a036-bb60e7389e22.png",
+    "sha256": "bda2cef736e7c662984ff4777546abd464d4bba5efb41a46e240a07979466361",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:03:20.194982+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 52,
+  "verification": "Visually reviewed: recalled list has fully blurred marks and plain seal, mother hand only, author unrevealed."
+}

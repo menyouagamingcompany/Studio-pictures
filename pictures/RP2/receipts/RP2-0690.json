@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0690",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0690.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "85c31a0d389f2d7f4624212aad12f057d2803f5b0d1a2bf62b5c994e42848c47",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-32a38803-7984-48cb-b83f-77e2ea610ae2",
+  "source_generation_receipt": {
+    "id": "exec-32a38803-7984-48cb-b83f-77e2ea610ae2",
+    "source": "/workspace/generated_images/exec-32a38803-7984-48cb-b83f-77e2ea610ae2.png",
+    "sha256": "2b77906a71efe2a4c6b8b340577444fb625fc5599cc3f3862edd755ed6f37b37",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:04:10.473756+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Visually reviewed: discreet maternal abdomen gesture cream robe, face absent, no audience or internal anatomy."
+}
