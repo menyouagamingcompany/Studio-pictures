@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0263",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0263.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "4ab59979b39ab0747fc3bb5757966c1efc184f7695a237902b3e9272ccae1857",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-41b1a868-fae0-48c4-b831-1e466169d7fe",
+  "source_generation_receipt": {
+    "id": "exec-41b1a868-fae0-48c4-b831-1e466169d7fe",
+    "path": "/workspace/generated_images/exec-41b1a868-fae0-48c4-b831-1e466169d7fe.png",
+    "sha256": "eb6e569d0f5effd75901df6ceb310989ade6bb009e28ca9ccea36087e2be5ff0"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 20,
+  "verified_utc": "2026-12-11T17:00:53.966102+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo instructs again, hand rests on table, no reaching for seal, correct room and costume; no text.",
+    "print_free": true
+  }
+}

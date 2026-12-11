@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0262",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0262.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "31d58f2298fb748beb4e0185b6677235f303b39f2a138a37e2f070db51461fbd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d3704ca2-6951-43d0-8f53-12663d5c436c",
+  "source_generation_receipt": {
+    "id": "exec-d3704ca2-6951-43d0-8f53-12663d5c436c",
+    "path": "/workspace/generated_images/exec-d3704ca2-6951-43d0-8f53-12663d5c436c.png",
+    "sha256": "7970be69fc45d7d8e238087b6e9ff8b54a467fb99e9ad8ebfe8527444233109d"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 19,
+  "verified_utc": "2026-12-11T17:00:43.713103+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy tenses on failed breath; right red left blue, clenched fists on thighs, sweat; no blood/text.",
+    "print_free": true
+  }
+}

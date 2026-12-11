@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0264",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0264.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "e969dbfe328aa928c75bba133cd55b0b39d709b89698862349c0a3e6916f8068",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-39c0e963-2436-48e9-bafe-1298d181feaa",
+  "source_generation_receipt": {
+    "id": "exec-39c0e963-2436-48e9-bafe-1298d181feaa",
+    "path": "/workspace/generated_images/exec-39c0e963-2436-48e9-bafe-1298d181feaa.png",
+    "sha256": "debdb5246afc734eb0acb4cd16dab261ef3597638a1ef0bc1d2a94e7d96c39ea"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 21,
+  "verified_utc": "2026-12-11T17:00:43.941555+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Exhausted boy and Kiyo at same low table, shortened candle, both boy eyes blue; no nosebleed yet; no text.",
+    "print_free": true
+  }
+}
