@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0625",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0625.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9d65cb622891955eccb18f10f5506508d48f43c33afbbad6dede2d85800cd2ad",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-419f9c31-e47f-4533-b0ff-25620104155b",
+  "source_generation_receipt": {
+    "id": "exec-419f9c31-e47f-4533-b0ff-25620104155b",
+    "source": "/workspace/generated_images/exec-419f9c31-e47f-4533-b0ff-25620104155b.png",
+    "sha256": "86b94a07379d1082494bab5ab67c1c3bde82b236114d780a577bcff9ae664c44",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:51:15.386435+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 106,
+  "verification": "Decoded and dimensions verified; visually reviewed: Visitor stands in uncomfortable silence before reply."
+}

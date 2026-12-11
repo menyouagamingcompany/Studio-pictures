@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0626",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0626.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f0216b94ad6f7f1b89919a3763fd1da73d4c3a8fbcb2a8a929cf73714848ade5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-22dcafa8-2747-4a9f-8971-49db94558b66",
+  "source_generation_receipt": {
+    "id": "exec-22dcafa8-2747-4a9f-8971-49db94558b66",
+    "source": "/workspace/generated_images/exec-22dcafa8-2747-4a9f-8971-49db94558b66.png",
+    "sha256": "980eff894a4c1b11c737833317559d047c2477499a746118f8a50a55ef985ff6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:51:15.900554+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 107,
+  "verification": "Decoded and dimensions verified; visually reviewed: Father's final restrained pointed remark."
+}
