@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0750",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0750.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d9a810ef4a01c211872b3d5e32d2fc905ea0448e1c68814f953132b416aa180d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1be88efb-ca87-40f0-a5a8-8d4f76cde474",
+  "source_generation_receipt": {
+    "id": "exec-1be88efb-ca87-40f0-a5a8-8d4f76cde474",
+    "source": "/workspace/generated_images/exec-1be88efb-ca87-40f0-a5a8-8d4f76cde474.png",
+    "sha256": "900559791a1dd48ee8a94731ea34ff053919cc6ede83fe0dec2da05f15788445",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:56:39.034897+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 117,
+  "verification": "Visually reviewed: final spring Kiyo ordinary unsmiling review, original shelf cat ignores floor transformed copy, exactly two cats single candle no text."
+}
