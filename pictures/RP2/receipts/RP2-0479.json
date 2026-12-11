@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0479",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0479.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "03fec204133e93190a30d28c8f603f25a863b335034e1d29620237a8b208285a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3b7e04e7-c554-4fc8-a0e2-303cebb351a9",
+  "source_generation_receipt": {
+    "id": "exec-3b7e04e7-c554-4fc8-a0e2-303cebb351a9",
+    "source": "/workspace/generated_images/exec-3b7e04e7-c554-4fc8-a0e2-303cebb351a9.png",
+    "sha256": "4f05ee10922ae0b2d926df902a280fb45e4df19d7c9a600ca5b1ec16a515ceef",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:32:53.142396+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Decoded and dimensions verified; visually reviewed: Silent five lips chin close continuous two fingers no written count."
+}

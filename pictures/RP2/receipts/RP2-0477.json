@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0477",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0477.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7527615954eb51d5aa7a72575c44611aa81c51945807eab00bb7da6c175c0c35",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6383007b-1c9b-4f77-9f26-a441d3e62b25",
+  "source_generation_receipt": {
+    "id": "exec-6383007b-1c9b-4f77-9f26-a441d3e62b25",
+    "source": "/workspace/generated_images/exec-6383007b-1c9b-4f77-9f26-a441d3e62b25.png",
+    "sha256": "509fcecda31ce3d92cc5fc72c57fb6928f1f5350195695b03d1aef4402015dff",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:32:52.795376+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 56,
+  "verification": "Decoded and dimensions verified; visually reviewed: Down past heart cloth relaxing no outward power continuous raised arm."
+}

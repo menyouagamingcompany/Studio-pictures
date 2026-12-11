@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0478",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0478.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "48090849f754a8dc6f64c5c573ea428e614377dfb3863a3e7b0dd96ba0cebeb9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5d9a9787-fc13-43d0-8170-8bef931ea240",
+  "source_generation_receipt": {
+    "id": "exec-5d9a9787-fc13-43d0-8170-8bef931ea240",
+    "source": "/workspace/generated_images/exec-5d9a9787-fc13-43d0-8170-8bef931ea240.png",
+    "sha256": "eb117a872e619f9c139d44052b666e622b905ff5e5a03a73109a72a012066f4b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:32:53.004285+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 57,
+  "verification": "Decoded and dimensions verified; visually reviewed: Inward restraint pale blue eyes hidden seal no external mark."
+}
