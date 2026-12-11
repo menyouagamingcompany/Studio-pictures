@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0613",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0613.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "71ab1a4cec5f52c526ae62f8f51e345e62ec19be35ac594e97df482f71ab4760",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-23579838-7c2f-4669-a425-85ffb6d5a988",
+  "source_generation_receipt": {
+    "id": "exec-23579838-7c2f-4669-a425-85ffb6d5a988",
+    "source": "/workspace/generated_images/exec-23579838-7c2f-4669-a425-85ffb6d5a988.png",
+    "sha256": "2b34e163bfddc817e651a04d7e302444abb3ed8f81c7735d4a9b17ef20788e44",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:35:01.805535+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 94,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke sets same plane down and stops."
+}

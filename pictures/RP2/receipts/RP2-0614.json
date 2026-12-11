@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0614",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0614.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5a2af9d9041fbdccb8fe7dd6b245cf0ac1178749bcc877786c6bab9786f77e18",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-31d7e9ba-8893-4645-bc25-b5dc8d702527",
+  "source_generation_receipt": {
+    "id": "exec-31d7e9ba-8893-4645-bc25-b5dc8d702527",
+    "source": "/workspace/generated_images/exec-31d7e9ba-8893-4645-bc25-b5dc8d702527.png",
+    "sha256": "4e90ebc7a61776dcce33ef8c1e28fe70a7f0e38cf14720bc3c5763a5a5de9ccf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:35:02.098275+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 95,
+  "verification": "Decoded and dimensions verified; visually reviewed: Slow apron wipe, exact three left digits, plane down."
+}
