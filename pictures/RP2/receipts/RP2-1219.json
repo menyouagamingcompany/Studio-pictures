@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1219",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1219.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "01b3c5188462476ea433f81b8ee8faf52451d3cddf9849514312ade90226f056",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-971a3b07-d6cb-45ce-b2f5-a19ba55e09fb",
+  "source_generation_receipt": {
+    "id": "exec-971a3b07-d6cb-45ce-b2f5-a19ba55e09fb",
+    "source": "/workspace/generated_images/exec-971a3b07-d6cb-45ce-b2f5-a19ba55e09fb.png",
+    "sha256": "2dae6926b7ec17ad1e33d3533e3c6e9aa2e4b3d1527ee1bfffea5b5d658c993a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:00:46.389536+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Visual pass: silent composed thought close-up pale-blue eye, white hair, no print."
+}

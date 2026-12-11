@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1220",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1220.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "980fec15ff718b7269747edeb7420d2746c44b2fbc088b01835f4ce6d7f5a9f5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-57c5997d-da53-475e-886e-bf259ae5f508",
+  "source_generation_receipt": {
+    "id": "exec-57c5997d-da53-475e-886e-bf259ae5f508",
+    "source": "/workspace/generated_images/exec-57c5997d-da53-475e-886e-bf259ae5f508.png",
+    "sha256": "9860ab96253cab566906d6aa4b911cef90bc1ec96ee5bc019a61f68a8ad77577",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:01:28.262631+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 12,
+  "verification": "Visual pass: boy deliberately steadies hands and chopsticks, warm dinner table, no print."
+}

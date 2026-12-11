@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1221",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1221.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5f0625f8eb16ae86b016c565b275b13c8efface29ea02aa1c6c401c4a726f1c5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-41f8d820-dcbb-45e9-b1b0-89f3ebcae6a1",
+  "source_generation_receipt": {
+    "id": "exec-41f8d820-dcbb-45e9-b1b0-89f3ebcae6a1",
+    "source": "/workspace/generated_images/exec-41f8d820-dcbb-45e9-b1b0-89f3ebcae6a1.png",
+    "sha256": "7731999eea1fcfd28e92d4862bbd0313d69e06acd284254c8622dc4225e3d79b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:03:04.888919+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Visual pass: washing-up at sink, plain grey shirt no apron, left three digits mostly obscured by bowl, watchful boy carrying bowls with sparrow tucked, table off frame, no print."
+}
