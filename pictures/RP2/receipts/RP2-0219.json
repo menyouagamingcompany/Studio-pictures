@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0219",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0219.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "91e5d1b23fa87ebe61113a4ab6794a6a1535d8df72463a2042b907e1c17afef0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-af34f2e4-a70b-44c2-abda-2d9bb52ebfd3",
+  "source_generation_receipt": {
+    "id": "exec-af34f2e4-a70b-44c2-abda-2d9bb52ebfd3",
+    "source": "/workspace/generated_images/exec-af34f2e4-a70b-44c2-abda-2d9bb52ebfd3.png",
+    "sha256": "b83a32c46947cd20107ee2360ca54df1ce526bcfd9bd032338858b6c7ca3adb2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:14:13.422155+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 111,
+  "verification": "Decoded and dimensions verified; visually reviewed: Concerned reaction to grave tone right one tomoe red left blue hand sparrow, no text."
+}

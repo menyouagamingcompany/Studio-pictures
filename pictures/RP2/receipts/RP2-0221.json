@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0221",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0221.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2bff7be71467b412bb017899721e6596f8a5c762775e807325654bf66dab6259",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4db8e378-a8a7-4cdd-94da-6841f17f9fab",
+  "source_generation_receipt": {
+    "id": "exec-4db8e378-a8a7-4cdd-94da-6841f17f9fab",
+    "source": "/workspace/generated_images/exec-4db8e378-a8a7-4cdd-94da-6841f17f9fab.png",
+    "sha256": "d4bc583b6c04ba21a58124c09158e70ff46d1174a5a568352c99cad8791edc14",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:16:00.622496+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 114,
+  "verification": "Decoded and dimensions verified; visually reviewed: Kiyo early always bad quiet profile ordinary black eye thin blue outline no text."
+}

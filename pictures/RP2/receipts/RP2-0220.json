@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0220",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0220.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4956c06f10bb4a78695c8e2307a60fa2041a22053a3d9bf54743a49748c3fcda",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4dee6b37-b157-4624-880c-0645417d7b8e",
+  "source_generation_receipt": {
+    "id": "exec-4dee6b37-b157-4624-880c-0645417d7b8e",
+    "source": "/workspace/generated_images/exec-4dee6b37-b157-4624-880c-0645417d7b8e.png",
+    "sha256": "907f86a2a08abe6695339c29d5be4276b52e00f95ad181859e3e9119eb9185d5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:15:20.956995+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 113,
+  "verification": "Decoded and dimensions verified; visually reviewed: Is that bad question eye asymmetry correct. Extra candle removed correction113 original112 exec-ea4cd2f3-d31b-4598-b70f-5b3963a2d9bd counted. No text."
+}
