@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0493",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0493.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "eeb8d5d6235a01f37a0e9400f892666a2c47bdb7c4a32c7b509cff18c1b38f24",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d6b2416d-0829-4698-ab79-545f63cfa333",
+  "source_generation_receipt": {
+    "id": "exec-d6b2416d-0829-4698-ab79-545f63cfa333",
+    "source": "/workspace/generated_images/exec-d6b2416d-0829-4698-ab79-545f63cfa333.png",
+    "sha256": "566d9f62ea1779babf27eff6964afe688fc8d752aa1b1d60da2904af0a845a10",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:50:33.900400+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 80,
+  "verification": "Decoded and dimensions verified; visually reviewed: Silent two-one lower face calm held chin."
+}

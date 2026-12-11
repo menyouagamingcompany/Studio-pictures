@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0495",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0495.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "671ebef9a9b12e4f2843802cc71604348218a857166a6c8b1d1185097b79e930",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-92d2c087-c3a3-4fd9-b45b-a098dfc898e0",
+  "source_generation_receipt": {
+    "id": "exec-92d2c087-c3a3-4fd9-b45b-a098dfc898e0",
+    "source": "/workspace/generated_images/exec-92d2c087-c3a3-4fd9-b45b-a098dfc898e0.png",
+    "sha256": "52ef1704e2cd01d97e90877720e410ecac26cffe10d73345b0fff0b83f1fe1d9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:50:34.368742+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 82,
+  "verification": "Decoded and dimensions verified; visually reviewed: Wide aftermath standing boy empty basket crouched officer same hold."
+}
