@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0596",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0596.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "88faf54f6e92da550bef49dae1068ec1ec745d374a3e614d6a818eb43d5e52c7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-767581cc-2880-4cb9-b688-be401722533b",
+  "source_generation_receipt": {
+    "id": "exec-767581cc-2880-4cb9-b688-be401722533b",
+    "source": "/workspace/generated_images/exec-767581cc-2880-4cb9-b688-be401722533b.png",
+    "sha256": "93f8b7baf5fb43aeaa63d564e095a4b7b88febef4030e2fe5ecfeac6965ca3cd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:14:21.866500+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 76,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke picks same pale green tea up with right hand."
+}
