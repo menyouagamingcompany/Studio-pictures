@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0581",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0581.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "efbbcfb9d757a690115042810039d64a915be2b742b213c3120f00ec796ef464",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b5b43027-6d34-47b1-9c4b-632fc2acbea0",
+  "source_generation_receipt": {
+    "id": "exec-b5b43027-6d34-47b1-9c4b-632fc2acbea0",
+    "source": "/workspace/generated_images/exec-b5b43027-6d34-47b1-9c4b-632fc2acbea0.png",
+    "sha256": "9e485406f7a9654523a0e7d0f4aaa0c71c1aef3c2fd7fcc16561f41315f2fa78",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:58:12.733843+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 59,
+  "verification": "Decoded and dimensions verified; visually reviewed: Close serious equal conversation, no imaginary bar."
+}

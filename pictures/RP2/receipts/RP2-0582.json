@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0582",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0582.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cd1d8754dffdd67069445fac894b11a53f6b352788624e08df33d363fdec3aba",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-632f2c98-f1ab-4178-8ded-c90a3151d849",
+  "source_generation_receipt": {
+    "id": "exec-632f2c98-f1ab-4178-8ded-c90a3151d849",
+    "source": "/workspace/generated_images/exec-632f2c98-f1ab-4178-8ded-c90a3151d849.png",
+    "sha256": "f3c77fd2e0341969c70991ee964ad19c9181acc2cff6483125657d872c20e422",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:58:13.110784+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 60,
+  "verification": "Decoded and dimensions verified; visually reviewed: Naruto puts shoes back on at open door after meal."
+}
