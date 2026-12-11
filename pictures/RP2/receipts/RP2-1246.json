@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1246",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1246.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7c8d5e7b8ad579c7a09744e1d616c7e13f08fd365acbb1f84e66cd235c3902b3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ac2d0eef-c8bb-43be-a885-4f6f15f6b228",
+  "source_generation_receipt": {
+    "id": "exec-ac2d0eef-c8bb-43be-a885-4f6f15f6b228",
+    "source": "/workspace/generated_images/exec-ac2d0eef-c8bb-43be-a885-4f6f15f6b228.png",
+    "sha256": "16c8a89b11a7d7f1e542ee74819bf112886e248b2f6133fb9d432e7a8b8785c3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:22:22.195724+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 40,
+  "verification": "Visual pass: Sachi firm reply and Kiyo listening at low table, no print. Editorial flag: wide frame exposes sink without Daisuke/boy, use tighter editorial crop if needed."
+}

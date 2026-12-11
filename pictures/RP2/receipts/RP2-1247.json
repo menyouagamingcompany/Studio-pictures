@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1247",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1247.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "535838d5196848c0b5ea702a5c36989aa1f83cef8ec9748398973b325a143e15",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7a5c1f7b-37ac-4576-b35d-242871aeb991",
+  "source_generation_receipt": {
+    "id": "exec-7a5c1f7b-37ac-4576-b35d-242871aeb991",
+    "source": "/workspace/generated_images/exec-7a5c1f7b-37ac-4576-b35d-242871aeb991.png",
+    "sha256": "9c54b30dca955909e81009c0283b4c330e06c7445c81cb526cea1f1d0a68322a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:23:04.370548+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 41,
+  "verification": "Visual pass: carefully set cream cup touching wood, Sachi wraps and sleeves, no print."
+}
