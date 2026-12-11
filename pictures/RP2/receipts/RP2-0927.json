@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0927",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0927.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "51f9de6d9ef6af14872adb29f70137d8c30fade0fe23673e97ea06860229a94d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-79d8a892-9a56-4ec1-919d-d7eacbf4dbdb",
+  "source_generation_receipt": {
+    "id": "exec-79d8a892-9a56-4ec1-919d-d7eacbf4dbdb",
+    "source": "/workspace/generated_images/exec-79d8a892-9a56-4ec1-919d-d7eacbf4dbdb.png",
+    "sha256": "abe7c884c165465adea2e12bcac247502cfd854dc0cd577abfc00386e0f8dbca",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:51:16.609724+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Visual pass: widow and medic identity, ordinary gate-routine memory before ledger consequence, no print, pestle down in room."
+}
