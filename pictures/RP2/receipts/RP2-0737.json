@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0737",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0737.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3b6181a8d09cfbded2cfed8d0a57d123a9a695bc2680ef0663f06c5dd6ed4d4f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e6d92405-37f3-4a92-94f2-c0379b30ed47",
+  "source_generation_receipt": {
+    "id": "exec-e6d92405-37f3-4a92-94f2-c0379b30ed47",
+    "source": "/workspace/generated_images/exec-e6d92405-37f3-4a92-94f2-c0379b30ed47.png",
+    "sha256": "6feeecfc81245f39d250e39e4dc5b9bb896166006ce773436e679654c03094aa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:43:12.161135+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 101,
+  "verification": "Visually reviewed: one resident cat safe on lap and water down collar at cue, boy both blue eyes calm, single candle."
+}
