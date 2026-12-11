@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1325",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1325.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ed8a4960abc66377b681eaac9f9bcc5ada4b109f55963a1acab2666a34d42a27",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-26b2cef5-6bee-43a3-9be4-8bc5496087a8",
+  "source_generation_receipt": {
+    "id": "exec-26b2cef5-6bee-43a3-9be4-8bc5496087a8",
+    "source": "/workspace/generated_images/exec-26b2cef5-6bee-43a3-9be4-8bc5496087a8.png",
+    "sha256": "7473e5fcef3ff0cb67cec60101d6297c23bf4d9ba5ee1e8a6de0177adfe7df4f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:03:20.179913+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 12,
+  "verification": "Visual pass: taut red thread below cut notch, white stitching above; abstract unreadable groups; same linen and quilt."
+}

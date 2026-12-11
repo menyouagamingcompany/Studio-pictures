@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1324",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1324.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "665f11b0273977d03e54f4dd884f23f7d68a73e901f7e562dcec21ffa8e797e7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bd569762-3d7a-426d-97ca-73ead5714487",
+  "source_generation_receipt": {
+    "id": "exec-bd569762-3d7a-426d-97ca-73ead5714487",
+    "source": "/workspace/generated_images/exec-bd569762-3d7a-426d-97ca-73ead5714487.png",
+    "sha256": "22d837f08eaa6d51fcdeb807f16aec276cc33390122f1d5b433ff669cd97bd62",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:02:50.130919+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Visual pass: boy tilts unfolded cloth inspecting cut area; pale blue eye, grey sleeping clothes, moonlight, no print."
+}

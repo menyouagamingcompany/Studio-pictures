@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1326",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1326.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4a8692eb5b488113edaeb3d1953853e2a610a83e162e70ccb260658c00f0b70f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5abe525b-4e8b-4358-8fcf-745facfe39b7",
+  "source_generation_receipt": {
+    "id": "exec-5abe525b-4e8b-4358-8fcf-745facfe39b7",
+    "source": "/workspace/generated_images/exec-5abe525b-4e8b-4358-8fcf-745facfe39b7.png",
+    "sha256": "eb8c002f96e819851cb68a51cac16c6b93f0946aa3c1f25d0163344b90c68c30",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:03:56.760517+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 13,
+  "verification": "Visual pass: close boy realization at cloth, both blue eyes, grey shirt, moonlight, blank reverse cloth; print-free."
+}
