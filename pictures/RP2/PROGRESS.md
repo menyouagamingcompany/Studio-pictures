@@ -341,3 +341,4 @@ DONE RP2-0101 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-010
 DONE RP2-0102 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0102.json | included ImageGen only | scope A
 DONE RP2-0103 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0103.json | included ImageGen only | scope A
 DONE RP2-0352 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+COMPLETE scope C RP2-0246–0352 | 107 bases + 18 cels + 125 exact-stem receipts | fetched-main hash/decode/provenance audit passed | 131 included ImageGen calls including 6 corrections | no paid fallback/credits | audit receipts/SCOPE_C_AUDIT_20261211.json

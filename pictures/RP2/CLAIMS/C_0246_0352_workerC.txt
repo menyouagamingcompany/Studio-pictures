@@ -1,5 +1,8 @@
 Scope C: RP2-0246–RP2-0352 inclusive
 Worker: Codex scope C delegated drawing worker / environment eced5cefb3f88191a8d3fddc78ad9969
 Start: 2026-12-11T16:40:39.754429+00:00
-Next required slot: none — scope C complete; final audit pending
+Next required slot: none — scope C complete and audited
 Included ImageGen only; no paid fallback or credits.
+Completed: 2026-12-11T18:41Z | 107 bases + 18 cels; 125 matching receipts
+Generation count: 131 including 6 corrections | included ImageGen only | no credits
+Audit: pictures/RP2/receipts/SCOPE_C_AUDIT_20261211.json

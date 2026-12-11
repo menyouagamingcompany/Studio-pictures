@@ -1,0 +1,654 @@
+{
+  "scope": "C",
+  "rows": "RP2-0246\u2013RP2-0352",
+  "verified_remote_commit": "3638a5f3dd6236c5e011fb7fb5d0e07d3903eb55",
+  "verified_utc": "2026-12-11T18:41:00.564324+00:00",
+  "required_bases": 107,
+  "required_cels": 18,
+  "verified_images": 125,
+  "verified_receipts": 125,
+  "missing_slots": [],
+  "unexpected_slots": [],
+  "checks": [
+    "Fetched main exact slot reconciliation",
+    "JPEG decode 1920x1080",
+    "Quality 90 receipt",
+    "Exact JPEG SHA-256",
+    "Original ImageGen source SHA-256 and receipt identity",
+    "Per-output artwork and print-free verification recorded",
+    "All motion cels have verified continuity anchors"
+  ],
+  "included_imagegen_calls_including_corrections": 131,
+  "correction_calls": 6,
+  "paid_fallback": false,
+  "credits_used": false,
+  "first_complete_row_push_commit": "3e3ec64",
+  "next_required_slot": null,
+  "records": [
+    {
+      "slot": "RP2-0246",
+      "sha256": "6e910c0007e0b5026f2193321a7a12539b73cd54c4847445faa447bafc5b257c",
+      "source_generation_receipt_id": "exec-2df94d43-6bbb-4c3e-bbfa-000d1b40f634"
+    },
+    {
+      "slot": "RP2-0247",
+      "sha256": "06ed7420306bce3a8cfa5628e209b9020ed554523888770b3dcb2ad49fbba10b",
+      "source_generation_receipt_id": "exec-c6b35664-0c9f-4331-91fb-ac57f7e63d5e"
+    },
+    {
+      "slot": "RP2-0248",
+      "sha256": "e6267521b6d6ae8f843176bf07cd32f75463ae772ce07ca187e32631b9262f0c",
+      "source_generation_receipt_id": "exec-da3f487b-41c8-4038-b2ff-04a230b76a8a"
+    },
+    {
+      "slot": "RP2-0249",
+      "sha256": "c52889411d47c8f33d70190a06fb12ee44a3eaae06404b48a331d6657433ca68",
+      "source_generation_receipt_id": "exec-df565694-ccf8-486c-8681-16f786056cd5"
+    },
+    {
+      "slot": "RP2-0250",
+      "sha256": "480cfac8ce3b8c59ea46c530d5f8099340f8503a78cc3a5678e3dc6315c18658",
+      "source_generation_receipt_id": "exec-2b3e6f64-448c-4f47-a243-9e0c5cc475ca"
+    },
+    {
+      "slot": "RP2-0251",
+      "sha256": "5e3792cf059ede76a429af5caf8a491d8096a09af4e4a9d9c37d3086332cb8ae",
+      "source_generation_receipt_id": "exec-8d3d98b8-b844-4015-bf85-5bd7854adcf0"
+    },
+    {
+      "slot": "RP2-0252",
+      "sha256": "6806b62a41dc43b1ee93583dc7f06f279abd3a63069ff8589fbf30517f5eab5b",
+      "source_generation_receipt_id": "exec-1a4c7a38-1397-4423-9dab-d430dd15c68a"
+    },
+    {
+      "slot": "RP2-0253",
+      "sha256": "cfb712fb0ab9ac8591f1a54c465058ce853b902fe580f53849ce6476bee4dab9",
+      "source_generation_receipt_id": "exec-32c9fd0e-9d74-46ab-8dff-acff6c37ffc5"
+    },
+    {
+      "slot": "RP2-0254",
+      "sha256": "4aa5a8f62efe9f864e57e711574d574b555f62f3f16209b9f0c487cd7738f9af",
+      "source_generation_receipt_id": "exec-ec353e63-cde5-48fe-9936-d204d0f22223"
+    },
+    {
+      "slot": "RP2-0255",
+      "sha256": "b42b17ffda48648784954296e1370a57854523f8271f276498d3cc6d81bfd6be",
+      "source_generation_receipt_id": "exec-f389614d-1dae-4bee-acbd-9587388afb6f"
+    },
+    {
+      "slot": "RP2-0256",
+      "sha256": "61f348d5420106a52ce8f287133b0e262dac7445881b211047e0df72d7a5b5f0",
+      "source_generation_receipt_id": "exec-a5f72d40-dfa2-49ae-bbbd-8bdf987a7f92"
+    },
+    {
+      "slot": "RP2-0257",
+      "sha256": "e4c5d691e19db3049d5e32985be28be9117ab9a273c0dcf53329053d246337ec",
+      "source_generation_receipt_id": "exec-e0353f78-51b0-4104-acdb-416de75611fb"
+    },
+    {
+      "slot": "RP2-0258",
+      "sha256": "fc1980ea38363453d8ab871a012b75c1f0b0a48d01ef8903d7de4ceb99c477ad",
+      "source_generation_receipt_id": "exec-8d7e7f87-835a-4bf0-adcf-2c09729880a7"
+    },
+    {
+      "slot": "RP2-0259",
+      "sha256": "eec931078082d63e9a2fb5f8b1a8d0a27b0e422cacdf9158c64980c8a5ba9030",
+      "source_generation_receipt_id": "exec-037669c3-2a79-462a-8754-5306202e61fb"
+    },
+    {
+      "slot": "RP2-0260",
+      "sha256": "ab9bdc6626bf552a5af6db0c7f84a1632c98598c7ffd78aa5a11cf0e99e22083",
+      "source_generation_receipt_id": "exec-169295ee-10f2-45b0-85c2-2a0066a184f2"
+    },
+    {
+      "slot": "RP2-0261",
+      "sha256": "1968b8fad0d1ff0b98c01ff17c4b9ef8142b53f4c50652600778b868243a3710",
+      "source_generation_receipt_id": "exec-3f1b0ce7-78f3-46a3-9581-226d182a851a"
+    },
+    {
+      "slot": "RP2-0262",
+      "sha256": "31d58f2298fb748beb4e0185b6677235f303b39f2a138a37e2f070db51461fbd",
+      "source_generation_receipt_id": "exec-d3704ca2-6951-43d0-8f53-12663d5c436c"
+    },
+    {
+      "slot": "RP2-0263",
+      "sha256": "4ab59979b39ab0747fc3bb5757966c1efc184f7695a237902b3e9272ccae1857",
+      "source_generation_receipt_id": "exec-41b1a868-fae0-48c4-b831-1e466169d7fe"
+    },
+    {
+      "slot": "RP2-0264",
+      "sha256": "e969dbfe328aa928c75bba133cd55b0b39d709b89698862349c0a3e6916f8068",
+      "source_generation_receipt_id": "exec-39c0e963-2436-48e9-bafe-1298d181feaa"
+    },
+    {
+      "slot": "RP2-0265",
+      "sha256": "690b1b482d5fa233f91f3a206db1f72c0a627921479ddf34edb183f38120eeb6",
+      "source_generation_receipt_id": "exec-fb0f81eb-7d71-4633-83a9-63de6f7cd447"
+    },
+    {
+      "slot": "RP2-0265_k1",
+      "sha256": "3f9df9a4747fdeb4058c422a56b8765608edf27a3ff3b6b0e3e7c9ff8a10e7a3",
+      "source_generation_receipt_id": "exec-94d192f1-bf34-4055-a31a-5d4cad1a093b"
+    },
+    {
+      "slot": "RP2-0265_k2",
+      "sha256": "141e231767ca27271f01eb4b5d9e8490f56ac704647d4fce08a829d4667fecbd",
+      "source_generation_receipt_id": "exec-21bfdd34-88d3-4e7f-bd51-db196e699645"
+    },
+    {
+      "slot": "RP2-0266",
+      "sha256": "3e52c6cdcf1231a3e5ce80f0d62426a0028ed74fe9e04fda5cf59975ad4a6bc3",
+      "source_generation_receipt_id": "exec-6ae543eb-c9bd-4c95-97ed-a0efdb2e0421"
+    },
+    {
+      "slot": "RP2-0267",
+      "sha256": "7e4e2f8e328d42c0f522452b3d54457c1befc750d52e503394284eff9b8bee9e",
+      "source_generation_receipt_id": "exec-a7ab5673-6abb-4b42-b293-d74f3a1d321c"
+    },
+    {
+      "slot": "RP2-0268",
+      "sha256": "b3484b8c8bb570aaa22c302a9160ae29be2a5a2c4eed6ad6e54a057cfc601c17",
+      "source_generation_receipt_id": "exec-c52cd66f-003d-4f1f-8605-b51b4346d51a"
+    },
+    {
+      "slot": "RP2-0269",
+      "sha256": "7cd773842b95d6cdb8b02793ea7b8d727362e72cd4206a8772c07346a06ac8a5",
+      "source_generation_receipt_id": "exec-1cfc18b6-c6e2-495a-9f84-a1f132bd90a1"
+    },
+    {
+      "slot": "RP2-0270",
+      "sha256": "070ac925d8c7578783c939d812af3ef311a6309085fff96007f93821f61a9138",
+      "source_generation_receipt_id": "exec-02d66846-a2a7-4605-968d-44bdcb0c67d8"
+    },
+    {
+      "slot": "RP2-0271",
+      "sha256": "0dd7b372aac7b9c2879fea3d7c9c9c26806ff782425c31b8ab1b743729a4c82c",
+      "source_generation_receipt_id": "exec-13e1ae3f-4303-4da4-89d2-080185296573"
+    },
+    {
+      "slot": "RP2-0272",
+      "sha256": "749ab286ff3d57488485fe47a5704aabe36482cb34afd0757cd64e1214fab97a",
+      "source_generation_receipt_id": "exec-a18ea93a-d38b-436c-b285-2140a442b257"
+    },
+    {
+      "slot": "RP2-0273",
+      "sha256": "33cddbf36f0b027e7d595898ece22b13c4dde9deb7a399bb3ee718ddd5b73d33",
+      "source_generation_receipt_id": "exec-d963cc16-953c-47d1-9dc4-9260860b45bb"
+    },
+    {
+      "slot": "RP2-0274",
+      "sha256": "cf93109de3327d3c84ec459fe3fffe8f45c514c0f76a010446ea7756dc64007f",
+      "source_generation_receipt_id": "exec-71a057fc-1317-484e-a25b-c1714846c5d8"
+    },
+    {
+      "slot": "RP2-0275",
+      "sha256": "e07f6f743c9e17d1e6644d0a9e34cc321152dc5af53e8e714478e39f52a09a87",
+      "source_generation_receipt_id": "exec-13ae2f4d-5d57-421f-97ba-26e58517e8a9"
+    },
+    {
+      "slot": "RP2-0276",
+      "sha256": "5c4d517c3b17d1bdce39c39f37dcc9fd1d0f6d66e64f4e53b29a99a7e2ef5df2",
+      "source_generation_receipt_id": "exec-0b41fa1b-55c2-4102-aaa1-9e626103e879"
+    },
+    {
+      "slot": "RP2-0277",
+      "sha256": "78d0fc3e432dda24b53359b28bed88a2a6ac546f12b4eb5083e0201e3c1ef9f4",
+      "source_generation_receipt_id": "exec-9e1371a5-8ecf-4df8-b3c4-9aef89c38b4e"
+    },
+    {
+      "slot": "RP2-0278",
+      "sha256": "204ac0ad5a1ef289db93800df82a043d617004f11157f77f0e49d2372ca2d542",
+      "source_generation_receipt_id": "exec-daba33ad-7120-47d2-b3b1-4d207db4fb71"
+    },
+    {
+      "slot": "RP2-0279",
+      "sha256": "f9de4b0691464081da8e2632960d1e717f707e773164b739416b5c5ccd31a87f",
+      "source_generation_receipt_id": "exec-89e052f8-d64e-4185-b00f-fdd7b0890f03"
+    },
+    {
+      "slot": "RP2-0280",
+      "sha256": "887f3ba0eab1347e7a399dc77c9997aa2f16b66420af66dcad56b04537a27c9f",
+      "source_generation_receipt_id": "exec-e2090601-b399-40b5-8aad-7b13f951bd42"
+    },
+    {
+      "slot": "RP2-0281",
+      "sha256": "e3777e63f37a8d4c3564d365de19a71f4da90b21a356f681490db86838ea2a2d",
+      "source_generation_receipt_id": "exec-ced4021b-a93a-469e-977e-2eea2ece1566"
+    },
+    {
+      "slot": "RP2-0282",
+      "sha256": "5a007c7d6c5b2fa368eefd5897705ba3852f2fb09823df7fb67b7f459f560dee",
+      "source_generation_receipt_id": "exec-ed9e450c-b0aa-43b8-9263-6ac4656670ab"
+    },
+    {
+      "slot": "RP2-0283",
+      "sha256": "1193d221c906e83419275d61a8162e96f7e1b81fefd98f4e214a7e677fd8b788",
+      "source_generation_receipt_id": "exec-b4bca92c-75c3-4471-85e4-3236113a99f7"
+    },
+    {
+      "slot": "RP2-0284",
+      "sha256": "9c8c8dc10b4c0bf265c116ea746795ce6fd5ba5b7e6dc350a02f4544245c6a60",
+      "source_generation_receipt_id": "exec-1f84bc9e-17e3-413b-823b-6ebae5ecb145"
+    },
+    {
+      "slot": "RP2-0285",
+      "sha256": "5e08f3263e3fe08e298bf711b63ce56075c349ce53f4e567581455af39abeed9",
+      "source_generation_receipt_id": "exec-bb08d0e6-0fdf-4057-a3bd-96d1483cf059"
+    },
+    {
+      "slot": "RP2-0286",
+      "sha256": "5f7732449aec43103e3994eeb2a50432e760076127804000a46cba1fffcdb329",
+      "source_generation_receipt_id": "exec-d7d0d731-b916-459d-ab01-6a8b471a2cb6"
+    },
+    {
+      "slot": "RP2-0287",
+      "sha256": "55aa48324730560675b627e1882023f2bb2a04ea6434dc1ee8e538a15e9ef82e",
+      "source_generation_receipt_id": "exec-61db2efa-5d72-407e-9f97-d711322ec0c6"
+    },
+    {
+      "slot": "RP2-0288",
+      "sha256": "d7226801591700f5fa22aa453cdac2869ee4d6215735c9cdbb043dc79a72c6ab",
+      "source_generation_receipt_id": "exec-80f1e820-71f0-471d-915e-59217ba12956"
+    },
+    {
+      "slot": "RP2-0289",
+      "sha256": "d1729bebc648e669bb2887b714d4ccaa068e122d81615ce9d1fb5ad2b8834ffa",
+      "source_generation_receipt_id": "exec-f9789fa5-3d20-492a-a2fa-544d4cb9988f"
+    },
+    {
+      "slot": "RP2-0290",
+      "sha256": "ab7289920c2eb8d6a62346d83b5b4a0a47e2f2dad0aa0c618c7391ee33b78a36",
+      "source_generation_receipt_id": "exec-944d7f1c-4193-4961-9b26-f9f976328f1b"
+    },
+    {
+      "slot": "RP2-0291",
+      "sha256": "9ea4bc985dd57d1cd195f1ea08a295cc019343aaad1e342aaf75b4007fb056cd",
+      "source_generation_receipt_id": "exec-3e55b12f-c1f6-4b82-b462-1151a39e455f"
+    },
+    {
+      "slot": "RP2-0292",
+      "sha256": "fd99381f1c5b9a47ee3fdc304a264b38e2fdb39f33f19e8960b72e7b49910664",
+      "source_generation_receipt_id": "exec-851cf2b4-8a46-49bb-bc47-2d7778dcc7da"
+    },
+    {
+      "slot": "RP2-0293",
+      "sha256": "42e4bccc0ad239ff42e113cafff90e184a4c3318349d17fbfebbaf7eabd9f9f8",
+      "source_generation_receipt_id": "exec-ec3f035f-3ad7-4b74-bdbb-3ce9e1992416"
+    },
+    {
+      "slot": "RP2-0294",
+      "sha256": "17c48aaf907e802572a0baa666fad837ea78e2294c6006bc1bd87a144c1744d8",
+      "source_generation_receipt_id": "exec-e0f136ad-989e-4222-a306-21f864f1b8ef"
+    },
+    {
+      "slot": "RP2-0295",
+      "sha256": "de0c58192d431a8759c025a27f1dfe4137f45cb1e2f0568aac7f8885f9727018",
+      "source_generation_receipt_id": "exec-2c92d6fe-d092-4978-addd-d79d994ff3ea"
+    },
+    {
+      "slot": "RP2-0296",
+      "sha256": "2d8b4ff6a5c07388faf3586538bd5f79a05e6c30c9d8c18aa67e816744fb7ef6",
+      "source_generation_receipt_id": "exec-ae3b710d-2e5e-41b8-b9ad-ff1e59b45c9a"
+    },
+    {
+      "slot": "RP2-0297",
+      "sha256": "6b1a1ab15d355bfb8bb0aa054fab4e3a8eb49dba03a2b76a86c5d582973225de",
+      "source_generation_receipt_id": "exec-86ef57f8-1e8b-440f-85f3-e736df451617"
+    },
+    {
+      "slot": "RP2-0298",
+      "sha256": "b20880ac33dcb019f065c15b29164cb632211aa2e64c7db47a85ae400d489f2c",
+      "source_generation_receipt_id": "exec-1ffa877a-3c9d-4b1c-93fc-15c32160f4ec"
+    },
+    {
+      "slot": "RP2-0299",
+      "sha256": "0d45add7a468c82879dc701183a86505a07d2a34fdbe366025b007e16b8d624d",
+      "source_generation_receipt_id": "exec-505d838a-463a-47fe-92f1-c8c380c4a2c5"
+    },
+    {
+      "slot": "RP2-0300",
+      "sha256": "587c29e9fa7d1f03d8d94445e6b1dbc0ac2623050c92dd4151edde86cfab08a8",
+      "source_generation_receipt_id": "exec-b45704b8-f31a-478d-82ca-3da154f71781"
+    },
+    {
+      "slot": "RP2-0301",
+      "sha256": "e30dff61ddb813441d3fb5a6bdbc6ecc47144debf17c566ae573e13aa1eee934",
+      "source_generation_receipt_id": "exec-ed4b4790-3a7f-4e1d-a65a-30d1b3d5ac7d"
+    },
+    {
+      "slot": "RP2-0302",
+      "sha256": "c1024df87b09cf2370931a44d7c1f44ff00f92d60e440e90f3ee331a69b3295d",
+      "source_generation_receipt_id": "exec-50f06205-eca3-48a4-9322-3318c6d5b561"
+    },
+    {
+      "slot": "RP2-0303",
+      "sha256": "0ccffe24e999dd0e5c76f5102acc734fdbe400c674e5c38af3aac814a914eda0",
+      "source_generation_receipt_id": "exec-e5b8f9d9-f147-4e28-baff-fc3a6660606a"
+    },
+    {
+      "slot": "RP2-0304",
+      "sha256": "beea0795619d933458fce48a67cc300ca2651a49e6a30fea4a39fb7d0e6820d4",
+      "source_generation_receipt_id": "exec-0f399798-016b-459a-8d3e-37b1aba72d45"
+    },
+    {
+      "slot": "RP2-0305",
+      "sha256": "022dc7ef1017851cccc468312280de2f883af34abc5529d0fb1477a772485152",
+      "source_generation_receipt_id": "exec-2067484e-06df-43e5-94f0-01c22fe511f8"
+    },
+    {
+      "slot": "RP2-0306",
+      "sha256": "5a34e8df3ebc886a0e71eaa9ba0c9515982e4d280f04d0ecec3dfe07cf2d7a28",
+      "source_generation_receipt_id": "exec-579a35c4-05e7-4d27-949e-d75847c37205"
+    },
+    {
+      "slot": "RP2-0307",
+      "sha256": "97413ce3d759f5fad8f1f68a2d5984decf6619beb40e8be029ed59a591e32f55",
+      "source_generation_receipt_id": "exec-2f83bf85-b850-42d5-81d5-f82dd74fae35"
+    },
+    {
+      "slot": "RP2-0308",
+      "sha256": "23d3cc0b34cb9865c2da33aa7d4e124fb71820de154063a19dfd0a9e425d462d",
+      "source_generation_receipt_id": "exec-7902c1e2-4ec5-463b-8b1d-39ce13ea4786"
+    },
+    {
+      "slot": "RP2-0309",
+      "sha256": "038e847e0ba8840285a8a13b9ca9a0384ab9fd35deb34e022384ff38b02ba87f",
+      "source_generation_receipt_id": "exec-e495e218-ea65-4866-89b4-668ce4a289ec"
+    },
+    {
+      "slot": "RP2-0310",
+      "sha256": "0496ff10da778b217ad0593db63cb68fa8c0c42c250dfae52021e0e458bd7f1a",
+      "source_generation_receipt_id": "exec-3f27f8b1-adeb-4119-827d-46f2970fbf2b"
+    },
+    {
+      "slot": "RP2-0311",
+      "sha256": "236e8d35099aedd2f1ea7aa13fb76f8bcaa373c73c255f2facdc3896e6d98788",
+      "source_generation_receipt_id": "exec-3640c664-4f0f-4662-bcdb-0fb7d4b42e42"
+    },
+    {
+      "slot": "RP2-0312",
+      "sha256": "69f88184c4ed48f188f8795750deb6779ae801ef79ede2129827e6dae786adbf",
+      "source_generation_receipt_id": "exec-a5cfe283-9ca6-4333-91ed-a5257ee3d938"
+    },
+    {
+      "slot": "RP2-0313",
+      "sha256": "dd520d090cc5f6a448e22aac2b07c78211a95b16f685fd37d2175d784a460290",
+      "source_generation_receipt_id": "exec-07e04f7c-5aad-4e3d-b55e-2b499298b127"
+    },
+    {
+      "slot": "RP2-0314",
+      "sha256": "41176ab9ca3d0b53ecd70b1ae5ac9014183061c5d5275752705f1ffe0701a69d",
+      "source_generation_receipt_id": "exec-9c9e23ea-747a-4817-94c2-4d8c5d697fac"
+    },
+    {
+      "slot": "RP2-0315",
+      "sha256": "add2f9525887628b323b527f0f3d519b87775ffcc92ed76425a6e32a0b95e731",
+      "source_generation_receipt_id": "exec-bc39a2ae-c5bb-4e3c-86e3-071674a4f802"
+    },
+    {
+      "slot": "RP2-0315_k1",
+      "sha256": "8ae5cfb3bdd71dd41d5cb92057e703a1e45bf34797a0df25be665336db3c1243",
+      "source_generation_receipt_id": "exec-19bcddd4-8731-4c23-a255-981aada2db29"
+    },
+    {
+      "slot": "RP2-0315_k2",
+      "sha256": "1612eb583a9475ca28544df0d54c7fd1bf850a46228864d2868e397ce06bae43",
+      "source_generation_receipt_id": "exec-0c874470-c001-4850-bb31-47b2f4d780d8"
+    },
+    {
+      "slot": "RP2-0315_k3",
+      "sha256": "cd940778939fbb5f7e7daf904fc545a8839afbae87803b4b5ae2b52fb9e2e0b8",
+      "source_generation_receipt_id": "exec-8bf5256c-8b46-4126-aa86-aa89607f541b"
+    },
+    {
+      "slot": "RP2-0316",
+      "sha256": "9e746dbcc451236550d3030227ad754a8c4b979d8d26b752bf855190bc6c8693",
+      "source_generation_receipt_id": "exec-3d3e6794-cf59-4185-a823-5b92015ab2b6"
+    },
+    {
+      "slot": "RP2-0316_k1",
+      "sha256": "4ea7e9e4a238d7e352d11535e24c9aa91fca7229d908c4962ac2fe64e74d3927",
+      "source_generation_receipt_id": "exec-a6a3475e-d92e-48cd-bf61-462f35389cfd"
+    },
+    {
+      "slot": "RP2-0316_k2",
+      "sha256": "afa15dc1a0743b3edfcb0649a4314a5b9145229c2ec73a9979c7c2912e7f43e4",
+      "source_generation_receipt_id": "exec-83b02ef7-d66f-4a8e-8521-9245ca1d129e"
+    },
+    {
+      "slot": "RP2-0317",
+      "sha256": "285e81510ff75959fad1c16f452b633b512410e6c91f3b4e5a1a71e4a81f2258",
+      "source_generation_receipt_id": "exec-3db11d1b-188d-48e1-8e76-e517ab994743"
+    },
+    {
+      "slot": "RP2-0318",
+      "sha256": "63f585d7f2f05eebb5f2a53990f78ae37cbec1bd974faa673cb030b472de73b3",
+      "source_generation_receipt_id": "exec-18d72cb3-c39f-4a61-aee2-5a04a63c3b32"
+    },
+    {
+      "slot": "RP2-0319",
+      "sha256": "9267ec900e7b31029646a7da6e9e893526269bb3275b613a4135f399f4d196eb",
+      "source_generation_receipt_id": "exec-e5f45df2-7010-49ca-8c05-cd47b948b8d4"
+    },
+    {
+      "slot": "RP2-0320",
+      "sha256": "073929cc5531bf84515a4f129ee79827355f9a0453fc48ef7f39e5fa773d8453",
+      "source_generation_receipt_id": "exec-8e7d49ae-cd80-423e-9959-13273fab9447"
+    },
+    {
+      "slot": "RP2-0321",
+      "sha256": "92be2c88b6f9d8236131310b758e749797cb15d04d6cf8f3bfe99abe0c849ee3",
+      "source_generation_receipt_id": "exec-3f2b3efa-41ac-4832-82f6-0bebc1a96fad"
+    },
+    {
+      "slot": "RP2-0322",
+      "sha256": "b4c27d7cef00adf23ec34c0f9bfe74b6e7986ece6034e449398761061405fa69",
+      "source_generation_receipt_id": "exec-c92fdd6b-e5f8-4773-9874-68853047e62a"
+    },
+    {
+      "slot": "RP2-0323",
+      "sha256": "8f3c2d0ae89415a23d715d75c72e8f5af5bf86381cd8aa6778deabe121e6c5a3",
+      "source_generation_receipt_id": "exec-76235add-2aa8-43b6-8087-71b398a1c29f"
+    },
+    {
+      "slot": "RP2-0324",
+      "sha256": "3a1178ff0ea00de5db36775cb3d23723989de06970de1caf2e8e79b942713d03",
+      "source_generation_receipt_id": "exec-190df007-79fa-4440-927d-a535725eb138"
+    },
+    {
+      "slot": "RP2-0325",
+      "sha256": "7fd22acebb9434fb79829a39db426580f8ca4d7b37b123993fa6b8b34462acd3",
+      "source_generation_receipt_id": "exec-8715045d-5437-45e9-b5af-7a6c8fdec9cd"
+    },
+    {
+      "slot": "RP2-0326",
+      "sha256": "287b10a59673fe3c3537cb0e8aa9f85c7670e24de9f3d4142d720c439c7a1000",
+      "source_generation_receipt_id": "exec-a20972c8-021b-4c76-9a61-3ecdc0e5c1b4"
+    },
+    {
+      "slot": "RP2-0327",
+      "sha256": "a73557d7bb93d17b20f41b44b37d9d83ee122db54d03d7fcc8c26a2c00ce3eae",
+      "source_generation_receipt_id": "exec-1e41aa78-b0d5-4462-bafe-8568d7b68c33"
+    },
+    {
+      "slot": "RP2-0328",
+      "sha256": "60239968c21310b5f436ecb9fe5ae6a62daa55d3a949ecba11ce31eb12e021f3",
+      "source_generation_receipt_id": "exec-fc6475d8-ba27-41fb-a405-cf92042c71c1"
+    },
+    {
+      "slot": "RP2-0329",
+      "sha256": "1ab5e6c596719130d84c9046982886951b963cab9aa55b71d00cfc2c919e2a5f",
+      "source_generation_receipt_id": "exec-b5eae13b-bbad-4bbf-bb2f-f15367a25d0d"
+    },
+    {
+      "slot": "RP2-0330",
+      "sha256": "ca90cb31ce22d6d93a5a1b47b163421f3627ba489cff90dbb6b7ad4939c9c191",
+      "source_generation_receipt_id": "exec-7ce871f4-1953-4cf7-95d4-e5ccd9cee4be"
+    },
+    {
+      "slot": "RP2-0331",
+      "sha256": "4119afa893f485ac0494b09f20d7a6d9a79da60e5a418de82566c082059b098d",
+      "source_generation_receipt_id": "exec-10e3e649-4dbd-4df4-96e6-fe2b1416be1b"
+    },
+    {
+      "slot": "RP2-0332",
+      "sha256": "de2a17dbfefa71fa0c77e168ec80af224a0c22ffc2c0bffd6f45a03ccf79cba8",
+      "source_generation_receipt_id": "exec-c23b986d-ae1a-4f90-ae49-d8cc9e5680ee"
+    },
+    {
+      "slot": "RP2-0333",
+      "sha256": "092335d8a3f8a3100d9b7a10a2fa87cda8176646dd44f1390d8a53a3a6196f1e",
+      "source_generation_receipt_id": "exec-30786f03-2eb8-4290-9c11-21ac1c86012b"
+    },
+    {
+      "slot": "RP2-0334",
+      "sha256": "47eef8ab7e0dfabcb44559ea6873a8be62c0815518dde7a3ffbace6d2e58a46c",
+      "source_generation_receipt_id": "exec-9f0d3b9b-761a-4d5b-bd05-1ff748f57c7b"
+    },
+    {
+      "slot": "RP2-0334_k1",
+      "sha256": "3911193aacff6d534acd3ea4a25382fa31a5bef66cda396e3219cc09a531f859",
+      "source_generation_receipt_id": "exec-51dbd105-9d46-42a2-a37e-83f5ed467910"
+    },
+    {
+      "slot": "RP2-0334_k2",
+      "sha256": "51c4cd757252a6a353357fcb85000c8a89e35b1328970aac5d34b65dbc6bf63a",
+      "source_generation_receipt_id": "exec-e4647c7a-5398-4aae-b55f-714fa1e5f114"
+    },
+    {
+      "slot": "RP2-0335",
+      "sha256": "7b2e37382644824a2d2a7dc6946298fb04749b573c089962a66b838b771c8d3e",
+      "source_generation_receipt_id": "exec-b540e5e7-6473-4170-9ee7-75be96bcca82"
+    },
+    {
+      "slot": "RP2-0335_k1",
+      "sha256": "01592bf1d51e8ba45977eca7158e8640022424eee269ee04fcde77c03227b6aa",
+      "source_generation_receipt_id": "exec-1ea41a3f-9f7d-4515-8ebb-d8b09330bbec"
+    },
+    {
+      "slot": "RP2-0335_k2",
+      "sha256": "f7076953a5da078c91ed0d28e30beaf56df2028c8ea09360cd3993f628488237",
+      "source_generation_receipt_id": "exec-86d7ba9d-d132-4dd0-a490-7b6daf0bcfdd"
+    },
+    {
+      "slot": "RP2-0336",
+      "sha256": "73347db8ad3f6756bc0c7595885c7d7d744e4c4f7b82080109aafe7597be0641",
+      "source_generation_receipt_id": "exec-ff64fe9c-9f45-488d-a096-50c8eb7b48e3"
+    },
+    {
+      "slot": "RP2-0337",
+      "sha256": "107da257c66b95c261abc69ec88c1e00f118409c9cbde554e123468f34efe9d9",
+      "source_generation_receipt_id": "exec-5c4ef191-23ba-4012-904c-1a331bc28482"
+    },
+    {
+      "slot": "RP2-0338",
+      "sha256": "69a775333a232103aa4cc48ee76bd3ffa55ce410914cb508feaff9bbd4f5b8b4",
+      "source_generation_receipt_id": "exec-ed37b76c-1c61-4a98-b3d1-1f6e15016bc8"
+    },
+    {
+      "slot": "RP2-0339",
+      "sha256": "ddddec99c697c7b11e823cc5981779db854ecc1bb4825df46c03da07e176051c",
+      "source_generation_receipt_id": "exec-6f5b1996-9cb1-4b62-837b-959623c06aa6"
+    },
+    {
+      "slot": "RP2-0340",
+      "sha256": "b6463dc1a212dd51919c9eda5f58ac040ad6e45258a2bdecbd17f6cb71c8deff",
+      "source_generation_receipt_id": "exec-0c1acea4-30f0-40c3-9094-5c512f985e2c"
+    },
+    {
+      "slot": "RP2-0341",
+      "sha256": "7680bd24b065aa544e26eaee5b3e81a85a5576afc106344006a565e539276489",
+      "source_generation_receipt_id": "exec-1a859899-998c-41d4-993f-b9f63d44dd63"
+    },
+    {
+      "slot": "RP2-0342",
+      "sha256": "839927fe9935ee439c77c4ac54f78fb324cf1b4f72016b889c10233c0d0a81e7",
+      "source_generation_receipt_id": "exec-b798d562-8e24-47b3-9e51-54f9e03e97db"
+    },
+    {
+      "slot": "RP2-0342_k1",
+      "sha256": "0f76555d86c590ac8dcadc576e4587c59c88c7b104de363def2742fa1204e11c",
+      "source_generation_receipt_id": "exec-899fc2da-3669-48ce-bcf1-869410352bb1"
+    },
+    {
+      "slot": "RP2-0342_k2",
+      "sha256": "f71f3d5943431f06797c79d00b61d7e58a9e0fca751897e366ed42f904d396ac",
+      "source_generation_receipt_id": "exec-273f3e94-783b-473f-abfa-e0d9a8e35b23"
+    },
+    {
+      "slot": "RP2-0343",
+      "sha256": "c1710a7cdbc079a9940a5a03b5769de9d65a89074f2778d7d9a3ba0e890f291e",
+      "source_generation_receipt_id": "exec-829f6ac0-0a98-44eb-812f-1ee7ca4e0804"
+    },
+    {
+      "slot": "RP2-0343_k1",
+      "sha256": "3b80f5ff7eb7d24cbf9211a483f1860b4ba2ae43f76f72580f43288a6bdf5b87",
+      "source_generation_receipt_id": "exec-697df04a-e557-4e23-92bf-806867a0ace4"
+    },
+    {
+      "slot": "RP2-0343_k2",
+      "sha256": "d4adb345afd837474313bc307cb61c3fd539330aa39139c4ec85245d9fc2751f",
+      "source_generation_receipt_id": "exec-80c1fbc5-49df-4422-a042-0eb07d394727"
+    },
+    {
+      "slot": "RP2-0344",
+      "sha256": "339555d5eb0f56344ac517789e9db2702315064fbb8335d6ef78ee26332cab82",
+      "source_generation_receipt_id": "exec-59341370-694b-45ba-a0cb-bf53b96ff45c"
+    },
+    {
+      "slot": "RP2-0345",
+      "sha256": "e8d2827c8be0880e1fb21b8e9b412646078234f22115a891bc9148666fe50ac4",
+      "source_generation_receipt_id": "exec-40bab977-96fc-4698-8149-03845902a9df"
+    },
+    {
+      "slot": "RP2-0346",
+      "sha256": "6e16ba54984aab08189e581e784015aede606fef3a1e2f4d49029ebe2d2d4e04",
+      "source_generation_receipt_id": "exec-c51895d9-5c9e-420d-b90c-410407912314"
+    },
+    {
+      "slot": "RP2-0347",
+      "sha256": "c7cb133773af7c9f38c82b27a81e266606ee43ae03a83512fbb75a1ced357897",
+      "source_generation_receipt_id": "exec-4efdd10d-c575-4d3e-8e7c-76077f88b214"
+    },
+    {
+      "slot": "RP2-0348",
+      "sha256": "6b54e5a00d19f6d03d4a2f44f80d19f4caa7666b572dc76e6314c508fd82d884",
+      "source_generation_receipt_id": "exec-0807aec6-309f-43fd-9a6b-395a8b9cdaf8"
+    },
+    {
+      "slot": "RP2-0348_k1",
+      "sha256": "e4eca94b369d6c0caeaf5cab938249958afdbdb131fe3a89bd5d656d66085a2a",
+      "source_generation_receipt_id": "exec-e59c6f1c-68c5-40a3-963d-1935edeeda12"
+    },
+    {
+      "slot": "RP2-0348_k2",
+      "sha256": "81af1867795523d7cf3b23e02363c45ef3b382bfaded812d7ddc8db6a37e7f21",
+      "source_generation_receipt_id": "exec-947ef91e-dc98-4dcd-a1d0-45c61368df9e"
+    },
+    {
+      "slot": "RP2-0348_k3",
+      "sha256": "5ef1266cf850a8878e8c77ee61384ac5c39d2238dcf664f55be0455aaf74ddc6",
+      "source_generation_receipt_id": "exec-e957aaf5-c69f-4a4f-9dc4-a7d4c31f8237"
+    },
+    {
+      "slot": "RP2-0349",
+      "sha256": "62dfbf4d83bb8b24934f01369f09e889d75d5bec6644f7d7f30b13863675ef35",
+      "source_generation_receipt_id": "exec-e99ce6be-3071-49ba-ac1f-71abb71b0d70"
+    },
+    {
+      "slot": "RP2-0350",
+      "sha256": "21fca7b135d60c0bb58fd3f02d86a5fcf35ed241c54661ae3a0956deb8f8058e",
+      "source_generation_receipt_id": "exec-59baafeb-4d33-4fac-8f5d-dbf2a903ac51"
+    },
+    {
+      "slot": "RP2-0351",
+      "sha256": "272227247d234e01f42f0bade55b5e2394f5ed2dedb2792f9e65aa46779a2103",
+      "source_generation_receipt_id": "exec-f658a399-8c77-458a-9697-1fc0d732bc4d"
+    },
+    {
+      "slot": "RP2-0352",
+      "sha256": "a9bd0674a388c5128c72919c2db7d7d7212e31136d1873487b661254610cd199",
+      "source_generation_receipt_id": "exec-127ed1d6-5b75-428e-8e82-693cceffbbd3"
+    }
+  ]
+}
