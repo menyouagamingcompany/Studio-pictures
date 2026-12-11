@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1338",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1338.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "16182ea19f91289b794ef1ecbe03ced8a047d28502e5afb36e24dc9dcc3e3eee",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9ba01605-7092-4258-967f-9c67109a6f01",
+  "source_generation_receipt": {
+    "id": "exec-9ba01605-7092-4258-967f-9c67109a6f01",
+    "source": "/workspace/generated_images/exec-9ba01605-7092-4258-967f-9c67109a6f01.png",
+    "sha256": "f8cb3dfe853a50e1114da6e46fce9657573eeee22d644d38988fa04de1d42722",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:14:54.056670+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Visual pass: Sachi slight sleep frown eyes closed, same posture shawl and room light, no print."
+}

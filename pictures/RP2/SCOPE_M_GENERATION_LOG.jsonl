@@ -22,3 +22,7 @@
 {"slot": "RP2-1335", "generation": 22, "source": "/workspace/generated_images/exec-ab9d1b1e-472f-409d-ad3b-6c60f637dd33.png", "status": "accepted"}
 {"slot": "RP2-1335_k1", "generation": 23, "source": "/workspace/generated_images/exec-4bce7ead-6350-4267-8c04-3bfb57b8b2a7.png", "status": "accepted"}
 {"slot": "RP2-1335_k2", "generation": 24, "source": "/workspace/generated_images/exec-2ae87258-683e-4e9b-9192-c5ce9f7a638a.png", "status": "accepted"}
+{"slot": "RP2-1336", "generation": 25, "source": "/workspace/generated_images/exec-de8481c4-7a20-4362-a6ec-fe200691db30.png", "status": "accepted"}
+{"slot": "RP2-1337", "generation": 26, "source": "/workspace/generated_images/exec-23edf1f9-5cdc-481c-bbe4-bd11ed4d6a92.png", "status": "rejected: teapot beyond tabletop"}
+{"slot": "RP2-1337", "generation": 27, "source": "/workspace/generated_images/exec-80850cdc-80a8-448b-bae5-d65346377823.png", "status": "accepted"}
+{"slot": "RP2-1338", "generation": 28, "source": "/workspace/generated_images/exec-9ba01605-7092-4258-967f-9c67109a6f01.png", "status": "accepted"}

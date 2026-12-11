@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1336",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1336.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1a6f0f150657ba215d543e937eadae8f9c35977ee3af98d98090a38440c10f3a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-de8481c4-7a20-4362-a6ec-fe200691db30",
+  "source_generation_receipt": {
+    "id": "exec-de8481c4-7a20-4362-a6ec-fe200691db30",
+    "source": "/workspace/generated_images/exec-de8481c4-7a20-4362-a6ec-fe200691db30.png",
+    "sha256": "fec0b63e5e32ecfad6bf0fdf8b69d7b4595628b56489d17e8bd2ae2becafeb6b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:13:02.392395+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Visual pass: Daisuke still asleep after shake, boy releases shoulder; exact clothes room light held, no print."
+}

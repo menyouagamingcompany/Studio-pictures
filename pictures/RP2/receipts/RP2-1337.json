@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1337",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1337.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bf905324ad7b8ce09e2b81392f2d146642ff8adf59baa2ef80a9801a45a2137f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-80850cdc-80a8-448b-bae5-d65346377823",
+  "source_generation_receipt": {
+    "id": "exec-80850cdc-80a8-448b-bae5-d65346377823",
+    "source": "/workspace/generated_images/exec-80850cdc-80a8-448b-bae5-d65346377823.png",
+    "sha256": "32f07781d0904c0f594babc5fa535703e300b516352498c9298e284c18bbfbaf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:14:27.150669+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 27,
+  "verification": "Visual pass: boy whispers into sleeping Sachi ear, anchored shawl and table, corrected teapot collision; no print."
+}
