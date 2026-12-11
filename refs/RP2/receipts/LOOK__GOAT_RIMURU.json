@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__GOAT_RIMURU.jpg",
+  "aliases": [
+    "GOAT_RIMURU"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-176a968a-a896-4491-990b-e393c3731dfe.png",
+  "saved_utc": "2026-12-11T13:21:07.165067+00:00",
+  "sha256": "83b336d59043c7c51d36b07675fe1deef510a591afae25edfd384b6c49bd17e6",
+  "size": [
+    1672,
+    941
+  ],
+  "verification": "Visually reviewed: early crooked horns and raised short left hind leg; later normal even form. No text.",
+  "paid_fallback": false
+}

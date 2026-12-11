@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__CAT_RIMURU.jpg",
+  "aliases": [
+    "CAT_RIMURU"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-02e51802-8d7c-4ae0-a324-b4d124bad561.png",
+  "saved_utc": "2026-12-11T13:21:07.226669+00:00",
+  "sha256": "0733efa288a9531488cd9d159211aca0c5e2cb6684b11c6df5d478560865ec72",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed: old thin short-haired grey cat consistent across views; exact transformation copy. No text.",
+  "paid_fallback": false
+}

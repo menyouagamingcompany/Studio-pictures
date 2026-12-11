@@ -4,3 +4,6 @@ VERIFIED LOOK__RIMURU6_EYE.jpg | included image tool | receipt receipts/LOOK__RI
 VERIFIED LOOK__RIMURU7_NIGHT.jpg | included image tool | receipt receipts/LOOK__RIMURU7_NIGHT.json
 VERIFIED LOOK__RIMURU7_NIGHT_EYE.jpg | included image tool | receipt receipts/LOOK__RIMURU7_NIGHT_EYE.json
 VERIFIED LOOK__RIMURU7_NIGHT_MS.jpg | included image tool | receipt receipts/LOOK__RIMURU7_NIGHT_MS.json
+VERIFIED LOOK__RIMURU4_MEMORY.jpg | included image tool | receipt receipts/LOOK__RIMURU4_MEMORY.json
+VERIFIED LOOK__GOAT_RIMURU.jpg | included image tool | receipt receipts/LOOK__GOAT_RIMURU.json
+VERIFIED LOOK__CAT_RIMURU.jpg | included image tool | receipt receipts/LOOK__CAT_RIMURU.json
