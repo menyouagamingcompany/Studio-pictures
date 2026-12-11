@@ -1,7 +1,13 @@
 Scope G: RP2-0639–RP2-0750 inclusive; 112 bases + RP2-0746_k1–k3
 Worker: Codex scope G / environment f7e20cfd6d208191be40e03bf469c4ae
 Start: 2026-12-11T20:21:18.461930+00:00
-Status: active
-Next required slot: RP2-0750
-Generation count: 116
+Status: verified complete
+Next required slot: NONE
+Generation count: 117
 Included ImageGen only; no paid fallback or credits.
+Completed: 2026-12-11T21:57:24.275444+00:00
+Read-back: 76e45dc373e0d0108111d715d82e03ad976b0b10; 115/115 slots and exact-stem receipts verified.
+Next missing slot: NONE in G. Stop before RP2-0751 (scope H).
+Audit: pictures/RP2/receipts/SCOPE_G_AUDIT_20261211.json
+Generation inventory: pictures/RP2/receipts/SCOPE_G_GENERATIONS_20261211.json
+117 included generations = 115 accepted + 2 corrections; no unsaved failed calls. Originals retained at /workspace/generated_images; exact source paths and hashes in inventory.

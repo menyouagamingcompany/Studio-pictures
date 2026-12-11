@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1007",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1007.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b4c6c062e84138d16e6b594d83944024748f97122c319b9e8bfd0f18d5aed20e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-14ac61d6-b5bb-40a2-a1a7-7ffb759eefe7",
+  "source_generation_receipt": {
+    "id": "exec-14ac61d6-b5bb-40a2-a1a7-7ffb759eefe7",
+    "source": "/workspace/generated_images/exec-14ac61d6-b5bb-40a2-a1a7-7ffb759eefe7.png",
+    "sha256": "01f7411b1df316eea06c6b3fcae83eec4fce4178d866070348b6f3d745b20886",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:55:48.218349+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visual pass: Naruto offers small poor fish, distinct medium two-shot, approved looks, no blood or print."
+}

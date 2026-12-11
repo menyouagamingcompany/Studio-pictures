@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1008",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1008.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "330e3e3c03719b608d8ad1b1dc609b9ea423b40620223b6a9c0b18395b52d5b1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b1b0a4d4-5702-4db8-ba27-c439517fb629",
+  "source_generation_receipt": {
+    "id": "exec-b1b0a4d4-5702-4db8-ba27-c439517fb629",
+    "source": "/workspace/generated_images/exec-b1b0a4d4-5702-4db8-ba27-c439517fb629.png",
+    "sha256": "072c7a045daf7a7d03bcdb962be4135c741a641d3ed7b81c16ad0bce05c78284",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:56:27.052512+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 6,
+  "verification": "Visual pass: Sachi cooks same small fish at left stove, distinct cooking coverage, no print."
+}
