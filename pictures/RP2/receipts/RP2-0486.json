@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0486",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0486.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "df23c8835ad324ae4e70a014bec8a7093a37144b1514a6bc87b872a2d0c8c6c7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-686ed107-310a-40f5-a842-1fcefd802431",
+  "source_generation_receipt": {
+    "id": "exec-686ed107-310a-40f5-a842-1fcefd802431",
+    "source": "/workspace/generated_images/exec-686ed107-310a-40f5-a842-1fcefd802431.png",
+    "sha256": "29e3b4362f4efbb7c2c664eb2632acd20359b3ab44ed241ed3ba2b1e5d4109ac",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:42:52.453492+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Decoded and dimensions verified; visually reviewed: Allows fear wide blue eyes natural tension same hold."
+}

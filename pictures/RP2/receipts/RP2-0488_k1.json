@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0488",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0488_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e4cbbcbf4d9a5a15fe84f21fc2ec0386fe39be823fe2ee2026a722b7bf290bd1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dbadbc2e-9650-4dfb-be3d-7ea726ac6e43",
+  "source_generation_receipt": {
+    "id": "exec-dbadbc2e-9650-4dfb-be3d-7ea726ac6e43",
+    "source": "/workspace/generated_images/exec-dbadbc2e-9650-4dfb-be3d-7ea726ac6e43.png",
+    "sha256": "add8d95314578da33779aa31918bdfe112d0c3fc0a8c90fdd9ca49514be69f1e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:42:53.116341+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 71,
+  "verification": "Decoded and dimensions verified; visually reviewed: Locked rising startle mouth opens same anatomy costume background hold."
+}

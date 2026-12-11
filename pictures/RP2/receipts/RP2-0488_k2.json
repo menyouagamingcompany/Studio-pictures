@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0488",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0488_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e20c4adbfb58c0e2e19a819d79c3d01680cf00f91695f44612c249246fc30c0a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2f7ddeaf-1228-4737-8331-9f0d271fb2bf",
+  "source_generation_receipt": {
+    "id": "exec-2f7ddeaf-1228-4737-8331-9f0d271fb2bf",
+    "source": "/workspace/generated_images/exec-2f7ddeaf-1228-4737-8331-9f0d271fb2bf.png",
+    "sha256": "69489f13e615a627601cf4183ad8374faea263ced123ef211bb1e6634156d2e2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:42:53.285917+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 72,
+  "verification": "Decoded and dimensions verified; visually reviewed: Locked peak flinch nearly squeezed eyes shoulders high same grip."
+}

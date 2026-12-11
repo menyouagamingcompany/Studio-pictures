@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0488",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0488.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4e1d01ac7cb1c4ac9848369b2f5fb57c462335f26ec8bcab48ed0525a78e156f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f5c12fa5-2021-4171-9501-bd75f1cace88",
+  "source_generation_receipt": {
+    "id": "exec-f5c12fa5-2021-4171-9501-bd75f1cace88",
+    "source": "/workspace/generated_images/exec-f5c12fa5-2021-4171-9501-bd75f1cace88.png",
+    "sha256": "c517b7ec2f297056806b3cd5d1f5420130155c54ce8f2fced464819d5dc0c9a3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:42:52.877542+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 70,
+  "verification": "Decoded and dimensions verified; visually reviewed: Natural child fright jump same grip high collar; call69 rejected waist rope corrected70."
+}
