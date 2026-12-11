@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0616",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0616.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ddd55f526621d46b4379a0dcf58152d734e445edc23a95bcc403b8da29bb31c7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e0e9d49b-e41e-4ff1-8aec-90b3a482863a",
+  "source_generation_receipt": {
+    "id": "exec-e0e9d49b-e41e-4ff1-8aec-90b3a482863a",
+    "source": "/workspace/generated_images/exec-e0e9d49b-e41e-4ff1-8aec-90b3a482863a.png",
+    "sha256": "5ca6be7108c386a5ee2879e84f1a43931f0cc23e0ee159b32e67a69fb24a7481",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:37:39.140437+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 97,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke calmly states experience as chunin."
+}
