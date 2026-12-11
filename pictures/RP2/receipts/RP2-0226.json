@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0226",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0226.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "efa22d8b005c49456fc7e259cf7ac3313e0a562d7f8603b867c2049303af5394",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8a51e3eb-b724-472e-98f3-2ad3987c74e1",
+  "source_generation_receipt": {
+    "id": "exec-8a51e3eb-b724-472e-98f3-2ad3987c74e1",
+    "source": "/workspace/generated_images/exec-8a51e3eb-b724-472e-98f3-2ad3987c74e1.png",
+    "sha256": "8b7f31f79c70e4db502149eceaad56e2b9ba938320799b40b224e6ef7303880d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:19:47.088041+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 119,
+  "verification": "Decoded and dimensions verified; visually reviewed: Silent pause closed mouth contemplative Kiyo same aura hands room no text."
+}

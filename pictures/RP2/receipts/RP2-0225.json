@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0225",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0225.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cb4ed551a389128074e31fe93ff5b5fa458cac151900a3259333e4fd9ae731ea",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-27c4d82d-4586-424c-a16d-c9890fc7c639",
+  "source_generation_receipt": {
+    "id": "exec-27c4d82d-4586-424c-a16d-c9890fc7c639",
+    "source": "/workspace/generated_images/exec-27c4d82d-4586-424c-a16d-c9890fc7c639.png",
+    "sha256": "9ee9f9e52cd0f8ddc98b079af2dba9b6cfa8fa023125bf86e0464de4592a061d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:19:08.299297+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 118,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy quiet hurt answer holding carved sparrow right red leftblue stable kneeling no text."
+}

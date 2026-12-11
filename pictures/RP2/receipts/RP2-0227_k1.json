@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0227",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0227_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ef92d88d4b4806f93e8a93c982cbe00514a37d5d7377e47d3f0a260b0cc2c72b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-48152c6d-7c80-4a8c-942e-0d7fe526fa39",
+  "source_generation_receipt": {
+    "id": "exec-48152c6d-7c80-4a8c-942e-0d7fe526fa39",
+    "source": "/workspace/generated_images/exec-48152c6d-7c80-4a8c-942e-0d7fe526fa39.png",
+    "sha256": "235e0c422c42a7836572a008927d68d6f5c001f6a155c791675bde6678a3f21e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:21:28.829788+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 121,
+  "verification": "Decoded and dimensions verified; visually reviewed: Ready snap thumb-middle contact beside ear, same sleeping cat anatomy background scale costume anchored, no text."
+}

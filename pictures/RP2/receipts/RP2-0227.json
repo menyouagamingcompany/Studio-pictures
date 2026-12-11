@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0227",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0227.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5ff2c470ca4fa7d2f857ee8be3ebee818bda7d9fadd93115e6da8365adc85ac9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9a9b2859-38cb-44a7-8f58-fbc55cf0e721",
+  "source_generation_receipt": {
+    "id": "exec-9a9b2859-38cb-44a7-8f58-fbc55cf0e721",
+    "source": "/workspace/generated_images/exec-9a9b2859-38cb-44a7-8f58-fbc55cf0e721.png",
+    "sha256": "ba4c35ee253bb07b5b373e30254c169040b4844840a10eac497c7e20893c32df",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:20:44.440477+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 120,
+  "verification": "Decoded and dimensions verified; visually reviewed: Snap base old spotted hand plain black sleeve beside sleeping cat, pale glow unchanged before reaction, same shelf jars no text."
+}
