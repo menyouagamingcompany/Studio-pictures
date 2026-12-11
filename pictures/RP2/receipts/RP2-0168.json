@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0168",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0168.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "88c97a77c80c4c4891a1a9b29551d83b321e97b79218c2ddf08f103a5d095679",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9c516692-7ce8-4b10-9db8-d9a923625585",
+  "source_generation_receipt": {
+    "id": "exec-9c516692-7ce8-4b10-9db8-d9a923625585",
+    "source": "/workspace/generated_images/exec-9c516692-7ce8-4b10-9db8-d9a923625585.png",
+    "sha256": "a8ca07a76a074adcd243c1fe6daad0ba2164bf66b6e140fa27a3163b8ef86af3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:27:19.365701+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Decoded and dimensions verified; visually reviewed: Rimuru kneels south of table against paper screen, correct costume eyes barefeet, no Kiyo portrait no text."
+}

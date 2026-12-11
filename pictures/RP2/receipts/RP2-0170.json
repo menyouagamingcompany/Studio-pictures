@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0170",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0170.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1c3f23cf7756d4112e084b48fc8670f3808dff886d0f382fa8228015b81b0daa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-68a6684c-b485-43b0-9546-1762fc2c5a8d",
+  "source_generation_receipt": {
+    "id": "exec-68a6684c-b485-43b0-9546-1762fc2c5a8d",
+    "source": "/workspace/generated_images/exec-68a6684c-b485-43b0-9546-1762fc2c5a8d.png",
+    "sha256": "8d7772baf1a02e41ca0f81d8a648307c6e956f42d811a2c5be60c635ae2f7147",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:28:56.093138+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Decoded and dimensions verified; visually reviewed: Deliberate held look closer oblique Kiyo portrait matches anchor, hands folded still no text."
+}

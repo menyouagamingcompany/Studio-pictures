@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0169",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0169.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6c880e9910e35ae8b5f78423e9026735ea90504e718532771ea56f5f345c5428",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6aecd773-0fff-4d9c-821f-d9e78d8c08bc",
+  "source_generation_receipt": {
+    "id": "exec-6aecd773-0fff-4d9c-821f-d9e78d8c08bc",
+    "source": "/workspace/generated_images/exec-6aecd773-0fff-4d9c-821f-d9e78d8c08bc.png",
+    "sha256": "0a9fbdb0ce19093947710c737f4b0327d39fbe94b63c149061ab4a2e4d91c93a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:28:09.740475+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 54,
+  "verification": "Decoded and dimensions verified; visually reviewed: First proper portrait at earned cue, approved Kiyo day face grey bun black eyes still folded spotted hands north jars behind, no text."
+}
