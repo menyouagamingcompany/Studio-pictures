@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0782",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0782.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d0f3dc6c1469840e1e72d263ec50a4019451c30fcca3409472fe4f6b7988f5d7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-17649f5a-37c7-4a22-82eb-c3469818882e",
+  "source_generation_receipt": {
+    "id": "exec-17649f5a-37c7-4a22-82eb-c3469818882e",
+    "source": "/workspace/generated_images/exec-17649f5a-37c7-4a22-82eb-c3469818882e.png",
+    "sha256": "d3a30c9b0372cd4b5d47ed0e3d7a628f5039d858d89077812eb263117f1c1753",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:01:28.497736+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 34,
+  "verification": "Visual pass: standing request before sit, approved faces and central brazier; editorial note opening geometry drifts to right edge."
+}

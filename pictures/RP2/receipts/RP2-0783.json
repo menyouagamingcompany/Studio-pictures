@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0783",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0783.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "52bac9c1b1e2ad4d1329d6a3f2a40d2d6d8b00c1e4d07ec9dd268ef0e5cddbbb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-56156b6f-928b-4c3d-bd3d-5fe4de47b407",
+  "source_generation_receipt": {
+    "id": "exec-56156b6f-928b-4c3d-bd3d-5fe4de47b407",
+    "source": "/workspace/generated_images/exec-56156b6f-928b-4c3d-bd3d-5fe4de47b407.png",
+    "sha256": "aa2e5467715abbe9d0aeb10d8b7b1fbefc192a9b7f20e4456dcb5af61af4cc13",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:02:22.377087+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 35,
+  "verification": "Visual pass: Kiyo dry reply indicates cushion, east opening right/west shelf left in north view, hidden child unseen."
+}

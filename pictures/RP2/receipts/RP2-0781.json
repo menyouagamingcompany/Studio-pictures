@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0781",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0781.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f18e3fd756ffa74b1cfb205943180b1d1a0844cd9163a59d1cb6f8d4d6200ca3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-294ee074-46d0-46bb-abc1-d63cf809d11e",
+  "source_generation_receipt": {
+    "id": "exec-294ee074-46d0-46bb-abc1-d63cf809d11e",
+    "source": "/workspace/generated_images/exec-294ee074-46d0-46bb-abc1-d63cf809d11e.png",
+    "sha256": "1b3cbc25f980561181d40bb16562c86ec65527934b398e5ee253453686fb6bf3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:00:40.277159+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 33,
+  "verification": "Visual pass: heavy ordinary dark eyelids honestly tired, no red eyes/drops yet or print."
+}
