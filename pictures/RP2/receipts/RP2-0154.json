@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0154",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0154.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9ebc175138164e568acd9147af3c18c24b9d56fe7d2bcd823cbf43867cab0d4c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-395a1f20-eb8d-4023-a84c-c8604d9338b7",
+  "source_generation_receipt": {
+    "id": "exec-395a1f20-eb8d-4023-a84c-c8604d9338b7",
+    "source": "/workspace/generated_images/exec-395a1f20-eb8d-4023-a84c-c8604d9338b7.png",
+    "sha256": "4633fe33ab0f72976d9eac60fc69c7d709ef7d6e41f0def1ecc488340c90b7ae",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:15:42.546906+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Decoded and dimensions verified; visually reviewed: Pine and low wall focus correct west/east geometry, boy basket approaching closed door, no text."
+}

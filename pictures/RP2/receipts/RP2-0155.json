@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0155",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0155.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "117071fc3130ca7a939578815db7f91daf534dbfaacde8f06efde4f690eae950",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-eaf14149-6eb4-4240-9e40-0619717a662a",
+  "source_generation_receipt": {
+    "id": "exec-eaf14149-6eb4-4240-9e40-0619717a662a",
+    "source": "/workspace/generated_images/exec-eaf14149-6eb4-4240-9e40-0619717a662a.png",
+    "sha256": "ef54daac605d3ce5ece7801ec1aa3a28d30ec90661d3409850920c2b27cea3af",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:16:34.236501+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Decoded and dimensions verified; visually reviewed: Single closed-eye medic sign insert east of door, no written words."
+}
