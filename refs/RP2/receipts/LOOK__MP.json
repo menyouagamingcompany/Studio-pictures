@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__MP.jpg",
+  "aliases": [
+    "MP"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-17527a61-080e-4638-809a-427ac9101391.png",
+  "saved_utc": "2026-12-11T13:38:56.004921+00:00",
+  "sha256": "61e7237dedff3e39a0cdca83fd6a08d9f4235cc7ff6dbde82bf702b5601db85e",
+  "size": [
+    1774,
+    887
+  ],
+  "verification": "Visually reviewed against LOOKS: three police officers consistent uniform fan back/collar armband. No text.",
+  "paid_fallback": false
+}

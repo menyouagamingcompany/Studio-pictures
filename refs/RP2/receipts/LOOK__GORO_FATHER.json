@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__GORO_FATHER.jpg",
+  "aliases": [
+    "GORO_FATHER"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-c788cb8a-57f2-4798-8715-57ad104a90dd.png",
+  "saved_utc": "2026-12-11T13:38:56.206945+00:00",
+  "sha256": "5564c2855c379e8a9b26ed6ef76a35fae70e54171584742c7219b7e65f7622e1",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against LOOKS: broad hard-faced man green vest hands in pockets no fan. No text.",
+  "paid_fallback": false
+}

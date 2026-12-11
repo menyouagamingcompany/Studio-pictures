@@ -22,3 +22,6 @@ VERIFIED LOOK__ITACHI_NIGHT.jpg | included image tool | receipt receipts/LOOK__I
 VERIFIED LOOK__SHISUI.jpg | included image tool | receipt receipts/LOOK__SHISUI.json
 VERIFIED LOOK__TEKKA.jpg | included image tool | receipt receipts/LOOK__TEKKA.json
 VERIFIED LOOK__GATE_OFFICER.jpg | included image tool | receipt receipts/LOOK__GATE_OFFICER.json
+VERIFIED LOOK__MP.jpg | included image tool | receipt receipts/LOOK__MP.json
+VERIFIED LOOK__CADET.jpg | included image tool | receipt receipts/LOOK__CADET.json
+VERIFIED LOOK__GORO_FATHER.jpg | included image tool | receipt receipts/LOOK__GORO_FATHER.json

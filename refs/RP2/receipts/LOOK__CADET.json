@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__CADET.jpg",
+  "aliases": [
+    "CADET"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-d2b55c02-859a-4ae4-9419-8fcddc757111.png",
+  "saved_utc": "2026-12-11T13:38:56.100931+00:00",
+  "sha256": "2d81ec278c6dbe680d3ffffb6ef7c2fe650629031e4f09c282b80a26d56b3e3b",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against LOOKS: young bored cadet dark high collar and blank order paper. No text.",
+  "paid_fallback": false
+}
