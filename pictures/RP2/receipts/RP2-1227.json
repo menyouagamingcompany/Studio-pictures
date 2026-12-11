@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1227",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1227.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b0c04275dd25bd86aacfb6234669b4e3d7558a0563c3ce923d1550cb1e31e786",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-81bceee8-8aeb-4905-8a5e-331b5113c6b1",
+  "source_generation_receipt": {
+    "id": "exec-81bceee8-8aeb-4905-8a5e-331b5113c6b1",
+    "source": "/workspace/generated_images/exec-81bceee8-8aeb-4905-8a5e-331b5113c6b1.png",
+    "sha256": "364afc2e61d58ab4b4881a1f915613350885ac078a07dbf638d45378cbf57713",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:08:25.218273+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Visual pass: Kiyo looks toward lamp without pointing, hands cup, no present burning, no print."
+}

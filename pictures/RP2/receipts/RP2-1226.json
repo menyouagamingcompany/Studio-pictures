@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1226",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1226.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "33fdf95475acc3f1a5fb40209f4be5ed5f48d6f796decb60641a4b50cc05b886",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0b3bdbc6-7d8f-4d85-b660-3422bb7d073b",
+  "source_generation_receipt": {
+    "id": "exec-0b3bdbc6-7d8f-4d85-b660-3422bb7d073b",
+    "source": "/workspace/generated_images/exec-0b3bdbc6-7d8f-4d85-b660-3422bb7d073b.png",
+    "sha256": "2e4bab6987d574c6360fdc5eba53382e4742bcc7606b3373c5d177e87af3000a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:07:42.284731+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 20,
+  "verification": "Visual pass: Sachi answers Kiyo simply, approved identities and seating, warm night kitchen, no print."
+}

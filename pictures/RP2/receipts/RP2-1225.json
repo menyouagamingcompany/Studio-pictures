@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1225",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1225.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "76a6af2225d63c50b7b85e5d54604da65f628c7763757ecbed2381665c480457",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3e808a09-20d6-47c0-b479-cfafac9ddc7e",
+  "source_generation_receipt": {
+    "id": "exec-3e808a09-20d6-47c0-b479-cfafac9ddc7e",
+    "source": "/workspace/generated_images/exec-3e808a09-20d6-47c0-b479-cfafac9ddc7e.png",
+    "sha256": "02016b979f7ae6688309dec67bc7e29d9afadef6d46b3537f6111531860f1b63",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:06:57.509426+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Visual pass: soft warm memory blanket corner missing on doorstep, tiny white hair only, no face or print."
+}
