@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0879",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0879.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5832981a8d42f83e57437239f0558e3a6e8976ecdcc05e29d4b8919c35431e46",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4ae01665-33f5-4854-a875-f385be30c875",
+  "source_generation_receipt": {
+    "id": "exec-4ae01665-33f5-4854-a875-f385be30c875",
+    "source": "/workspace/generated_images/exec-4ae01665-33f5-4854-a875-f385be30c875.png",
+    "sha256": "d26858c46931006149d221de8658cdca8c63c61f651cbc68523e117302cdf628",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:17:15.799144+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Visual pass: correct present account; leaf pour exactly at0879, room and single cat retained, print-free."
+}
