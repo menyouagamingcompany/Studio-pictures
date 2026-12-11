@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0276",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0276.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "5c4d517c3b17d1bdce39c39f37dcc9fd1d0f6d66e64f4e53b29a99a7e2ef5df2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0b41fa1b-55c2-4102-aaa1-9e626103e879",
+  "source_generation_receipt": {
+    "id": "exec-0b41fa1b-55c2-4102-aaa1-9e626103e879",
+    "path": "/workspace/generated_images/exec-0b41fa1b-55c2-4102-aaa1-9e626103e879.png",
+    "sha256": "50babe70d89b8d1a88980ade7325c1f0e9666a7058ce7a056b4d1918f6163f1b"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 35,
+  "verified_utc": "2026-12-11T17:13:09.681940+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Reverse shot from standing Kiyo toward kneeling boy, spotted hand supported on table; no text.",
+    "print_free": true
+  }
+}

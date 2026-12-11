@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0274",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0274.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "cf93109de3327d3c84ec459fe3fffe8f45c514c0f76a010446ea7756dc64007f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-71a057fc-1317-484e-a25b-c1714846c5d8",
+  "source_generation_receipt": {
+    "id": "exec-71a057fc-1317-484e-a25b-c1714846c5d8",
+    "path": "/workspace/generated_images/exec-71a057fc-1317-484e-a25b-c1714846c5d8.png",
+    "sha256": "6efe5439611d4736bbd2dfde749f84aa582a4c67f99676ebc0930c16ed10a291"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 33,
+  "verified_utc": "2026-12-11T17:13:09.049095+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo rises slowly with one hand taking weight on low table, boy remains kneeling; no text.",
+    "print_free": true
+  }
+}

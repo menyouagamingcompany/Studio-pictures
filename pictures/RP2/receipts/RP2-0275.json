@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0275",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0275.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "e07f6f743c9e17d1e6644d0a9e34cc321152dc5af53e8e714478e39f52a09a87",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-13ae2f4d-5d57-421f-97ba-26e58517e8a9",
+  "source_generation_receipt": {
+    "id": "exec-13ae2f4d-5d57-421f-97ba-26e58517e8a9",
+    "path": "/workspace/generated_images/exec-13ae2f4d-5d57-421f-97ba-26e58517e8a9.png",
+    "sha256": "7cba5620292377edf8b99e118f064355f9b0f021413b6cc59c05a92c924b5986"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 34,
+  "verified_utc": "2026-12-11T17:13:09.376443+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Standing Kiyo speaks formally with supporting hand on table, correct place and identity; no text.",
+    "print_free": true
+  }
+}
