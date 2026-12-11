@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0438",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0438.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1f58ce4d133dfc33cbab6b22d4e7f0bfd70aa9d0d015ab2e78892caf22f7eb6c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f0dd5a37-1de4-419f-b5ef-4c1afd5d6955",
+  "source_generation_receipt": {
+    "id": "exec-f0dd5a37-1de4-419f-b5ef-4c1afd5d6955",
+    "source": "/workspace/generated_images/exec-f0dd5a37-1de4-419f-b5ef-4c1afd5d6955.png",
+    "sha256": "bc7af6b005fae31773af75008d5648699caef60325c46f1f118db94cf4b5456d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:54:11.971998+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Decoded and dimensions verified; visually reviewed: High gate angle weekly observation empty basket blank ledger; spear held again before crouch."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0437",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0437.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "36e3fee1b9c748f5feb331d2548132be6e360b1b471d369135463d32d8c36a53",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-61ae70f7-e66f-488e-9256-dbfda6aa0969",
+  "source_generation_receipt": {
+    "id": "exec-61ae70f7-e66f-488e-9256-dbfda6aa0969",
+    "source": "/workspace/generated_images/exec-61ae70f7-e66f-488e-9256-dbfda6aa0969.png",
+    "sha256": "a5b34585ce8c15c0459554d1cd6850d5d8963c9f25361a071c78ae267b35c1a8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:54:11.807772+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 6,
+  "verification": "Decoded and dimensions verified; visually reviewed: Pleasant officer speaking at child-height angle no contact dark eyes."
+}

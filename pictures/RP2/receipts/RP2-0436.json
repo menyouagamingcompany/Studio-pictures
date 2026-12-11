@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0436",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0436.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "78c93be9e67192455fce7318ba1114e5e6fe008ef58b1d66cce835f9510e4994",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3e46c9bf-1d97-47a6-bbd2-1fa58d5f7df9",
+  "source_generation_receipt": {
+    "id": "exec-3e46c9bf-1d97-47a6-bbd2-1fa58d5f7df9",
+    "source": "/workspace/generated_images/exec-3e46c9bf-1d97-47a6-bbd2-1fa58d5f7df9.png",
+    "sha256": "a97d44cd2c888823a678bb646a93049ff3acc6a6a0450aaefc8a2eaf532c4e53",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:54:11.631536+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Decoded and dimensions verified; visually reviewed: Officer steps into path; empty basket; dark eyes. Review note small cord-like detail at boy waist, not horn."
+}
