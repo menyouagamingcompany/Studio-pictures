@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0617",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0617.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "375ea381b15181d9f5e1b184854c928ae8748afcbebb12beab4169d51f22eca3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-80519a64-6ba5-4683-99f3-d612a19a4094",
+  "source_generation_receipt": {
+    "id": "exec-80519a64-6ba5-4683-99f3-d612a19a4094",
+    "source": "/workspace/generated_images/exec-80519a64-6ba5-4683-99f3-d612a19a4094.png",
+    "sha256": "185ae55a889b4b2e07055f844ca68da473b229d4e521cd69192f9614228cbf19",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:40:54.684442+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 98,
+  "verification": "Decoded and dimensions verified; visually reviewed: Daisuke asks measured rhetorical question."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0618",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0618.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4a4c405d4c3bceef4d04bba74126b6ed88d382b0e26507fe0bf3f947ae6f2417",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1bcb9d6d-d6ae-4312-aa2e-ca0e8299ce48",
+  "source_generation_receipt": {
+    "id": "exec-1bcb9d6d-d6ae-4312-aa2e-ca0e8299ce48",
+    "source": "/workspace/generated_images/exec-1bcb9d6d-d6ae-4312-aa2e-ca0e8299ce48.png",
+    "sha256": "af33d9b38070272f3dfa1d70bcc4edc8bcc6694d5a270b0498daa236ee0bf28b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:40:55.095802+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 99,
+  "verification": "Decoded and dimensions verified; visually reviewed: Visitor terse response, remains at threshold."
+}
