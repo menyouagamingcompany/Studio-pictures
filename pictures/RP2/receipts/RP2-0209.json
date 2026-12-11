@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0209",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0209.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "58371bd68816fb845495ccbe69fd25dae5714c9a48d9a9d7e73f221dc1517130",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-57238ecd-ad8a-4922-a84e-ce49f0fb6ba5",
+  "source_generation_receipt": {
+    "id": "exec-57238ecd-ad8a-4922-a84e-ce49f0fb6ba5",
+    "source": "/workspace/generated_images/exec-57238ecd-ad8a-4922-a84e-ce49f0fb6ba5.png",
+    "sha256": "b9c6eed219bfb8e30a6f8ade5e9962740c09fe15e17ea7d175c1c13380a76127",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:03:18.562390+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 99,
+  "verification": "Decoded and dimensions verified; visually reviewed: Soft memory bully thumb breaks original cedar sparrow no repaired key then, no bodily injury/text."
+}

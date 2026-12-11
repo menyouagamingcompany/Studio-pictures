@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0207",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0207.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "afe7a86fb53cf5340004a88df414d73eaeb48794c049746dbee46f4eb7e9a81d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-75006c24-9180-48c9-8ce6-f176c05ca3f8",
+  "source_generation_receipt": {
+    "id": "exec-75006c24-9180-48c9-8ce6-f176c05ca3f8",
+    "source": "/workspace/generated_images/exec-75006c24-9180-48c9-8ce6-f176c05ca3f8.png",
+    "sha256": "6e258fdf3855b1cfe79b75751d7c991688953c9c0149de3576a1aa75eecec7ed",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:01:45.873744+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 97,
+  "verification": "Decoded and dimensions verified; visually reviewed: Immediate memory reaction preactivation both eyes blue hand starts collar, no text."
+}

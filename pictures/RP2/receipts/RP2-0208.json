@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0208",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0208.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d630897d4f177ff5bc748b05b73c30520b26b9df163e367b76ae6d00d10ce831",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-252d4b57-279f-443f-90d6-83fc2464016a",
+  "source_generation_receipt": {
+    "id": "exec-252d4b57-279f-443f-90d6-83fc2464016a",
+    "source": "/workspace/generated_images/exec-252d4b57-279f-443f-90d6-83fc2464016a.png",
+    "sha256": "d0f87a6575ce204d35b47702a0b7a0d835c3e09b542154399ff7ec3237215dad",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:02:37.554259+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 98,
+  "verification": "Decoded and dimensions verified; visually reviewed: Hand closes cedar sparrow at collar, carved bird dark key seam brown cord natural grip no text."
+}
