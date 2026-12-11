@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0187",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0187.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2c9525f9cfe7d8e7306f987006857c8cd14137c3a057f1ece27c36438d1fd2cb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d2673577-b96c-4c45-99ce-80569d510e00",
+  "source_generation_receipt": {
+    "id": "exec-d2673577-b96c-4c45-99ce-80569d510e00",
+    "source": "/workspace/generated_images/exec-d2673577-b96c-4c45-99ce-80569d510e00.png",
+    "sha256": "653347ee32c2c880df11a912cd868dcb2f79c344cdf889c745c32603db463adf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:42:46.237145+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 73,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy asks why gate slight forward question, natural anatomy correct model screen no text."
+}

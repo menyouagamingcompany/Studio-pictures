@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0188",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0188.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f4f48ed6357571c824ef6a431e3b33ad61f770c82dcacf116658d1e1d8f7e408",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1d8503f2-25f4-4ae0-9b26-df7c53fe860b",
+  "source_generation_receipt": {
+    "id": "exec-1d8503f2-25f4-4ae0-9b26-df7c53fe860b",
+    "source": "/workspace/generated_images/exec-1d8503f2-25f4-4ae0-9b26-df7c53fe860b.png",
+    "sha256": "7b68e20a82875d0c8f753b91ae72de93e3a860e4a0a84a20beb107b3b0a68c26",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:43:32.957607+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 74,
+  "verification": "Decoded and dimensions verified; visually reviewed: Soft memory gate ledger name entry brush concealed print, boy basket same geography."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0186",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0186.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c5ac1f7df604d13b3126257822d4101db03092bfb33357fb5035cbbb0d5d3197",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-210878b5-6286-49eb-a09c-dfe7ddac5947",
+  "source_generation_receipt": {
+    "id": "exec-210878b5-6286-49eb-a09c-dfe7ddac5947",
+    "source": "/workspace/generated_images/exec-210878b5-6286-49eb-a09c-dfe7ddac5947.png",
+    "sha256": "0877a0b20de860622d1c15e30b4ac6d7012332ae8f0065eff1e4a421ff1fc6f9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:42:07.896927+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 72,
+  "verification": "Decoded and dimensions verified; visually reviewed: High angle table lesson stable seats single candle no text."
+}
