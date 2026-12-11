@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0078",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0078.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bf38a6ae693bdf18cc1edf5df9a7a82ae2c935d51a2f5d239c7fbadc5be4f979",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6b811b9f-d144-43b9-8be1-503e5b563572",
+  "source": "/workspace/generated_images/exec-6b811b9f-d144-43b9-8be1-503e5b563572.png",
+  "source_sha256": "a8fd78d3025ad750374e97d42ac31e6d556610648a05018388eadfd0a0d653ef",
+  "saved_utc": "2026-12-11T18:17:49.439428+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Soft-tinted past shed memory hand over left-heart seal under navy fabric slight blue release no opponents blood or print.",
+  "paid_fallback": false
+}
