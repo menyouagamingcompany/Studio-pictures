@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0916",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0916.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "67caa04e309329277beb0777fef7f7feec6c6fdeb94ff2d78247213adcf6b74d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-31e55ad2-b2df-40eb-a374-62da23721fe3",
+  "source_generation_receipt": {
+    "id": "exec-31e55ad2-b2df-40eb-a374-62da23721fe3",
+    "source": "/workspace/generated_images/exec-31e55ad2-b2df-40eb-a374-62da23721fe3.png",
+    "sha256": "ab71a65fc37dfed86c8fa9ec8c13986fa9b36e278711a1ceb1c675dec5449be8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:42:08.669498+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Visual pass: actual refusal, interrupted boy, pestle still held, one candle and room geography, print-free."
+}
