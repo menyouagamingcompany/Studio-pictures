@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1154",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1154.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "afb6812d696176ddab300916e4fde441c08e03e76d7377275b586ba4544cab42",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ee90a05b-b54e-497e-990c-c1eb0b26da9b",
+  "source_generation_receipt": {
+    "id": "exec-ee90a05b-b54e-497e-990c-c1eb0b26da9b",
+    "source": "/workspace/generated_images/exec-ee90a05b-b54e-497e-990c-c1eb0b26da9b.png",
+    "sha256": "159fd575d367f36ef9e9935f780f4ec415ab43138e3308f2cf9150f0a16217a8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:26:59.540053+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 44,
+  "verification": "Visual pass: Kiyo final face at door in shawl sandals with tied bundle, boy arrives, approved pine yard closed-eye sign, no print."
+}

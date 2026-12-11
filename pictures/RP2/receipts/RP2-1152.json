@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1152",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1152.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e731253d330a109899e994b5e55f1a60c544a349af6adb2177f891be5fea0a7e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d5e099b4-c3d4-4de9-b84d-81ce6094fabe",
+  "source_generation_receipt": {
+    "id": "exec-d5e099b4-c3d4-4de9-b84d-81ce6094fabe",
+    "source": "/workspace/generated_images/exec-d5e099b4-c3d4-4de9-b84d-81ce6094fabe.png",
+    "sha256": "fd20dbb1d1c3ffebaa6609e58bf6191d667018aa673a565e243694f85f72e998",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:26:09.988604+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 42,
+  "verification": "Visual pass: empty-looking rooflines, no hidden watchers revealed, warm early evening district, no print."
+}

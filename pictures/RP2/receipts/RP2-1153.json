@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1153",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1153.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "34612a01b84354cd650aac763708ab0a9737d776d783322138d752c178b1eb0a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8c2a5ab1-def4-40ba-aca5-ead5ea509cbd",
+  "source_generation_receipt": {
+    "id": "exec-8c2a5ab1-def4-40ba-aca5-ead5ea509cbd",
+    "source": "/workspace/generated_images/exec-8c2a5ab1-def4-40ba-aca5-ead5ea509cbd.png",
+    "sha256": "8338b31d43bc82204a358108d383de573f373eafe9aa35527fdd395a1c2091ea",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:26:10.260971+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 43,
+  "verification": "Visual pass: closed-eye child accepts sensing limit, no effects or hidden rooftop reveals, no print."
+}
