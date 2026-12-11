@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1002",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1002.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "99c0f74522e6636790e5c6776c9a893ab290f68889412234750771bc57cc5774",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1d70eb1f-5263-4ddd-81af-b70f76a55736",
+  "source_generation_receipt": {
+    "id": "exec-1d70eb1f-5263-4ddd-81af-b70f76a55736",
+    "source": "/workspace/generated_images/exec-1d70eb1f-5263-4ddd-81af-b70f76a55736.png",
+    "sha256": "e45e9ac68e1af1494382ef6b6c35861c1ab9cfcd621e5aa106bbf9a711aa05ee",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:50:50.406727+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 136,
+  "verification": "Visual pass: same right-page crossing stroke, pencil writes again immediately below blank copy area; no text baked, scope ends1002."
+}
