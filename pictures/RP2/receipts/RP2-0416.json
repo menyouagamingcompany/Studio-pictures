@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0416",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0416.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "9595fdb1006d97bf23a4f54e86041148b363e455905d3f35624a377fa60eafc5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-790513dc-811f-4c69-a344-45b4bd6d9747",
+  "source_generation_receipt": {
+    "id": "exec-790513dc-811f-4c69-a344-45b4bd6d9747",
+    "path": "/workspace/generated_images/exec-790513dc-811f-4c69-a344-45b4bd6d9747.png",
+    "sha256": "0e366118bcf1a50984b4f8a3e0664960f8407833a9b252f6eee8c9e332eca7a2"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 85,
+  "verified_utc": "2026-12-11T20:00:58.612524+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Close spotted hands continue grinding, leaves remain mortar and jar upright.",
+    "print_free": true
+  }
+}

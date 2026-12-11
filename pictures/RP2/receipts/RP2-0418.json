@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0418",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0418.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "0c92743ec6c216075dba7278440e73cac444d521dee63d1684866d8581f05cb8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e189b3cb-c1ae-4422-b5eb-e9dd4772986e",
+  "source_generation_receipt": {
+    "id": "exec-e189b3cb-c1ae-4422-b5eb-e9dd4772986e",
+    "path": "/workspace/generated_images/exec-e189b3cb-c1ae-4422-b5eb-e9dd4772986e.png",
+    "sha256": "b2702fc4d2c27356a682adeaa531b55775f740ba86c2a88d0d813c9ee8160ac4"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 87,
+  "verified_utc": "2026-12-11T20:02:47.146315+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo says neither can she while continuing ordinary herb work.",
+    "print_free": true
+  }
+}
