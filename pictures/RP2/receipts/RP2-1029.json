@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1029",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1029.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1be62385d6bcfd3fb90f75bc59d33fb0e00b723603ea46a20014b6f98db25e02",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8a8a0ec0-e8e4-4d24-af70-1064f6114cc3",
+  "source_generation_receipt": {
+    "id": "exec-8a8a0ec0-e8e4-4d24-af70-1064f6114cc3",
+    "source": "/workspace/generated_images/exec-8a8a0ec0-e8e4-4d24-af70-1064f6114cc3.png",
+    "sha256": "44e1e133107f9bcfc1cec099c36e963adc85423c9373117e9c01e443f87463cd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:15:47.159880+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Visual pass: distinct side view eye asleep pale blue after breaths, same hands and wooden lunch, no red or print."
+}
