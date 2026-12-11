@@ -12,5 +12,8 @@
     948
   ],
   "verification": "Visually reviewed generated sheet: Part 1 face/hair/clothes continuity; no visible horn, headband, whiskers, crest or text. Awakened-eye sheet corrected: anatomical right red, left pale blue; large one-tomoe detail.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "8b520961c2fc5114f5577a6f2ea9d323db701e5b15aff1478a54d8218e87c9ea",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-968c4e29-fb4a-4781-9bef-c63b2eb2d4bf"
 }

@@ -12,5 +12,8 @@
     887
   ],
   "verification": "Visually reviewed against LOOKS: three police officers consistent uniform fan back/collar armband. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "5742f18853685fb1abb537ba10cd6a1b8df29cb911a5f1878eed2272f3340187",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-17527a61-080e-4638-809a-427ac9101391"
 }

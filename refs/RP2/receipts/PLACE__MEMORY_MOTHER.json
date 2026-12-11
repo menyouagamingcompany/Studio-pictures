@@ -1,7 +1,8 @@
 {
   "sheet": "PLACE__MEMORY_MOTHER.jpg",
   "aliases": [
-    "MEMORY_MOTHER"
+    "MEMORY_MOTHER",
+    "MEMORY_FOX_NIGHT"
   ],
   "generator": "included image_gen.imagegen",
   "source": "/workspace/generated_images/exec-a6d7fb37-0ef9-4097-b2f0-1bba46dfdc54.png",
@@ -12,5 +13,8 @@
     1024
   ],
   "verification": "Visually reviewed: desaturated mother back/hands medic memory red thread; red fox-night giant silhouette no casualties. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "42bfdd9d63d6913a9dccdf4050fc79aca37264e0c86506961b329186e2a3bbdf",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-a6d7fb37-0ef9-4097-b2f0-1bba46dfdc54"
 }

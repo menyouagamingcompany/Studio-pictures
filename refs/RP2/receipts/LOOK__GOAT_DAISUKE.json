@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against lane: large dignified grey-white goat, natural anatomy, seated at low table. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "eae3d1d7be7722a7d08b9a1df92138027553272fe8d45966407fcec914342b11",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-6b2ae74c-5af9-4bf6-8bcb-d8e635b67553"
 }

@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against guard rails: long plain black hooded cloak orange swirl mask one eye hole face concealed. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "69a6e1fd39edfbbf9b8110b162bff75e045e0b581f8c2e45eac130e0e97256c3",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-bf7b7cef-b4e7-43ef-8909-c624dad2febb"
 }

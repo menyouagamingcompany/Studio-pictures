@@ -12,5 +12,8 @@
     948
   ],
   "verification": "Visually reviewed: Part 1 Sachi identity, low black ponytail, green kimono top/white apron, Part 2 dark brown eyes; shawl variant grey. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "ab43dcfdf03ac5bf2e35bd2a63ba3564be13ee132e9224138043beb285b14fec",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-deec3623-aa20-4883-a686-28248ec90483"
 }

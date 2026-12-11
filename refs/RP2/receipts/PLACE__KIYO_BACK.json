@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: windowless jar shelves north east west, blank labels, center table/candle, cat west bottom shelf, south screen east opening matches front. No text or human figures.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "54902fd058f0903346519c570af3b094d33e355f85cf26c6b6e508b95355f1b2",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-33c6df72-45ad-4bf9-bc46-029b54f52c44"
 }

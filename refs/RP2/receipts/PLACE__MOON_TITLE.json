@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: huge pale Moon above matching Uchiha roofs no title lettering. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "f1c7f4c6fdc5ac044c0f192676130c96a77627a8e197d922392a955218b68bef",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-bbc5c491-e328-4829-be2f-a14809445d41"
 }

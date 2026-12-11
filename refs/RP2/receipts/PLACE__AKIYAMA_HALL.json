@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: short night hall kitchen left spare tatami futon room right garden end; same materials. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "be981d6dd7431922bbdca47fc66175afdf04b106e1ccd08852abbbca502aae74",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-9aa438db-f962-47a7-9636-4023f5844b91"
 }

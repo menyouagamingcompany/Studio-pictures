@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: Part1 architectural palette, low table cushions stove sink window left, old lantern shelf/drawer, hall door right. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "74f963f2b7f4cce930c89124122fd8da06c4f1646b06c46c55266b67bb6040c1",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-e6964804-ace2-4ffd-90da-176a946a724c"
 }

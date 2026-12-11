@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against lane: same face grey vest black sleeveless undersuit arm guards clean low blade; red pinwheel eyes; face unmasked. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "0d6326a2dfccbd472a94249b1a7e223053002ea242806f74b235d9c6cfc1bdf5",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-b7ca8613-74cd-47d2-8bcc-83868fdb09fa"
 }

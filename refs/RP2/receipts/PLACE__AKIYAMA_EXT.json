@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: Part1 intersecting gable wooden house, attached road-facing right workshop, stone step lantern, rear garden. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "c81427595bea5d03595d928648104373a41f67a00a4eae4b25ab0636c6c11f6d",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-00616091-10ba-47dc-9f1c-363fbe9db61f"
 }

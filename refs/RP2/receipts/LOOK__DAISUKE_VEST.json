@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against lane: same Daisuke face, old green vest with loose straps, grey shirt; three-digit left palm detail. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "dcca6aa4888cd25de6e03cf1e0f58e98fcfb1ea9ee6f1a8ca91e4358855303be",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-5d0dd485-8153-4376-88a6-4ecaa6480be1"
 }

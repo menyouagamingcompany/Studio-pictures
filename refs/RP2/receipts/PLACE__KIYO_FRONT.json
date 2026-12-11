@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: south exterior door north oiled screen east pass opening central brazier west cloth east camphor box; reverse views corrected. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "45a81ee48d0eaea8930ac864bd34cd4220974dc60366bae748ef43b632ea773b",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-97824735-05d4-48e9-96f6-c40ff99c2c2c"
 }

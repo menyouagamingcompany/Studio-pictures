@@ -12,5 +12,8 @@
     941
   ],
   "verification": "Visually reviewed: underground jars desk oil lamp stairs; Danzo face fully black shadow. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "708b4e6a379dce616360c5daeec06229cf20dd9fbaf28658eea21bf4e05ea93b",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-5bdd5f9f-2a2a-4042-90a7-a4942c07e554"
 }

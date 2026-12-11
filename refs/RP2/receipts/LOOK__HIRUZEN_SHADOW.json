@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against guard rails: tired figure white robes wide blank hat at window; face fully shadowed. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "87d7fc3c77f101c0e07e23ec6639607b3f6d8c80e3014080852d4c8fc9b9fca6",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-30f56277-0c4c-44ae-9e4b-0e0ec65d3e98"
 }

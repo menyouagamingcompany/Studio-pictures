@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: same road-end shrine steps night timber meeting interior clan silhouettes faces hidden. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "d95f0bb40a183e98e7b08a8de5b946ff9374c714a42350f798213d8c2ea68a85",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-38f4379f-8776-4146-baa2-38a31e42f4d5"
 }

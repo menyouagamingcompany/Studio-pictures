@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: mid-30s carpenter, brown hair/stubble, grey work shirt and apron; left hand detail has thumb, index, middle only, right hand five; plain jacket inset. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "2f2d7b7e50b01e842fd3264f691f307ccffee257f641323d699f9bc7c0f16cc0",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-a9e6ad96-432e-4973-99b0-df8c4f0301e2"
 }

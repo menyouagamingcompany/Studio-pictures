@@ -1,1 +1,2 @@
 2026-12-11 reference-only claim: all LOOK and PLACE sheets listed in lanes/RP2/RP2_PICTURE_LIST_v1.md except LOOK__KIYO_DAY.jpg, LOOK__KIYO_NIGHT.jpg, LOOK__KIYO_MEMORY.jpg (user checking separately). No storyboard rows or script edits. Included image tool only; no credits or paid fallback. Save verified sheets and receipts every three. Job 10 remains WORKING.
+COMPLETED reference-only claim: all 66 claimed sheets verified and saved to main; Kiyo face sheets remain excluded. No storyboard claims.

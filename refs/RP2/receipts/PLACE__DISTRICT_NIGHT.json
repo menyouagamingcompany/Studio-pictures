@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: same district road empty sandal radishes open paper door lamp, deeper interior hidden, no bodies blood. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "08a7644b0b8262878b3786845c526c985aac368201dd933f2c39770463cb5567",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-ccca1b9a-ef1c-42bf-bd61-705ad87f776f"
 }

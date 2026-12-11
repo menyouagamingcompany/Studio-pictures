@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: evening tower prominent lit window and only shadowed Hokage. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "1c011959764cc1a9ebac5b6cd5755a2a1611b40647658dfaa641b4dd3e8a6ce7",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-14c1141a-d26c-4b3b-8968-5b4674844ab3"
 }

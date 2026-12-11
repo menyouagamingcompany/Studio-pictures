@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: same single square post lamp at dirt/stone road junction day unlit evening lit. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "d6584d345f142d928e8ae034bea8882450ee5335e400293274bf11a70349b5f9",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-f82e30b4-51d3-4b76-a116-388100a19427"
 }

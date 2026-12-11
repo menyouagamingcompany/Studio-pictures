@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: small tatami futon room low desk plain notebook, window onto same garden/dead patch. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "e4c185edf6119ff94db0563291f3cd10811028a55ddc07965b91d339eaccb12a",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-b3b67d7c-2af5-49ba-965c-d37dcb079599"
 }

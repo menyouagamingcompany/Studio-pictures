@@ -1,7 +1,8 @@
 {
   "sheet": "LOOK__CLASS.jpg",
   "aliases": [
-    "CLASS"
+    "CLASS",
+    "STUDENTS"
   ],
   "generator": "included image_gen.imagegen",
   "source": "/workspace/generated_images/exec-3a0551c9-23b0-44e8-a1f4-a4346db56e7f.png",
@@ -12,5 +13,8 @@
     1024
   ],
   "verification": "Visually reviewed against lane: plain-clothed Academy child group with older/taller students and repeatable front/back designs. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "fec3d454223a658c1f1363a46f914e3c30b4009423f025144cd297ec9355d56a",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-3a0551c9-23b0-44e8-a1f4-a4346db56e7f"
 }

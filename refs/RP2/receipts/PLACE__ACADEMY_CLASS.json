@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: tiered wood desks blank board front windows left door right coherent reverse. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "35f96481d8d0eb20c83d47887aa978a14af7d041d0caf991cd8144b9cd5f5d54",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-ced907bd-d364-41b5-ab5b-633a1ba2b9b1"
 }

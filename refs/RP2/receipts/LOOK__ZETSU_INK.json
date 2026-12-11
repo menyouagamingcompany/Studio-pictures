@@ -1,7 +1,8 @@
 {
   "sheet": "LOOK__ZETSU_INK.jpg",
   "aliases": [
-    "ZETSU_INK"
+    "ZETSU_INK",
+    "ZETSU_HINT"
   ],
   "generator": "included image_gen.imagegen",
   "source": "/workspace/generated_images/exec-ffac5947-fad7-466f-8e73-b72347b4e401.png",
@@ -12,5 +13,8 @@
     724
   ],
   "verification": "Visually reviewed against guard rails: black ink through earth, partial featureless mound one yellow eye; no full body mouth or white. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "791162cfa147418f4ffdaff46293b7e9a94b2397155506b773cd4116f6697ea2",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-ffac5947-fad7-466f-8e73-b72347b4e401"
 }

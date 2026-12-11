@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against LOOKS: shy child, pupil-free pale lavender eyes, cream/lavender hoodie navy trousers lunchbox. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "13deb8397cdc93074679d1c6c1187fa9be5cc68c660d7f0137dc56f1f9563dff",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-f7f40476-95e4-410e-909a-37b0100726ed"
 }

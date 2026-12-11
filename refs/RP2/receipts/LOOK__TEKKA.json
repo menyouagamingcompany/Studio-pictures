@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against LOOKS: young long-jawed officer fan collar/back armband, separate three-tomoe eye detail. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "0a5b965b609a955e518dc4fc9d2cecec15e327863b1a5766124c04f42cf0b467",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-4f61277c-1371-42ce-98b0-1d55cf2a00da"
 }

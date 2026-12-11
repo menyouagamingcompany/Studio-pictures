@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against LOOKS: green vest Leaf headband arms folded lamp panel no fan. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "ce17777de419ec6a2e86c953138e31df7481b45f2608500752c8096ce8e3c01d",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-eaaafb41-8b20-46b5-8b3b-daf5f9f71e9e"
 }

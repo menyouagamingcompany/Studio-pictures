@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: right attached road-facing open bay, bench left, tools shavings lamp low shelf rear chest. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "6ee466953aeac4c5b04ae86a3a454666e94613cef9c24be3b05076b2d3582740",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-fcc3e6a5-6345-4944-9554-bc39f81bf30f"
 }

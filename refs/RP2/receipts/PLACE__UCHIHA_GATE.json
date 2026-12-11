@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: district wall timber gate fan lanterns police and blank ledger stand. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "b350ac87bc6944c1b10ea7b10e1a41804f177927f51c154dc2a6fb2edc98e3ca",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-bd1d2181-4eb1-458e-9c83-f825484d82e3"
 }

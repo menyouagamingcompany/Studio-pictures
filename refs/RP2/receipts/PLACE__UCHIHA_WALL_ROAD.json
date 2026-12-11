@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: same rough stone tiled wall exterior road ditch trees and houses reverse. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "c8ff73643e2f595fcba2244717fefc1ab78f786e57cb9a5bf7acf0c1c575070e",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-d68a7598-3375-4cfc-9d77-cecd64ed063e"
 }

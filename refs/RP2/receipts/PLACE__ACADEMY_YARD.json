@@ -1,7 +1,8 @@
 {
   "sheet": "PLACE__ACADEMY_YARD.jpg",
   "aliases": [
-    "ACADEMY_YARD"
+    "ACADEMY_YARD",
+    "ACADEMY_GATE"
   ],
   "generator": "included image_gen.imagegen",
   "source": "/workspace/generated_images/exec-7a7ccee0-295f-4929-bce3-27681dc15d09.png",
@@ -12,5 +13,8 @@
     1024
   ],
   "verification": "Visually reviewed: gate tree swing benches west pump east, reverse view maintains sides, overhead. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "24f9087dce82f1648fda5d202ee823701911b530e199be4d0500d5b57007f130",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-7a7ccee0-295f-4929-bce3-27681dc15d09"
 }

@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: same gate-road axis fan curtains lanterns tiled roofs shrine steps far end coherent reverse. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "04608f04d9228bb076e995721d81440e1cc0eee25764e6536254b6beb70085b8",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-c7c54900-aa2e-4d94-a989-343fed96aead"
 }

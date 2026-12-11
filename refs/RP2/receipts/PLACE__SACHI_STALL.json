@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: wooden market herb counter bundles string blank labels baskets consistent reverse. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "b086a4e16d62b6cc154177104f059bb238dc8d377cc130b0796ee9ecc92ec2b2",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-e6e1352f-e7d1-49d4-80ab-13d0b9d6189d"
 }

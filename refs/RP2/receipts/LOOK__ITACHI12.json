@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against lane: thin youthful boy low ponytail dark eyes high collar fan back crest. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "8c9ce5a144f6cbfee4e6ead2b6afd6067b81fe22974bde5a63aa5922d805e49b",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-0118e323-694e-4869-ac1a-a3f702c7eaf6"
 }

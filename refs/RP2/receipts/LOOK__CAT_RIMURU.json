@@ -1,7 +1,8 @@
 {
   "sheet": "LOOK__CAT_RIMURU.jpg",
   "aliases": [
-    "CAT_RIMURU"
+    "CAT_RIMURU",
+    "CAT"
   ],
   "generator": "included image_gen.imagegen",
   "source": "/workspace/generated_images/exec-02e51802-8d7c-4ae0-a324-b4d124bad561.png",
@@ -12,5 +13,8 @@
     1024
   ],
   "verification": "Visually reviewed: old thin short-haired grey cat consistent across views; exact transformation copy. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "4a34e8cf410d7b910df6419fc7396fade5c7ebeda8766ecaf0dc2590665404b5",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-02e51802-8d7c-4ae0-a324-b4d124bad561"
 }

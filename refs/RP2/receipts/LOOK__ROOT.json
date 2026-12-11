@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against LOOKS: four grey cloaks plain unpainted wooden masks without animal features; two-hollow steel case; four still down with no blood. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "1df682e2fefbfa7459307232dd481c8ff344cdeab01c259fdb763588d10d5a13",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-21fee471-1498-44cb-919c-b0b9a7d305d6"
 }

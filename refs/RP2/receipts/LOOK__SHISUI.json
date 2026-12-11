@@ -1,7 +1,8 @@
 {
   "sheet": "LOOK__SHISUI.jpg",
   "aliases": [
-    "SHISUI"
+    "SHISUI",
+    "SHISUI_SILHOUETTE"
   ],
   "generator": "included image_gen.imagegen",
   "source": "/workspace/generated_images/exec-1d1c7d88-067e-424b-b703-4d9b328f9d9e.png",
@@ -12,5 +13,8 @@
     1024
   ],
   "verification": "Visually reviewed against LOOKS: curly black hair headband dark grey high collar; paper-screen variant only silhouette. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "8c82286257ac847cd588702fb801de3996a9dd405df07a3880fbd4e327c320a3",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-1d1c7d88-067e-424b-b703-4d9b328f9d9e"
 }

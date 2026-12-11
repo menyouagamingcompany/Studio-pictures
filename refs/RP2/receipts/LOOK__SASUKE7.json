@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against LOOKS: seven-year-old child, navy high collar white shorts, fan crest back, dark eyes. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "009252cda9ee9e1f7969a1e3412fa721d228116a87d3ff349e480e4afc286e48",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-fcd2c55f-69bd-4e9d-bfc5-93e11aae4e08"
 }

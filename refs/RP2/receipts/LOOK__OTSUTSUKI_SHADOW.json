@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: tall long-white-haired pale-robed Moon clan silhouettes faces black. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "74017c4f4bca8dfac973820d90686cebb5310c544e704f1fc51f71c68077a0e3",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-e46a9fad-ab7f-4d2b-bb83-48c6afc2e6c2"
 }

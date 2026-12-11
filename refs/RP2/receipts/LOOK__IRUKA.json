@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against LOOKS: high brown ponytail nose scar Leaf headband green vest navy uniform. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "5e958711a6da1600de48c72d7733d027a48582fe1731ce3baa2ba877f008dad3",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-d4318ce1-ec0f-48f3-a8b7-40f5f3803232"
 }

@@ -1,7 +1,8 @@
 {
   "sheet": "LOOK__ROOT_SENTRY.jpg",
   "aliases": [
-    "ROOT_SENTRY"
+    "ROOT_SENTRY",
+    "ROOT_HINT"
   ],
   "generator": "included image_gen.imagegen",
   "source": "/workspace/generated_images/exec-9f7fe333-f71f-47c3-a3af-19842c19d19b.png",
@@ -12,5 +13,8 @@
     1024
   ],
   "verification": "Visually reviewed against LOOKS: same grey cloak solitary wall sentry; empty roof hint panel. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "327957325ca7a1548c69cc8f4de1c9fad2a7842121c0dd6a2974bbef84fc27fb",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-9f7fe333-f71f-47c3-a3af-19842c19d19b"
 }

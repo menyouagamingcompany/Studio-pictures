@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against guard rails: long black hair medic clothes; back/hands or shadow only no clear face; red embroidery. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "36e1c4ee2fa12f82e72b6176a67b8e5bf0855b42410ad3f3bde7e55334dd2c17",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-1feefd74-6ff8-44a4-ad50-ab625ebb6005"
 }

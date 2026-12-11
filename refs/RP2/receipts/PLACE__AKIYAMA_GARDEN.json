@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: rear fenced herbs boy window path dead grey mint dog-size beside fence; reverse-view bed placement corrected. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "4f899d04ff8faa5be83da8b098badbfc58c0d02f2a06e98d903baedb38e10254",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-707d87e4-a3ce-46bd-811d-40f395cd5ad5"
 }

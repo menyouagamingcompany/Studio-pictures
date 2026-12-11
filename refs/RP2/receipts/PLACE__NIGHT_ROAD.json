@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: same village corner lamp ordinary houses dark moonlit road, empty. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "6c924bfd7bda1824c03a6cbfa824c796413eafb730e90a315fbed9e9ab927e4c",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-d3883a2d-17ea-4a17-ab85-3ed75172c0a5"
 }

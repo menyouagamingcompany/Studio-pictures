@@ -1,7 +1,8 @@
 {
   "sheet": "LOOK__RIMURU4_MEMORY.jpg",
   "aliases": [
-    "RIMURU4_MEMORY"
+    "RIMURU4_MEMORY",
+    "RIMURU_BABY"
   ],
   "generator": "included image_gen.imagegen",
   "source": "/workspace/generated_images/exec-015ca7d0-1775-4acd-8f49-c67332d4959a.png",
@@ -12,5 +13,8 @@
     948
   ],
   "verification": "Visually reviewed: same white-haired blue-eyed identity at four and as baby; plain clothes; no visible horn. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "5c65c854ef6152d8759d36d6d250ed19ac26aa20dbad1e30ab4c2ec537acfc51",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-015ca7d0-1775-4acd-8f49-c67332d4959a"
 }

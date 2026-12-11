@@ -12,5 +12,8 @@
     887
   ],
   "verification": "Visually reviewed: same house and right road-facing workshop, ordinary houses dusk, road toward single corner lamp. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "481df6b90651fae080e73b4455336b2baf7be60df2767a25941d7443cf231091",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-78bc3b76-8cfa-4922-9078-2bfe644c6935"
 }

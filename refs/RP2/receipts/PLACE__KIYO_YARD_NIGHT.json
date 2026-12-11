@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: same empty stone yard north door east eye sign west step lamp south gate west pine; reverse pine/lamp right. No text or human figures.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "bdcfaf9bd0c8563a517554de2c7dfb999dd950677e460f93b287c317ef0634e5",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-11af844d-0980-4d86-a3ac-b0ff5044bf82"
 }

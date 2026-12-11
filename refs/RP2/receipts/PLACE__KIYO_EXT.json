@@ -1,7 +1,8 @@
 {
   "sheet": "PLACE__KIYO_EXT.jpg",
   "aliases": [
-    "KIYO_EXT"
+    "KIYO_EXT",
+    "KIYO_EXT_NIGHT"
   ],
   "generator": "included image_gen.imagegen",
   "source": "/workspace/generated_images/exec-63997dec-5009-49d3-a62f-d403348b3eb0.png",
@@ -12,5 +13,8 @@
     1024
   ],
   "verification": "Visually reviewed: clean small old house stone yard south gate west crooked pine north door east closed-eye sign west step lamp; rear elevations corrected windowless. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "729eccd8fd3cd5a39dbc5ace7b285119eadf31c99a62a5622690b103aaf7b669",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-63997dec-5009-49d3-a62f-d403348b3eb0"
 }

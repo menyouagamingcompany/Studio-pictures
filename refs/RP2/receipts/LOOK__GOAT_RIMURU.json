@@ -12,5 +12,8 @@
     941
   ],
   "verification": "Visually reviewed: early crooked horns and raised short left hind leg; later normal even form. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "0bbc5d98497c63134dfe392e057557a774c3b905cfb4ae410c25dac043a8f7f5",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-176a968a-a896-4491-990b-e393c3731dfe"
 }

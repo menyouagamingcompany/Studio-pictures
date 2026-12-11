@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: winter snow bare forest behind lumber yard stump adjacent icy puddle. No text or human figures.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "5ffb1922905a01524baa82ced7cdfbb45cbcc07942654de49c4dcd086dc28928",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-f457d25d-f7b2-4373-823c-80d260d19812"
 }

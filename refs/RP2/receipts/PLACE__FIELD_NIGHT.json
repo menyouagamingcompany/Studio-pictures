@@ -1,7 +1,8 @@
 {
   "sheet": "PLACE__FIELD_NIGHT.jpg",
   "aliases": [
-    "FIELD_NIGHT"
+    "FIELD_NIGHT",
+    "FIELD_EDGE_DAWN"
   ],
   "generator": "included image_gen.imagegen",
   "source": "/workspace/generated_images/exec-1cd0a9cb-1199-4218-accf-9529fc20355a.png",
@@ -12,5 +13,8 @@
     1024
   ],
   "verification": "Visually reviewed: same north-wall field long grass path forest edge night and matching dawn. No text/people.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "e605e2c6c1d5a1795ecebff187ab9a4b921048bedaa609ce109103b5afabf809",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-1cd0a9cb-1199-4218-accf-9529fc20355a"
 }

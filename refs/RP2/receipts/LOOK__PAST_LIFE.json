@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed: ordinary tired 28-year-old office worker white shirt loose tie, modern train/office. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "ad82fa5f9f8e2cc6a3d3cef580c7eaed1a668119f942aa76143a32352184fe85",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-45519a35-3749-456d-8d14-07210e609729"
 }

@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against LOOKS: broad hard-faced man green vest hands in pockets no fan. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "453f985dd4143ffdecdc29619ee13be769a7b156aa89a9af38d63ed016b25089",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-c788cb8a-57f2-4798-8715-57ad104a90dd"
 }

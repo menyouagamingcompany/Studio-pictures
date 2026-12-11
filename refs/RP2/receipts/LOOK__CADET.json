@@ -12,5 +12,8 @@
     1024
   ],
   "verification": "Visually reviewed against LOOKS: young bored cadet dark high collar and blank order paper. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "e99c3c9ebaa2b4b4ff38b346d180cdbc8c7554b9f6940dfb2917ae36612185fc",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-d2b55c02-859a-4ae4-9419-8fcddc757111"
 }

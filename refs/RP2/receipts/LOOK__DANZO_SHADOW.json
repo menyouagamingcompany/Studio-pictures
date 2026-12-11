@@ -12,5 +12,8 @@
     941
   ],
   "verification": "Visually reviewed against guard rails: dark silhouette face black, right eye/arm wrapping cane. No text.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "c5b68d0341378a46ee959fe36585dca7d056d1267f54e04c8acd8fc19643b4e6",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-8d153202-b47a-413c-a12f-6a4fdc6930eb"
 }

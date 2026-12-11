@@ -60,3 +60,4 @@ STOPPED 2026-12-10 15:51:56 UTC at OR1 Obito Regressor E001 part 2 OR1-007b (thi
 STOPPED 2026-12-10 16:50:43 UTC at OR1 Obito Regressor E001 part 2 OR1-062b
 STOPPED 2026-12-10 19:16:07 UTC at OR1 Obito Regressor E001 exact redraws v1 OR1-132_ex (reverse order, next OR1-099_ex; part 3 checkpoint OR1-216-n3).
 PART 2 CHECKPOINT 2026-12-11 01:38:31 UTC at OR1-173b (next OR1-174b, within the OR1-170c to OR1-188b claim).
+REFERENCE PASS 2026-12-11 14:20:25 UTC at RP2 Job 10: 66 sheets (38 LOOK, 28 PLACE) and receipts saved; KIYO_DAY/KIYO_NIGHT/KIYO_MEMORY excluded for user check. Reference-only scope complete; job remains WORKING; no storyboard rows started. Exact files: refs/RP2/REFERENCE_PASS_INDEX.md.

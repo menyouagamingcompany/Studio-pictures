@@ -12,5 +12,8 @@
     948
   ],
   "verification": "Visually reviewed against lane look/place specification and continuity references; no text. Night variants: pale grey sleep clothes, barefoot; right-only red awakened eye, left pale blue; MS close detail counted seven hooked blades and white rim; blood restricted to thin right-eye line and small nose trace.",
-  "paid_fallback": false
+  "paid_fallback": false,
+  "source_sha256": "6ef09f8e4e940441ac7dc690f18dc00148092c1ed8adf7f8741c2252308487e2",
+  "format": "JPEG quality 90; native sheet dimensions retained",
+  "generation_receipt_id": "exec-61f3125e-fab8-4c07-8592-410a2c958ea0"
 }
