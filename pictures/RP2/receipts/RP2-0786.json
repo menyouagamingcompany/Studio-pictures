@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0786",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0786.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8f2275c5347a9f6ed38988ee51d7ecb4ae4a8796b0adc26d4fc5afef5c477fea",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-42e07633-3426-47a0-8aae-5fb03d6e8229",
+  "source_generation_receipt": {
+    "id": "exec-42e07633-3426-47a0-8aae-5fb03d6e8229",
+    "source": "/workspace/generated_images/exec-42e07633-3426-47a0-8aae-5fb03d6e8229.png",
+    "sha256": "9180a12e6d04b75c72a248806a53e833fba895357dd274485313ad386b3937b8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:04:48.367885+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Visual pass: Shisui seated closed-eye speaking, Kiyo pauses dropper above same bowl, cloth tray and front room stable."
+}

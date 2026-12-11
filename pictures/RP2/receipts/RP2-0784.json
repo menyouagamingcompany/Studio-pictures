@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0784",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0784.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "46a086dc8a10f9d596b89ae3873b488f835dcbdde8a2a2d7e7b9fb6f6e21174a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ae8492ae-0f8a-4eb5-8d01-b03d19c3b213",
+  "source_generation_receipt": {
+    "id": "exec-ae8492ae-0f8a-4eb5-8d01-b03d19c3b213",
+    "source": "/workspace/generated_images/exec-ae8492ae-0f8a-4eb5-8d01-b03d19c3b213.png",
+    "sha256": "5e94b08ea403749160f325337c99781cb6de22ec1c8c20688b6ad155e5f07b92",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:03:15.313936+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Visual pass: treatment anchor seated Shisui right eyes closed, Kiyo left holding dropper and bowl, cloth tray, opaque partition."
+}
