@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1124",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1124.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c301e603ae3ea3ba07b2ca044acf93743cf60b2ba7d9c2d7fb45fe12c5ed6ea1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-50bfc9c9-3d70-4169-906d-3f20563d3b8c",
+  "source_generation_receipt": {
+    "id": "exec-50bfc9c9-3d70-4169-906d-3f20563d3b8c",
+    "source": "/workspace/generated_images/exec-50bfc9c9-3d70-4169-906d-3f20563d3b8c.png",
+    "sha256": "c5ddec34745513554c8a896c2eb59d516ecbc3b1e75875aa7f79e010cc80f77b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:57:00.960860+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Visual pass: silent child close face at father eyeline, pale blue eyes, approved identity, print free."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1122",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1122.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d739ff959a4ef2a3cb68c98932ec708dea4b30f1e4719dafc1b31e234921f05b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4d103de9-7ad3-4325-84ae-9d891c8e8e8a",
+  "source_generation_receipt": {
+    "id": "exec-4d103de9-7ad3-4325-84ae-9d891c8e8e8a",
+    "source": "/workspace/generated_images/exec-4d103de9-7ad3-4325-84ae-9d891c8e8e8a.png",
+    "sha256": "7235785d8f8ce7254ee9d06ff05bc8edb2bcd8ab928ccb15d1fdedd012190d15",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:56:22.051238+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Visual pass: plane set down by normal right hand, left out of frame, apron worn, no print."
+}

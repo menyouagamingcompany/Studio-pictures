@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1121",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1121.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d26847e740bca8db4cd521e5e91104a4c8e16fc33170e76f9eebb185f9bbec01",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3375a133-594f-404c-b661-6dac2e2105bf",
+  "source_generation_receipt": {
+    "id": "exec-3375a133-594f-404c-b661-6dac2e2105bf",
+    "source": "/workspace/generated_images/exec-3375a133-594f-404c-b661-6dac2e2105bf.png",
+    "sha256": "e17c72c39b7afa3610b04da3e2809bbc055753148cf5effec9a8f2adec7d40e3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:54:56.523520+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 6,
+  "verification": "Visual pass: close Rimuru speaking in doorway, both eyes pale blue, no horn crest or print."
+}

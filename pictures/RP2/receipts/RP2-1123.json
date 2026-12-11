@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1123",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1123.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2f5c920b574c539848ec80ddefa8309ee499f4a096c729c83da7af6905d8f10e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-16309c7c-6c84-4278-870a-fe10591981cd",
+  "source_generation_receipt": {
+    "id": "exec-16309c7c-6c84-4278-870a-fe10591981cd",
+    "source": "/workspace/generated_images/exec-16309c7c-6c84-4278-870a-fe10591981cd.png",
+    "sha256": "a11f54829babd67b88ef917979bbcf1884bb234eec7e1f09af85d7c649907e3e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:57:00.696807+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 8,
+  "verification": "Visual pass: Daisuke listens silently, apron on, plane set aside, workshop, no print."
+}
