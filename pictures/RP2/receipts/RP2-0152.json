@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0152",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0152.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "20133cf14254c9c6bb2f01dde0a151199c8b8af266fba91b05ec8b04d6e4731b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5ce3d03b-a705-4365-9aa2-5411a8fc6454",
+  "source_generation_receipt": {
+    "id": "exec-5ce3d03b-a705-4365-9aa2-5411a8fc6454",
+    "source": "/workspace/generated_images/exec-5ce3d03b-a705-4365-9aa2-5411a8fc6454.png",
+    "sha256": "67d61a89a51872a3ef57a1a633be0cf3d34548c06e74fc2a545a3a828b019baa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:13:40.057676+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Decoded and dimensions verified; visually reviewed: Reverse south-facing gate crossing, lowered gaze basket and officer left consistent world orientation, no text."
+}

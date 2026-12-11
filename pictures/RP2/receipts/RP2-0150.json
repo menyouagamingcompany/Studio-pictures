@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0150",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0150.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "998bf7e9e6f1a8877454fdd7bc74339bada01dfe657a2377a720e0d8d99de2a9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c677f518-2dc9-41ea-85e5-44dbf3db0684",
+  "source_generation_receipt": {
+    "id": "exec-c677f518-2dc9-41ea-85e5-44dbf3db0684",
+    "source": "/workspace/generated_images/exec-c677f518-2dc9-41ea-85e5-44dbf3db0684.png",
+    "sha256": "0e1f61d4d1e7e7ead5ca066f189fddf85b4aabb99295cbf40414b2fac05de5d1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:12:03.679394+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 34,
+  "verification": "Decoded and dimensions verified; visually reviewed: Resigned internal response close-up, blue irises white hair tucked pendant basket, no text."
+}

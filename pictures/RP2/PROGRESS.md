@@ -86,3 +86,6 @@ DONE RP2-0025 base + k1 + k2 | matched stone emergence/rise/closed ankle cuffs; 
 DONE RP2-0274 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
 DONE RP2-0275 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
 DONE RP2-0276 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0150 | scope B | receipt receipts/RP2-0150.json | JPEG q90 1920x1080 verified | included ImageGen generation 34
+DONE RP2-0151 | scope B | receipt receipts/RP2-0151.json | JPEG q90 1920x1080 verified | included ImageGen generation 35
+DONE RP2-0152 | scope B | receipt receipts/RP2-0152.json | JPEG q90 1920x1080 verified | included ImageGen generation 36

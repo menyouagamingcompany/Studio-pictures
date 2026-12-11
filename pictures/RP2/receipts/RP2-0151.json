@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0151",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0151.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9d76ae70aed97155b516c37f2e3f8dd3aa22d1353f8a55e73838d49168041bc7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-03c37a8d-32c8-48ed-9ca3-32ba282fd3ea",
+  "source_generation_receipt": {
+    "id": "exec-03c37a8d-32c8-48ed-9ca3-32ba282fd3ea",
+    "source": "/workspace/generated_images/exec-03c37a8d-32c8-48ed-9ca3-32ba282fd3ea.png",
+    "sha256": "5cb81b296974d3caeed165a38bd78561b26e48f88f34e218f9eba194bd47fb22",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T17:12:40.742309+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 35,
+  "verification": "Decoded and dimensions verified; visually reviewed: Calming chamomile basket insert while walking, no numerical or text graphics, matching hands clothing."
+}
