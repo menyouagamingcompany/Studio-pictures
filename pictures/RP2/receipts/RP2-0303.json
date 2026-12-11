@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0303",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0303.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "0ccffe24e999dd0e5c76f5102acc734fdbe400c674e5c38af3aac814a914eda0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e5b8f9d9-f147-4e28-baff-fc3a6660606a",
+  "source_generation_receipt": {
+    "id": "exec-e5b8f9d9-f147-4e28-baff-fc3a6660606a",
+    "path": "/workspace/generated_images/exec-e5b8f9d9-f147-4e28-baff-fc3a6660606a.png",
+    "sha256": "b4c5650b18a84b5e39888c5fca4526ee4e136c8b59d86713a808c08d25ab3b3d"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 62,
+  "verified_utc": "2026-12-11T17:40:44.628351+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo attached spotted hand demonstrates shape, five fingers, boy hand and mortar nearby, no text.",
+    "print_free": true
+  }
+}

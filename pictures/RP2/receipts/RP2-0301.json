@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0301",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0301.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "e30dff61ddb813441d3fb5a6bdbc6ecc47144debf17c566ae573e13aa1eee934",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ed4b4790-3a7f-4e1d-a65a-30d1b3d5ac7d",
+  "source_generation_receipt": {
+    "id": "exec-ed4b4790-3a7f-4e1d-a65a-30d1b3d5ac7d",
+    "path": "/workspace/generated_images/exec-ed4b4790-3a7f-4e1d-a65a-30d1b3d5ac7d.png",
+    "sha256": "0eae5525f85d2f84082d1d80bc19cdf79f771ed48c57e90a10edbdfdf759ebf1"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 60,
+  "verified_utc": "2026-12-11T17:40:44.076614+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy listens with both eyes blue, closed collar, Kiyo shoulder and mortar foreground, no text.",
+    "print_free": true
+  }
+}

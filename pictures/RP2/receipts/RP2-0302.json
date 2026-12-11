@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0302",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0302.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "c1024df87b09cf2370931a44d7c1f44ff00f92d60e440e90f3ee331a69b3295d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-50f06205-eca3-48a4-9322-3318c6d5b561",
+  "source_generation_receipt": {
+    "id": "exec-50f06205-eca3-48a4-9322-3318c6d5b561",
+    "path": "/workspace/generated_images/exec-50f06205-eca3-48a4-9322-3318c6d5b561.png",
+    "sha256": "9fa29d188b73311c3c1261c84b2feab8d09ad082789f17e522a53c20780d4868"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 61,
+  "verified_utc": "2026-12-11T17:40:44.381380+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Wide same-table instruction, Kiyo resumes herbs, boy seated left, one cat, blank tags, no text.",
+    "print_free": true
+  }
+}
