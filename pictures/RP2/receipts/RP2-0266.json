@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0266",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0266.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "3e52c6cdcf1231a3e5ce80f0d62426a0028ed74fe9e04fda5cf59975ad4a6bc3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6ae543eb-c9bd-4c95-97ed-a0efdb2e0421",
+  "source_generation_receipt": {
+    "id": "exec-6ae543eb-c9bd-4c95-97ed-a0efdb2e0421",
+    "path": "/workspace/generated_images/exec-6ae543eb-c9bd-4c95-97ed-a0efdb2e0421.png",
+    "sha256": "e7d551fd53ab8da8b536f69ffc02804e11c7f8c6b831e15dd1268f4b27459fee"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 25,
+  "verified_utc": "2026-12-11T17:05:23.446268+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo spotted hand transfers folded cloth to boy, mild nosebleed only, same room, no text.",
+    "print_free": true
+  }
+}

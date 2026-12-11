@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0267",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0267.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "7e4e2f8e328d42c0f522452b3d54457c1befc750d52e503394284eff9b8bee9e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a7ab5673-6abb-4b42-b293-d74f3a1d321c",
+  "source_generation_receipt": {
+    "id": "exec-a7ab5673-6abb-4b42-b293-d74f3a1d321c",
+    "path": "/workspace/generated_images/exec-a7ab5673-6abb-4b42-b293-d74f3a1d321c.png",
+    "sha256": "6e0a32e8d806d875409431b7b4c568728b894ab0a24d4eaa684c4808cd1eb9c7"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 26,
+  "verified_utc": "2026-12-11T17:05:23.657474+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Clear medicine drop falls into anatomical right blue eye viewer left; boy holds cloth beneath nose, stinging reaction; no text.",
+    "print_free": true
+  }
+}

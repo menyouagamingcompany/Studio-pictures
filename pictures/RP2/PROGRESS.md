@@ -65,3 +65,6 @@ DONE RP2-0143 | scope B | receipt receipts/RP2-0143.json | JPEG q90 1920x1080 ve
 DONE RP2-0020 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0020.json | included ImageGen only | scope A
 DONE RP2-0021 base | verified JPEG 1920x1080 q90, exact receipt receipts/RP2-0021.json | included ImageGen only | scope A
 DONE RP2-0022 base + k1 + k2 | matched fingers-apart to pinch/tug motion; all slots verified JPEG 1920x1080 q90 and exact receipts | included ImageGen only | scope A
+DONE RP2-0265 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0266 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only
+DONE RP2-0267 required slots | scope C | exact-stem receipts verified | JPEG q90 1920x1080 | included ImageGen only

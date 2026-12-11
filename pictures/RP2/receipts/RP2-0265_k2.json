@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0265",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0265_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "141e231767ca27271f01eb4b5d9e8490f56ac704647d4fce08a829d4667fecbd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-21bfdd34-88d3-4e7f-bd51-db196e699645",
+  "source_generation_receipt": {
+    "id": "exec-21bfdd34-88d3-4e7f-bd51-db196e699645",
+    "path": "/workspace/generated_images/exec-21bfdd34-88d3-4e7f-bd51-db196e699645.png",
+    "sha256": "82729347b611e6848d35173b456dbf439679269344d69714c72519f6c313cef7"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 24,
+  "verified_utc": "2026-12-11T17:03:37.652489+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Head bows slightly; mild nosebleed drops onto tatami; same anatomy costume scale camera and background as k1.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0265_k1",
+  "motion_continuity_verified": true
+}

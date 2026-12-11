@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0265",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0265.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "690b1b482d5fa233f91f3a206db1f72c0a627921479ddf34edb183f38120eeb6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fb0f81eb-7d71-4633-83a9-63de6f7cd447",
+  "source_generation_receipt": {
+    "id": "exec-fb0f81eb-7d71-4633-83a9-63de6f7cd447",
+    "path": "/workspace/generated_images/exec-fb0f81eb-7d71-4633-83a9-63de6f7cd447.png",
+    "sha256": "d613d486952ade5bf30a812593d4b9613cefa900f3e9fa93a185d09f275d5c58"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 22,
+  "verified_utc": "2026-12-11T17:03:37.227359+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Sudden release and mild nosebleed onto floor; both eyes blue, no other blood, blank labels.",
+    "print_free": true
+  }
+}

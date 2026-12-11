@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0265",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0265_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "3f9df9a4747fdeb4058c422a56b8765608edf27a3ff3b6b0e3e7c9ff8a10e7a3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-94d192f1-bf34-4055-a31a-5d4cad1a093b",
+  "source_generation_receipt": {
+    "id": "exec-94d192f1-bf34-4055-a31a-5d4cad1a093b",
+    "path": "/workspace/generated_images/exec-94d192f1-bf34-4055-a31a-5d4cad1a093b.png",
+    "sha256": "e59fa9db552a3a04e854eb6aff827c4365096dc3b7975aca15020e5939b7e372"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 23,
+  "verified_utc": "2026-12-11T17:03:37.440217+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Heat leaves at once, both eyes blue, floor and nose clean; exact camera costume table cat shelves anchored to base.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0265",
+  "motion_continuity_verified": true
+}
