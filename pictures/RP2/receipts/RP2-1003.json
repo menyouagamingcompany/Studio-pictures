@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1003",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1003.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4c68f88bd8aaf94729a60c06d27e89772b081f7ca65a6eeeec0b46d592570c3a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-849eb188-aeb7-4efd-952f-3d0b5eb2dc0c",
+  "source_generation_receipt": {
+    "id": "exec-849eb188-aeb7-4efd-952f-3d0b5eb2dc0c",
+    "source": "/workspace/generated_images/exec-849eb188-aeb7-4efd-952f-3d0b5eb2dc0c.png",
+    "sha256": "56b155bc860252b40d1f3b1f6a9554a4de26b4483dcb04d3a7ed579212486ff3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:52:26.023530+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Visual pass: hot late-summer kitchen establishment, approved four identities, no premature gifts, no print; Daisuke left hand concealed."
+}

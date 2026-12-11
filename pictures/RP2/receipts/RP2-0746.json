@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0746",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0746.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6ee85800ef12a9fa9879c4ef947b7a38a1dc1081cb64bcb09106c44cde599ab5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0848eec8-ff12-43db-a3b5-fd6bf4e376ca",
+  "source_generation_receipt": {
+    "id": "exec-0848eec8-ff12-43db-a3b5-fd6bf4e376ca",
+    "source": "/workspace/generated_images/exec-0848eec8-ff12-43db-a3b5-fd6bf4e376ca.png",
+    "sha256": "67305a0b9cb53bb147cc54cc639bec534e4453f5c6f365678537050db2bd6f29",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:50:34.610798+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 110,
+  "verification": "Visually reviewed: locked wide room base, human eyes shut asleep, one resident cat top right shelf, no smoke or duplicate."
+}
