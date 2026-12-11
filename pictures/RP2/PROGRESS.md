@@ -924,3 +924,5 @@ DONE RP2-0957 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 
 DONE RP2-0958 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 90
 2026-12-11 scope J: RP2-1028 base+k1+k2 complete, anchored motion reviewed, exact JPEGs/receipts verified. 29 included generations. Next RP2-1029.
+
+2026-12-11 scope J paused after interrupted RP2-1030 generation, no output saved for attempt 31. RP2-1003–1029 plus 1028 k1/k2 = 29 accepted exact slots; next RP2-1030. 31 total included attempts conservatively; no paid fallback. Original PNGs preserved under /workspace/generated_images.
