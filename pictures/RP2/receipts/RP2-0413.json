@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0413",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0413.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "710989167bf18756c3bfad9eb05f82528619badd1f63ca61d949929fb0c593f5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6056f047-7b4d-446e-a629-6c84f30549c8",
+  "source_generation_receipt": {
+    "id": "exec-6056f047-7b4d-446e-a629-6c84f30549c8",
+    "path": "/workspace/generated_images/exec-6056f047-7b4d-446e-a629-6c84f30549c8.png",
+    "sha256": "26986e1694f68533815cc3c396251c3f4b3a4ca7af874345158bf7c278621ab2"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 82,
+  "verified_utc": "2026-12-11T19:59:01.174406+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Later dry lesson Kiyo grinding leaves, open jar waiting, pendant hidden.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0414",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0414.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "b831b4c8b031c1b2990ae00e831b9d32c14594ec6a0b163cf174b7e339ba3ac2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-332c43bb-8e29-4077-ad9b-7cabf3aeef74",
+  "source_generation_receipt": {
+    "id": "exec-332c43bb-8e29-4077-ad9b-7cabf3aeef74",
+    "path": "/workspace/generated_images/exec-332c43bb-8e29-4077-ad9b-7cabf3aeef74.png",
+    "sha256": "dc34f267bfa82c228324e3da0222f0d63f158eaf5727bc6ce743eb7a9f2f3e89"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 83,
+  "verified_utc": "2026-12-11T19:59:39.481920+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Kiyo talks without looking up from grinding; jar waits upright.",
+    "print_free": true
+  }
+}
