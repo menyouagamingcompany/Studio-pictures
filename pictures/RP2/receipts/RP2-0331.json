@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0331",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0331.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "4119afa893f485ac0494b09f20d7a6d9a79da60e5a418de82566c082059b098d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-10e3e649-4dbd-4df4-96e6-fe2b1416be1b",
+  "source_generation_receipt": {
+    "id": "exec-10e3e649-4dbd-4df4-96e6-fe2b1416be1b",
+    "path": "/workspace/generated_images/exec-10e3e649-4dbd-4df4-96e6-fe2b1416be1b.png",
+    "sha256": "cc8204bc41dccd4a4b2da851e6f07901bd56d9edbd545a5ae9aa5b0ab7e77e48"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 96,
+  "verified_utc": "2026-12-11T18:13:50.221045+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Human boy practices ordinary seal with limited reserve on stump, closed shirt, blue eyes, no early transformation/text.",
+    "print_free": true
+  }
+}

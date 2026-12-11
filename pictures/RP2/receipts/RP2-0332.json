@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0332",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0332.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "de2a17dbfefa71fa0c77e168ec80af224a0c22ffc2c0bffd6f45a03ccf79cba8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c23b986d-ae1a-4f90-ae49-d8cc9e5680ee",
+  "source_generation_receipt": {
+    "id": "exec-c23b986d-ae1a-4f90-ae49-d8cc9e5680ee",
+    "path": "/workspace/generated_images/exec-c23b986d-ae1a-4f90-ae49-d8cc9e5680ee.png",
+    "sha256": "c6a52c5c0532b961fb21f7a9b121cb4e0f7a16b49e567fc38037e5879fa971cf"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 97,
+  "verified_utc": "2026-12-11T18:13:50.535567+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Boy resolves to keep seal on, studies normal hands, closed shirt, same stump and puddle, no text.",
+    "print_free": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0333",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0333.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "092335d8a3f8a3100d9b7a10a2fa87cda8176646dd44f1390d8a53a3a6196f1e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-30786f03-2eb8-4290-9c11-21ac1c86012b",
+  "source_generation_receipt": {
+    "id": "exec-30786f03-2eb8-4290-9c11-21ac1c86012b",
+    "path": "/workspace/generated_images/exec-30786f03-2eb8-4290-9c11-21ac1c86012b.png",
+    "sha256": "549e357b3619e365ad839ce4b5749cd694a29eaebd85ffe8e8537ed9093946ce"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 98,
+  "verified_utc": "2026-12-11T18:13:50.835917+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "First failed attempt ends in harmless smoke with boy fully human and normal ears; no goat yet/text.",
+    "print_free": true
+  }
+}
