@@ -1,0 +1,6 @@
+Scope E: RP2-0432–RP2-0535 inclusive
+Worker: Codex scope E delegated drawing worker / environment 7e83b3fe08088191b893b02c7c87034d
+Start: 2026-12-11T18:47:35.564789+00:00
+Next required slot: RP2-0432 base
+Included ImageGen only; no paid fallback or credits.
+Generation count: 0
