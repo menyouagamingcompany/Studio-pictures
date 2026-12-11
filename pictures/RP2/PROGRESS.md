@@ -842,3 +842,5 @@ DONE RP2-0927 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 DONE RP2-0743 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 107
 DONE RP2-0744 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 108
 DONE RP2-0745 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 109
+
+2026-12-11 scope J first-row checkpoint: RP2-1003 base saved at 1920x1080 JPEG q90 with matching SHA-256 receipt; included ImageGen only, 1 generation. Next RP2-1004.
