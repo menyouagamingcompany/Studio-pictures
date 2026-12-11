@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1372",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1372_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "54ec2b9b0610e8db0423e5573189940566b15a0dc1f847342503ebdb64afe1e1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c00ef968-a68a-44c7-9ad0-984acc4752ed",
+  "source_generation_receipt": {
+    "id": "exec-c00ef968-a68a-44c7-9ad0-984acc4752ed",
+    "source": "/workspace/generated_images/exec-c00ef968-a68a-44c7-9ad0-984acc4752ed.png",
+    "sha256": "7beab94a3781110fcc6e3f17e581de42db3dadd1d9df508cdd579f47f8d34353",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:45:19.294389+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 70,
+  "verification": "Visual pass: single cat walking out across road, matched camera Kenji lamp and anatomy, no print."
+}

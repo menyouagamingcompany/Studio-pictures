@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1374",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1374.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "05839b94bcdfb3e8f37124c66b6f253f979367eb12a0863d9c6107d9fe93e3e5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5ac85c91-1471-42ec-a7b2-f12d05a1afc1",
+  "source_generation_receipt": {
+    "id": "exec-5ac85c91-1471-42ec-a7b2-f12d05a1afc1",
+    "source": "/workspace/generated_images/exec-5ac85c91-1471-42ec-a7b2-f12d05a1afc1.png",
+    "sha256": "89946ed9ed2736d117a2516040065ef1c5433f34a3be736803bfa7bf198851fb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:47:22.307765+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 73,
+  "verification": "Visual pass: Kenji watches cat go with small downward glance, folded arms same lamp, no recognition or print."
+}

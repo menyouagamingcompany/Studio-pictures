@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1372",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1372.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1525d7b221c63e9ce1c31ca4a9a1066279174c22f92f218b05c7db9a4aefade3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3b398be0-9a47-4ee8-bc74-0503caf614f3",
+  "source_generation_receipt": {
+    "id": "exec-3b398be0-9a47-4ee8-bc74-0503caf614f3",
+    "source": "/workspace/generated_images/exec-3b398be0-9a47-4ee8-bc74-0503caf614f3.png",
+    "sha256": "5da9c5997c62b98ec98988785f22e8ecd58f23bce570eb88d46fd245b11892ac",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:44:33.796332+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 69,
+  "verification": "Visual pass: one approved grey tabby emerges from shadow, Kenji fixed under lamp, no human Rimuru or text."
+}

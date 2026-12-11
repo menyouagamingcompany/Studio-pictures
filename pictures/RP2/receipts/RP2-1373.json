@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1373",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1373.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "499fc78f5dfdf6d83dbad994716f6e326562e7c502ed4dc13259a1ad6d20c2ee",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b861d83d-bb79-46bf-b8d3-3192e8a8fd10",
+  "source_generation_receipt": {
+    "id": "exec-b861d83d-bb79-46bf-b8d3-3192e8a8fd10",
+    "source": "/workspace/generated_images/exec-b861d83d-bb79-46bf-b8d3-3192e8a8fd10.png",
+    "sha256": "645a294aaf722517caa5eb5974727d29d9cd059f2969f0ef20a8f1ef3668b958",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:46:51.625531+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 72,
+  "verification": "Visual pass: single approved cat close view past guard sandal feet under lamp, natural anatomy and markings, print-free."
+}
