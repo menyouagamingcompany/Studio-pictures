@@ -1,0 +1,18 @@
+{
+  "row": "RP2-0051",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0051.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3c85362c7f50126baf6c43fd754abd23b8243c3ac7ce2f212136435e44990e96",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-36a5fa37-7d17-4538-98c6-df5ca177244c",
+  "source": "/workspace/generated_images/exec-36a5fa37-7d17-4538-98c6-df5ca177244c.png",
+  "source_sha256": "e0890544d2a5e4929aee38bd7acc477fa16a48b13c4713be9326bc705b31e3f7",
+  "saved_utc": "2026-12-11T17:50:37.562698+00:00",
+  "format": "JPEG quality 90",
+  "verification": "Decoded at 1920x1080; visually reviewed: Startled boy right red one comma tomoe left blue clean face hand concealing eye. Rejected exec-4f7285bf-98e1-4bf6-8bd8-c2ec83120ef2 corrected metal pendant, counted. No print.",
+  "paid_fallback": false
+}
