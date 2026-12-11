@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1210",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1210.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2ded804792524463c1ded0e3bb7d9620f9c7728bd9862d248fed5f070bb81afc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-671f0ac4-fc53-4ca7-bf05-1a6d03e240d1",
+  "source_generation_receipt": {
+    "id": "exec-671f0ac4-fc53-4ca7-bf05-1a6d03e240d1",
+    "source": "/workspace/generated_images/exec-671f0ac4-fc53-4ca7-bf05-1a6d03e240d1.png",
+    "sha256": "51d64aa43d29af70812091bbdbff35d906289ea455261de8c09c66aea94bc61b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:54:14.229894+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 2,
+  "verification": "Visual pass voice/question and approved Kiyo face; kitchen continuity; no text. Editorial flag: blurred Daisuke apron strap inherited before correction arrived, preserved as directed."
+}

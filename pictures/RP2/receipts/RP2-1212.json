@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1212",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1212.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "019fb3a103817cbedf665e86eeafddccf189def3ecda41246eed86265a9c9df4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9cd2cee9-05e9-449c-b00b-9c9c609b2171",
+  "source_generation_receipt": {
+    "id": "exec-9cd2cee9-05e9-449c-b00b-9c9c609b2171",
+    "source": "/workspace/generated_images/exec-9cd2cee9-05e9-449c-b00b-9c9c609b2171.png",
+    "sha256": "43d078ec992ea48194f8022851b88ccd129922d8a9c4ce396ad1b312b73cdad6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:55:57.200079+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 4,
+  "verification": "Visual pass: Sachi unusual tender attentive look, approved green and white costume, night kitchen, no print."
+}
