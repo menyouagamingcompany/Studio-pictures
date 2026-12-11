@@ -924,3 +924,7 @@ DONE RP2-0957 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 
 DONE RP2-0958 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 90
 2026-12-11 scope J: RP2-1028 base+k1+k2 complete, anchored motion reviewed, exact JPEGs/receipts verified. 29 included generations. Next RP2-1029.
+
+DONE RP2-0959 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 93
+
+DONE RP2-0960 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 92

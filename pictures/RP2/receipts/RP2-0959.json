@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0959",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0959.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2560dc9ec25f22ebf14e854b349589f0558bbc57dbaa72d7825426ed6656bc7a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0a832766-5023-40eb-b10c-a3f700a3b41b",
+  "source_generation_receipt": {
+    "id": "exec-0a832766-5023-40eb-b10c-a3f700a3b41b",
+    "source": "/workspace/generated_images/exec-0a832766-5023-40eb-b10c-a3f700a3b41b.png",
+    "sha256": "88d0dd76ea32956ab145092ea17277b97da39fb29f1576bbc93e2cae9fdf00f4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:17:14.593835+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 93,
+  "verification": "Visual pass: current unspoken source concern in kneeling hands and patient Kiyo portrait; no print."
+}
