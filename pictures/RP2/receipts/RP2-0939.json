@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0939",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0939.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3726cb12bc96cac1aaea8013375aa0567bc51e3c8b903edefe28d9ac7ded2d62",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0f4104c0-1347-4c8c-a12f-e85c36d2754b",
+  "source_generation_receipt": {
+    "id": "exec-0f4104c0-1347-4c8c-a12f-e85c36d2754b",
+    "source": "/workspace/generated_images/exec-0f4104c0-1347-4c8c-a12f-e85c36d2754b.png",
+    "sha256": "a3d8c0a06bd39d3bb7690e6510d3c6a6bf83123c47167a889e1273c95b8b17c6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T22:00:49.657383+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 70,
+  "verification": "Visual pass: urgency and calm reply with distinct closeups then still wide room, one candle, pestle down, no print."
+}

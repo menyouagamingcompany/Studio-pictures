@@ -873,3 +873,9 @@ DONE RP2-0750 | scope G | exact-stem receipt verified | JPEG q90 1920x1080 | inc
 
 SCOPE G VERIFIED COMPLETE 2026-12-11T21:57:24.275444+00:00: RP2-0639–0750 inclusive, 112 bases + 3 exact cels (0746 k1–k3) = 115 remote-readback JPEGs and matching receipts. Decode, 1920x1080, q90 quantization, SHA-256 and original source hashes PASS at 76e45dc373e0d0108111d715d82e03ad976b0b10. Audit: receipts/SCOPE_G_AUDIT_20261211.json; generation inventory: receipts/SCOPE_G_GENERATIONS_20261211.json. 117 included calls: 115 accepted + 2 correction sources, no unsaved failed calls; no paid fallback or credits. Next missing slot NONE in G. Complete final spring cat-review beat; stop before 0751. Other workers preserved.
 2026-12-11 scope J: RP2-1007–1009 fish offering, cooking, shared meal complete with verified exact JPEGs and receipts. 7 included generations total. Next RP2-1010.
+
+DONE RP2-0937 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 68
+
+DONE RP2-0938 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 69
+
+DONE RP2-0939 | scope I | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 70
