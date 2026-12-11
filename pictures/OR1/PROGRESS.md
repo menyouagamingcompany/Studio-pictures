@@ -1360,3 +1360,4 @@ OR1-110-n1_ex DONE pictures/OR1/OR1-110-n1_ex.jpg
 OR1-110-n2_ex DONE pictures/OR1/OR1-110-n2_ex.jpg
 OR1-029-n4_ex DONE pictures/OR1/OR1-029-n4_ex.jpg
 OR1-003-n3_ex DONE pictures/OR1/OR1-003-n3_ex.jpg
+OR1 EXACT v4 FINISHED 13
