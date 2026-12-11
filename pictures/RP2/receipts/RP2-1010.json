@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1010",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1010.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "44c00809ac6788b49a9935d8e6f2d8b9af06a1d06a55cc9a93e7a985e86c9bc3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-73fd2ed0-9012-43e1-b68e-01618b7666d0",
+  "source_generation_receipt": {
+    "id": "exec-73fd2ed0-9012-43e1-b68e-01618b7666d0",
+    "source": "/workspace/generated_images/exec-73fd2ed0-9012-43e1-b68e-01618b7666d0.png",
+    "sha256": "9d967d1646f66fecfdd29e321a78f2d9d0fea907a955a2d74e9c9abb4eef79fa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:58:36.796210+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 8,
+  "verification": "Visual pass: Sasuke alone at Academy, approved look and gate geometry, blank sign, no companion."
+}

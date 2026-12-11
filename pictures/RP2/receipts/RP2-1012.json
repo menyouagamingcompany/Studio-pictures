@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1012",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1012.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4fe35a5cb075775a0d2592b33a9807f190e5300f89074e24e1ec88cb4b88f7b9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-068a212c-8177-460d-ab34-f9a0242df89e",
+  "source_generation_receipt": {
+    "id": "exec-068a212c-8177-460d-ab34-f9a0242df89e",
+    "source": "/workspace/generated_images/exec-068a212c-8177-460d-ab34-f9a0242df89e.png",
+    "sha256": "d390ecdf41ca1cd867b6d11659d98407651de25d3bd048723c41f1f7e3613708",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:59:58.071363+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 10,
+  "verification": "Visual pass: reverse waiting look toward empty road, same bag and approved child, no companion or text."
+}
