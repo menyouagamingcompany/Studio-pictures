@@ -1353,3 +1353,6 @@ OR1-106-n3_ex DONE pictures/OR1/OR1-106-n3_ex.jpg
 OR1-106-n4_ex DONE pictures/OR1/OR1-106-n4_ex.jpg
 OR1-107-n1_ex DONE pictures/OR1/OR1-107-n1_ex.jpg
 OR1-107-n3_ex DONE pictures/OR1/OR1-107-n3_ex.jpg
+OR1-108-n2_ex DONE pictures/OR1/OR1-108-n2_ex.jpg
+OR1-109-n2_ex DONE pictures/OR1/OR1-109-n2_ex.jpg
+OR1-110_ex DONE pictures/OR1/OR1-110_ex.jpg

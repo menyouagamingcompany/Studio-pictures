@@ -1,0 +1,14 @@
+{
+  "id": "OR1-109-n2_ex",
+  "tool": "included image_gen.imagegen",
+  "generation": "27cdd34e-5ce8-4b0c-b8aa-c5d0aee2b8c1",
+  "original_preserved": true,
+  "verification": "Same v4 shot, people, pose, candle/moonlight; rural fields, fence, trees, low hills consistent with OR1-106-n2_ex; no settlement or carved cliff.",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "d0fa0b7329caed0f0da2428610dd5d74c9de1d84ccbd782a394a25ca7b0c02de"
+}
