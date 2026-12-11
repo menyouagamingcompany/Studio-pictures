@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0452",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0452.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a41b6b3a7507c95464760ba4eb034bdda2c9a1d8e950e74e972dd945c451b690",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b397af39-a866-48bf-b4fc-1f26655b6dd0",
+  "source_generation_receipt": {
+    "id": "exec-b397af39-a866-48bf-b4fc-1f26655b6dd0",
+    "source": "/workspace/generated_images/exec-b397af39-a866-48bf-b4fc-1f26655b6dd0.png",
+    "sha256": "ad0195c8e597e1dbfca962fb9cb058d4ce16651e3c016279305883226a4f7667",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:06:39.685442+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Decoded and dimensions verified; visually reviewed: Measured hand preparing from knee no contact."
+}

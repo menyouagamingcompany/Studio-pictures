@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0453",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0453.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6871614731528b86f985110310e6ab57798e96d172e37c1a6eba88e25e156456",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d8215425-808b-4610-bcf3-f3173c7a42e4",
+  "source_generation_receipt": {
+    "id": "exec-d8215425-808b-4610-bcf3-f3173c7a42e4",
+    "source": "/workspace/generated_images/exec-d8215425-808b-4610-bcf3-f3173c7a42e4.png",
+    "sha256": "babad42d2732966bda33c95699b4a6e75896627fccadb82bd1f224dd4b8f949c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:06:39.950890+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Decoded and dimensions verified; visually reviewed: Two fingers approach beneath level chin dark officer eye blue boy eye."
+}

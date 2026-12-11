@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0451",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0451.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b41cdd72ed48f40dfb4a72d0f0ef05fd8b32531b133c67c841a091ca920adc65",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e135f5ec-6e81-4d74-8005-677d76c2b806",
+  "source_generation_receipt": {
+    "id": "exec-e135f5ec-6e81-4d74-8005-677d76c2b806",
+    "source": "/workspace/generated_images/exec-e135f5ec-6e81-4d74-8005-677d76c2b806.png",
+    "sha256": "d5fe0b098c7c36b70b9e2c44d91c12073d8c161bbeb273488847e13b7f42b6a7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:06:39.465984+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 20,
+  "verification": "Decoded and dimensions verified; visually reviewed: Professional mild tired smile dark eyes crouched."
+}
