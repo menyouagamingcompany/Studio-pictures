@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0454",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-0454_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4c432552143dc7b1e5a231e8767f5eff75a9ed23ead99382790e462844b18df1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dbb34aff-2585-4c7b-aa32-900e63373559",
+  "source_generation_receipt": {
+    "id": "exec-dbb34aff-2585-4c7b-aa32-900e63373559",
+    "source": "/workspace/generated_images/exec-dbb34aff-2585-4c7b-aa32-900e63373559.png",
+    "sha256": "968cea83aa8b700fb14018285b4e69f88f829271692419d392369a3e669bb140",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:09:14.318801+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Decoded and dimensions verified; visually reviewed: Locked completed tilt two fingers under chin same camera geometry; no red."
+}

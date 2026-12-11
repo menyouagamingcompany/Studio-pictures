@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0454",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0454_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "493c6ab4b57f2379bc3040864ce8a70fe059741a931640a601c2b0a02dc670bb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c97bde6d-76cf-4ed0-bce8-0ad102bbf1e1",
+  "source_generation_receipt": {
+    "id": "exec-c97bde6d-76cf-4ed0-bce8-0ad102bbf1e1",
+    "source": "/workspace/generated_images/exec-c97bde6d-76cf-4ed0-bce8-0ad102bbf1e1.png",
+    "sha256": "ed4d83e543a33728935c54203ac3548de732c4c8e2deec98fecb447073022ca8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:09:14.152936+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Decoded and dimensions verified; visually reviewed: Locked start contact two fingers neutral head same camera costume background."
+}

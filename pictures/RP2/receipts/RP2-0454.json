@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0454",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0454.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8aa9797d3255c1edf7e6d15f58caab8d0144d88adc6f0ffa3d2ff19538744eb0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7cdcbbe2-31be-4899-98dd-9ce73d465f4f",
+  "source_generation_receipt": {
+    "id": "exec-7cdcbbe2-31be-4899-98dd-9ce73d465f4f",
+    "source": "/workspace/generated_images/exec-7cdcbbe2-31be-4899-98dd-9ce73d465f4f.png",
+    "sha256": "32fb940dd9bac6bec73ff420e2b539ac714de62147a1790a141a3690665ff042",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:09:13.907147+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Decoded and dimensions verified; visually reviewed: Gentle two-finger chin lift intermediate head angle dark officer eye blue boy eye."
+}
