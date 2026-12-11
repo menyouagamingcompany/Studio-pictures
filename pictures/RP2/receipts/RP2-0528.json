@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0528",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0528.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3c8aacd542acca3261eb418857b0a016516d4147950ee163f0f9f8ed682b82b9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d808091f-41ca-4a5e-aa73-c829c31511c7",
+  "source_generation_receipt": {
+    "id": "exec-d808091f-41ca-4a5e-aa73-c829c31511c7",
+    "source": "/workspace/generated_images/exec-d808091f-41ca-4a5e-aa73-c829c31511c7.png",
+    "sha256": "428a6734dbc1ab83f8cdb2630b546c11d7681d53780fc096b3057f86fc212d46",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:23:43.104547+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 118,
+  "verification": "Decoded and dimensions verified; visually reviewed: Flat dose-like delivery thin mouth no smile."
+}

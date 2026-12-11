@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0526",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0526.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6e87839e23b3a3bd716e8ec93defefc39431871103d2621db91252d9a2b0f345",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-06df0f94-f745-499b-9b58-9dc9534a67fa",
+  "source_generation_receipt": {
+    "id": "exec-06df0f94-f745-499b-9b58-9dc9534a67fa",
+    "source": "/workspace/generated_images/exec-06df0f94-f745-499b-9b58-9dc9534a67fa.png",
+    "sha256": "bad64bcc084830f00e019f87408ed31df9ce36ca02645355db674873d7d635e2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:23:42.728766+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 115,
+  "verification": "Decoded and dimensions verified; visually reviewed: Dry lower-face delivery no book prop."
+}

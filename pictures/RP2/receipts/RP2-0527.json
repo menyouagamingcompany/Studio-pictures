@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0527",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0527.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2e7ac41d2d01aa7b71e112c37e4b3d3459ac89b0168881c47240e446e5533d84",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-32101701-2c67-49a8-beb1-b7a7646024de",
+  "source_generation_receipt": {
+    "id": "exec-32101701-2c67-49a8-beb1-b7a7646024de",
+    "source": "/workspace/generated_images/exec-32101701-2c67-49a8-beb1-b7a7646024de.png",
+    "sha256": "95fb920c018a5838e409bb9a7c87fe26fbac889f3a24882c57f28f9e54b65d93",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:23:42.951055+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 117,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy quiet surprise no knowing glance; original116 rejected table behind boy corrected117."
+}
