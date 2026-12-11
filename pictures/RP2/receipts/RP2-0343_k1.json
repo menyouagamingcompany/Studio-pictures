@@ -1,0 +1,31 @@
+{
+  "row": "RP2-0343",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-0343_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "3b80f5ff7eb7d24cbf9211a483f1860b4ba2ae43f76f72580f43288a6bdf5b87",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-697df04a-e557-4e23-92bf-806867a0ace4",
+  "source_generation_receipt": {
+    "id": "exec-697df04a-e557-4e23-92bf-806867a0ace4",
+    "path": "/workspace/generated_images/exec-697df04a-e557-4e23-92bf-806867a0ace4.png",
+    "sha256": "a79f0193305b4f915d526bc35d8b0ff374af9d6b7ac348ff1c567caeab5ed203"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 116,
+  "verified_utc": "2026-12-11T18:32:07.765621+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Same four hooves, camera, leaf and ground; thin smoke partially obscures edges.",
+    "print_free": true
+  },
+  "motion_anchor": "RP2-0343",
+  "motion_continuity_verified": true
+}

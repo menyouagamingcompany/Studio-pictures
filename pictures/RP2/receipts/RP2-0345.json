@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0345",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0345.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "e8d2827c8be0880e1fb21b8e9b412646078234f22115a891bc9148666fe50ac4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-40bab977-96fc-4698-8149-03845902a9df",
+  "source_generation_receipt": {
+    "id": "exec-40bab977-96fc-4698-8149-03845902a9df",
+    "path": "/workspace/generated_images/exec-40bab977-96fc-4698-8149-03845902a9df.png",
+    "sha256": "42d9fad4dc991bd2ce30b29199d292c699d7932feb4a3c6d6e6426b91b6103cf"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 119,
+  "verified_utc": "2026-12-11T18:32:08.612641+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "First full bad-goat reveal; asymmetric horns, short left hind leg, four legs, established forest stump.",
+    "print_free": true
+  }
+}

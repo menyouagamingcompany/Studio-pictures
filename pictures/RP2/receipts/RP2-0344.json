@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0344",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0344.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "339555d5eb0f56344ac517789e9db2702315064fbb8335d6ef78ee26332cab82",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-59341370-694b-45ba-a0cb-bf53b96ff45c",
+  "source_generation_receipt": {
+    "id": "exec-59341370-694b-45ba-a0cb-bf53b96ff45c",
+    "path": "/workspace/generated_images/exec-59341370-694b-45ba-a0cb-bf53b96ff45c.png",
+    "sha256": "4f7d003bf3f4d9feb5e281a81a394d6969b51281f0dd2670e37d3eee8c659ea7"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 118,
+  "verified_utc": "2026-12-11T18:32:08.361723+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Reflective close of goat forehooves; no premature full goat reveal.",
+    "print_free": true
+  }
+}

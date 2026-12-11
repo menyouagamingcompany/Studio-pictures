@@ -1,0 +1,29 @@
+{
+  "row": "RP2-0343",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0343.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "format": "JPEG",
+  "quality": 90,
+  "sha256": "c1710a7cdbc079a9940a5a03b5769de9d65a89074f2778d7d9a3ba0e890f291e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-829f6ac0-0a98-44eb-812f-1ee7ca4e0804",
+  "source_generation_receipt": {
+    "id": "exec-829f6ac0-0a98-44eb-812f-1ee7ca4e0804",
+    "path": "/workspace/generated_images/exec-829f6ac0-0a98-44eb-812f-1ee7ca4e0804.png",
+    "sha256": "e196a8bc3f6ecceb29e94d8050b0e7c2953de4a222504cb713e4abb337a89761"
+  },
+  "paid_fallback": false,
+  "credits_used": false,
+  "generation_count_worker": 115,
+  "verified_utc": "2026-12-11T18:32:07.451861+00:00",
+  "verification": {
+    "decode": true,
+    "dimensions": true,
+    "artwork": "Downward four-hoof reveal; full goat withheld, winter stump and icy puddle consistent.",
+    "print_free": true
+  }
+}
