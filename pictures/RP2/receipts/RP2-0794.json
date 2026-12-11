@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0794",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0794.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f27b0d25f1fe6945af84428dd56a83326598d9d6d0b1cb03bed0b98a6c0118ce",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-83a8a52f-adfe-4b08-a5ad-fc1e37a867d6",
+  "source_generation_receipt": {
+    "id": "exec-83a8a52f-adfe-4b08-a5ad-fc1e37a867d6",
+    "source": "/workspace/generated_images/exec-83a8a52f-adfe-4b08-a5ad-fc1e37a867d6.png",
+    "sha256": "299fd1b61d9d928d39182837e47bec14cdf5fe537d8bf4fe9d9f2ad6b831dd46",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:11:05.218038+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Visual pass: quiet family concern, same closed-eye seated posture and held wash tools, no future scene/text."
+}
