@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0672",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0672.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ea7e2b748962f8b82537e42a1dd971b6d49ca9e5a55dd45e335eb75d791d144d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-33e36d09-f548-47fd-8a66-8523db927882",
+  "source_generation_receipt": {
+    "id": "exec-33e36d09-f548-47fd-8a66-8523db927882",
+    "source": "/workspace/generated_images/exec-33e36d09-f548-47fd-8a66-8523db927882.png",
+    "sha256": "c66fbf13d69c7c2aa71ef941835ddcdfb35aa9b80830dded377eb29ea7de81b9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:49:59.939998+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 35,
+  "verification": "Visually reviewed: firm restrained Kiyo refusal, folded hands, no reveal or print."
+}

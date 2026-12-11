@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0670",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0670.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7d29a372633f5cacdd13804e8ffb04908c0dac2b4a7bdfaa43f9e364cf01ad0a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b9302fe2-d89b-421a-a989-88d41e09c223",
+  "source_generation_receipt": {
+    "id": "exec-b9302fe2-d89b-421a-a989-88d41e09c223",
+    "source": "/workspace/generated_images/exec-b9302fe2-d89b-421a-a989-88d41e09c223.png",
+    "sha256": "c9db82bf13a55ae262d407e11164c7b1d7b01e2d7ea04bb0d038b706fa2600b4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:48:28.695392+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 33,
+  "verification": "Visually reviewed: Kiyo closed mouth refusal in present room, no name or mother reveal, print-free."
+}

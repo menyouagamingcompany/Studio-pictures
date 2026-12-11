@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0671",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0671.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "42e13d22c9c0f2aa3794b527f0fb52604affd455c5c09c2deb54fdc74844dd4f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2f6ed1e6-8521-43d1-82a3-7165c2f6fb09",
+  "source_generation_receipt": {
+    "id": "exec-2f6ed1e6-8521-43d1-82a3-7165c2f6fb09",
+    "source": "/workspace/generated_images/exec-2f6ed1e6-8521-43d1-82a3-7165c2f6fb09.png",
+    "sha256": "83ee8cb452267ab3f1a10b6f8f128317332b8cc40066bdec96fbeaf7c59d0d1d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:49:10.804713+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 34,
+  "verification": "Visually reviewed: questioning boy with both pale blue eyes, Kiyo foreground, single candle no print."
+}
