@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0575",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0575.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "145837a46425979b101464b9853aa2f103336fe60c7e253737828accfcd47f62",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5ae9aeeb-8caf-4214-9d45-527a25238a39",
+  "source_generation_receipt": {
+    "id": "exec-5ae9aeeb-8caf-4214-9d45-527a25238a39",
+    "source": "/workspace/generated_images/exec-5ae9aeeb-8caf-4214-9d45-527a25238a39.png",
+    "sha256": "d09f59c8f9cbe9eb15dd238b6d169d1fe472122f6bcdc791d44517eeb8978175",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:51:48.916577+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Decoded and dimensions verified; visually reviewed: Naruto talks freely over nearly empty rice bowl."
+}
