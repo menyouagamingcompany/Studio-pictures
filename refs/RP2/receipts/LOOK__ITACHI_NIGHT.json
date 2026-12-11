@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__ITACHI_NIGHT.jpg",
+  "aliases": [
+    "ITACHI_NIGHT"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-b7ca8613-74cd-47d2-8bcc-83868fdb09fa.png",
+  "saved_utc": "2026-12-11T13:32:36.494212+00:00",
+  "sha256": "e63a5a02765cb61539d4f8697c5843750ab86d1eb89cd639b5319059e54cd8ad",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against lane: same face grey vest black sleeveless undersuit arm guards clean low blade; red pinwheel eyes; face unmasked. No text.",
+  "paid_fallback": false
+}

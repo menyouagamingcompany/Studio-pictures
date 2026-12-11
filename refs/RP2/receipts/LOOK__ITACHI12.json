@@ -1,0 +1,16 @@
+{
+  "sheet": "LOOK__ITACHI12.jpg",
+  "aliases": [
+    "ITACHI12"
+  ],
+  "generator": "included image_gen.imagegen",
+  "source": "/workspace/generated_images/exec-0118e323-694e-4869-ac1a-a3f702c7eaf6.png",
+  "saved_utc": "2026-12-11T13:32:36.425366+00:00",
+  "sha256": "16b13aa1416c1b1ef0e85d2067730d18c351696f9e70add4b39fe60a05683b41",
+  "size": [
+    1536,
+    1024
+  ],
+  "verification": "Visually reviewed against lane: thin youthful boy low ponytail dark eyes high collar fan back crest. No text.",
+  "paid_fallback": false
+}

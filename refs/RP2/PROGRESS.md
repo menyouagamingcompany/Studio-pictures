@@ -16,3 +16,6 @@ VERIFIED LOOK__NARUTO6.jpg | included image tool | receipt receipts/LOOK__NARUTO
 VERIFIED LOOK__SASUKE7.jpg | included image tool | receipt receipts/LOOK__SASUKE7.json
 VERIFIED LOOK__HINATA7.jpg | included image tool | receipt receipts/LOOK__HINATA7.json
 VERIFIED LOOK__IRUKA.jpg | included image tool | receipt receipts/LOOK__IRUKA.json
+VERIFIED LOOK__CLASS.jpg | included image tool | receipt receipts/LOOK__CLASS.json
+VERIFIED LOOK__ITACHI12.jpg | included image tool | receipt receipts/LOOK__ITACHI12.json
+VERIFIED LOOK__ITACHI_NIGHT.jpg | included image tool | receipt receipts/LOOK__ITACHI_NIGHT.json
