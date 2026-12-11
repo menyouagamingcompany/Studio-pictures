@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0659",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0659.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f77c18fea606d015aa109a63d0e34f3695829167b80e02e567303d8a43ff912f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-123db970-b9a4-41b3-a557-29eea32ace64",
+  "source_generation_receipt": {
+    "id": "exec-123db970-b9a4-41b3-a557-29eea32ace64",
+    "source": "/workspace/generated_images/exec-123db970-b9a4-41b3-a557-29eea32ace64.png",
+    "sha256": "e4e4fa867ab424d8ccbe221b38462db351821dad0eb33730e4033db12a7b6994",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:40:13.202001+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Visually reviewed: Kiyo calm stern correction with still hands, no invented watcher or print."
+}

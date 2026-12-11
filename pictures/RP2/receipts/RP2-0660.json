@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0660",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0660.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "75fe06174b8020a6c9aaacf326a690b032f29485895189da8d09bd20ec770b03",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7f94923c-5c54-4a21-9840-98a3f906289a",
+  "source_generation_receipt": {
+    "id": "exec-7f94923c-5c54-4a21-9840-98a3f906289a",
+    "source": "/workspace/generated_images/exec-7f94923c-5c54-4a21-9840-98a3f906289a.png",
+    "sha256": "4581ae9fd0cb85c1dfdf873a95110d935d623425a1cde55a48f578594c93c4c5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:41:02.366840+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Visually reviewed: serious warning across single candle, closed boy eyes, no future violence or print."
+}

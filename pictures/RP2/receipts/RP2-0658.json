@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0658",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0658.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cd50fdff38010df909103715a7f6e1760e4a440e342e245fb5eb6e12d126b3ca",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-db9d9f4d-3ef4-4250-9026-345154eef4b7",
+  "source_generation_receipt": {
+    "id": "exec-db9d9f4d-3ef4-4250-9026-345154eef4b7",
+    "source": "/workspace/generated_images/exec-db9d9f4d-3ef4-4250-9026-345154eef4b7.png",
+    "sha256": "b5ae05c787b9bc1e5e730a3424ffdc9ac8a6f0c4f36c58c34aef2fe80988964d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:39:32.680290+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Visually reviewed: closed-eyed boy reports two, single candle, no window or extra figures, print-free."
+}
