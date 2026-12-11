@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1383",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1383.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8b40ad40d669c7649a1a03467af113a8c973852d8a2ec5cf63257d7ad3ad4933",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c441c033-09bd-474b-83d9-79f092e0814d",
+  "source_generation_receipt": {
+    "id": "exec-c441c033-09bd-474b-83d9-79f092e0814d",
+    "source": "/workspace/generated_images/exec-c441c033-09bd-474b-83d9-79f092e0814d.png",
+    "sha256": "a0020d86f35c606a6ab38aea1d9d069281537de6a8bf42b38263f909f0cf8876",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:55:56.939239+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 84,
+  "verification": "Visual pass: ordinary pale blue eyes looking up from grass, prone boy white hair grey clothes; no Sharingan or print."
+}

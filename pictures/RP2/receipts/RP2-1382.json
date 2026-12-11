@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1382",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1382.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "93926f6692c972b732040f44a68b10fe27dd26368924d215d739826dcad209d8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-948c6ba9-ce8e-4755-914f-5848274e284d",
+  "source_generation_receipt": {
+    "id": "exec-948c6ba9-ce8e-4755-914f-5848274e284d",
+    "source": "/workspace/generated_images/exec-948c6ba9-ce8e-4755-914f-5848274e284d.png",
+    "sha256": "05cf2b5faa5469015167f0b4c0e33768e36f8bb8369816dc4457f4677bdd4ee7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:55:27.746190+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 83,
+  "verification": "Visual pass: ordinary visible opaque sentry from ditch POV, plain cloak face hidden no sensing effect, print-free."
+}

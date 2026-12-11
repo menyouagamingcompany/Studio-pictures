@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1381",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1381.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3046c1adcf619b6b624613d64e5590c786a5ae5bb2c7ad7571a8a7bcaeb03dd4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-35ad4bfd-a2ad-473b-a708-a4e67bd2b5bb",
+  "source_generation_receipt": {
+    "id": "exec-35ad4bfd-a2ad-473b-a708-a4e67bd2b5bb",
+    "source": "/workspace/generated_images/exec-35ad4bfd-a2ad-473b-a708-a4e67bd2b5bb.png",
+    "sha256": "0cf58b919af6075f9ec7be9a2ac6d1d2a1fb96a01bf06dc63442282a33334d11",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:54:53.691137+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 82,
+  "verification": "Visual pass: prone blue-eyed boy in ditch beside blank Sage pane; one plain-cloak sentry high above, invented spear removed, print-free."
+}
