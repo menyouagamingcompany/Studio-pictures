@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0561",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0561.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d72e27ce918e326abf7d3a6205dde3056745c50106e2811b95ee846d8ba4a5c7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dd0bfc48-3eeb-4674-884e-2235e8c2329e",
+  "source_generation_receipt": {
+    "id": "exec-dd0bfc48-3eeb-4674-884e-2235e8c2329e",
+    "source": "/workspace/generated_images/exec-dd0bfc48-3eeb-4674-884e-2235e8c2329e.png",
+    "sha256": "30ccb7e6d3b4d806f87ae2b82f66e4da6ecf828087d43576116093560ab54810",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:31:24.721043+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Decoded and dimensions verified; visually reviewed: Sachi returns to kitchen without hesitation."
+}
