@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0751",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0751.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c3a0246259404525144c49882b55a3a83c9c397d55243f0068b06f34cde9f3a6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7f279b90-0418-421d-a7ef-669449d504d8",
+  "source_generation_receipt": {
+    "id": "exec-7f279b90-0418-421d-a7ef-669449d504d8",
+    "source": "/workspace/generated_images/exec-7f279b90-0418-421d-a7ef-669449d504d8.png",
+    "sha256": "2fed0d139273b48678e2d86004fd62a4d039cadfa5dc251351243b381dda3205",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T20:35:31.834928+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Visual pass: two brothers walking, smaller Sasuke, low ponytail, spring gate, no text or premature poke."
+}
