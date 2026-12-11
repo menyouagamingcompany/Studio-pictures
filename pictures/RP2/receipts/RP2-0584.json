@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0584",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0584.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4cab384ea7bddbc4dfdde4b9f7c649adb8cd9090ef436ba8ded1bacbf5f06ac4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-905ab98d-d0b8-43a9-84f1-8aff7286b1af",
+  "source_generation_receipt": {
+    "id": "exec-905ab98d-d0b8-43a9-84f1-8aff7286b1af",
+    "source": "/workspace/generated_images/exec-905ab98d-d0b8-43a9-84f1-8aff7286b1af.png",
+    "sha256": "27f80dd0f3aeba75e83a4838202cfb32805bb74cf01bad713e5af6b03cc822e0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:59:43.128743+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 62,
+  "verification": "Decoded and dimensions verified; visually reviewed: Naruto tentatively asks to return, door open."
+}

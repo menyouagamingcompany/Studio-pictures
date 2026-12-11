@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0583",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0583.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "727a33dff133d6470c846b010e08a28630199ba4c2e40437e2c45e401784bc27",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6c746aee-36f7-4b0c-986d-94afd8571769",
+  "source_generation_receipt": {
+    "id": "exec-6c746aee-36f7-4b0c-986d-94afd8571769",
+    "source": "/workspace/generated_images/exec-6c746aee-36f7-4b0c-986d-94afd8571769.png",
+    "sha256": "4487eb5f2f304633c8f925bd66df3d2e99b36ecf458468ff046656b6c21957d7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T19:59:42.726387+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 61,
+  "verification": "Decoded and dimensions verified; visually reviewed: Naruto quiet at door before asking."
+}
