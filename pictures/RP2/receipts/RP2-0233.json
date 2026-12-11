@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0233",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0233.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dc44b33f54ff9443187d62e0c90f5d3e8343b31d509ad7834fe57598928d7dc5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5aa84d4c-4f89-46b8-8e87-a2e58ff32978",
+  "source_generation_receipt": {
+    "id": "exec-5aa84d4c-4f89-46b8-8e87-a2e58ff32978",
+    "source": "/workspace/generated_images/exec-5aa84d4c-4f89-46b8-8e87-a2e58ff32978.png",
+    "sha256": "5b204dad1551bd438d4313136000c2dac42eb68e6ebe87040dca1e6948f54b90",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:31:43.552106+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 132,
+  "verification": "Decoded and dimensions verified; visually reviewed: Corrected navy collar and candlelit plain paper partition; right red one tomoe left blue; no text. Original generation exec-fdfe5309-3df3-49b3-b81f-9aa3db7d6934 corrected."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0232",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0232.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4281a514d1d8de32f8ef3863d96be93c9630d2e9a710fbfd1163f04ac70c7543",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3914e33a-5eab-4fd6-a486-69857cb5d09f",
+  "source_generation_receipt": {
+    "id": "exec-3914e33a-5eab-4fd6-a486-69857cb5d09f",
+    "source": "/workspace/generated_images/exec-3914e33a-5eab-4fd6-a486-69857cb5d09f.png",
+    "sha256": "3aa6a7f688153149b7b2ee8ee4940ce68ac2a85581d428808f463171c2371d9e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:28:46.096500+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 130,
+  "verification": "Decoded and dimensions verified; visually reviewed: Fear explanation low palm correct Kiyo black eyes blue outline no added literal child or text."
+}

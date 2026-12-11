@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0231",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0231.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0fb69244cd8db17abdd551b07b6e65edcc1290c0a9a8958562b4c57affba7df7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-622f5d83-44dd-4813-8f88-d014d1e83495",
+  "source_generation_receipt": {
+    "id": "exec-622f5d83-44dd-4813-8f88-d014d1e83495",
+    "source": "/workspace/generated_images/exec-622f5d83-44dd-4813-8f88-d014d1e83495.png",
+    "sha256": "fed51700875d3d1ee54967cf88119b04596952a7b99259dfd6e50c38b96bf20b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T18:28:06.194067+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 129,
+  "verification": "Decoded and dimensions verified; visually reviewed: Boy observed jump/drop small lowering gesture right one tomoe leftblue handbird correct no text."
+}
