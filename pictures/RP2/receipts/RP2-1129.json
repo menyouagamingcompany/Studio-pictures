@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1129",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1129.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5eb370a79c0d16a26b6f3c44c080c1b58fdfd34d357fcf9c20b119ff62eb7a2e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-47f6ff9b-4deb-44dd-bb1e-c77ca17153ee",
+  "source_generation_receipt": {
+    "id": "exec-47f6ff9b-4deb-44dd-bb1e-c77ca17153ee",
+    "source": "/workspace/generated_images/exec-47f6ff9b-4deb-44dd-bb1e-c77ca17153ee.png",
+    "sha256": "a37395ec1b1b4f4c97f30ad83e3be18098ca331a79135ae7adcb60db4a4c2edd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:05:13.449701+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Visual pass: Daisuke asks quietly in profile, grey shirt strap free, no print."
+}

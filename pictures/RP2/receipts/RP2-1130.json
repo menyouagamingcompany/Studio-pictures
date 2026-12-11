@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1130",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1130.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8e9ce0ea24e20e82baaf5042f8c384cac12fc6896acee7d244ea30da243e3778",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-11661533-5b21-4d8f-b846-805608d64e79",
+  "source_generation_receipt": {
+    "id": "exec-11661533-5b21-4d8f-b846-805608d64e79",
+    "source": "/workspace/generated_images/exec-11661533-5b21-4d8f-b846-805608d64e79.png",
+    "sha256": "9677e1e9355d71bd5702aa47c793d41991abf13473835b1a5ffc2bad657a157f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:05:13.722893+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Visual pass: child tense hands insert in current workshop, no literal secret or premature reveal, print free."
+}
