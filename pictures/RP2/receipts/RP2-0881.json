@@ -1,0 +1,27 @@
+{
+  "row": "RP2-0881",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-0881.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "97e7a5f7e815c5b658fc932e94337dabb0bdca7064c74bae8f448aea2a317744",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-eae627f9-c34c-4124-bab8-6846b5d53298",
+  "source_generation_receipt": {
+    "id": "exec-eae627f9-c34c-4124-bab8-6846b5d53298",
+    "source": "/workspace/generated_images/exec-eae627f9-c34c-4124-bab8-6846b5d53298.png",
+    "sha256": "d1d69cf50731c72f20150b7d5008c94380c70c168c8a92c1ba1bf8df6f88ed13",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T21:19:27.201920+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Visual pass: voice/cast/place checked, print-free; 0883 establishes later bedroom alone."
+}
