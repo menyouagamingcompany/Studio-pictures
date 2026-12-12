@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1625",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1625.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ba8fb84f144e71cee17e20675dfc5b2b82c5e3a051d3fb8819bebdeaea0b2124",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-751fa4de-0919-44bd-84e8-d971858c82ac",
+  "source_generation_receipt": {
+    "id": "exec-751fa4de-0919-44bd-84e8-d971858c82ac",
+    "source": "/workspace/generated_images/exec-751fa4de-0919-44bd-84e8-d971858c82ac.png",
+    "sha256": "ebf829625bee145a5633d33b4b4ac8c688eb4cd670e01fdd3b23867dde5943f2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:33:46.663459+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 75,
+  "verification": "Visual pass: warm four-breath lesson memory boy eyes shut navy shirt one candle blank labels no print."
+}

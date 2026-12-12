@@ -1658,3 +1658,9 @@ DONE RP2-1624 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 DONE RP2-1665 | Scope Q | 2026-12-12T01:35:31.013070+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Wet glossy ink seeping from soil around right ankle, no creature body, print or injury.
 DONE RP2-1666 | Scope Q | 2026-12-12T01:35:31.531201+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Wider ankle and bare foot wrapped in liquid ink, no creature body, print or injury.
 DONE RP2-1667 | Scope Q | 2026-12-12T01:35:32.088228+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy braces wall with gaze up, internal pressure begins, no creature body, print or injury.
+
+DONE RP2-1625 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 75
+
+DONE RP2-1626 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 76
+
+DONE RP2-1627 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 77

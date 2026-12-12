@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1626",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1626.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4b70cbebd988d8071fb9c789726ba0d0a283b790e372e2f5a945f2bd499c16c1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0200aa1c-7bae-4827-955b-ccbca7ea7c10",
+  "source_generation_receipt": {
+    "id": "exec-0200aa1c-7bae-4827-955b-ccbca7ea7c10",
+    "source": "/workspace/generated_images/exec-0200aa1c-7bae-4827-955b-ccbca7ea7c10.png",
+    "sha256": "304b19ffb1315f83bc3f693d87e12cca4dd003cb39008408d0e590d22de17c61",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:35:11.565030+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 76,
+  "verification": "Visual pass: day Kiyo ordinary again lesson, open unsealed eyes hands still one candle blank labels, no print."
+}

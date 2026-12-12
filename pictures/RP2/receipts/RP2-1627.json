@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1627",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1627.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a1baf4354c12bbb427431aef44abba3522f3bed0904b4e342acbc4fdbd641159",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a0e15c7e-188a-45f6-a853-d6728d681a17",
+  "source_generation_receipt": {
+    "id": "exec-a0e15c7e-188a-45f6-a853-d6728d681a17",
+    "source": "/workspace/generated_images/exec-a0e15c7e-188a-45f6-a853-d6728d681a17.png",
+    "sha256": "bcc2c0dbf3a28c429af606970c87523ba9e143cf1a7edb303f7f269e1597d473",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:35:58.589047+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 77,
+  "verification": "Visual pass: ordinary return lesson high wide memory, one candle/cat blank labels, hidden pendant no print."
+}
