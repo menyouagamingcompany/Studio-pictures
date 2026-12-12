@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1518",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1518.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "81c4cb08068fb606423df37bbe19fc7a281a8c2dc7d2172e48354df3373905f2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c78b84e2-3792-421c-819a-28978e98e575",
+  "source_generation_receipt": {
+    "id": "exec-c78b84e2-3792-421c-819a-28978e98e575",
+    "source": "/workspace/generated_images/exec-c78b84e2-3792-421c-819a-28978e98e575.png",
+    "sha256": "14122be94a6dd6bfd9649922bc97da0f3fb15ec192807f810da2fbf69acf4c15",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:14:59.417915+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 62,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. Tight Rimuru face with small determined assent. He remains STANDING restrained, looking into yard. White hair, thin right cheek trace only; right eye mostly narrowed, left pale blue. Diffuse paving background; no architecture or other people."
+}

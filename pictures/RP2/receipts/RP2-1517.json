@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1517",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1517.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2f149bd57ef17a0105065d4e9ed584dbe433918de580d19dfba3129dafa4e32f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7f800f05-2cfd-48b1-9d9c-ecbb242e4b48",
+  "source_generation_receipt": {
+    "id": "exec-7f800f05-2cfd-48b1-9d9c-ecbb242e4b48",
+    "source": "/workspace/generated_images/exec-7f800f05-2cfd-48b1-9d9c-ecbb242e4b48.png",
+    "sha256": "4ef11e70f1e9c18b757d5d1f293d14099edf5b5faee180f24f48a7b6fec358b3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:14:24.157602+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 61,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Medium shot of Rimuru standing RESTRAINED in south gateway, both lower legs gripped by grey stone hands. Camera facing SOUTH toward gate/dark outside road; no house visible. One prominent EMPTY floating pale blue/gold glass window beside him. White hair, grey sleep clothes, right eye thin cheek trace ONLY, no nose blood yet. No agents in framing."
+}
