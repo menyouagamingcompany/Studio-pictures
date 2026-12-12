@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1428",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1428.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7ff9a6943b593f7bf1a907a26387b13e88590cfd575a0c151f0fc2d550389c1d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b5ec63f0-0cc5-49c2-8ce4-642af4152644",
+  "source_generation_receipt": {
+    "id": "exec-b5ec63f0-0cc5-49c2-8ce4-642af4152644",
+    "source": "/workspace/generated_images/exec-b5ec63f0-0cc5-49c2-8ce4-642af4152644.png",
+    "sha256": "940493957936f8e946e8460f87c751c335615cc1e9677544deb6e267b55022da",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:42:22.826796+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Visual pass: sealed closed lid on intact lined face, no literal burns/blood, warm lamp and blue night, no print."
+}

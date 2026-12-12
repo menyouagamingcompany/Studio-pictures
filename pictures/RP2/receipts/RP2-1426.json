@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1426",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1426.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fb04567db970dc7206c74b83b6f66466eb09687c76f9793d9f72234ff1146cef",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-af393741-3c5f-4d2e-9cbc-b5ff139e927a",
+  "source_generation_receipt": {
+    "id": "exec-af393741-3c5f-4d2e-9cbc-b5ff139e927a",
+    "source": "/workspace/generated_images/exec-af393741-3c5f-4d2e-9cbc-b5ff139e927a.png",
+    "sha256": "ddf9eec98ec87537bac77ef16dac631a6b0d948a7aa07f24438be4f768c7d03b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:41:25.081913+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 17,
+  "verification": "Visual pass: impassive wooden-mask agent beside open two-hollow case, grey cloak, no print or action."
+}
