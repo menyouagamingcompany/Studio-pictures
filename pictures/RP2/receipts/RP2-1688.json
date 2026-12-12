@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1688",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1688.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cb7cb954a67a0e9d8ae4182ce09ff0fcd4e5e71febf08ab2f8bd5f73e590ed2f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cb7bb033-fba2-4e43-bfa2-e3bb32e5aab0",
+  "source_generation_receipt": {
+    "id": "exec-cb7bb033-fba2-4e43-bfa2-e3bb32e5aab0",
+    "source": "/workspace/generated_images/exec-cb7bb033-fba2-4e43-bfa2-e3bb32e5aab0.png",
+    "sha256": "0cdc7b1857b721c54c80abcbb8735b613496353aceee96b4cdedbb0cf9c763bf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:06:46.824531+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 67,
+  "verification": "Visual pass: Faceless pale-robed Otsutsuki silhouettes with fruit and great tree in tinted recollection, no print."
+}

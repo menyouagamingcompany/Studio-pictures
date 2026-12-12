@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1690",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1690.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f5876a97d6310117668b960b53d2a0009a7204f8c2f431cc7105bb1d2add7b40",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-170351c8-ff64-4712-8f71-1aeaa381ba56",
+  "source_generation_receipt": {
+    "id": "exec-170351c8-ff64-4712-8f71-1aeaa381ba56",
+    "source": "/workspace/generated_images/exec-170351c8-ff64-4712-8f71-1aeaa381ba56.png",
+    "sha256": "0713c0a9ba3ade3cebac29e14bbc53b18c46b8258ffb2b36253165cb839ae75f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:06:47.766306+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 69,
+  "verification": "Visual pass: Low view across motionless boy toward stars, internal question, no print."
+}
