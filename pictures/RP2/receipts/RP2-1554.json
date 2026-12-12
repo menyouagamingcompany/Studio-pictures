@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1554",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1554.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "51906d6300f530b8e27f19b12467c0cb8b6e89d50de87c3d1d0243fc5a6098b7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-25680b27-d4d1-46b2-860a-78b4398f2819",
+  "source_generation_receipt": {
+    "id": "exec-25680b27-d4d1-46b2-860a-78b4398f2819",
+    "source": "/workspace/generated_images/exec-25680b27-d4d1-46b2-860a-78b4398f2819.png",
+    "sha256": "db81b206e9fada93f4cb0da648a715974556c5c699c3adbfb64dd9c8f7561e53",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:59:34.847264+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 124,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. EXTREME rear close crop low-tied long BLACK ponytail, nape, grey Anbu vest collar/shoulders ONLY. Hair tie and ponytail dominate center. Diffuse dark blue night bokeh ONLY behind; NO house, gate, step, lamp, other people, front face or eyes visible. Itachi approved design, no new action."
+}

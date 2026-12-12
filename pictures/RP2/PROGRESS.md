@@ -1714,3 +1714,5 @@ DONE RP2-1678 | Scope Q | 2026-12-12T01:56:35.332924+00:00 | verified JPEG 1920x
 DONE RP2-1679 | Scope Q | 2026-12-12T01:59:11.272612+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Empty System window with small contained gold light beneath shirt, no print.
 DONE RP2-1680 | Scope Q | 2026-12-12T01:59:11.735585+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Crash leaves boy flat and slack in grass, no print.
 DONE RP2-1681 | Scope Q | 2026-12-12T01:59:12.205446+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Limp palm-up forearm in grass, no wounds, no print.
+
+Scope O: through RP2-1554; 103/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 124. Next RP2-1555.jpg.

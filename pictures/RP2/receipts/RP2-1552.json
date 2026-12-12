@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1552",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1552.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1f45bb4590f6f999965e5a91177bc62506d62d8f6ac6803a52982ae56504ce1e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e180dbe3-1dff-4f79-b7dd-43c4c6d02dd7",
+  "source_generation_receipt": {
+    "id": "exec-e180dbe3-1dff-4f79-b7dd-43c4c6d02dd7",
+    "source": "/workspace/generated_images/exec-e180dbe3-1dff-4f79-b7dd-43c4c6d02dd7.png",
+    "sha256": "a4e9c09f9f53f5fcbe3fd2b523bf50f42efe918bd13c6b25def531e300521de9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:57:43.115836+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 121,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Medium full Itachi ONLY standing among blurred still grey cloak edges, slim 12yo, grey Anbu vest black sleeveless undersuit arm guards, clean short sword held LOW at side. Long dark hair low ponytail. Face turned downward in DEEP SHADOW so eyes completely unreadable. No pinwheel/red-eye detail yet. North yard lamp side light, no blood anywhere."
+}

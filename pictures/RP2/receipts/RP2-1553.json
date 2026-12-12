@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1553",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1553.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6816edbaeaac4d3165cbc53fd88c7187d18d378178e7c0d8290f6baaea58c632",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b40b925d-7c03-403f-874b-c2d42900cfbc",
+  "source_generation_receipt": {
+    "id": "exec-b40b925d-7c03-403f-874b-c2d42900cfbc",
+    "source": "/workspace/generated_images/exec-b40b925d-7c03-403f-874b-c2d42900cfbc.png",
+    "sha256": "4d3e68226afa295a0d7cf265a4efffbe91a9f81c764fbf0810a8e84c3fec394b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:58:15.608430+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 122,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. TIGHT insert of Itachi clean short tanto held LOW at side, arm guard, black sleeveless undersuit and grey vest edge. Blade perfectly clean. No face/eyes, no blood, no body contact. Diffuse stone paving background."
+}
