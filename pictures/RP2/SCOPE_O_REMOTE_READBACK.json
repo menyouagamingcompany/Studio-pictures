@@ -1,0 +1,11 @@
+{
+  "remote": "origin/main",
+  "verified_commit": "d0338af75ff1ac387967d973ecef9da9e384da6e",
+  "required_pairs": 108,
+  "read_back_pairs": 108,
+  "hash_and_decode_errors": [],
+  "last_slot": "RP2-1557_k2",
+  "last_slot_sha256": "1e30785d716164d518836840e3e4ac1698cbf2458efd4c47e6c9d7147ccb9aad",
+  "first_row_preserved": true,
+  "editorial_status": "complete_with_iris_fidelity_followup"
+}
