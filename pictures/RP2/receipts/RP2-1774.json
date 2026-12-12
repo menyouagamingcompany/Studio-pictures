@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1774",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1774.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7544e550175f6b5c98c0caa920fe3e64d58a2dc04c861320c66511c75a6620bc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-183c4eb7-b3ca-469a-859f-67e862845b34",
+  "source_generation_receipt": {
+    "id": "exec-183c4eb7-b3ca-469a-859f-67e862845b34",
+    "source": "pictures/RP2/originals/R/exec-183c4eb7-b3ca-469a-859f-67e862845b34.png",
+    "sha256": "88ed0f031734bf64762192d4fa6d27924fabc24716a2bda8cf345bb1560c5e11",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:32:21.021953+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 57,
+  "verification": "Visual pass: both hands tea, coat, cloth table, round lantern, one empty blue-gold Sage window, no print."
+}

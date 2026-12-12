@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1777",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1777.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "21d32792515b0668086fbb3d141e9cd858d730744d99bb2c37620b6c8625105c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6bcccf8d-c8d3-4b87-8a92-3f74072e893f",
+  "source_generation_receipt": {
+    "id": "exec-6bcccf8d-c8d3-4b87-8a92-3f74072e893f",
+    "source": "pictures/RP2/originals/R/exec-6bcccf8d-c8d3-4b87-8a92-3f74072e893f.png",
+    "sha256": "6afcd69f9a03bbc263ab0dd48c74204f632ff844de5f93085ef9bb1278f047fb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:34:06.663326+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 60,
+  "verification": "Visual pass: empty morning yard and CLOSED ledger on stand, no readers, empty Sage window, no print."
+}

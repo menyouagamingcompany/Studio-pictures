@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1775",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1775.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bfcfc5c30deb1da6687c3042d056303e6ff29b6a4b3f566c5ac533dd9eea4570",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3253f866-81ee-4968-8e47-d2a942c1ae0c",
+  "source_generation_receipt": {
+    "id": "exec-3253f866-81ee-4968-8e47-d2a942c1ae0c",
+    "source": "pictures/RP2/originals/R/exec-3253f866-81ee-4968-8e47-d2a942c1ae0c.png",
+    "sha256": "af766c04b554221042780dc7418cfe34c072d60a94cbc75c8e4b6f1ade999fd7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:32:21.261349+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Visual pass: sober upward look, both hands tea, coat, cloth table, round lantern, blank blue-gold window, no print."
+}

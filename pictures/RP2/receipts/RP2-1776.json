@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1776",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1776.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a6590e8720744efff1365b52a6cc2e59928647a9db673afe6869ef5e1c98e113",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c29a06fe-0b2d-46ac-9554-f172df6dcec3",
+  "source_generation_receipt": {
+    "id": "exec-c29a06fe-0b2d-46ac-9554-f172df6dcec3",
+    "source": "pictures/RP2/originals/R/exec-c29a06fe-0b2d-46ac-9554-f172df6dcec3.png",
+    "sha256": "17cdf7eccc95e8c2bae2f834386370545e60c7ec0f82e24bcbed9437895d5c3c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:34:06.400431+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 59,
+  "verification": "Visual pass: conditional vignetted Sage illustration, sentry back only distant glow, no confirmed reaction, empty window no print."
+}
