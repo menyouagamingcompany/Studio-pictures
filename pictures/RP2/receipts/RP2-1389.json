@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1389",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1389.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a6c342859827c443daf2639e025026e0ab559f4ef3d38847fb59fead63c0a097",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-802df12b-e150-4bf4-84f4-6fc83fd49cf5",
+  "source_generation_receipt": {
+    "id": "exec-802df12b-e150-4bf4-84f4-6fc83fd49cf5",
+    "source": "/workspace/generated_images/exec-802df12b-e150-4bf4-84f4-6fc83fd49cf5.png",
+    "sha256": "e30310c41fc11cb76f0aa3eafadac2ab1a393c881f75b129911c522f11ef3eb8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:00:46.999848+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 91,
+  "verification": "Visual pass: single sentry walking into outward turn, cloak and wall moonlight consistent, no panels or print."
+}

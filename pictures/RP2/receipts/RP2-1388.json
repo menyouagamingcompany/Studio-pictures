@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1388",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1388.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c3c6f06fe5543f41037e14c8e08dbb6787fb94f7a8f0bde7a6754396ac2dee9d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b408fb36-10f1-4506-bcd5-e7b8d690d6d2",
+  "source_generation_receipt": {
+    "id": "exec-b408fb36-10f1-4506-bcd5-e7b8d690d6d2",
+    "source": "/workspace/generated_images/exec-b408fb36-10f1-4506-bcd5-e7b8d690d6d2.png",
+    "sha256": "025efbd695f6c54341d31fbd3f9ef0906c33ae57fa68d240754fb40de3e310f4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:00:12.005583+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 90,
+  "verification": "Visual pass: long distance between hidden prone boy and single sentry near gate, plain view no effects or print."
+}

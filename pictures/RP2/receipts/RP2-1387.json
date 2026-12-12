@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1387",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1387.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5f574c3450799999e68ebc9abdb68b03734f8a6435a3a57355f91e5f9447edce",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-851c49f2-feab-40a7-8a94-f20b701c2c0e",
+  "source_generation_receipt": {
+    "id": "exec-851c49f2-feab-40a7-8a94-f20b701c2c0e",
+    "source": "/workspace/generated_images/exec-851c49f2-feab-40a7-8a94-f20b701c2c0e.png",
+    "sha256": "dbd37c22cafb07af51db3f0b2b8d31eafed359ab29f6045c1dfb07b14585e88c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:59:33.121425+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 89,
+  "verification": "Visual pass: high view prone boy concealed at wall foot beside ditch, plain blue eyes grey pajamas, no print."
+}
