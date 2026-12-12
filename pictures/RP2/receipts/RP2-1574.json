@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1574",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1574.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "107e7ef1e51bdb2a7e250e558c3949842ee173452adcb1fd359fba5603620b53",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-878e9496-f0d3-4e4f-8563-84fda1733c19",
+  "source_generation_receipt": {
+    "id": "exec-878e9496-f0d3-4e4f-8563-84fda1733c19",
+    "source": "/workspace/generated_images/exec-878e9496-f0d3-4e4f-8563-84fda1733c19.png",
+    "sha256": "808df2da6f8bc2b57577e2767246a7870ab1a4dbecc93a1a8fef6521ec3c7c36",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:51:58.580321+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Visual pass: exactly four still Root agents, plain wooden masks grey cloaks, no wounds blood or print."
+}

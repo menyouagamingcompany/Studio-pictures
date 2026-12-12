@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1575",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1575.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4f32c8094b6f366b31f5c878bda68a08d4300096e4f48b0031d2c137bd39e7be",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f965c858-9f69-44a9-b49b-fdf740b6fe25",
+  "source_generation_receipt": {
+    "id": "exec-f965c858-9f69-44a9-b49b-fdf740b6fe25",
+    "source": "/workspace/generated_images/exec-f965c858-9f69-44a9-b49b-fdf740b6fe25.png",
+    "sha256": "e463ec0346a232779c8e45dcea73153aa455e720999114e20451dd1babf333bd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:52:38.858339+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Visual pass: case matches RP2-1416, open with exactly two empty red-lined wells, no print."
+}

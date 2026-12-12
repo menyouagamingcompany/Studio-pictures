@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1576",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1576.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9ac51d3b136a406563da9108d57a51bd2c1d871df65ef79eb6442608198c1828",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-69cdd912-16c1-4050-b8a0-fcf4c35a4b91",
+  "source_generation_receipt": {
+    "id": "exec-69cdd912-16c1-4050-b8a0-fcf4c35a4b91",
+    "source": "/workspace/generated_images/exec-69cdd912-16c1-4050-b8a0-fcf4c35a4b91.png",
+    "sha256": "f7c9bd8c8104ad46e74503c61ce4c389200c7851b92844acaf7eb239238dbc31",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:53:09.447507+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 20,
+  "verification": "Editorial exception: Kiyo shut lids square-dot seals match 1425, no blood/wound/print; generator added crouched Itachi in wrong costume before 1577. Preserved without reroll per steering; not a clean continuity pass."
+}
