@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1604",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1604.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7aea12496aec17534bfe797820e7d5c728a235065919f3818501e429269f4118",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e6a983c8-58d8-46ef-961d-88fb206a9d9a",
+  "source_generation_receipt": {
+    "id": "exec-e6a983c8-58d8-46ef-961d-88fb206a9d9a",
+    "source": "/workspace/generated_images/exec-e6a983c8-58d8-46ef-961d-88fb206a9d9a.png",
+    "sha256": "9a4b66ef92440f652955018cb83d3b41c9ecdfffb1d6b5a50989a0567b422996",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:15:59.651762+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 52,
+  "verification": "Visual pass: single empty glass window by hand, no lettering or symbols; new subject from prior row."
+}

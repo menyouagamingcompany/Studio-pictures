@@ -1583,3 +1583,9 @@ DONE RP2-1603 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 DONE RP2-1644 | Scope Q | 2026-12-12T01:16:56.830082+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Close tracking left-side profile of boy running, looking strictly forward refusing to look inside houses. His visible left eye is pale blue. Dark empty door slides past behind him; strong new profile crop. No print or street blood.
 DONE RP2-1645 | Scope Q | 2026-12-12T01:16:57.319730+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: boy listens toward distant house roofline, scream stays offscreen, no hurt Sasuke or street blood, no print.
 DONE RP2-1646 | Scope Q | 2026-12-12T01:16:57.736626+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Tight front three-quarter portrait while boy keeps running, a flicker of recognition and pain as he hears a familiar voice, mouth slightly parted. No text/UI. No print or street blood.
+
+DONE RP2-1604 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 52
+
+DONE RP2-1605 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 53
+
+DONE RP2-1606 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 54

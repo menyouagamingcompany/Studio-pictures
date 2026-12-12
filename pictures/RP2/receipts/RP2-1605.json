@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1605",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1605.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "467ebf0366c93767a15fb5b19863894bb04e1a0fab5332f24f8c0c210151cc6a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-86bc96b0-4568-49d7-ae7d-c1998c0c474e",
+  "source_generation_receipt": {
+    "id": "exec-86bc96b0-4568-49d7-ae7d-c1998c0c474e",
+    "source": "/workspace/generated_images/exec-86bc96b0-4568-49d7-ae7d-c1998c0c474e.png",
+    "sha256": "d231693791074502e5a055991e141c8c6bf4745c35daaf24a954a4ab295f0fde",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:16:49.694272+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Visual pass: one empty window and fatigued boy, no print. Editorial: generated tied neckline detail differs from plain shirt; preserved without reroll."
+}

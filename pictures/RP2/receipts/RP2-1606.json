@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1606",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1606.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "457b8982fb4d80a9f7c1c96d2c17abbf78227907a158231bb20105aa4781bbea",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e10cc5e0-33bf-4bb1-b898-4d554bca95e8",
+  "source_generation_receipt": {
+    "id": "exec-e10cc5e0-33bf-4bb1-b898-4d554bca95e8",
+    "source": "/workspace/generated_images/exec-e10cc5e0-33bf-4bb1-b898-4d554bca95e8.png",
+    "sha256": "26b18547902ce0dc35d1f45e38e618512c6a1861ee578408135ae28da1201786",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:17:30.851898+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 54,
+  "verification": "Visual pass: boy pushes up onto knees, plain round-neck sleep shirt hidden pendant, no premature contact or print."
+}
