@@ -1739,3 +1739,6 @@ DONE RP2-1698 | Scope Q | 2026-12-12T02:15:50.386648+00:00 | verified JPEG 1920x
 DONE RP2-1699 | Scope Q | 2026-12-12T02:18:10.732213+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Internal opening ledger with blank pages and no physical hand, no print.
 DONE RP2-1700 | Scope Q | 2026-12-12T02:18:11.214031+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Internal blank entry space in mental ledger page, no print.
 DONE RP2-1701 | Scope Q | 2026-12-12T02:18:11.593731+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Resolved face lying in grass, right-only red eye, no print.
+DONE RP2-1702 | Scope Q | 2026-12-12T02:21:26.641479+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy remains flat in grass, promise under stars, no print.
+DONE RP2-1703 | Scope Q | 2026-12-12T02:21:27.217036+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: One entirely empty pane over night field, no body shown, no print.
+DONE RP2-1704 | Scope Q | 2026-12-12T02:21:27.597868+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Warm tinted memory of spotted hand folding cream blanket corner, no print.

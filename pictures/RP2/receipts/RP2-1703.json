@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1703",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1703.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bb494e9ba770f5fd9706443f491ce39a6fcd95fa8054b7d2b8bbea56318d779a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a6ecbc7c-8327-4e04-9e2d-ef5f1fc47eae",
+  "source_generation_receipt": {
+    "id": "exec-a6ecbc7c-8327-4e04-9e2d-ef5f1fc47eae",
+    "source": "/workspace/generated_images/exec-a6ecbc7c-8327-4e04-9e2d-ef5f1fc47eae.png",
+    "sha256": "4b7907697297f532bc9b61d6ae32d91ff45918fa736d890568a620752d28f650",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:21:27.217036+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 84,
+  "verification": "Visual pass: One entirely empty pane over night field, no body shown, no print."
+}

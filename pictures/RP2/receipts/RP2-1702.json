@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1702",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1702.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ef4fc2afa249010d78a391f6a3ba61afad683d72d0d7f3e8c78e23e28559c99d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9278ed3c-74c9-46ec-a85a-c9351e42998b",
+  "source_generation_receipt": {
+    "id": "exec-9278ed3c-74c9-46ec-a85a-c9351e42998b",
+    "source": "/workspace/generated_images/exec-9278ed3c-74c9-46ec-a85a-c9351e42998b.png",
+    "sha256": "153195c266f23eea1d2f9452d089de4ca683a2e4d445dafb3d1e16d3d188b5aa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:21:26.641479+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 83,
+  "verification": "Visual pass: Boy remains flat in grass, promise under stars, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1704",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1704.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "45630a48b4ac6f93a9b2d8811d20d4cf48aa1a8aacbdca2c5b0072f3063916b5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a249ac61-49ac-41a1-b52b-c93cc29daa57",
+  "source_generation_receipt": {
+    "id": "exec-a249ac61-49ac-41a1-b52b-c93cc29daa57",
+    "source": "/workspace/generated_images/exec-a249ac61-49ac-41a1-b52b-c93cc29daa57.png",
+    "sha256": "6daca97f8e3a022c33fbd7178c5f2ea5623280119f7443e07d82a7289f4eae39",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:21:27.597868+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 85,
+  "verification": "Visual pass: Warm tinted memory of spotted hand folding cream blanket corner, no print."
+}
