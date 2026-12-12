@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1661",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1661.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0f806973eb2d33356fdb9c866fc4827f571aed4e916b2ce10234d186ea00a7fb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-adea35a0-f7ca-45e8-95b9-97c20b061065",
+  "source_generation_receipt": {
+    "id": "exec-adea35a0-f7ca-45e8-95b9-97c20b061065",
+    "source": "/workspace/generated_images/exec-adea35a0-f7ca-45e8-95b9-97c20b061065.png",
+    "sha256": "ecc4fe43c2303b437f5903308181405dd5763a716050471e08e9c32abca5cb1a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:28:50.227317+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Visual pass: Low upward wall plate with storehouse roofs, no sentry or ink, no print."
+}

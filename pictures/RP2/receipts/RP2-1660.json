@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1660",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1660.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a9eb8d3101683af9486ead682f71f1218a5d9802f82ac3ba7cbef85b70f06940",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e36e05db-cc34-4589-9926-521a55cdfb7a",
+  "source_generation_receipt": {
+    "id": "exec-e36e05db-cc34-4589-9926-521a55cdfb7a",
+    "source": "/workspace/generated_images/exec-e36e05db-cc34-4589-9926-521a55cdfb7a.png",
+    "sha256": "a7689d96a5fff9cd8ca72707787965b9b85746f4db28cc223dfd39b35ca42d56",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:28:49.747366+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Visual pass: Exhausted boy beside wall and ditch with one empty Sage window, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1659",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1659.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "aab4deea6c4525419c7807a8a136e8f4c2b021108f6389b74962f4c0a877d686",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d2f667cc-931f-470f-9136-a0d35389b1a6",
+  "source_generation_receipt": {
+    "id": "exec-d2f667cc-931f-470f-9136-a0d35389b1a6",
+    "source": "/workspace/generated_images/exec-d2f667cc-931f-470f-9136-a0d35389b1a6.png",
+    "sha256": "ebb56406d6963bfe6e63c3f71e797c0ac023fc251b783580248b557e06fc17ad",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:28:49.340779+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Visual pass: Boy uncertain near storehouse corner, no print."
+}
