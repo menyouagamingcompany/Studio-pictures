@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1621",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1621.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "620c0c1ec0d042f635b2dc2b9711e917515c4d213fc4e2e4882dce10bf8eaa87",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0f117c9a-72bb-4728-a7e7-b340141c99fb",
+  "source_generation_receipt": {
+    "id": "exec-0f117c9a-72bb-4728-a7e7-b340141c99fb",
+    "source": "/workspace/generated_images/exec-0f117c9a-72bb-4728-a7e7-b340141c99fb.png",
+    "sha256": "5bd4f10e44e2435571d08c27146e854aaae295f2bf348d2320bbdf14abb68ec6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:30:58.271400+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 71,
+  "verification": "Editorial exception: both eyes closed speaking and hidden pendant no print, but fine cheek trace appears on anatomical left in this three-quarter view; preserved without reroll."
+}

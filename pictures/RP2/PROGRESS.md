@@ -1637,3 +1637,9 @@ DONE RP2-1659 | Scope Q | 2026-12-12T01:28:49.340779+00:00 | verified JPEG 1920x
 DONE RP2-1660 | Scope Q | 2026-12-12T01:28:49.747366+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Exhausted boy beside wall and ditch with one empty Sage window, no print.
 DONE RP2-1661 | Scope Q | 2026-12-12T01:28:50.227317+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Low upward wall plate with storehouse roofs, no sentry or ink, no print.
 Scope O: through RP2-1530; 68/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 83. Next RP2-1531.jpg.
+
+DONE RP2-1619 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 69
+
+DONE RP2-1620 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 70
+
+DONE RP2-1621 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 71

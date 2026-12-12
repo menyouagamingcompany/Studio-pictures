@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1620",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1620.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "22bff933b0e7e0430ce0ab9d068c78b7a5b84d21c73bbdf85c2653598838b59a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e66d520e-fbdc-41b9-8592-7a4b07a5eae8",
+  "source_generation_receipt": {
+    "id": "exec-e66d520e-fbdc-41b9-8592-7a4b07a5eae8",
+    "source": "/workspace/generated_images/exec-e66d520e-fbdc-41b9-8592-7a4b07a5eae8.png",
+    "sha256": "4d375c59f32d5086c72d1aa3cfffb2b8483e12b43a1e16f8e019bc27ded54343",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:30:18.192162+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 70,
+  "verification": "Visual pass: empty gate/street no new signatures people or print. Editorial: reverse gateway pine placement varies from departure anchor."
+}

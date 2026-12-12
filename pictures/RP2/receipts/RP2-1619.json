@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1619",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1619.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1343706eabb55a2c4671d11848a828d1d3c6b594331f4083836dc977705cf095",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-07a8919b-55da-4348-ba49-6c6836b5a0e8",
+  "source_generation_receipt": {
+    "id": "exec-07a8919b-55da-4348-ba49-6c6836b5a0e8",
+    "source": "/workspace/generated_images/exec-07a8919b-55da-4348-ba49-6c6836b5a0e8.png",
+    "sha256": "344e172b1c2013738b64cdc2892e8027cf125a5b8af083e81854ab40bd5c722f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:29:41.208741+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 69,
+  "verification": "Visual pass: Kiyo still on side, shut square-dot sealed lids, no wound/blood, hand contact persists, no print."
+}
