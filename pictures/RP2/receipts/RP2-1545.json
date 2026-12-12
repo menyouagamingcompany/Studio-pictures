@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1545",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1545.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a1c7cb130e6b5bd504ec948ef3cd9d4f9b4c9164f92e83cb12931f3e2bc373df",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-954250c1-2fd7-42cd-ae54-2a0791c00e09",
+  "source_generation_receipt": {
+    "id": "exec-954250c1-2fd7-42cd-ae54-2a0791c00e09",
+    "source": "/workspace/generated_images/exec-954250c1-2fd7-42cd-ae54-2a0791c00e09.png",
+    "sha256": "5c81c9c304b82661a39aa5c4ad362fd03e9f5f808329b951c0716b3aeb637310",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:48:34.245025+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 110,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. Close Rimuru low on stones unable to follow arrival, white hair and grey sleep collar, eyelids narrowed, thin right-cheek/nose traces. Faint motion shadow at peripheral edge ONLY. Diffuse paving behind. NO clear Itachi or rescue action, no window."
+}

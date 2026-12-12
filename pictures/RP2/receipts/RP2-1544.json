@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1544",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1544.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "19293d7084dfad5901586299106fb59d2c4028fc78e9780152fbe09537e60adc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-edf6d758-e94a-434b-9133-02b1e526cb2f",
+  "source_generation_receipt": {
+    "id": "exec-edf6d758-e94a-434b-9133-02b1e526cb2f",
+    "source": "/workspace/generated_images/exec-edf6d758-e94a-434b-9133-02b1e526cb2f.png",
+    "sha256": "d4ee787d652decff11498212e40efabb2ba37896f2068f4053ab274e77915f00",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:47:22.066751+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 108,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Low angle toward physical WEST/LEFT roof edge from south gateway. ONE slim twelve-year-old Itachi silhouette JUST arrived on western roof, entirely dark, no face or eyes. Moon behind roof. ONE prominent EMPTY pale blue/gold floating glass window at frame side. Roof, pine bough and night sky ONLY, all yard figures/props out of frame. No attack yet."
+}

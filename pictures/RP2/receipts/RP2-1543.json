@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1543",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1543.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6235eecee787dc700214f552dda3d32da058f5ab9c9f0234b98caca42c44a72c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-44ed14ad-51ea-442c-b946-f53c44b9d350",
+  "source_generation_receipt": {
+    "id": "exec-44ed14ad-51ea-442c-b946-f53c44b9d350",
+    "source": "/workspace/generated_images/exec-44ed14ad-51ea-442c-b946-f53c44b9d350.png",
+    "sha256": "04ac28d8a305e82acedbf116b40c93756683a80f60de9ef69b77b0b863a4a97c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:46:28.785931+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 107,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Close Rimuru exhausted face LOW on paving, shoulders bowed and hands low, right eye narrowed and left pale blue, thin cheek/nose traces. No rescue, roof figure or effect yet. Diffuse stone backdrop only."
+}
