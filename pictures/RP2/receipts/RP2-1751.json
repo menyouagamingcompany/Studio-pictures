@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1751",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1751.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "540c50a21ed33cd17106a2f7ae6f3eb7c6c892b565843c5a61125c04d2161030",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3498ab06-59e9-427f-b2a1-01f92e268e9d",
+  "source_generation_receipt": {
+    "id": "exec-3498ab06-59e9-427f-b2a1-01f92e268e9d",
+    "source": "pictures/RP2/originals/R/exec-3498ab06-59e9-427f-b2a1-01f92e268e9d.png",
+    "sha256": "095d5ed575716b623af37b00cb5434588ca4e5a553915acc4c5cce30bc4e2404",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:14:23.927732+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Visual pass: closed mouth silent comfort, grey shirt, no print."
+}

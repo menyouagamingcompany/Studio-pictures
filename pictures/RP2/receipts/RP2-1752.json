@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1752",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1752.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9217c20e41009bf444a6ed322688c4827db301550ad6ab376dd53b1c2a89fe6c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6f287ea1-c95c-4bb0-981e-c2483131f264",
+  "source_generation_receipt": {
+    "id": "exec-6f287ea1-c95c-4bb0-981e-c2483131f264",
+    "source": "pictures/RP2/originals/R/exec-6f287ea1-c95c-4bb0-981e-c2483131f264.png",
+    "sha256": "1122427e6aab051cf5b09ab06e6f95bf537a7cd3829624732ef605081a3324b0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:14:24.179853+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Visual pass: quiet breathing held at shoulder, left three-digit hand on head, cloth retained, correct red eye side, no print."
+}

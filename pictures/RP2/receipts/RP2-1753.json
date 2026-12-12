@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1753",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1753.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6791dfaf55d4701650eb80eb5279ea9e4e29f8a819c9af78054189ccb0343ccf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-99dd25e9-304a-4e71-8a4e-f0d6638cb4c6",
+  "source_generation_receipt": {
+    "id": "exec-99dd25e9-304a-4e71-8a4e-f0d6638cb4c6",
+    "source": "pictures/RP2/originals/R/exec-99dd25e9-304a-4e71-8a4e-f0d6638cb4c6.png",
+    "sha256": "238851f6095dc91b1b17653c8fa5da23eff94e48be9f9f12312240dc44e10c69",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:16:40.450556+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 31,
+  "verification": "Visual pass: seated Sachi grey shawl, round lantern on table, cloth stays off-frame with boy, no print."
+}

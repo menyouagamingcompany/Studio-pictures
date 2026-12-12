@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1754",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1754.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1028f2fee335cff3dafb9dc4a5a927845c0e4a662bcd91111bc176e17e2c5f73",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9cce11cb-ec05-47c9-8b90-131f78e57b9f",
+  "source_generation_receipt": {
+    "id": "exec-9cce11cb-ec05-47c9-8b90-131f78e57b9f",
+    "source": "pictures/RP2/originals/R/exec-9cce11cb-ec05-47c9-8b90-131f78e57b9f.png",
+    "sha256": "98c687db5e88dab39be3fc4de2ca82c12d6d40863fcee58a5f1c6f4d3da8958e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:16:40.709286+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Visual pass: round lantern matches 1228, on table in front of Sachi, no duplicate cloth or print."
+}
