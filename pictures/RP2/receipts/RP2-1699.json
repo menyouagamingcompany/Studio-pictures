@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1699",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1699.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b100da9ffbec38964204be521b25d1c015a69275a6cac69fbcd72ce759b21793",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-839b486a-9889-4ab1-ac13-c6747c95cec9",
+  "source_generation_receipt": {
+    "id": "exec-839b486a-9889-4ab1-ac13-c6747c95cec9",
+    "source": "/workspace/generated_images/exec-839b486a-9889-4ab1-ac13-c6747c95cec9.png",
+    "sha256": "4784daf25b0e13c4ab5d8bfdad25d70182ed543b5061f466e21387df43475521",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:18:10.732213+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 79,
+  "verification": "Visual pass: Internal opening ledger with blank pages and no physical hand, no print."
+}

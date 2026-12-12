@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1700",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1700.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c07ca9387b7272d6c61c2a536a09fffa1341558cb00c2efafbbc3a125f7da0ee",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6ff42d08-c7c4-42b8-816e-f35465ca49ec",
+  "source_generation_receipt": {
+    "id": "exec-6ff42d08-c7c4-42b8-816e-f35465ca49ec",
+    "source": "/workspace/generated_images/exec-6ff42d08-c7c4-42b8-816e-f35465ca49ec.png",
+    "sha256": "ed9e63c5e67304e5431d51adf717e54893c2f021a1718c207639012c955d3dfd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:18:11.214031+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 80,
+  "verification": "Visual pass: Internal blank entry space in mental ledger page, no print."
+}
