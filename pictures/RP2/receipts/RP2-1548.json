@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1548",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1548.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d47484c756213970a2a8845130bb09e47769ad848d65ddc53a88e62d46e37dd0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2368954d-09a8-451e-8e36-f39f1c04d696",
+  "source_generation_receipt": {
+    "id": "exec-2368954d-09a8-451e-8e36-f39f1c04d696",
+    "source": "/workspace/generated_images/exec-2368954d-09a8-451e-8e36-f39f1c04d696.png",
+    "sha256": "571024e489b020f0ab2457afcaef0fdb6f4d94d809683cf95479f0b83c9b20ee",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:52:55.150191+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 116,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. Quiet LOW insert of same yard paving after action, dust settling and warm lamp shadows now still, edge of grey cloak and one fallen plain wood mask partly visible. No body injury, no blood, no Itachi face or eyes; no further motion."
+}

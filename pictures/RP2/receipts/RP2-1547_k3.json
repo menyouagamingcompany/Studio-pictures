@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1547",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-1547_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e4906ae6b0dd021c15fd573f8e3f97fac565493b8c751a563b9039b308ce2676",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-89d008de-4b5a-4ae5-b921-50038bea2d67",
+  "source_generation_receipt": {
+    "id": "exec-89d008de-4b5a-4ae5-b921-50038bea2d67",
+    "source": "/workspace/generated_images/exec-89d008de-4b5a-4ae5-b921-50038bea2d67.png",
+    "sha256": "313984f1dcd2d973c20b2d3f47a56f75672344d129dc36bd9cb29562d720dd12",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:52:22.162319+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 115,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same fixed yard camera/background, four Root grey figures lowering onto stones. LATE phase: plain wooden MASKS FALLING toward paving, no blood/wounds or blade contact. Itachi still indistinct dark blur with no face/eyes."
+}

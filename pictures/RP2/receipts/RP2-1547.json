@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1547",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1547.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0883aa8850e0cc4c4daf2730aba32c4d11183dda8b8944b50290f89642e0d083",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ded88e13-b37a-4678-bb01-dd188a8534c7",
+  "source_generation_receipt": {
+    "id": "exec-ded88e13-b37a-4678-bb01-dd188a8534c7",
+    "source": "/workspace/generated_images/exec-ded88e13-b37a-4678-bb01-dd188a8534c7.png",
+    "sha256": "b8778c07f9d6f46ea35874c6390c652a18b7b6b9f33393b3125e60b52742d914",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:50:13.655840+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 112,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Non-graphic rescue impression: fixed north-facing yard shot from south gate, one dark FAST BLUR traverses yard at low-middle height. EXACTLY four adult grey wooden-masked Root shapes destabilizing, no weapon/body contact, no wounds/blood. Kiyo folded by north step, lamp west, pine west gate, case OPEN south-center. Itachi is only blur, no identifiable face or eyes."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1547",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1547_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "eaa9150c60fc666ff4340925ad7fcd7f1f6db75b66e4499f5ef891ea1d5b2ae3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-192dd7d8-03d5-46ad-aa73-2eae96d7859d",
+  "source_generation_receipt": {
+    "id": "exec-192dd7d8-03d5-46ad-aa73-2eae96d7859d",
+    "source": "/workspace/generated_images/exec-192dd7d8-03d5-46ad-aa73-2eae96d7859d.png",
+    "sha256": "424630c4296ac7c0308e1d3c39e938b24ad5f6d43b9bbee2fd99d4e9e47db11b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:51:27.417146+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 114,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same fixed yard camera/background and cast positions as base. MID phase: SECOND dark blur across center-right yard, Root silhouettes losing balance, no contact, no wounds/blood or Itachi face/eyes."
+}
