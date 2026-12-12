@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1391",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1391.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "af330c0f92fb150284d5195a5b4cf1152b2425d9c69f895af98b137fe684cec4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4967f6c1-d5e8-4260-be03-019ef320847b",
+  "source_generation_receipt": {
+    "id": "exec-4967f6c1-d5e8-4260-be03-019ef320847b",
+    "source": "/workspace/generated_images/exec-4967f6c1-d5e8-4260-be03-019ef320847b.png",
+    "sha256": "201a73965b9d837cc035ef858a438a953e0fbd96408fbfc103f2496dfb8670f3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:02:52.014754+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 93,
+  "verification": "Visual pass: right eye remains ordinary pale blue round pupil no tomoe, white bangs ditch grass, no print."
+}

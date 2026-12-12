@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1392",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1392.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "165aa7d1f61e1ef8ea5080c10b7ab08b2803247ba77ed4262b9200f35129aac3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0fe4fe04-ea9d-4f6b-912e-13e92e2f37d0",
+  "source_generation_receipt": {
+    "id": "exec-0fe4fe04-ea9d-4f6b-912e-13e92e2f37d0",
+    "source": "/workspace/generated_images/exec-0fe4fe04-ea9d-4f6b-912e-13e92e2f37d0.png",
+    "sha256": "2465aa206b3c317e01173cccd594bf5042b55b44d936c4f6c9d8aa5959a92ccb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:03:28.377185+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 94,
+  "verification": "Visual pass: tense hand grounded in ditch, boy keeps plain blue eye and hides; no future raid or print."
+}

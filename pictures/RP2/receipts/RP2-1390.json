@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1390",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1390.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a5d2d0ea63f5f2fe49af7469e95efc5a7904395f74c26cf788f6a8df447f85eb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-298348d2-9d8d-43d6-bcf8-e74b236eb261",
+  "source_generation_receipt": {
+    "id": "exec-298348d2-9d8d-43d6-bcf8-e74b236eb261",
+    "source": "/workspace/generated_images/exec-298348d2-9d8d-43d6-bcf8-e74b236eb261.png",
+    "sha256": "673c75e026af7c19546fe8b5cd69b37636611520c1b1a4da7f71ab5e2bf0e248",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:02:16.533658+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 92,
+  "verification": "Visual pass: long empty patrol stretch to single sentry at far turn, gate remains shut, no numbers or print."
+}
