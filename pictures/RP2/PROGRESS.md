@@ -1599,3 +1599,6 @@ DONE RP2-1607 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 DONE RP2-1608 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 56
 
 DONE RP2-1609 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 57
+DONE RP2-1650 | Scope Q | 2026-12-12T01:21:43.026656+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Feet remain pointed along road, matching bare feet and sleep shorts, no print or street blood.
+DONE RP2-1651 | Scope Q | 2026-12-12T01:21:43.512970+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy keeps to shadow beside storefront, wide camera, no actual watcher, no print or street blood.
+DONE RP2-1652 | Scope Q | 2026-12-12T01:21:43.984388+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Tense close portrait while running, brother only in thought, no print or street blood.

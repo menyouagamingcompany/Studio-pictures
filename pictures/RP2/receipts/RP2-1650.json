@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1650",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1650.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b9f147b3c78e4e86fefc8ccab9d50190b972b34eded9998c9096ccabea7c9894",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d8ef9576-37a2-44a6-9167-99610111053b",
+  "source_generation_receipt": {
+    "id": "exec-d8ef9576-37a2-44a6-9167-99610111053b",
+    "source": "/workspace/generated_images/exec-d8ef9576-37a2-44a6-9167-99610111053b.png",
+    "sha256": "084441926a203ca98ff9fb38f1f1085d1dcae22bad36945548a00608cfad6a00",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:21:43.026656+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Visual pass: Feet remain pointed along road, matching bare feet and sleep shorts, no print or street blood."
+}

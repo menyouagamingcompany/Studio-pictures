@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1651",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1651.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d8d72be369e529b07d49eb547536442ff3936308e51a93934a9e90c50a293553",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-21cd347e-355e-4e55-afd8-f6e437f433a0",
+  "source_generation_receipt": {
+    "id": "exec-21cd347e-355e-4e55-afd8-f6e437f433a0",
+    "source": "/workspace/generated_images/exec-21cd347e-355e-4e55-afd8-f6e437f433a0.png",
+    "sha256": "24eac9c53d2ee66be0a795d9777959c71ccc336492f7b9d11493510a47420b8f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:21:43.512970+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Visual pass: Boy keeps to shadow beside storefront, wide camera, no actual watcher, no print or street blood."
+}
