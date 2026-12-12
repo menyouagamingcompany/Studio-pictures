@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1509",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1509.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0fdd5997147c337a7a9babedd3f91fc3366739f07b76f7cb6bc2f278574cb42d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-aab44808-a268-4d3a-b5ce-6b3ab9770d9c",
+  "source_generation_receipt": {
+    "id": "exec-aab44808-a268-4d3a-b5ce-6b3ab9770d9c",
+    "source": "/workspace/generated_images/exec-aab44808-a268-4d3a-b5ce-6b3ab9770d9c.png",
+    "sha256": "5133381595c4c9d8f849ba86b0b71f659d79b4b240706d9ed6ee37fce1c9f964",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:01:17.815680+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Three remaining upright masks moving purposefully in established positions, nearest fourth stays on one knee; no surprise poses."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1507",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1507_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c51bcac94a56b0e51fae68f38404d602c4c837a0dabe461eec17b24fabdcef3e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-95fef0c1-e690-41da-98e7-5b9bfaa6af12",
+  "source_generation_receipt": {
+    "id": "exec-95fef0c1-e690-41da-98e7-5b9bfaa6af12",
+    "source": "/workspace/generated_images/exec-95fef0c1-e690-41da-98e7-5b9bfaa6af12.png",
+    "sha256": "e3b264b16de8a01ddd0671d040ca2320e95e0cab7c35fc5ce1cdef22a531351e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:59:33.724425+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 42,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Same camera, face scale, hair, background and costume as base 1507. Earlier phase: RIGHT eye tightly CLENCHED CLOSED, clean cheek just before the first tiny tear-like blood trace emerges; left eye pale blue and open. No other wounds. No nose blood."
+}

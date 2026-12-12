@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1507",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1507_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4575bc5b87619e47c8c712dde23c581779b4e9a18b40797cd878c41684e0cab0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-181b8cb0-933e-406e-8993-66578eb661d0",
+  "source_generation_receipt": {
+    "id": "exec-181b8cb0-933e-406e-8993-66578eb661d0",
+    "source": "/workspace/generated_images/exec-181b8cb0-933e-406e-8993-66578eb661d0.png",
+    "sha256": "afb2e4248dd3819a5004b3d42c21a60e5b226f70f70f4af3927599df7e8e2df0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:59:56.387499+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 43,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Same camera, face scale, hair, background and costume as base 1507. One THIN restrained red trace runs from anatomical RIGHT eye down cheek. Right eye partly reopened; left pale blue unchanged. NO nose blood, no wounds."
+}

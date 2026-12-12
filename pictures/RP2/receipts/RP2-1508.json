@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1508",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1508.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "853197af68bab9045284ea5c220330b227c46ccbc007c379c17358d1fd783a36",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b3440589-1735-4403-81d0-4889dc0916df",
+  "source_generation_receipt": {
+    "id": "exec-b3440589-1735-4403-81d0-4889dc0916df",
+    "source": "/workspace/generated_images/exec-b3440589-1735-4403-81d0-4889dc0916df.png",
+    "sha256": "03dba5337b3d5a9e0ff6dd84c28cf2366a7de7335e19f63b586d6e0056fe9008",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:00:39.652229+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 44,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Rimuru close with right-eye thin trace and one EMPTY pale blue/gold glass window; no text. Other eye pale blue."
+}

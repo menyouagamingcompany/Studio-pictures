@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1507",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1507.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f082cb9882b74b94f23915cf544b7dbdb66b7e8779878f9753d254b29b362281",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6ce4dc0d-f973-45c1-be0f-55dc1f2d2fae",
+  "source_generation_receipt": {
+    "id": "exec-6ce4dc0d-f973-45c1-be0f-55dc1f2d2fae",
+    "source": "/workspace/generated_images/exec-6ce4dc0d-f973-45c1-be0f-55dc1f2d2fae.png",
+    "sha256": "e143607668a718707394ad9b3717daaf35347a0ac5a80a7f9ecec12d56670e84",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:59:00.833446+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 41,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; One thin restrained blood trace from RIGHT eye down cheek; left eye pale blue, no injury detail. TIGHT close portrait face dominates entire frame, diffuse paving and pine shadows only behind, NO house facade, no door, no medic sign visible."
+}
