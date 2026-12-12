@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1443",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1443.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9f698467c1f6e7a900ea48f45768d8ea5a5c177a4ff7397dc6e878d78e60e4e0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6ae1551b-62c7-46f3-80f3-20cb6b2adc79",
+  "source_generation_receipt": {
+    "id": "exec-6ae1551b-62c7-46f3-80f3-20cb6b2adc79",
+    "source": "/workspace/generated_images/exec-6ae1551b-62c7-46f3-80f3-20cb6b2adc79.png",
+    "sha256": "e62e7be6f16d12395daf447eb2d89c9126df25e1ece5f282b37f4487443d2e81",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:52:39.638549+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 35,
+  "verification": "Visual pass: blind sealed face toward boy for a breath, warm lamplight, no wound or print."
+}

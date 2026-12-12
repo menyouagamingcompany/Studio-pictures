@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1442",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1442.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "86c62e43eb6e4f7cdc5640aa14355de201bf37058f5fd13b4d5ff6be82e49dbd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9ee02117-1889-4af1-9b6c-ea980dfcd0fc",
+  "source_generation_receipt": {
+    "id": "exec-9ee02117-1889-4af1-9b6c-ea980dfcd0fc",
+    "source": "/workspace/generated_images/exec-9ee02117-1889-4af1-9b6c-ea980dfcd0fc.png",
+    "sha256": "c80955d788844ce048964ab14b2b476e4a1b07777a736ec6f90af613adfaa748",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:52:02.652244+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 34,
+  "verification": "Visual pass: boy at gateway under pine, low wall open gate, white hair blue eyes grey sleepwear, no print."
+}
