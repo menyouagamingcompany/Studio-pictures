@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1601",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1601_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "96732e9aac78542eb7f88a65131255124d86f0c2b64873265baa58342cc23b58",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-89ff7800-5279-4845-8c6d-2dc1753f20f7",
+  "source_generation_receipt": {
+    "id": "exec-89ff7800-5279-4845-8c6d-2dc1753f20f7",
+    "source": "/workspace/generated_images/exec-89ff7800-5279-4845-8c6d-2dc1753f20f7.png",
+    "sha256": "96e37e178f1657f81d911823cc683b5463dc33c52fd184e6d1d047347a676eed",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:13:32.755585+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 48,
+  "verification": "Visual pass: matched standing departure cel anchored to empty base and prior stance, no print."
+}

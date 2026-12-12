@@ -1570,3 +1570,13 @@ DONE RP2-1642 | Scope Q | 2026-12-12T01:14:31.104187+00:00 | verified JPEG 1920x
 DONE RP2-1643 | Scope Q | 2026-12-12T01:14:31.487561+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Macro ground-level insert of a small plain wooden toy horse abandoned in gutter beside stone road. Empty dark district recedes blurred behind it; no boy. Print-free, no bodies or street blood.
 
 Scope O: through RP2-1518; 48/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 62. Next RP2-1519.jpg.
+
+DONE RP2-1601 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 47
+
+DONE RP2-1601_k1 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 48
+
+DONE RP2-1601_k2 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 49
+
+DONE RP2-1602 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 50
+
+DONE RP2-1603 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 51

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1602",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1602.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f1123c54f6c9fc9e4ef55d7f6daf483e69da60a1e43680743552c73ee04d88c2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bf8066cc-ed96-44a6-9d96-c2f8d944bd84",
+  "source_generation_receipt": {
+    "id": "exec-bf8066cc-ed96-44a6-9d96-c2f8d944bd84",
+    "source": "/workspace/generated_images/exec-bf8066cc-ed96-44a6-9d96-c2f8d944bd84.png",
+    "sha256": "d0f69a67fbdfd4e50054b9f2e9fe5b9c3271a70ba56d5955be7ffdb9c1907dc7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:14:38.744900+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 50,
+  "verification": "Visual pass: settled pine leaves in empty departure spot, no returned figures or print."
+}

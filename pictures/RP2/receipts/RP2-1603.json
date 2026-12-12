@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1603",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1603.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1da7bf63e5639a231ab6e8566dbb74e626e534c21b6904b6d50547c845d2eabf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-849bb081-265f-4289-8071-91b8c4154aeb",
+  "source_generation_receipt": {
+    "id": "exec-849bb081-265f-4289-8071-91b8c4154aeb",
+    "source": "/workspace/generated_images/exec-849bb081-265f-4289-8071-91b8c4154aeb.png",
+    "sha256": "2d9ae7ab993c1835ae62a682cc780a3d491618aea13cfb257f2c502ad9417602",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:15:10.132128+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 51,
+  "verification": "Visual pass: one empty pale-blue gold window, boy alone after departure, hidden pendant, no print."
+}

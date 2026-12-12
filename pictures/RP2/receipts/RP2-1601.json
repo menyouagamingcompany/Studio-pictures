@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1601",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1601.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "022fdf04ac1a668358d7f5aa82f3a1608a16aeb086df1893ee60ee9af2787f95",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0e3763c1-ee13-478f-b33e-aee7e537faaf",
+  "source_generation_receipt": {
+    "id": "exec-0e3763c1-ee13-478f-b33e-aee7e537faaf",
+    "source": "/workspace/generated_images/exec-0e3763c1-ee13-478f-b33e-aee7e537faaf.png",
+    "sha256": "8de07578e266e61fd9527b53d89469b032a2c98d740f3cb49167b99f62e22a40",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:13:00.818380+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Visual pass: unmistakably empty Itachi spot with drifting leaves, anchored yard, no silhouette beam or print."
+}
