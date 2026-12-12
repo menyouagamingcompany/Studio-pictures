@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1624",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1624.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "90af5074a07377d03642e592407e8d033ca8e480cc1a6894d1d697e59e915b3c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0f801ab5-571d-471e-b7f9-7abc0a1ca980",
+  "source_generation_receipt": {
+    "id": "exec-0f801ab5-571d-471e-b7f9-7abc0a1ca980",
+    "source": "/workspace/generated_images/exec-0f801ab5-571d-471e-b7f9-7abc0a1ca980.png",
+    "sha256": "e7fb161012f435bb380aab464aaf565a388a430fa7aab05ebddde2661d17d652",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:32:55.142818+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 74,
+  "verification": "Visual pass: lamp focus boy/Kiyo contact maintained beyond, no new movement or print."
+}

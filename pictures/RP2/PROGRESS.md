@@ -1649,3 +1649,9 @@ DONE RP2-1664 | Scope Q | 2026-12-12T01:31:01.688205+00:00 | verified JPEG 1920x
 DONE RP2-1664_k1 | Scope Q | 2026-12-12T01:32:51.043403+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Matched camera and anatomy, ink seeping beside bare heel, no print.
 DONE RP2-1664_k2 | Scope Q | 2026-12-12T01:32:51.435085+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Matched camera and anatomy, ink wrapping ankle with open curls, no print.
 DONE RP2-1664_k3 | Scope Q | 2026-12-12T01:32:51.919707+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Matched camera and anatomy, ink presses as tight flat band with no wound, no print.
+
+DONE RP2-1622 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 72
+
+DONE RP2-1623 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 73
+
+DONE RP2-1624 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 74

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1623",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1623.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ae66485bfcea4747b59fafbf0c68020b4efb53f08f0763d4a1ea652df821c2c1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b597fe0a-53de-4ace-bf3b-a40b2a3e5f7c",
+  "source_generation_receipt": {
+    "id": "exec-b597fe0a-53de-4ace-bf3b-a40b2a3e5f7c",
+    "source": "/workspace/generated_images/exec-b597fe0a-53de-4ace-bf3b-a40b2a3e5f7c.png",
+    "sha256": "f620625e71f35b202e6b59fc273ad29c10ac24be126b9b79f84071636b79b52a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:32:26.498660+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 73,
+  "verification": "Visual pass: bowed rear view kneeling confession, hand contact persists hidden pendant no print."
+}
