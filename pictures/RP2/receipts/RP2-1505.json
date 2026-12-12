@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1505",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1505.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b2d26f8b4b0c8312b2cdc4987f06198cf2b45400cb64abc8e02ffc965a50296d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e7c733c9-51b8-4fdd-bae7-207b064f513d",
+  "source_generation_receipt": {
+    "id": "exec-e7c733c9-51b8-4fdd-bae7-207b064f513d",
+    "source": "/workspace/generated_images/exec-e7c733c9-51b8-4fdd-bae7-207b064f513d.png",
+    "sha256": "4afae15d1d93b9b25afa322634ea7274ee4bce24593d21a78b71866edd421698",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:56:13.587859+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 37,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Rimuru winces at delayed pain, right eye narrowing, no literal needle or wound."
+}

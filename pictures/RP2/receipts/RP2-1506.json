@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1506",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1506.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "81d1bcc72254c3b656cef192c1699f8eecc5acf9de204e42b8993e8db760e1c1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a1764d86-3d49-4490-b869-32c2b6370bee",
+  "source_generation_receipt": {
+    "id": "exec-a1764d86-3d49-4490-b869-32c2b6370bee",
+    "source": "/workspace/generated_images/exec-a1764d86-3d49-4490-b869-32c2b6370bee.png",
+    "sha256": "4889babf3c4a63a2cc07115c4166d0ced28e442c67c8ccf7481a9946ffb3d945",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:56:54.436522+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Tight brow and right closed lid, face tensing as metaphorical needle pain; no needle or piercing imagery."
+}
