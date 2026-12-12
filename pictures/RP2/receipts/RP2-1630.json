@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1630",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1630.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9648147eb006eeadd27a8b98966c6cd087145a006dca5e6dfb6ee23166c17b28",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ef747254-433c-45dc-8e7a-47ece4015d90",
+  "source_generation_receipt": {
+    "id": "exec-ef747254-433c-45dc-8e7a-47ece4015d90",
+    "source": "/workspace/generated_images/exec-ef747254-433c-45dc-8e7a-47ece4015d90.png",
+    "sha256": "1610e3a6b0bac771459cc55000ec4e6b58ddacc757af1f27b43a7adb95dc8b9a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:38:18.794807+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 80,
+  "verification": "Visual pass: current confession contact held, hidden pendant no print. Editorial: free hand rests at shoulder rather than requested chest."
+}

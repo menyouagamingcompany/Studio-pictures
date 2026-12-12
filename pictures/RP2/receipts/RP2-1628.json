@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1628",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1628.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7b7309099bc6ec7c4c66c14b5cb12ae69e6f10f02c5e8f46bd76c2da9dc44a87",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c8dd4b1e-48e2-4ac3-9e81-592f86344701",
+  "source_generation_receipt": {
+    "id": "exec-c8dd4b1e-48e2-4ac3-9e81-592f86344701",
+    "source": "/workspace/generated_images/exec-c8dd4b1e-48e2-4ac3-9e81-592f86344701.png",
+    "sha256": "9a870fad88cc247dc878b2cbc092fc850a4e6f5b0f51fa40bd0ca632e154074c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:36:58.749131+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 78,
+  "verification": "Visual pass: remembered notebook matches 1002 page and cross-out position, no baked wording, blank for edit."
+}

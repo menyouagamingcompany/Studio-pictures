@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1629",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1629.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "62469fc3189522b2ff795ebd867255cdcc5fc11efcb688108cba04e5e76fd77b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5f950da1-5d83-44f2-ad5f-2975f0e69cd4",
+  "source_generation_receipt": {
+    "id": "exec-5f950da1-5d83-44f2-ad5f-2975f0e69cd4",
+    "source": "/workspace/generated_images/exec-5f950da1-5d83-44f2-ad5f-2975f0e69cd4.png",
+    "sha256": "1cd7b8881ab7d238ff579de5cc2d136bb3890f74db21c0ca92ea3173ddee16cf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:37:37.103741+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 79,
+  "verification": "Visual pass: prior-tonight recollection matches 1304 quilt/pillow chest-hand glow, no present action or print."
+}
