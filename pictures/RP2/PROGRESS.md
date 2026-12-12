@@ -1377,3 +1377,5 @@ Scope L: 1309-1311; files decode 1920x1080 JPEG q90, visually checked, exact SHA
 
 DONE RP2-1412 | scope N | JPEG q90 1920x1080, exact receipt verified | included ImageGen 1
 Scope L: 1312-1314-all-118-slots-reconciled; files decode 1920x1080 JPEG q90, visually checked, exact SHA/provenance receipts. Included ImageGen count 122. Next NONE_SCOPE_L_COMPLETE.
+
+Scope L COMPLETE drawing pass: 106 bases + 12 exact KEY cels (118 images/receipts), 1920x1080 JPEG q90, all decoded, SHA and saved source originals checked. All 236 image/receipt blobs read back from origin/main and match. Included ImageGen 122 attempts (118 accepted, 4 superseded), no paid fallback/credits. Editorial exceptions consolidated in SCOPE_L_EDITORIAL_AUDIT.md; RP2-1209/1210 preserved as directed. Next required slot: none in L.
