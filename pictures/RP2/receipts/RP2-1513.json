@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1513",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1513.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7b77ffe0886d4cc5123f860c8d5a146fa8e3ae6c47dfd343ab78c6f077d2a51b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-17300f56-01ac-49b2-b96a-3a5a2f20c630",
+  "source_generation_receipt": {
+    "id": "exec-17300f56-01ac-49b2-b96a-3a5a2f20c630",
+    "source": "/workspace/generated_images/exec-17300f56-01ac-49b2-b96a-3a5a2f20c630.png",
+    "sha256": "f28869c263a7736a3a60c098df84a389b88ddab3c6a053807fa15de1b68259e8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:08:56.366721+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Tight close Rimuru face in three-quarter grim recognition of retreating agent, standing at gate. Pure white hair, right red seven-hook iris with thin cheek trace, left pale blue. Only diffuse stone paving and pine-shadow background. NO other figures, house, gate, case visible. Do not depict anyone leaving."
+}

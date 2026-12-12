@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1515",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1515_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cccbd8dec6c32d71228609b2ec4f81d40a1f4312673ddeb92aace0339424918a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ea01d8d3-29de-475a-86ed-d0e737be7c9c",
+  "source_generation_receipt": {
+    "id": "exec-ea01d8d3-29de-475a-86ed-d0e737be7c9c",
+    "source": "/workspace/generated_images/exec-ea01d8d3-29de-475a-86ed-d0e737be7c9c.png",
+    "sha256": "57192072297f72502bc3f26a6f11be89a874c059924c2f85a64e81da66384218",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:12:04.251686+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked low camera and child feet position as base. MID phase: stone fingers rising beside calves, still OPEN with visible gap around legs, not touching yet."
+}

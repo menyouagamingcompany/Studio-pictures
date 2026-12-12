@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1515",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-1515_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7f4494202a0cd38ad7a5115d0cdc0244a4033b95a6cb58a46a6c6f37d92f13e1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-088be2c1-4d70-412a-bcd9-536b6cd3e496",
+  "source_generation_receipt": {
+    "id": "exec-088be2c1-4d70-412a-bcd9-536b6cd3e496",
+    "source": "/workspace/generated_images/exec-088be2c1-4d70-412a-bcd9-536b6cd3e496.png",
+    "sha256": "39e58b008d7e0aae6deb4b96d5ef17efa4b86f041d2fe7b0c81e53461bbd493e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:12:37.286546+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 59,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. Same locked low camera and feet position as base. FINAL phase: heavy stone hands close around lower legs, gripping firmly but no wounds."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1514",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1514.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "945788f9158b043d87b097e2a78fa180d4706a79b3049b3bae86c8c0ccfb60f2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-36933328-0f2e-4de8-950b-771dc14b43f4",
+  "source_generation_receipt": {
+    "id": "exec-36933328-0f2e-4de8-950b-771dc14b43f4",
+    "source": "/workspace/generated_images/exec-36933328-0f2e-4de8-950b-771dc14b43f4.png",
+    "sha256": "9c2651f867b76b02769c20c852e77a55f6f933235ff8154cae230f97bf57cdc1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:09:39.987303+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 54,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Rimuru SUBJECTIVE glance at ONLY ONE retreating grey wooden-masked agent beside EAST wall, hand to belt. Tight medium agent and east wall only, no other people or architecture. He is still IN yard, no one exits."
+}

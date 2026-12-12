@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1515",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1515.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f2cad0054b1a7c9ce8d537401f1e6f6723c0b43c61e919c1b73747c33c9080dd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-50cef7fe-29ec-4609-a0f8-17fa89122df4",
+  "source_generation_receipt": {
+    "id": "exec-50cef7fe-29ec-4609-a0f8-17fa89122df4",
+    "source": "/workspace/generated_images/exec-50cef7fe-29ec-4609-a0f8-17fa89122df4.png",
+    "sha256": "a9799e4ef0f9c005c4a35690e1f24d7758e3b0144012c68e4a7ee8db83a3a620",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:10:20.009585+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. LOW tight shot of Rimuru bare feet and grey sleep shorts at SOUTH gateway. Paving heaving; thick stone shapes begin rising around ankles. Gateposts edge the shot, camera faces SOUTH so outside dark road behind gate, no house facade. Child standing upright, adult-size stone grip proportionate to small legs. No blood details in cropped shot. No other people."
+}
