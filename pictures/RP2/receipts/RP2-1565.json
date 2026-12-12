@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1565",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1565.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f501525b146cdf11994d77abb6350b2445b5974bfe8e4c76ee03cc5b3921c7e1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-29a5e9fd-81f5-4c38-a0fd-46ad7ba6596e",
+  "source_generation_receipt": {
+    "id": "exec-29a5e9fd-81f5-4c38-a0fd-46ad7ba6596e",
+    "source": "/workspace/generated_images/exec-29a5e9fd-81f5-4c38-a0fd-46ad7ba6596e.png",
+    "sha256": "60d907382e90e171a17a838ac20f073fed9a4d4ef3317bae3d41c5081caea049",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:45:07.877389+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 8,
+  "verification": "Visual pass: present Itachi weary downward gaze in yard, matched night look, no print."
+}

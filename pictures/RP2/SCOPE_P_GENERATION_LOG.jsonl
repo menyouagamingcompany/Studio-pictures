@@ -5,3 +5,7 @@
 {"count": 5, "stem": "RP2-1562", "source": "/workspace/generated_images/exec-12d6ed78-0104-4ed2-bffe-e1a82e7f0887.png", "accepted": true}
 {"count": 6, "stem": "RP2-1563", "source": "/workspace/generated_images/exec-dc68c717-5913-4513-ae7e-64ff1816ecfd.png", "accepted": true}
 {"count": 7, "stem": "RP2-1564", "source": "/workspace/generated_images/exec-060917c3-8f40-46e9-b10f-3663d4aa4937.png", "accepted": true}
+{"count": 8, "stem": "RP2-1565", "source": "/workspace/generated_images/exec-29a5e9fd-81f5-4c38-a0fd-46ad7ba6596e.png", "accepted": true}
+{"count": 9, "stem": "RP2-1566", "source": "/workspace/generated_images/exec-4b22bcd6-0942-4952-a7c7-98aa2378841f.png", "accepted": false, "reason": "Rejected duplicate Sasuke produced by detail composition."}
+{"count": 10, "stem": "RP2-1566", "source": "/workspace/generated_images/exec-91a8713e-b2ec-42df-84e4-7325040a2604.png", "accepted": true}
+{"count": 11, "stem": "RP2-1567", "source": "/workspace/generated_images/exec-60ae9632-82d4-4614-aa42-aa38a0364d0f.png", "accepted": true}

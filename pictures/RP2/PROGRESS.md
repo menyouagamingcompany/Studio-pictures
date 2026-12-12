@@ -1441,3 +1441,8 @@ DONE RP2-1432 | scope N | JPEG q90 1920x1080, exact receipt verified | included 
 DONE RP2-1433 | scope N | JPEG q90 1920x1080, exact receipt verified | included ImageGen 24
 
 DONE RP2-1434 | scope N | JPEG q90 1920x1080, exact receipt verified | included ImageGen 25
+DONE RP2-1565 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 8
+
+DONE RP2-1566 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 10
+
+DONE RP2-1567 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 11

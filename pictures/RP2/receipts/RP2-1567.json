@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1567",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1567.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cbed6c4ba35e7f1a6b62a4aad41dd9ae5686bc6a1c9a503783f24b776a44f73e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-60ae9632-82d4-4614-aa42-aa38a0364d0f",
+  "source_generation_receipt": {
+    "id": "exec-60ae9632-82d4-4614-aa42-aa38a0364d0f",
+    "source": "/workspace/generated_images/exec-60ae9632-82d4-4614-aa42-aa38a0364d0f.png",
+    "sha256": "6f5026582e15f3ce1f0ba1d510c8e94dedb181cb10f3104f892d9d0c7af1742b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:46:34.117575+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Visual pass: tense small hand on yard stones, dusty sleeve and sparrow, no print."
+}
