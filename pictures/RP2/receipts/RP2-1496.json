@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1496",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1496.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f16e241e37c499ffadccb93844543c82a29c3177b0b32236166aca5c577dd442",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-74c58686-7131-4df0-bf8c-6480ed492558",
+  "source_generation_receipt": {
+    "id": "exec-74c58686-7131-4df0-bf8c-6480ed492558",
+    "source": "/workspace/generated_images/exec-74c58686-7131-4df0-bf8c-6480ed492558.png",
+    "sha256": "72e72e98b24e746995d94d546c79a2b832406f8edb5e2cdd1b058b1a285d4dae",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:44:55.235454+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 17,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Rimuru uncertain close profile; hand still low, no cut yet. No blood."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1495",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1495.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "95914fcd6b10264693f85f70002f3803a9983471706aae7ec6f244fd2aa2f60e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dc5dd243-430d-4042-be8d-e063bbce9313",
+  "source_generation_receipt": {
+    "id": "exec-dc5dd243-430d-4042-be8d-e063bbce9313",
+    "source": "/workspace/generated_images/exec-dc5dd243-430d-4042-be8d-e063bbce9313.png",
+    "sha256": "511c7136ce61ede4f64c1b1c6581474acbca8db8dcf6475acbc5e6f547fbef23",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:44:15.878819+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 16,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Subjective close insert of approaching agent RIGHT leg, one thick blue chakra thread running down inside to knee and below; no injury or exposed flesh."
+}

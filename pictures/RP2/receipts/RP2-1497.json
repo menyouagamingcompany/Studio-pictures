@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1497",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1497.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d5aadaa143d7ef8c869a85842af9f5a6c049a781d117514dc995b868aa9a4891",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9c0d6adc-53ed-463b-959a-867e67bc1d12",
+  "source_generation_receipt": {
+    "id": "exec-9c0d6adc-53ed-463b-959a-867e67bc1d12",
+    "source": "/workspace/generated_images/exec-9c0d6adc-53ed-463b-959a-867e67bc1d12.png",
+    "sha256": "f584bdde1f3e1d523615248427da30a76d798458364fc56188a79108493a892b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:45:33.615497+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Rimuru determined face tighter angle, gaze toward right-leg thread; hand preparing but no tug yet. No blood."
+}
