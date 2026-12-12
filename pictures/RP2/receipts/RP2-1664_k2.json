@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1664",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1664_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "65504128f57f541d60891cfdd62aa6736e115c7a64e3431695a6fdaf388daa3b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-aed72e58-7689-4c13-8601-ef6a9a7db55d",
+  "source_generation_receipt": {
+    "id": "exec-aed72e58-7689-4c13-8601-ef6a9a7db55d",
+    "source": "/workspace/generated_images/exec-aed72e58-7689-4c13-8601-ef6a9a7db55d.png",
+    "sha256": "1546efe8362d84eae4976e786ada873db64a5f726832149ee8c2814554b7eb24",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:32:51.435085+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Visual pass: Matched camera and anatomy, ink wrapping ankle with open curls, no print."
+}

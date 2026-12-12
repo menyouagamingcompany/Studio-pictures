@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1663",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1663.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a526828473dd1f25ba82879e83e593461a3ad9e1e4f09c5602d2de598af9de99",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-73426936-9baf-48a1-951d-ebbee94573a6",
+  "source_generation_receipt": {
+    "id": "exec-73426936-9baf-48a1-951d-ebbee94573a6",
+    "source": "/workspace/generated_images/exec-73426936-9baf-48a1-951d-ebbee94573a6.png",
+    "sha256": "6628c97dbbf1260a53c43e4c4d7dbc50c3fe797fd63c3c26ba4f5bae098dd0da",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:31:01.204556+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 27,
+  "verification": "Visual pass: Weak knees buckle at wall footing, no ink before cue, no print or injury."
+}

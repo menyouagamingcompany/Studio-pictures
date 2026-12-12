@@ -1643,3 +1643,9 @@ DONE RP2-1619 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 DONE RP2-1620 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 70
 
 DONE RP2-1621 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 71
+DONE RP2-1662 | Scope Q | 2026-12-12T01:31:00.801502+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Long north-wall path distant from gate, no sentry, no print or injury.
+DONE RP2-1663 | Scope Q | 2026-12-12T01:31:01.204556+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Weak knees buckle at wall footing, no ink before cue, no print or injury.
+DONE RP2-1664 | Scope Q | 2026-12-12T01:31:01.688205+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Ink closes around bare right ankle, locked low camera with wall left and pebble by toes, no print or injury.
+DONE RP2-1664_k1 | Scope Q | 2026-12-12T01:32:51.043403+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Matched camera and anatomy, ink seeping beside bare heel, no print.
+DONE RP2-1664_k2 | Scope Q | 2026-12-12T01:32:51.435085+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Matched camera and anatomy, ink wrapping ankle with open curls, no print.
+DONE RP2-1664_k3 | Scope Q | 2026-12-12T01:32:51.919707+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Matched camera and anatomy, ink presses as tight flat band with no wound, no print.

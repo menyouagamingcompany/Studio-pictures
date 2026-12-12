@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1664",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-1664_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "44442edcce27ed0f09ecfa7c4b5a820a8c923d9a3a20714355db4119d8b60125",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-49b949aa-8db3-4d0a-950b-2f54fc9da13b",
+  "source_generation_receipt": {
+    "id": "exec-49b949aa-8db3-4d0a-950b-2f54fc9da13b",
+    "source": "/workspace/generated_images/exec-49b949aa-8db3-4d0a-950b-2f54fc9da13b.png",
+    "sha256": "1dcc2bea4f938d1a82340891ab33ca5a7a50deb226e8a1dee152a63ba09fc47b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:32:51.919707+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 31,
+  "verification": "Visual pass: Matched camera and anatomy, ink presses as tight flat band with no wound, no print."
+}

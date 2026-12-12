@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1664",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1664_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "53879519b9661db3c7ca51e914c7d269f7213d1b204db24e9de85282d0554000",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d1ebe628-4621-4da2-bc17-35b3108e2a8d",
+  "source_generation_receipt": {
+    "id": "exec-d1ebe628-4621-4da2-bc17-35b3108e2a8d",
+    "source": "/workspace/generated_images/exec-d1ebe628-4621-4da2-bc17-35b3108e2a8d.png",
+    "sha256": "daa66731f50e62eaf35559bd9192ce1cc330c1cca7a73b911f558bd368b3ad55",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:32:51.043403+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Visual pass: Matched camera and anatomy, ink seeping beside bare heel, no print."
+}

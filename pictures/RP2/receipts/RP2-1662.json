@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1662",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1662.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a0cf15bc594cb098f8d1fd414ca7c87a773153454c1078fb68d3833b93154a9a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0176298e-a0c1-4064-8c4f-b2872481b8ce",
+  "source_generation_receipt": {
+    "id": "exec-0176298e-a0c1-4064-8c4f-b2872481b8ce",
+    "source": "/workspace/generated_images/exec-0176298e-a0c1-4064-8c4f-b2872481b8ce.png",
+    "sha256": "14185a8364ea49ae176f7988d335f18d10a2b9dc46f54e52938e96553df97c85",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:31:00.801502+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Visual pass: Long north-wall path distant from gate, no sentry, no print or injury."
+}
