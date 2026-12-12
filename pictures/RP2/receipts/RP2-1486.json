@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1486",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1486.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b36c58f7040729d26e7e1155d14695b5282c2c9fc3b47ab7587efad0793652fb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f8b0ce47-a720-4e2c-87eb-19dc6c6cc5f9",
+  "source_generation_receipt": {
+    "id": "exec-f8b0ce47-a720-4e2c-87eb-19dc6c6cc5f9",
+    "source": "/workspace/generated_images/exec-f8b0ce47-a720-4e2c-87eb-19dc6c6cc5f9.png",
+    "sha256": "a9dae47d73e5cc03ae185599ea25f1f48568b511f8dad1658a2e840e3515294e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:37:10.090531+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Subjective POV only: approaching grey masked figure seems motion-smeared and nearly still; honey is metaphor, no literal honey or frozen time field."
+}

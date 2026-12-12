@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1488",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1488.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4d829ac45e59048402f171db6242fde120841e7c5590ca53bbf095f1a5a400b7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-63e70a1a-503b-4e1a-953c-f737c68e1be7",
+  "source_generation_receipt": {
+    "id": "exec-63e70a1a-503b-4e1a-953c-f737c68e1be7",
+    "source": "/workspace/generated_images/exec-63e70a1a-503b-4e1a-953c-f737c68e1be7.png",
+    "sha256": "1ddd78e4d4e882c26a8eccfe7c607baa87716e048677ba1c6f4e099ab6990a4b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:39:39.349255+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; ONE agent only, subjective three-quarter silhouette of grey hooded man drawn entirely in very fine blue branching chakra thread on BLACK background. No other people, no woman, no house or window. Full figure at oblique angle, close enough to see intricate web."
+}

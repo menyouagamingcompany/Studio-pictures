@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1487",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1487.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cbf897e7d370f34c6c55c6d6857b3f61b15c220ec5167d572985586773de6d45",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5afd73a3-bfc6-4216-8722-2d601cc2c558",
+  "source_generation_receipt": {
+    "id": "exec-5afd73a3-bfc6-4216-8722-2d601cc2c558",
+    "source": "/workspace/generated_images/exec-5afd73a3-bfc6-4216-8722-2d601cc2c558.png",
+    "sha256": "aa0a4f3580bee0f68e04550a941be791069f087eaa08c410c26fc15daa34b8f7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:38:22.895909+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Single subjective POV of ONLY ONE approaching Root agent beginning to resolve into fine blue internal chakra threads. Deep black background, faint stone paving below, no giant eye framing, no other people, no window. He remains human, not a monster."
+}
