@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1675",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1675.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ca5b2ea67374d9b89b7a7f66f3f93e2072dae026878ce884e80495d37ff253fb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8a0feaa8-bfbd-4584-9404-0b23041dfe57",
+  "source_generation_receipt": {
+    "id": "exec-8a0feaa8-bfbd-4584-9404-0b23041dfe57",
+    "source": "/workspace/generated_images/exec-8a0feaa8-bfbd-4584-9404-0b23041dfe57.png",
+    "sha256": "0234e3f7316b89738fc6464ebab944cba7c2baf98342c2a45548e5d15fd4f6b1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:50:38.344719+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 52,
+  "verification": "Visual pass: one falling boy above long grass, outer wall behind, roof tips above cap only, no print."
+}

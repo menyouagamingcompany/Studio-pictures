@@ -1698,3 +1698,9 @@ DONE RP2-1672_k2 | Scope Q | 2026-12-12T01:41:40.568424+00:00 | verified JPEG 19
 DONE RP2-1673 | Scope Q | 2026-12-12T01:45:36.447080+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy looks up only toward wall cap, no print.
 DONE RP2-1674 | Scope Q | 2026-12-12T01:45:36.981600+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy straddles cap, field near side and village far side, fixed wide crossing geography, no print.
 Scope O: through RP2-1545; 91/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 110. Next RP2-1546.jpg.
+DONE RP2-1674_k1 | Scope Q | 2026-12-12T01:48:30.350709+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Climb from far village side, head and hands at same foreground cap section, no print.
+DONE RP2-1674_k2 | Scope Q | 2026-12-12T01:48:30.826925+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Top stage straddles wall with same costume and background, no print.
+DONE RP2-1674_k3 | Scope Q | 2026-12-12T01:48:31.295671+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Falls toward field, coherent single body and persistent background, no print.
+DONE RP2-1675 | Scope Q | 2026-12-12T01:50:38.344719+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: one falling boy above long grass, outer wall behind, roof tips above cap only, no print.
+DONE RP2-1675_k1 | Scope Q | 2026-12-12T01:52:02.646651+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Falling lower toward grass with matching scale and environment, no print or new injury.
+DONE RP2-1675_k2 | Scope Q | 2026-12-12T01:52:03.252790+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Landed on side/back with slack limbs, same wall grass and rock, no print or new injury.

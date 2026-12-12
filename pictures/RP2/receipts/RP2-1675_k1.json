@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1675",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1675_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8fd9626d32be958c1bbf372511d68beed07892c88b265c2afdd50f2633980396",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d4e3573e-e5ea-4356-bf5b-6d3304a360f5",
+  "source_generation_receipt": {
+    "id": "exec-d4e3573e-e5ea-4356-bf5b-6d3304a360f5",
+    "source": "/workspace/generated_images/exec-d4e3573e-e5ea-4356-bf5b-6d3304a360f5.png",
+    "sha256": "0c3fea2ae3d8113913ff48a15e33d130d61613f2b5ae6542a8bb8ff1756b4772",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:52:02.646651+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Visual pass: Falling lower toward grass with matching scale and environment, no print or new injury."
+}

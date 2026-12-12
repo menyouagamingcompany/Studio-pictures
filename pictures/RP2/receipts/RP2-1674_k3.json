@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1674",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-1674_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "be5357d4baf5b11b6f2a65e84e392885d0a7f7a022ad68d9ff01e77563ae01b8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0b367794-fd91-4a47-8c56-37453434d3cd",
+  "source_generation_receipt": {
+    "id": "exec-0b367794-fd91-4a47-8c56-37453434d3cd",
+    "source": "/workspace/generated_images/exec-0b367794-fd91-4a47-8c56-37453434d3cd.png",
+    "sha256": "81a8dd2c91f043e4d6f16054a86b686663a5e2bf9b17edffc6bea6ac23dae187",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:48:31.295671+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 50,
+  "verification": "Visual pass: Falls toward field, coherent single body and persistent background, no print."
+}

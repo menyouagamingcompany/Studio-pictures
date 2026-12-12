@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1675",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1675_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0bb2c958c8ff715eab50bdca716253593e1364a190f4b7c04eacbde40868788b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-57f91f06-d71a-4bcc-a2e1-1c456389178d",
+  "source_generation_receipt": {
+    "id": "exec-57f91f06-d71a-4bcc-a2e1-1c456389178d",
+    "source": "/workspace/generated_images/exec-57f91f06-d71a-4bcc-a2e1-1c456389178d.png",
+    "sha256": "73a97ed1f8dda43cde83e7d57f534ccb19b25e8c718da6c321a7fb128b1c77c9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:52:03.252790+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 54,
+  "verification": "Visual pass: Landed on side/back with slack limbs, same wall grass and rock, no print or new injury."
+}

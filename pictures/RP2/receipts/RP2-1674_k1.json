@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1674",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1674_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6d66d3140a1ec1dd4eb77a5e43d6005752fae3aa2c3adb3460bceae6181dff92",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ea453ba0-1827-4485-a0fb-7c980ddd28ce",
+  "source_generation_receipt": {
+    "id": "exec-ea453ba0-1827-4485-a0fb-7c980ddd28ce",
+    "source": "/workspace/generated_images/exec-ea453ba0-1827-4485-a0fb-7c980ddd28ce.png",
+    "sha256": "355dd8028a830b6eb040100368e2a777f859651c146d23788a7ce4f6746c3e7c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:48:30.350709+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 48,
+  "verification": "Visual pass: Climb from far village side, head and hands at same foreground cap section, no print."
+}

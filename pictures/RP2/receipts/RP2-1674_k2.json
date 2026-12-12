@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1674",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1674_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7705f5972eb6c3a98baff7c76860461d2cdddd79d8fde47ffd3abb2d05b043c5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8fd4f2d3-bec2-4fe3-a9ff-9865174c6a2e",
+  "source_generation_receipt": {
+    "id": "exec-8fd4f2d3-bec2-4fe3-a9ff-9865174c6a2e",
+    "source": "/workspace/generated_images/exec-8fd4f2d3-bec2-4fe3-a9ff-9865174c6a2e.png",
+    "sha256": "c58e3916f4873e0feec49d32d01a00d0a29fb43d14ac7ea549317f76d6a7fc27",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:48:30.826925+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 49,
+  "verification": "Visual pass: Top stage straddles wall with same costume and background, no print."
+}
