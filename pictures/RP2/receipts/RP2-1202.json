@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1202",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1202.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "218445d8211911d38c3fa3efa55372b5008f6fec4f8a54cf4146728ffb1e030e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8e96cada-4426-44d3-ad00-1566d75e641d",
+  "source_generation_receipt": {
+    "id": "exec-8e96cada-4426-44d3-ad00-1566d75e641d",
+    "source": "/workspace/generated_images/exec-8e96cada-4426-44d3-ad00-1566d75e641d.png",
+    "sha256": "2f0152d09cc0d34b23f3674b10aeac359cfdcc0f6bc47057b891487aafdb1e12",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:20:29.585532+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 101,
+  "verification": "Visual pass: Kiyo dry strong-tea knees remark unsmiling final face shawl retained at step, no print."
+}

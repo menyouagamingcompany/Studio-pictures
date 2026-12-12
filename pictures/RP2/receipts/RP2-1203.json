@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1203",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1203.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "124571f49c4921e2b55e44f4cc58058cc188fa4734d42241c46212c07957d3fe",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1958bf9c-4f3e-4299-bd64-4fead026573d",
+  "source_generation_receipt": {
+    "id": "exec-1958bf9c-4f3e-4299-bd64-4fead026573d",
+    "source": "/workspace/generated_images/exec-1958bf9c-4f3e-4299-bd64-4fead026573d.png",
+    "sha256": "3da72acde744b51aa1d7d4ee086f5452813c84b6399059092c19a31e3479b1fc",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:20:30.002810+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 102,
+  "verification": "Visual pass: Sachi quiet blunt reply same step white apron green top over-shawl reverse, no print."
+}

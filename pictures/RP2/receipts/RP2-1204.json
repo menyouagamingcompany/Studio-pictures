@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1204",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1204.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "adce20f534021c9623edb5d4c9cde03bc3b1241d3e4c173254f898aa750aa115",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a316adf1-4b57-48c3-af00-a5131f6ff5b3",
+  "source_generation_receipt": {
+    "id": "exec-a316adf1-4b57-48c3-af00-a5131f6ff5b3",
+    "source": "/workspace/generated_images/exec-a316adf1-4b57-48c3-af00-a5131f6ff5b3.png",
+    "sha256": "1c38095e18b01ecab65a4fe9567009bd73ebf323ce0ffce6de4001c5fecc25e2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:21:14.244312+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 103,
+  "verification": "Visual pass: Sachi gentle nerves reply distinct low close same doorstep hands apron, no print."
+}
