@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1397",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1397.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "90261782ee0c4df3787dd893401da7dc2afd7b1e4753f8a34633f883c08aa102",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e248a503-a5a4-4bd6-a66d-b6e0f9dca761",
+  "source_generation_receipt": {
+    "id": "exec-e248a503-a5a4-4bd6-a66d-b6e0f9dca761",
+    "source": "/workspace/generated_images/exec-e248a503-a5a4-4bd6-a66d-b6e0f9dca761.png",
+    "sha256": "f147cf2783f582a70e7845ed5d7b3030f6915f88c2d168e409eb37e5b4ee95d6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:10:10.529486+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 102,
+  "verification": "Visual pass: approved empty moonlit district main street shrine steps fan curtains, no bodies blood or text."
+}

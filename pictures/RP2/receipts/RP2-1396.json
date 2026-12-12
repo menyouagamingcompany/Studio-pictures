@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1396",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1396.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "047dc703b70bd635dd5379b87dc7f4fdb874d7f056e20bf5eb235b5f6cf59f25",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b38ce16e-ff92-4e8e-bae9-bc952a5cc639",
+  "source_generation_receipt": {
+    "id": "exec-b38ce16e-ff92-4e8e-bae9-bc952a5cc639",
+    "source": "/workspace/generated_images/exec-b38ce16e-ff92-4e8e-bae9-bc952a5cc639.png",
+    "sha256": "433b6ddf00977ebe6a2bb8d7d183faeba1b32a873b8471a426165e943c74a94d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:09:19.231630+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 101,
+  "verification": "Visual pass: boy lands in empty dark storehouse lane, same inner wall moonlight and pajamas, no figures or print."
+}

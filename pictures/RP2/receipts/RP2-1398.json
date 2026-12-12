@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1398",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1398.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a0b393071a70e8e728994e5062e928a6f90603397de7d13543b79ccab62445b0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-aae88786-056f-47e8-b2c1-2a4c5de63240",
+  "source_generation_receipt": {
+    "id": "exec-aae88786-056f-47e8-b2c1-2a4c5de63240",
+    "source": "/workspace/generated_images/exec-aae88786-056f-47e8-b2c1-2a4c5de63240.png",
+    "sha256": "8946dcfcf7341dfed2b6630234e6a28ac8cefb535b2cf82edd650d9b42ca80ab",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:10:57.126958+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 103,
+  "verification": "Visual pass: small boy still in heavy empty district silence, correct grey pajamas barefoot blue eye, no bodies blood or print."
+}
