@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1734",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1734.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cc1560c6557270b52616c1b9132610c9edddbfd50d54d835286758ffd0e3ca9b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3751a4b9-7b5e-400a-842d-2fa3daef491f",
+  "source_generation_receipt": {
+    "id": "exec-3751a4b9-7b5e-400a-842d-2fa3daef491f",
+    "source": "/workspace/generated_images/exec-3751a4b9-7b5e-400a-842d-2fa3daef491f.png",
+    "sha256": "a634d95e9a2eca7f9c440ee385a5055562a3d9eff587faf27b9529888fa23fa4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:49:30.885114+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 118,
+  "verification": "Visual pass: Exterior field-facing ink foreground and distant unaware boy lying in grass; night endpoint, no full ink body or print."
+}

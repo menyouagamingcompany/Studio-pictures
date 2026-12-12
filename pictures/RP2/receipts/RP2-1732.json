@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1732",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1732.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3aec7c9483339a3a60d0956ac006910738d6f529fc1230bfadbcbc5e004cda23",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1a0bbc72-b181-432d-bf18-a3d5e2bb86e0",
+  "source_generation_receipt": {
+    "id": "exec-1a0bbc72-b181-432d-bf18-a3d5e2bb86e0",
+    "source": "/workspace/generated_images/exec-1a0bbc72-b181-432d-bf18-a3d5e2bb86e0.png",
+    "sha256": "aaf92ce14987fc177af3a5b9255ed279f7d05cdb8dc07e8c663f2b7db113b37a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:49:29.985806+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 116,
+  "verification": "Visual pass: Masked man departs back left along inside wall, ink stays, no full ink body or print."
+}
