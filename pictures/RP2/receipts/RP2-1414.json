@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1414",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1414.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "07d582f7e9f29006667c2a60aa42271e47f76bee801e64b3f3bec0ab9484f8f0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7b7ab60e-865d-475f-93ae-ed107640c1c7",
+  "source_generation_receipt": {
+    "id": "exec-7b7ab60e-865d-475f-93ae-ed107640c1c7",
+    "source": "/workspace/generated_images/exec-7b7ab60e-865d-475f-93ae-ed107640c1c7.png",
+    "sha256": "ea6d96b84d2b8743f1d0ad6bd2f0a1adf1d402a60845ef51d2fd065967fc3ce5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:31:32.474828+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 3,
+  "verification": "Visual pass: four grey cloaks wooden oval masks in half circle, reverse gate geometry, open case; no injury or print."
+}

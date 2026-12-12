@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1413",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1413.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "748f41ec62cfcebd5b217d16dff2723cb7d31ed70d4937ebf58c0407d47e46ac",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0329e535-02b1-4826-b04a-b9f862fb3090",
+  "source_generation_receipt": {
+    "id": "exec-0329e535-02b1-4826-b04a-b9f862fb3090",
+    "source": "/workspace/generated_images/exec-0329e535-02b1-4826-b04a-b9f862fb3090.png",
+    "sha256": "aa5a97b92d89f389f74deb223902713690086172f42d72bb34494696a0a172ef",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:30:44.916099+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 2,
+  "verification": "Visual pass: warm lamp on step behind upright Kiyo; black kimono, folded hands, unprinted closed-eye pictogram, no injury."
+}
