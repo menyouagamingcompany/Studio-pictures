@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1431",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1431.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "90110c64610effc2c098368ccff666d9137b9d01c4971fe6a264da3a02ab97eb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3f9b7526-4bfa-49a7-a886-6c25f787f58f",
+  "source_generation_receipt": {
+    "id": "exec-3f9b7526-4bfa-49a7-a886-6c25f787f58f",
+    "source": "/workspace/generated_images/exec-3f9b7526-4bfa-49a7-a886-6c25f787f58f.png",
+    "sha256": "34b93ee1833bd61d357cdfccaad9adee467a2348984fa77d8de95ba2a52f4ee7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:44:27.267669+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Visual pass: Kiyo own spotted fingertips touch closed ink-marked lids in earlier memory, correct hands, no injury or print."
+}

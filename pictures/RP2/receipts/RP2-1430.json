@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1430",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1430.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "030f94f7ed017787c9e38cb99098bcce730d184dfd1aaa78370abb875cf430b2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-64a1afbc-05b8-47da-be57-4bdbe9d9b24a",
+  "source_generation_receipt": {
+    "id": "exec-64a1afbc-05b8-47da-be57-4bdbe9d9b24a",
+    "source": "/workspace/generated_images/exec-64a1afbc-05b8-47da-be57-4bdbe9d9b24a.png",
+    "sha256": "34484fd36cb35f4c6c45a2452b71c1542004391ecb936f84954a85226e3f15d7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:43:44.303719+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Visual pass: softly edged earlier listening memory, Kiyo alone no seal yet, empty road no massacre or print."
+}
