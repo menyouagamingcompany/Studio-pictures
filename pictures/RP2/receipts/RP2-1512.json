@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1512",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1512.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "15505e1e6e78940b1cbf558159e4830516642604cff5de69d3b0502aa49b41a1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-be2b5ff2-31c5-4be6-9fe0-25bc249e0e40",
+  "source_generation_receipt": {
+    "id": "exec-be2b5ff2-31c5-4be6-9fe0-25bc249e0e40",
+    "source": "/workspace/generated_images/exec-be2b5ff2-31c5-4be6-9fe0-25bc249e0e40.png",
+    "sha256": "ec5376a1b2a1a9a579bf064ae654e55963118fc591d98e1b3c996ede3e9b689e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:07:07.772652+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 51,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. EXTREME CLOSE INSERT of ONLY a standing adult Root agent gloved hand reaching to dark belt pouch beneath grey cloak, from chest to upper thighs, EAST wall blurred behind. Head/legs/other figures/case/house OUTSIDE framing. He is the retreating case-side agent, NOT kneeling. No object drawn yet, no flare thrown."
+}

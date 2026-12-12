@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1511",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1511.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "47de818e6b5cd2137346891d96bcbf5ab072f1bd3ed289ec3805247b2d557d2c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e3c5e815-66ee-40b3-8180-b2747f0ce346",
+  "source_generation_receipt": {
+    "id": "exec-e3c5e815-66ee-40b3-8180-b2747f0ce346",
+    "source": "/workspace/generated_images/exec-e3c5e815-66ee-40b3-8180-b2747f0ce346.png",
+    "sha256": "dac7cc58ca285353b749aee22241e5ab2db698b9aacc854a2c6d44f478c22247",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:05:38.699620+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 49,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. ONLY ONE adult Root agent, tight three-quarter side shot from waist to boots taking a BACKWARD step, heel retreating toward EAST stone wall. East wall fills entire background. Camera aimed EAST, house/porch/pine/other figures/case completely OUTSIDE framing. Grey cloak, black trousers, boots, no wounds or effects."
+}

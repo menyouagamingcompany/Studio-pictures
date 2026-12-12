@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1510",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1510.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4a383ec4235019e1d8e357d0d774e5c0b5ee1ad9b3da9f928756ddf2c0f09b0a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0d8a32e3-fd86-4db9-aae8-7243333d6ed8",
+  "source_generation_receipt": {
+    "id": "exec-0d8a32e3-fd86-4db9-aae8-7243333d6ed8",
+    "source": "/workspace/generated_images/exec-0d8a32e3-fd86-4db9-aae8-7243333d6ed8.png",
+    "sha256": "880f7744a85ef4a66cac26b355531ff5566a593c5b2723c8915409f2dc879e83",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:04:09.691285+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. TIGHT MEDIUM shot of ONLY west/left masked adult Root agent forming hand seals, plain wooden mask and raised gloved hands dominate frame. Pine trunk out of focus at far left, warm lamp spill. All other figures, child, case and Kiyo OUTSIDE framing. No chakra effect yet."
+}
