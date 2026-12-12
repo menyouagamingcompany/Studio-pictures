@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1572",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1572.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d37160fff130cd66b9d5d04ee9a68af0e75f6db6d5c4d229625777ae6038bf6d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e74bab23-8e26-4b7f-8c69-ef645e34b734",
+  "source_generation_receipt": {
+    "id": "exec-e74bab23-8e26-4b7f-8c69-ef645e34b734",
+    "source": "/workspace/generated_images/exec-e74bab23-8e26-4b7f-8c69-ef645e34b734.png",
+    "sha256": "6c20006681d7444f2807659f72edd9c093bbdaec0fa9cb28fe6b3851c8329c7d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:50:30.190646+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 16,
+  "verification": "Visual pass: single-thread search in Itachi torso as subjective perception, no attack or print."
+}

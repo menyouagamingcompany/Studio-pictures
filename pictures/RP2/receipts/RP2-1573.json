@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1573",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1573.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "27de64927a2e952622ce801d6c8ce89b3b4a2267c45b283d8293cb2129759717",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f37c26f2-2c3f-4a21-9a4c-82795e11f9be",
+  "source_generation_receipt": {
+    "id": "exec-f37c26f2-2c3f-4a21-9a4c-82795e11f9be",
+    "source": "/workspace/generated_images/exec-f37c26f2-2c3f-4a21-9a4c-82795e11f9be.png",
+    "sha256": "aa7b54d5d50b3e52efef9e940def547d0eace4e702f0a6d9fac9c050386564b0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:51:02.292252+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 17,
+  "verification": "Visual pass: dense subjective thread field over Itachi, no literal waterfall or attack, no print."
+}

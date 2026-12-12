@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1571",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1571.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a49785fead442182b4c0c76488073e3a3bb62d0c27755542a6f4ba2c4b781751",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cc5c9c7a-fa5b-42d7-abeb-17703a611191",
+  "source_generation_receipt": {
+    "id": "exec-cc5c9c7a-fa5b-42d7-abeb-17703a611191",
+    "source": "/workspace/generated_images/exec-cc5c9c7a-fa5b-42d7-abeb-17703a611191.png",
+    "sha256": "b3f3e752eae18ecaa60bdc9ffedce3c9e0d10f6b9f4ae71a1dbcff2b45a2168a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:50:00.867990+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Visual pass: low subjective thread search; print-free. Editorial: gate/house alignment compressed in this POV; preserved without reroll per steering."
+}
