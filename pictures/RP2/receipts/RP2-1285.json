@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1285",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1285.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "129a5de112c1c8e7646cbf51a0f3bc1f987370a5b572d2915ea097f4974bdfc1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-726f3d8f-4a25-4953-9909-8298db1cd1dc",
+  "source_generation_receipt": {
+    "id": "exec-726f3d8f-4a25-4953-9909-8298db1cd1dc",
+    "source": "/workspace/generated_images/exec-726f3d8f-4a25-4953-9909-8298db1cd1dc.png",
+    "sha256": "93469f3d36b37aaa1d12888a8cb6a4570f2d2975a86d0d04ac0f296d68efc00a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:00:28.253598+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 88,
+  "verification": "Visual pass: soft green medical warmth beneath palm into covered chest, no symbols beams, awake pale-blue boy Kiyo anatomy and room stable. Motion anchor."
+}

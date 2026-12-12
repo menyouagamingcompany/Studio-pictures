@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1285",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1285_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4bef3134926a6950fe8d6a33b374ee482939b5a53b36f495d078f38579f0604a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1c547967-e73c-4997-a8d9-bb42967d10f1",
+  "source_generation_receipt": {
+    "id": "exec-1c547967-e73c-4997-a8d9-bb42967d10f1",
+    "source": "/workspace/generated_images/exec-1c547967-e73c-4997-a8d9-bb42967d10f1.png",
+    "sha256": "69a0529644c80803e4407db8616791eb10b123fe2c7e5b0942b0f4bee13df80b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:01:06.310686+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 89,
+  "verification": "Visual pass: localized faint green glow starts under palm, bodies camera costumes scale background locked to base no print."
+}

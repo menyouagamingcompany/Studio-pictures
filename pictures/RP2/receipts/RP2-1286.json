@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1286",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1286.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ffc740f4ab04e9884e86606881a8026964b8c9548d8b04951822c52745567392",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e864c447-e733-450c-a601-f3785bb3286d",
+  "source_generation_receipt": {
+    "id": "exec-e864c447-e733-450c-a601-f3785bb3286d",
+    "source": "/workspace/generated_images/exec-e864c447-e733-450c-a601-f3785bb3286d.png",
+    "sha256": "c37de397ded0ca9ba0204623d882267d8a3c22d0802a57bd2bc8b4d02d77158c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:02:38.810433+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 91,
+  "verification": "Visual pass: external green medical warmth on covered chest right palm, awake pale-blue eyes, one blank pale-blue gold Sage window no marks print."
+}

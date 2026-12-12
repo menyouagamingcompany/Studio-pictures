@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1287",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1287.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "29eb951de4cffe1e0958c44e9606b3e97a2bf6262d684e315196d33046c5ead8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b9cceca5-e91d-4d75-8f56-a5f325c10da4",
+  "source_generation_receipt": {
+    "id": "exec-b9cceca5-e91d-4d75-8f56-a5f325c10da4",
+    "source": "/workspace/generated_images/exec-b9cceca5-e91d-4d75-8f56-a5f325c10da4.png",
+    "sha256": "9c56ebf9d565f6f6aa6be6bddf5e4d7300ca1355c74cf5b0f254d70d40fe8d1d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:03:35.303198+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 92,
+  "verification": "Visual pass: boy understanding silent close profile pale-blue eye faint green chest reflection, no print."
+}
