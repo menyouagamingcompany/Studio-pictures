@@ -1,0 +1,30 @@
+{
+  "row": "RP2-1695",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1695.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "691d3c3bad343dbde5bdf7fee857e7b29e241e3f439b4d8b498b5975f127aacd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-45c3e79b-182e-4433-8a24-a449cf9da61a",
+  "source_generation_receipt": {
+    "id": "exec-45c3e79b-182e-4433-8a24-a449cf9da61a",
+    "source": "/workspace/generated_images/exec-45c3e79b-182e-4433-8a24-a449cf9da61a.png",
+    "sha256": "7b66f078b93200be053599b5a209276931978dd7e489a5fb38b1a6e37320ad3d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:50:57.933673+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 119,
+  "verification": "Visual pass: authorized alternate framing, original quiet star-field and ground-level grass with blank space for editable Sage readout; no people, injury, action, text or baked readout.",
+  "framing": "user-authorized alternate: quiet ground-level star-field with foreground grass and room for editable Sage readout; no people, injury, action or text",
+  "authorization": "Parent delegation 2026-12-12: finish Q through 1734 first, then use original star-field alternate for 1695. Do not retry rejected request.",
+  "prior_request_declined": "8403496d-110d-4f1c-9c28-ebc0b20bafd4; no output; original composition not retried"
+}
