@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1618",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1618.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "365bef83ef7055a942d09e776f764e1ece00c1a93d01ada5a4c182fc01356906",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-00971629-3a73-4b68-ac33-2f96f65d3258",
+  "source_generation_receipt": {
+    "id": "exec-00971629-3a73-4b68-ac33-2f96f65d3258",
+    "source": "/workspace/generated_images/exec-00971629-3a73-4b68-ac33-2f96f65d3258.png",
+    "sha256": "e071b80d0120330edb6571ec3e06c1e6e489a9380d71cc7d4cde375cb9523511",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:28:38.468163+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 68,
+  "verification": "Visual pass: current boy both eyes closed hand contact persists, hidden pendant no print. Editorial: Kiyo foreground hand/arm enlarged by perspective relative to prior insert."
+}

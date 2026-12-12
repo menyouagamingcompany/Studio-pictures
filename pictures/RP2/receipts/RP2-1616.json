@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1616",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1616.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "76122c875c1b67cf5084f1306faba7468744a872f817d229d5ba3c6fba611b84",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f1a72a91-f07e-45ad-afbe-0db76bf44625",
+  "source_generation_receipt": {
+    "id": "exec-f1a72a91-f07e-45ad-afbe-0db76bf44625",
+    "source": "/workspace/generated_images/exec-f1a72a91-f07e-45ad-afbe-0db76bf44625.png",
+    "sha256": "a2dfdf337482a55ec9ad453c60d76da5d5016bc006b71034ead139a4bae1c4af",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:27:07.311947+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 66,
+  "verification": "Visual pass: warm remembered arrival counting at screen, one candle/cat, blank jar labels no print."
+}

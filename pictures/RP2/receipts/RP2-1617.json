@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1617",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1617.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "334e6da707af7debfcf9a0e8161bc6c46a0cb3072d4a3e3265d102bbb92901e1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-72583800-541c-43c6-9167-af0cf07e4497",
+  "source_generation_receipt": {
+    "id": "exec-72583800-541c-43c6-9167-af0cf07e4497",
+    "source": "/workspace/generated_images/exec-72583800-541c-43c6-9167-af0cf07e4497.png",
+    "sha256": "ba944bd053d1d2cf32ebd216bcd29541818cd2da79651dd19e075457e8619762",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:27:58.306037+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 67,
+  "verification": "Visual pass: warm remembered departure threshold, day Kiyo one candle/cat blank labels hidden pendant, no print."
+}

@@ -1627,3 +1627,9 @@ DONE RP2-1615 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 DONE RP2-1656 | Scope Q | 2026-12-12T01:26:20.453618+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Blank short ledger page in misty internal thought vignette beside boy, no print or street blood.
 DONE RP2-1657 | Scope Q | 2026-12-12T01:26:20.939432+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Tense fist against dusty sleep shirt, debt internal, no print or street blood.
 DONE RP2-1658 | Scope Q | 2026-12-12T01:26:21.404153+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Left pale-blue-eye profile running, burdened expression, no print or street blood.
+
+DONE RP2-1616 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 66
+
+DONE RP2-1617 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 67
+
+DONE RP2-1618 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 68
