@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1184",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1184.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e819b2f15d46ed9f28d0dfc927debcd3289de310f47b60db01bba586c715ee64",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f52bddb0-e08e-46ee-b980-713f683490c2",
+  "source_generation_receipt": {
+    "id": "exec-f52bddb0-e08e-46ee-b980-713f683490c2",
+    "source": "/workspace/generated_images/exec-f52bddb0-e08e-46ee-b980-713f683490c2.png",
+    "sha256": "8a461e9e9ad3db4c9ffed2e09f994eeb6c660939f1f67d3aaab6bd621ab6d4e6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:59:49.154747+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 79,
+  "verification": "Visual pass: approved lit road corner Daisuke jacket no apron and Kenji green vest, attention to each other no passers yet, no print."
+}

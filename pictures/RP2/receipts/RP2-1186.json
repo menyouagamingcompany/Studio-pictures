@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1186",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1186.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d2b0b5be08d68a671e2e6725f2d153894b7bc0f1f888c26c49f52c3cecaac118",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-83578675-9cd7-490b-9331-db891313cf97",
+  "source_generation_receipt": {
+    "id": "exec-83578675-9cd7-490b-9331-db891313cf97",
+    "source": "/workspace/generated_images/exec-83578675-9cd7-490b-9331-db891313cf97.png",
+    "sha256": "99291f9238b51c276bb6ef34f1bc314f716c6708ef5dff29675f496bcbb9a4ef",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:00:44.811482+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 81,
+  "verification": "Visual pass: broad door-frame hand gesture left thumb index middle only right normal, jacket no apron, Kenji attention fixed, no print."
+}

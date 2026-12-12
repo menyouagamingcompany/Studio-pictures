@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1185",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1185.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4c3229929d2874c3e8aea5f38c72266468e3c64664cf01c2cb9aee81fcdb71fb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7d0a5647-538e-4ce7-a466-95d3a23995a3",
+  "source_generation_receipt": {
+    "id": "exec-7d0a5647-538e-4ce7-a466-95d3a23995a3",
+    "source": "/workspace/generated_images/exec-7d0a5647-538e-4ce7-a466-95d3a23995a3.png",
+    "sha256": "e41739beb2269cca7d4819b792d8cc5472a4bc894df9046adf365a532da488d5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-11T23:59:49.725274+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 80,
+  "verification": "Visual pass: Daisuke leans at lamp with Kenji, jacket grey shirt no apron straps, left pocketed no print."
+}

@@ -1277,3 +1277,9 @@ DONE RP2-1385 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP
 DONE RP2-1386 | scope M | verified JPEG q90 1920x1080, exact receipt receipts/RP2-1386.json | included ImageGen generation 88
 
 Scope L: 1282-1284-with-exact-1283-cels; files decode 1920x1080 JPEG q90, visually checked, exact SHA/provenance receipts. Included ImageGen count 87. Next RP2-1285.jpg.
+
+DONE RP2-1184 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 79
+
+DONE RP2-1185 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 80
+
+DONE RP2-1186 | scope K | exact-stem receipt verified | JPEG q90 1920x1080 | included ImageGen generation 81
