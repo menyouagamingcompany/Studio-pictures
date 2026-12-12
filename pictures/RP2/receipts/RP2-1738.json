@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1738",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1738.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "215ccca433c01b819167c072d8da214fad523d974b0b5dad890b593188c42076",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-707be061-4846-42b4-b709-0bf90604cdcd",
+  "source_generation_receipt": {
+    "id": "exec-707be061-4846-42b4-b709-0bf90604cdcd",
+    "source": "pictures/RP2/originals/R/exec-707be061-4846-42b4-b709-0bf90604cdcd.png",
+    "sha256": "3ea452c2c49ec5f90b594beeaae43ae006d3651583e647557f122a9bab29b5bf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:50:59.719662+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 4,
+  "verification": "Visual review: walking exhausted, no print; continuity variance: pendant exposed and near-eye orientation needs review."
+}

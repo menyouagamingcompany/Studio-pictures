@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1737",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1737.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e1f65f83db423a3bd3133fd03e4b65893f11321d57968c099bf7f59f284b389d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0bb4daf4-0e78-4d77-9dc3-bcaa6fe54bd4",
+  "source_generation_receipt": {
+    "id": "exec-0bb4daf4-0e78-4d77-9dc3-bcaa6fe54bd4",
+    "source": "pictures/RP2/originals/R/exec-0bb4daf4-0e78-4d77-9dc3-bcaa6fe54bd4.png",
+    "sha256": "124cb38ecf8c403bffda8bd64a5d4ceb5834a822ae7a156e7340759f7e0a9abf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:50:49.735819+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 3,
+  "verification": "Visual pass: very wide remote field path and forest, no road or print."
+}
