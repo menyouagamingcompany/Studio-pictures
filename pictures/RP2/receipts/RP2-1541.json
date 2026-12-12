@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1541",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1541.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "09dfad1f8cfe19d99e58832eada7e38f5037f9442384218e0f3173eccdab5870",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6be4d00d-5833-4705-a76d-8312a288d9db",
+  "source_generation_receipt": {
+    "id": "exec-6be4d00d-5833-4705-a76d-8312a288d9db",
+    "source": "/workspace/generated_images/exec-6be4d00d-5833-4705-a76d-8312a288d9db.png",
+    "sha256": "5d0407378c3d8df51b0d67fc6d4933e8aa35daaa3b5f24adcbc134a3b28398ed",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:43:36.542997+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 104,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Over small boy shoulder from ground level: his white hair/grey sleeve low foreground; FOUR distant masked adult threats held separate in yard, blurred enough to communicate failure to track. One at west with blade low, one near gate with slack arm/kunai, one rising on good leg, one east holding unlit flare. North house/lamp/pine axis intact, Kiyo folded at north step, case open on south-central stones. No contact or rescue."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1542",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1542.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fbe7d977de1b8cf235829272323635944a85f3481a39389acf3103a4a607af29",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2d185ef0-76c2-49d8-907c-9b463a55f378",
+  "source_generation_receipt": {
+    "id": "exec-2d185ef0-76c2-49d8-907c-9b463a55f378",
+    "source": "/workspace/generated_images/exec-2d185ef0-76c2-49d8-907c-9b463a55f378.png",
+    "sha256": "ade32243ac2a3cc5a5ba55c7926d6ab2657715f0659e8e6bbe2fc8848f9c8b68",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:44:03.636926+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 105,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. TIGHT low insert of Rimuru small hand braced motionless on gravel stones, grey sleep sleeve at edge, quiet decision. No arithmetic/text/effects or other figures."
+}

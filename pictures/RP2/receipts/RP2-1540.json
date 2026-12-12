@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1540",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1540.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "21a8793ae331b96c7e373117b34377c3672ef014348845efe657e87676b06cbb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2dbc89c5-0b8a-48e1-ad71-1d83a79ba2ac",
+  "source_generation_receipt": {
+    "id": "exec-2dbc89c5-0b8a-48e1-ad71-1d83a79ba2ac",
+    "source": "/workspace/generated_images/exec-2dbc89c5-0b8a-48e1-ad71-1d83a79ba2ac.png",
+    "sha256": "e0130814c221a7b68d674d454f8200a108cac2a62231123c74ee1acf8aa3d69a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:42:46.767174+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 103,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Tight Rimuru face LOW on stones, searching with strained RIGHT eye, one faint blue line visible only as subjective reflection in red iris. Left pale blue, white hair, thin cheek/nose traces, grey collar. Only diffuse paving backdrop. No new cut, no visible physical thread, no other figures."
+}
