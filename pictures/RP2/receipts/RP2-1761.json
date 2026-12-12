@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1761",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1761.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a6f1b54fe68bd57b1dcc88da308c2b24d9ea5b7733d26014ab6fb94e25096d89",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7d4c51b1-b711-46ad-86bc-aa807c64ac9c",
+  "source_generation_receipt": {
+    "id": "exec-7d4c51b1-b711-46ad-86bc-aa807c64ac9c",
+    "source": "pictures/RP2/originals/R/exec-7d4c51b1-b711-46ad-86bc-aa807c64ac9c.png",
+    "sha256": "0afbb8763758b03f0258cbbb25d7f28210a1ebb8a0d8b809aaee55397eb11107",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:21:15.596103+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 41,
+  "verification": "Visual pass: still red right eye, pale blue left, narrow blood trail and nose speck, pendant hidden, no print."
+}

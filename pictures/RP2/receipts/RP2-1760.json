@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1760",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1760.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "aa3ff8581997137ca9cc022ca807a3134a6b1700b86b2aec2ea3e1979062e773",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d2e62328-c5f7-4c33-8942-72417dd243b2",
+  "source_generation_receipt": {
+    "id": "exec-d2e62328-c5f7-4c33-8942-72417dd243b2",
+    "source": "pictures/RP2/originals/R/exec-d2e62328-c5f7-4c33-8942-72417dd243b2.png",
+    "sha256": "9e39be4b458377f2e174926c6dd5451a957298b48393a71ee64f10c979056ae9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:21:15.340170+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 40,
+  "verification": "Visual pass: side view silent Sachi, round lantern on table, ordinary dawn, no print."
+}

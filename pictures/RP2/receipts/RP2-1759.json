@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1759",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1759.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ad7e58d95c1fdf9bf4509bc3eaf8288b7d875bca353401754cab1d15ef8a787d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1e32c7cd-c7f3-4e2a-b509-2ab0682de0cb",
+  "source_generation_receipt": {
+    "id": "exec-1e32c7cd-c7f3-4e2a-b509-2ab0682de0cb",
+    "source": "pictures/RP2/originals/R/exec-1e32c7cd-c7f3-4e2a-b509-2ab0682de0cb.png",
+    "sha256": "e444f4bb4e185b1f7e1bfbf7c1e156b9545c3741894aca2346aac632ca6b442f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:21:15.086037+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Visual pass: quiet folded Sachi hands beside round lantern, no question or print."
+}

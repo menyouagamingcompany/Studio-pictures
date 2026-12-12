@@ -5,3 +5,4 @@
 {"id": "exec-dd5bb386-672b-434b-b652-c593e5e488e9", "reason": "vest omitted", "counts_toward_generation_cap": true}
 {"id": "exec-81971164-cfc3-4235-9078-451bb8d02f22", "reason": "cloth prematurely duplicated on table", "counts_toward_generation_cap": true}
 {"id": "exec-598e78e8-186a-4d8a-adf1-fd5fecb4c40d", "reason": "cloth prematurely duplicated on table", "counts_toward_generation_cap": true}
+{"id": "exec-a1e19cb3-4a71-443f-950c-4be3bdba356b", "reason": "lantern on floor corrected before acceptance", "counts_toward_generation_cap": true}
