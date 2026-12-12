@@ -1548,3 +1548,4 @@ DONE RP2-1592 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 DONE RP2-1593 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 39
 
 DONE RP2-1594 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 40
+DONE RP2-1637 | Scope Q | 2026-12-12T01:09:34.571275+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: kneeling boy holding Kiyo hand, eyelid seals, empty Sage window, no print, correct night yard.

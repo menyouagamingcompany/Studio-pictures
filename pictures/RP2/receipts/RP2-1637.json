@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1637",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1637.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ecfb96e0d6ce2abb8f3f672eb4bd4e4a764db55bddbea82c79568a6855115330",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cd5aca4f-7fa9-4d94-bf24-96eaf0ebb40c",
+  "source_generation_receipt": {
+    "id": "exec-cd5aca4f-7fa9-4d94-bf24-96eaf0ebb40c",
+    "source": "/workspace/generated_images/exec-cd5aca4f-7fa9-4d94-bf24-96eaf0ebb40c.png",
+    "sha256": "f9b0b60f5f2bdbd388b4935a4659b978469432c92fa0e4a7e5d9875ade392ac8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:09:34.571275+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Visual pass: kneeling boy holding Kiyo hand, eyelid seals, empty Sage window, no print, correct night yard."
+}
