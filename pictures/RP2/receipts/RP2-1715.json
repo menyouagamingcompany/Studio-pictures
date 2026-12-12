@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1715",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1715.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "25d25e90dc859abebb9df9fbef3e5be54b4160ab1f431979d8cedf7dc3596f85",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-444835c2-a55c-401d-bcb1-7f4d37fdda0f",
+  "source_generation_receipt": {
+    "id": "exec-444835c2-a55c-401d-bcb1-7f4d37fdda0f",
+    "source": "/workspace/generated_images/exec-444835c2-a55c-401d-bcb1-7f4d37fdda0f.png",
+    "sha256": "33ab0ca6007dfeecafd58f53059ce855d087c6ee15aaa6c017b93e7ea69d2f35",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:32:10.919381+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 97,
+  "verification": "Visual pass: Closed raised window watched from quiet garden, no print."
+}

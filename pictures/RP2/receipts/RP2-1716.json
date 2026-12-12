@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1716",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1716.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "050a13e0f1e37546d8d95e26cfafcedabdeccdf01df5e0c50ee2e679df039144",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-71c29fcc-d226-4b9e-821f-e83ab3b9a6a6",
+  "source_generation_receipt": {
+    "id": "exec-71c29fcc-d226-4b9e-821f-e83ab3b9a6a6",
+    "source": "/workspace/generated_images/exec-71c29fcc-d226-4b9e-821f-e83ab3b9a6a6.png",
+    "sha256": "591bacb3b1dcdc8f2fae7a459ae026116caab32e2521525e3ade706c642af546",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:32:11.306845+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 98,
+  "verification": "Visual pass: Subsurface ink and one gold eye waiting among roots, no above-ground duplicate patch, no print."
+}

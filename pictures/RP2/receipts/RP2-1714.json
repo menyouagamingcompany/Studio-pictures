@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1714",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1714.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "60fd241283576ec50af8e00ee764bd082b034fc55269f47eabdb12d948cd746b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0f2f31bf-39ca-4cb6-82c2-94642de29e4e",
+  "source_generation_receipt": {
+    "id": "exec-0f2f31bf-39ca-4cb6-82c2-94642de29e4e",
+    "source": "/workspace/generated_images/exec-0f2f31bf-39ca-4cb6-82c2-94642de29e4e.png",
+    "sha256": "5c6e7cfa397ee9705dd6b370e2e3189ce936801a6050ff5271de7278740522c6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:32:10.458576+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 96,
+  "verification": "Visual pass: Closed garden gate and untouched latch, no visitors, no print."
+}
