@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1710",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1710.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "89b24af88dee3b351e61301ffdb95703d14e0814784f96b4ebe665fdee37d2f0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cb12ea18-96b7-498e-b765-c87cab7aad9d",
+  "source_generation_receipt": {
+    "id": "exec-cb12ea18-96b7-498e-b765-c87cab7aad9d",
+    "source": "/workspace/generated_images/exec-cb12ea18-96b7-498e-b765-c87cab7aad9d.png",
+    "sha256": "d4909a15f6a514556488a45d727c4f9c08bc22d2405e0fbc5d42de10b5129dff",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:25:53.499839+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 91,
+  "verification": "Visual pass: Ink sinks among soil grains, eye nearly submerged, no boy, full body or print."
+}

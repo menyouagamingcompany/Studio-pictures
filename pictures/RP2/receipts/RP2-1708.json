@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1708",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1708.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d2d5ccf1ded6d91a1333a05b92c9dfce6b0946cadfe164c025aec48ff70b123d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fffe5bd8-71c7-423f-9a87-a35a91b72d08",
+  "source_generation_receipt": {
+    "id": "exec-fffe5bd8-71c7-423f-9a87-a35a91b72d08",
+    "source": "/workspace/generated_images/exec-fffe5bd8-71c7-423f-9a87-a35a91b72d08.png",
+    "sha256": "e777e98556bb40094cef9abe425543532c06e5c86d0e1c926ec8c9d8ddf17dd3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:25:52.659605+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 89,
+  "verification": "Visual pass: Earlier unobserved dark viewpoint at inside north-wall foot, tiny ink eye, no boy, full body or print."
+}
