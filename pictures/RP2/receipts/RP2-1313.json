@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1313",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1313.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e177cc9bcbcb09ccf81fe1513678212ddb9a03ec677a8ef75bbf2f8af28b4433",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-95e03370-6033-40e4-9faf-1be9b604dc34",
+  "source_generation_receipt": {
+    "id": "exec-95e03370-6033-40e4-9faf-1be9b604dc34",
+    "source": "/workspace/generated_images/exec-95e03370-6033-40e4-9faf-1be9b604dc34.png",
+    "sha256": "d9091512bb8a5e70c29c6b8a96d022ec04ca8136f22d0960cd03ae9edbade217",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:29:01.555690+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 121,
+  "verification": "Visual pass: Kiyo side profile softly naming boy, no written name no smile or glow, room identity correct no print."
+}

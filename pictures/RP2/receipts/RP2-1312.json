@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1312",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1312.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2150f401e50caefcccc4fc8f0873aa205c84f88035a7cf79009fd2dd4905d958",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a909021c-dd19-4303-930d-fe34f02295ea",
+  "source_generation_receipt": {
+    "id": "exec-a909021c-dd19-4303-930d-fe34f02295ea",
+    "source": "/workspace/generated_images/exec-a909021c-dd19-4303-930d-fe34f02295ea.png",
+    "sha256": "252410997e2b303f3383f5c8fce1f8663cace2ae24206018cbf02c131013af83",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:28:10.016050+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 120,
+  "verification": "Visual pass: spotted hand atop thick white bangs, horn entirely hidden no bump visible, closed eye and pillow no glow print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1314",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1314.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "efb690bae6d834ec7b99dcb5b33165cd39862ee9b819a3d24ae4f15626276eed",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e9c89665-a4ee-450f-b16e-3e69957774f2",
+  "source_generation_receipt": {
+    "id": "exec-e9c89665-a4ee-450f-b16e-3e69957774f2",
+    "source": "/workspace/generated_images/exec-e9c89665-a4ee-450f-b16e-3e69957774f2.png",
+    "sha256": "a08f2382acd314d526370dc88d356d1a8dbacdf408b5ffbbd89bd94175fcbad8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:30:21.703141+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 122,
+  "verification": "Visual pass: quiet final goodnight Kiyo right palm white hair boy asleep, hidden horn no glow, same quilt pillow moved futon clear room no print."
+}
