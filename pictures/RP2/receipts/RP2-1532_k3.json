@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1532",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-1532_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e3425a6f7787ccff03171105540fbed01b62f295a6330bfdba9f0ecaa26a66b6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7716fd93-8017-4f9c-a3b8-eb7d877a29fa",
+  "source_generation_receipt": {
+    "id": "exec-7716fd93-8017-4f9c-a3b8-eb7d877a29fa",
+    "source": "/workspace/generated_images/exec-7716fd93-8017-4f9c-a3b8-eb7d877a29fa.png",
+    "sha256": "3758ee0c26112176ff6fe40d675d7ed8537b5044c01a208270a8ff8269441315",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:33:58.025595+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 91,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked camera/gateway/two figures as base. LATE: child lands low on paving, hands/knees braced; no wound or impact gore. Adult arm remains slack."
+}

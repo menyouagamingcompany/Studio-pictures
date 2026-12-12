@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1532",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1532.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f05d01a36fae875312e627703d270600cdf55084c60bb9414f87bb8c0412e2f5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c3d368d9-b31a-4e71-8828-9ebaf46b364d",
+  "source_generation_receipt": {
+    "id": "exec-c3d368d9-b31a-4e71-8828-9ebaf46b364d",
+    "source": "/workspace/generated_images/exec-c3d368d9-b31a-4e71-8828-9ebaf46b364d.png",
+    "sha256": "56ecb3aac44c79f847f6546bcbb8d7d9e8ba7e02fdd113a6d5c723fda9cb02f5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:32:08.542245+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 88,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. External medium side shot of ONE adult Root at south gateway with arm hanging slack, small white-haired boy slipping from chest hold toward gravel stones below. Dark outside road behind gateposts. Child close to ground, arms braced for landing, non-graphic, no new wound; grey sleep clothes and right eye/nose traces unchanged."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1533",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1533_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "057a7f7d7d4774f173b90d1faf0aada1e93f76a8b1834eeb32413a9a61163d92",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bcadfe1f-7b56-4f78-9617-3e8a892df220",
+  "source_generation_receipt": {
+    "id": "exec-bcadfe1f-7b56-4f78-9617-3e8a892df220",
+    "source": "/workspace/generated_images/exec-bcadfe1f-7b56-4f78-9617-3e8a892df220.png",
+    "sha256": "d4149fad9587d4ce64846647a4059a0cf1d1e4f85cc8deb563b87a545aaeb46f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:36:00.435398+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 94,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked subjective yard composition as base. RIGHT-EYE VISION phase WHITE glare washes right half, left relatively clear. This is POV perception, NOT eyeball anatomy."
+}

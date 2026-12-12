@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1531",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1531_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "eff63605964f560bd944b7da625ec852e07b0fd8803ca81d86817ca982144503",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3729bfba-e6c2-4e79-8e3a-50f117a9244e",
+  "source_generation_receipt": {
+    "id": "exec-3729bfba-e6c2-4e79-8e3a-50f117a9244e",
+    "source": "/workspace/generated_images/exec-3729bfba-e6c2-4e79-8e3a-50f117a9244e.png",
+    "sha256": "1105ebf470da1b147233a44454f55f3d465d6cd1d33c30ea126fa23b294b76c3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:31:24.606734+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 87,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked hand/sleeve/shirt close shot as base. Boy pinched thumb/index tug SHORT distance SIDEWAYS, hand translated laterally; no tool or physical wire. CRITICAL: fingertips pinch NOTHING in AIR, at least 3cm GAP from any cloth or sleeve; no cloth gripped or pulled. Thumb and index touch each other; remaining three fingers loosely curled. Magical gesture only."
+}

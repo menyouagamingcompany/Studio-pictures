@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1532",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1532_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0ca82f9f923998fd0660b491ede471effac050a96d821908ae2da80bb325639e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5df6bf9a-61e6-46df-b973-325d6ef030eb",
+  "source_generation_receipt": {
+    "id": "exec-5df6bf9a-61e6-46df-b973-325d6ef030eb",
+    "source": "/workspace/generated_images/exec-5df6bf9a-61e6-46df-b973-325d6ef030eb.png",
+    "sha256": "d69607f164711a776d2c3b7b7e3d22cffacf64d340be8fa480798f3ab86fa404",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:32:38.422247+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 89,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked camera/gateway/two figures as base. EARLY: adult arm just going SLACK but boy still suspended briefly at upper chest height."
+}

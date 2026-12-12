@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1531",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1531.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "67922d6844fe681916a81d86b2a6be4a21b684402fe6cf35d53c75cf5de026ed",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-19eaffd7-0be0-49d2-b604-a0b341def461",
+  "source_generation_receipt": {
+    "id": "exec-19eaffd7-0be0-49d2-b604-a0b341def461",
+    "source": "/workspace/generated_images/exec-19eaffd7-0be0-49d2-b604-a0b341def461.png",
+    "sha256": "c86edd1ef31325721c929f3ed782b09f541241b7a070339c82c0ac1133f85b60",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:30:32.171329+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 85,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. TIGHT close boy small hand pinching thumb/index and making short sideways tug while still in hold. Grey adult sleeve across chest edge and child grey shirt, no tool or physical thread. Crop hands/sleeve/shirt only, no face/other people/architecture. CRITICAL: fingertips pinch NOTHING in AIR, at least 3cm GAP from any cloth or sleeve; no cloth gripped or pulled. Thumb and index touch each other; remaining three fingers loosely curled. Magical gesture only."
+}

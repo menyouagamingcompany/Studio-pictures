@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1531",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1531_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "26f47eee8402e9359ceccd00d44cd34ae9045995d8a2cb53078d7416ff5d97bb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-76535412-1991-4f82-9902-75671eff8cd5",
+  "source_generation_receipt": {
+    "id": "exec-76535412-1991-4f82-9902-75671eff8cd5",
+    "source": "/workspace/generated_images/exec-76535412-1991-4f82-9902-75671eff8cd5.png",
+    "sha256": "55dcc9b5b27a9b9210b83a8c42466d9b008e463f2f47ef4ed7a99ce89b0fe700",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:30:59.378775+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 86,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked hand/sleeve/shirt close shot as base. Before tug: small boy thumb/index PINCHED together, hand at starting position, no motion trail yet. CRITICAL: fingertips pinch NOTHING in AIR, at least 3cm GAP from any cloth or sleeve; no cloth gripped or pulled. Thumb and index touch each other; remaining three fingers loosely curled. Magical gesture only."
+}

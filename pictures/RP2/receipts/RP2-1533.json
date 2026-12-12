@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1533",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1533.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8f01ad421177888d4c876b39cda3958875ea4deef722226ec732bc62f7f5ba5d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-aa1e4d92-219a-4fa8-bbe5-dfdde5190e9e",
+  "source_generation_receipt": {
+    "id": "exec-aa1e4d92-219a-4fa8-bbe5-dfdde5190e9e",
+    "source": "/workspace/generated_images/exec-aa1e4d92-219a-4fa8-bbe5-dfdde5190e9e.png",
+    "sha256": "da1f632864305c741b875c6848f50abf487eb2514fb924e2c6d7f265465583c0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:35:31.084018+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 93,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Subjective ground-level yard POV from south gate: PRESERVE supplied north house, lamp, pine, four adult Root positions as indistinct grey shadows and Kiyo folded black shape by north step. Remove foreground white-haired child because camera IS his eyes. Blur entire yard gently, right HALF strong red/white glare and horizontal smear/doubling, left half relatively clearer. No eye anatomy, no new doors/people/objects. This is damaged vision, not literal empty yard."
+}

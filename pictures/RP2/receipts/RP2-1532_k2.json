@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1532",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1532_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f8cc64f3d3681fb403873d36ef794ef1df251a7bade6438c5e1b9b874c9cf397",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f3a825a9-0c7a-4651-a780-d09444fdd61c",
+  "source_generation_receipt": {
+    "id": "exec-f3a825a9-0c7a-4651-a780-d09444fdd61c",
+    "source": "/workspace/generated_images/exec-f3a825a9-0c7a-4651-a780-d09444fdd61c.png",
+    "sha256": "64ad00773f6cc18f2932d3f08edb8b500217e0f83b6d089da77a481eed80e2f0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:33:11.687272+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 90,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked camera/gateway/two figures as base. MID: child SLIPPING DOWN out of slack arm, halfway toward stones, legs low and hands preparing brace."
+}

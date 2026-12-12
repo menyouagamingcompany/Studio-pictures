@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1533",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1533_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "08aaa7a29dc599fa2f51dc055330fe6ae146c5373c8d5215abfc0b11a24b4b4a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-60a2af7d-d64a-4d5c-a206-b727a895958b",
+  "source_generation_receipt": {
+    "id": "exec-60a2af7d-d64a-4d5c-a206-b727a895958b",
+    "source": "/workspace/generated_images/exec-60a2af7d-d64a-4d5c-a206-b727a895958b.png",
+    "sha256": "e9549e4f3ce2034b56790594a951b76db3c70fbd5c8bb32831d3b6a9360cfc98",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:36:33.402393+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 95,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked subjective yard composition as base. RIGHT-EYE VISION phase muted RED wash on right half, left relatively clear. No anatomy or blood splash."
+}
