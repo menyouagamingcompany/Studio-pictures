@@ -1,0 +1,5 @@
+Scope R: RP2-1735 through RP2-1786 inclusive; 52 bases + 9 exact KEY cels (1748 k1-k3, 1749 k1-k2, 1750 k1-k2, 1768 k1-k2).
+Worker: delegated scope-R thread /root; environment ccarenv_309738a3d344819187db8af304500cc0.
+Started: 2026-12-12T01:47:39.639155+00:00
+Status: ACTIVE. Next required slot: RP2-1735.jpg.
+Included ImageGen only; no paid fallback or credits. Generation count: 0.
