@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1290",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1290.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bc28fb07fc13e93a0bb0163330c7f3ea79ec5d85ccdd9714bf0dda84c4c15160",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c3171684-ab45-47df-b5f1-a783de6a80ee",
+  "source_generation_receipt": {
+    "id": "exec-c3171684-ab45-47df-b5f1-a783de6a80ee",
+    "source": "/workspace/generated_images/exec-c3171684-ab45-47df-b5f1-a783de6a80ee.png",
+    "sha256": "9e5af62d1353718507c77b443b42a88bd298d64259f1f155d3eeb0e9a5281bd4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:05:54.983662+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 95,
+  "verification": "Visual pass: sepia recall of Kiyo road warning at same kitchen table Daisuke no apron, no print."
+}

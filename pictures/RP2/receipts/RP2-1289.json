@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1289",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1289.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d83d2e380a1c4d7539714f64243941c36341f1749357ada0447682db3a461d10",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0c6a5c8d-f7c4-4c57-9f41-eb367d87ca26",
+  "source_generation_receipt": {
+    "id": "exec-0c6a5c8d-f7c4-4c57-9f41-eb367d87ca26",
+    "source": "/workspace/generated_images/exec-0c6a5c8d-f7c4-4c57-9f41-eb367d87ca26.png",
+    "sha256": "af3120fd7d3d1cadaffc77e0150d2788a39d2afc0972b407cc68ce6de132bc9e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:05:12.067365+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 94,
+  "verification": "Visual pass: warm sepia memory Daisuke right palm flat by cup, grey cuff no apron, five digits no print."
+}

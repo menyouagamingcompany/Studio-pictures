@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1288",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1288.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "49b401e8c8d7fa44d14ced465e440cb53ba6d57779d2fe2aea29d7ffaa7563af",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2d8b386d-7139-4e8f-9463-965756ea8b94",
+  "source_generation_receipt": {
+    "id": "exec-2d8b386d-7139-4e8f-9463-965756ea8b94",
+    "source": "/workspace/generated_images/exec-2d8b386d-7139-4e8f-9463-965756ea8b94.png",
+    "sha256": "837964be8899b240858eed5cc892747296807adf3b02ee1a578b66de959bdb03",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:04:29.775489+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 93,
+  "verification": "Visual pass: sepia memory exact Sachi sleep event no shawl, table/cup/lantern continuity no print."
+}
