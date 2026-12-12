@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1641",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1641.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5f60deab61571bb362621ac2a4fcc72ab11d0955b961b733cc8ac4bbe2cbd460",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7f1acd1d-f48d-41ac-88cd-5d55feda7ff1",
+  "source_generation_receipt": {
+    "id": "exec-7f1acd1d-f48d-41ac-88cd-5d55feda7ff1",
+    "source": "/workspace/generated_images/exec-7f1acd1d-f48d-41ac-88cd-5d55feda7ff1.png",
+    "sha256": "dae6bd89d253369567a47c12cc3ad17d37345e720cebcf4b9207a9e4e10e3e81",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:14:30.645083+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visual pass: Moving subjective view running through empty district: one half of road deliberately optically blurred, opposite half razor sharp fragments of timber door and cobbles. No visible boy, camera is his gaze. Print-free, no bodies or street blood."
+}

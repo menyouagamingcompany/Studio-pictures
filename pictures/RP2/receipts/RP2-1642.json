@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1642",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1642.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "42cc55c37e1297cd19de08528fea0ff4df3069a96c67359b0e34f222e73e06a7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d9e06dd0-db1d-4b8e-813d-351b37feca07",
+  "source_generation_receipt": {
+    "id": "exec-d9e06dd0-db1d-4b8e-813d-351b37feca07",
+    "source": "/workspace/generated_images/exec-d9e06dd0-db1d-4b8e-813d-351b37feca07.png",
+    "sha256": "b11ecd0106f5bda66075ee8c197b644d07f708fc9e5b7cfe9e0aba9c35844280",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:14:31.104187+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 6,
+  "verification": "Visual pass: Low oblique architectural view of one open paper door with warm lamp at threshold and two dark windows above. Interior hidden in opaque darkness; no boy needed. Print-free, no bodies or street blood."
+}

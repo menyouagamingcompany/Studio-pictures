@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1643",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1643.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "147003883f3eb8800147a9d9e7dd358d62d8f5e9501f31fd3d2a22739e39cdbd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-eb2ee56f-30cd-4f13-9ccc-897b20fcf750",
+  "source_generation_receipt": {
+    "id": "exec-eb2ee56f-30cd-4f13-9ccc-897b20fcf750",
+    "source": "/workspace/generated_images/exec-eb2ee56f-30cd-4f13-9ccc-897b20fcf750.png",
+    "sha256": "2cf4fbdcc7e9b2471033998262b58bf1e3f2085f9d8faa7b712eedf52adb5018",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:14:31.487561+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Visual pass: Macro ground-level insert of a small plain wooden toy horse abandoned in gutter beside stone road. Empty dark district recedes blurred behind it; no boy. Print-free, no bodies or street blood."
+}
