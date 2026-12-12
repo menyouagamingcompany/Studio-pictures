@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1645",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1645.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2438813f8390a8c622f9f5589873ce1d18d2fa6ad7e4b44dce98ba91bd09d757",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fb7a5208-bb6c-400f-8e67-b40ca79d0529",
+  "source_generation_receipt": {
+    "id": "exec-fb7a5208-bb6c-400f-8e67-b40ca79d0529",
+    "source": "/workspace/generated_images/exec-fb7a5208-bb6c-400f-8e67-b40ca79d0529.png",
+    "sha256": "71e01f30a0e8c8358e7a2aa1efda29ccd45c522914ad7712b86d159f641ce6b8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:16:57.319730+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Visual pass: boy listens toward distant house roofline, scream stays offscreen, no hurt Sasuke or street blood, no print."
+}

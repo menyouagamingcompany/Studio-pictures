@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1646",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1646.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "88e0985db0d68df18e0fae985b9690c7e0a6efd651542916efae7682c28d645d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-35cf4756-f616-4ba9-a726-a584b1bf3b1d",
+  "source_generation_receipt": {
+    "id": "exec-35cf4756-f616-4ba9-a726-a584b1bf3b1d",
+    "source": "/workspace/generated_images/exec-35cf4756-f616-4ba9-a726-a584b1bf3b1d.png",
+    "sha256": "5a380372dc07ce25315fd8a0d1a3c2d3c754151fc2be99da57ac7ce4b388c2f9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:16:57.736626+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 10,
+  "verification": "Visual pass: Tight front three-quarter portrait while boy keeps running, a flicker of recognition and pain as he hears a familiar voice, mouth slightly parted. No text/UI. No print or street blood."
+}
