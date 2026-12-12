@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1192",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1192.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dfe8e81223852a8bb35ed35c2906e81a6cc3f62ae9609be2832153d5d0d22c34",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fc4af74b-b7d4-4a93-8523-0df941b316ce",
+  "source_generation_receipt": {
+    "id": "exec-fc4af74b-b7d4-4a93-8523-0df941b316ce",
+    "source": "/workspace/generated_images/exec-fc4af74b-b7d4-4a93-8523-0df941b316ce.png",
+    "sha256": "f673f7f90365f8a22fe137c01b2e2ea6161400473aaefe78a6de015b924bb2ca",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:06:18.156287+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 87,
+  "verification": "Visual pass: Daisuke respectful silent gaze to Kiyo, jacket grey no apron, present road dusk, no print."
+}

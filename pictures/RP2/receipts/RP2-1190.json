@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1190",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1190.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fb81c191322988df74e260961c56347764161dafcb5bdcb656eb43f108595c7a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-17b791aa-eda3-4bfc-97d4-ce2b0ceb3f99",
+  "source_generation_receipt": {
+    "id": "exec-17b791aa-eda3-4bfc-97d4-ce2b0ceb3f99",
+    "source": "/workspace/generated_images/exec-17b791aa-eda3-4bfc-97d4-ce2b0ceb3f99.png",
+    "sha256": "c4f0f5a0ecdc99121d06a8136fc5ebeaeef2b8bf16f984febe9849aeb8595e6b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:05:28.123023+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 85,
+  "verification": "Visual pass: Daisuke catches up at ordinary walk before bundle transfer, jacket grey shirt no apron, no print."
+}

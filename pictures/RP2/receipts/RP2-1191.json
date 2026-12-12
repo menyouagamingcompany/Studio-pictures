@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1191",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1191.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0eb45d55dd8cd9b1eff8cdf6bf155b03c40e13945bb2061aa32188abad56ebd8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-99b71166-c762-4afd-916a-618bc77220c5",
+  "source_generation_receipt": {
+    "id": "exec-99b71166-c762-4afd-916a-618bc77220c5",
+    "source": "/workspace/generated_images/exec-99b71166-c762-4afd-916a-618bc77220c5.png",
+    "sha256": "7a3a93ac505b6d89ed0d1dd1333b1e38b9ab2db4c00851eacd78c5a1c3a500de",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:05:28.406600+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 86,
+  "verification": "Visual pass: single beige bundle taken from boy arms by normal right hand left cropped, jacket no apron, no print."
+}
