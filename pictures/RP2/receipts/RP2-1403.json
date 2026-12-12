@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1403",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1403.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a00a11f6a67daf62fde7241d87eee08edccabe3456a87a86fb606abf40e95cdb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6cba9517-ecc9-42f8-91af-784b80b559f5",
+  "source_generation_receipt": {
+    "id": "exec-6cba9517-ecc9-42f8-91af-784b80b559f5",
+    "source": "/workspace/generated_images/exec-6cba9517-ecc9-42f8-91af-784b80b559f5.png",
+    "sha256": "c18cbd6520c1e8fd2f042a9d3068a3a1207291651a72abec096d709ce14922d5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:14:49.736257+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 108,
+  "verification": "Visual pass: haunted recognition portrait in present empty district, both blue eyes white hair grey shirt, print-free."
+}

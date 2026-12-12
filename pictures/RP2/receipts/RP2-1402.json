@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1402",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1402.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cdcce3572207e6d65a3ff8b9eba6e6710914c9210aaeeaf0e9a0f86473d792ae",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0fe86cd4-bc17-4fc1-9518-39635728c4a1",
+  "source_generation_receipt": {
+    "id": "exec-0fe86cd4-bc17-4fc1-9518-39635728c4a1",
+    "source": "/workspace/generated_images/exec-0fe86cd4-bc17-4fc1-9518-39635728c4a1.png",
+    "sha256": "74f49a79844b3cf08179df983c3d294233cce679e779485ada9491ca2d572837",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:14:15.858244+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 107,
+  "verification": "Visual pass: boy passes lit door looking away down road, interior omitted correct night clothes blue eye, no print."
+}

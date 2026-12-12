@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1404",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1404.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "07582bdb42c14053563c6e4ec0196f829074cf10fbe566d19b3b21614c096c79",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2654fe60-fb67-4b32-81aa-8f1f7583db8a",
+  "source_generation_receipt": {
+    "id": "exec-2654fe60-fb67-4b32-81aa-8f1f7583db8a",
+    "source": "/workspace/generated_images/exec-2654fe60-fb67-4b32-81aa-8f1f7583db8a.png",
+    "sha256": "2f21bdc95caaf581e1acbe43e212a8780b3eb4bb7b5fbe2bb5280c838136fd18",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:15:21.086513+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 109,
+  "verification": "Visual pass: subjective muted ink-grey district memory with white space and moon, no literal panels or print."
+}
