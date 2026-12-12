@@ -1689,3 +1689,5 @@ DONE RP2-1635 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 
 DONE RP2-1636 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 86
 Scope O: through RP2-1542; 88/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 105. Next RP2-1543.jpg.
+
+SCOPE P DRAWING PASS COMPLETE WITH EDITORIAL EXCEPTIONS | RP2-1558–1636 | 79 bases + 6 exact KEY cels = 85/85 JPG/receipt pairs; all decode 1920x1080 JPEG q90, SHA/source provenance and 170 origin/main blobs match | 86 included ImageGen attempts (85 saved, 1 rejected duplicate), no paid fallback/credits | stopped at 1636, no next slot in P | NOT clean visual signoff: see SCOPE_P_EDITORIAL_AUDIT.md, especially 1576, 1596, 1618/1621, 1632, 1634.

@@ -1,0 +1,886 @@
+{
+  "scope": "P",
+  "range_inclusive": [
+    "RP2-1558",
+    "RP2-1636"
+  ],
+  "required_bases": 79,
+  "required_key_cels": 6,
+  "verified_pairs": 85,
+  "missing_slots": [],
+  "unexpected_scope_slots": [],
+  "generation_attempts": 86,
+  "accepted_generations": 85,
+  "rejected_generations": 1,
+  "included_imagegen_only": true,
+  "paid_fallback": false,
+  "credits_used": false,
+  "file_integrity_pass": true,
+  "jpeg_quality": 90,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "all_source_originals_verified": true,
+  "all_170_output_blobs_read_back_from": "origin/main",
+  "readback_at_commit": "6b59aeb44a13b33e5eef26b59b3e610c790944e0",
+  "visual_status": "DRAWING PASS COMPLETE WITH PRESERVED EDITORIAL EXCEPTIONS; NOT A CLEAN CONTINUITY SIGNOFF",
+  "editorial_audit": "pictures/RP2/SCOPE_P_EDITORIAL_AUDIT.md",
+  "stop_at": "RP2-1636",
+  "next_required_slot_in_scope": null,
+  "local_source_archive": "/workspace/scratch/rp2_p/SCOPE_P_SOURCE_ORIGINALS.tar",
+  "local_source_archive_sha256": "f09b369ec67f2bc33bb4b70a668fb64ba5e167400f6537ad826f0c9dffc1bb87",
+  "audited_utc": "2026-12-12T01:43:26.339101+00:00",
+  "slots": [
+    {
+      "stem": "RP2-1558",
+      "jpg_sha256": "ca9a7f2869666ed1fb6ade77e9206d14d0eb2391d6be7fdae36316b65104e4c5",
+      "receipt_sha256": "e9e5be3748a123c6e6622186d77d2158ad530b146247d7902366a34eb720ecb4",
+      "source_id": "exec-9682e205-d2ed-4966-8de3-76c56cb97d5a",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1559",
+      "jpg_sha256": "fb13851d31b37510332a39dbda4c6c21ac3221b9963c96b3125e9ef700815cb3",
+      "receipt_sha256": "851172da4e27660b4b706feb2b0dc34b53ce46b76dcc2ac6729cf77ebf834686",
+      "source_id": "exec-463dffb0-c7dd-4ce2-98fa-651c9ec78d37",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1560",
+      "jpg_sha256": "987c03b486f12d9efd860147036acf960f26dba50c4b27c35be955729347b7a1",
+      "receipt_sha256": "07cae5de6944b2b8ae5c5f7429e2b28efc99de67ecdda7e79799db949d894c23",
+      "source_id": "exec-ef90f160-20bc-433e-b16c-8d3774e02963",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1561",
+      "jpg_sha256": "0c82f550c91a9904568c0cb8c6f42590909e1f7d6ec7d284b7a0a8cda024f51e",
+      "receipt_sha256": "4350e3903be09d78071ed636681bb4fe5d49c38023867afeeba3652f156f4a62",
+      "source_id": "exec-a6667ce6-b16f-4c08-824a-b347b78add0f",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1562",
+      "jpg_sha256": "86ece0af64bb3bdd61914cfe911a074825b2687eb47804292768ecb0f6df44a6",
+      "receipt_sha256": "88a044c60b56f7ef34bb08c6dc9a6131dfb15b31a1d919ea2eadcf1df68d01f7",
+      "source_id": "exec-12d6ed78-0104-4ed2-bffe-e1a82e7f0887",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1563",
+      "jpg_sha256": "c8473146fde9c7a1cf224aee6bd0c911f2e8115285b9f1adacec5954644e117a",
+      "receipt_sha256": "48b3150a9b3ca8285a7bf092f705a7f92d4555af3407ccfea83fc7c8f1044c95",
+      "source_id": "exec-dc68c717-5913-4513-ae7e-64ff1816ecfd",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1564",
+      "jpg_sha256": "de87b9573e4bdd325e493e90ec7c855cda52c63575d98b647eb1dbb8bff05dea",
+      "receipt_sha256": "ad99bb06722ff8710723480e2acd070eed5acf954542b0cc838d16104c449925",
+      "source_id": "exec-060917c3-8f40-46e9-b10f-3663d4aa4937",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1565",
+      "jpg_sha256": "f501525b146cdf11994d77abb6350b2445b5974bfe8e4c76ee03cc5b3921c7e1",
+      "receipt_sha256": "10bdb95566d06e8830cc55591fb4b4c407c6118c072c07518faa5aa5ebd819f7",
+      "source_id": "exec-29a5e9fd-81f5-4c38-a0fd-46ad7ba6596e",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1566",
+      "jpg_sha256": "2efd06a0179b15ed8630d72851ca0b4f8bd4595d74492adfdf14db382033f89f",
+      "receipt_sha256": "fcc4a821fca3f10cf18fb000b04f57c939271d4114d5d23297ee619d5365e127",
+      "source_id": "exec-91a8713e-b2ec-42df-84e4-7325040a2604",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1567",
+      "jpg_sha256": "cbed6c4ba35e7f1a6b62a4aad41dd9ae5686bc6a1c9a503783f24b776a44f73e",
+      "receipt_sha256": "a77081a618678bf6ef8a04bd27e354b9f50fc4c22b30b99110f351fa3f7d7f5f",
+      "source_id": "exec-60ae9632-82d4-4614-aa42-aa38a0364d0f",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1568",
+      "jpg_sha256": "57b44fe71a2946800bd065edd6ebabab86b0154b0131bcb5326e9728c2d15d1d",
+      "receipt_sha256": "a2d721c2c0fff2d8809630ad75bbeab3356164aa37fb172fe51ee2c03c787539",
+      "source_id": "exec-8777bb1d-ad2f-4ecb-b3f7-18b98418702f",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1569",
+      "jpg_sha256": "42d638088234be93513c6e4cb6ca2b6a7144840b118331bdbf4c2debf50ea480",
+      "receipt_sha256": "b3f7c8eff224e36566d95d273a101657bb44711dcf66ea58c7e72cb184d98be5",
+      "source_id": "exec-a661349c-8502-4f3f-b647-ddf9b84e6e1a",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1570",
+      "jpg_sha256": "caf66cded4d0bbe49b235abe1dc192f9293476a9e895b9ef35c98154c8a00bf8",
+      "receipt_sha256": "9a5c0c21205b66996cfc52998f0b5bd59d5f501e0142603d251a81ee662c1cc6",
+      "source_id": "exec-162824b4-a694-4d43-ae02-22dd73a31304",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1571",
+      "jpg_sha256": "a49785fead442182b4c0c76488073e3a3bb62d0c27755542a6f4ba2c4b781751",
+      "receipt_sha256": "767202ff3798ae53ef67a34e0c745a582f0df7128ac337034b1603ab29076867",
+      "source_id": "exec-cc5c9c7a-fa5b-42d7-abeb-17703a611191",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1572",
+      "jpg_sha256": "d37160fff130cd66b9d5d04ee9a68af0e75f6db6d5c4d229625777ae6038bf6d",
+      "receipt_sha256": "2e494d3ab0d39194240c6beffa165d865a2ace59cffdcb025eb8c575481db802",
+      "source_id": "exec-e74bab23-8e26-4b7f-8c69-ef645e34b734",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1573",
+      "jpg_sha256": "27de64927a2e952622ce801d6c8ce89b3b4a2267c45b283d8293cb2129759717",
+      "receipt_sha256": "ae7864d4d282aa2c80c616be53417b4bbb578b5405afcf869029efac3b14bf6d",
+      "source_id": "exec-f37c26f2-2c3f-4a21-9a4c-82795e11f9be",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1574",
+      "jpg_sha256": "107e7ef1e51bdb2a7e250e558c3949842ee173452adcb1fd359fba5603620b53",
+      "receipt_sha256": "6c1c1bf271af306f0bd32b0297767cd8464a1cf17ef75dabc2dc6663dcad8023",
+      "source_id": "exec-878e9496-f0d3-4e4f-8563-84fda1733c19",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1575",
+      "jpg_sha256": "4f32c8094b6f366b31f5c878bda68a08d4300096e4f48b0031d2c137bd39e7be",
+      "receipt_sha256": "128b8456e6f3696171e64a7031bccd711e5d3ec82205072ed021a4bd81a4759f",
+      "source_id": "exec-f965c858-9f69-44a9-b49b-fdf740b6fe25",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1576",
+      "jpg_sha256": "9ac51d3b136a406563da9108d57a51bd2c1d871df65ef79eb6442608198c1828",
+      "receipt_sha256": "bb5e889220717188cffcb544421b5573d85d36ead7eda5a3c2f318258d4b6cfb",
+      "source_id": "exec-69cdd912-16c1-4050-b8a0-fcf4c35a4b91",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1577",
+      "jpg_sha256": "072ecd2dfa19cabadc1c45a525b6e8e58a1ca9af2e11971e68bcc3fe116d9052",
+      "receipt_sha256": "0b40af9d8cff467123f5c29908a442f360d931a3c597173f70a4e18e619e2a7d",
+      "source_id": "exec-5100e2a9-9839-4469-ab6a-1d74fc97dc08",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1577_k1",
+      "jpg_sha256": "d950647cff347fe476db663f229a03db74b70468c58686297573e9b693661a7c",
+      "receipt_sha256": "014450ce40f036b13fb86747fc53499ec3f21d92f64e656ad3beed618c4e93aa",
+      "source_id": "exec-ff294526-4529-442a-8bd4-8b5167a97a01",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1577_k2",
+      "jpg_sha256": "05b5c8f596ab317d5ac1b90da488b9445aed556e4ebf5f124f1e2817de9a2121",
+      "receipt_sha256": "14445eed49a21a052c40dfee3ea07e45603a49318c83e817dc72211c3f899547",
+      "source_id": "exec-ba9136a4-e281-4fea-9983-ed83a30c3f9f",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1578",
+      "jpg_sha256": "512940077e3a011102d71f35a547ae7f0802e204746e27c652fa7e014e191b75",
+      "receipt_sha256": "65b2582b0b71d6aaad880900da168eac7855fda933c8e8baadcb951538be5cbb",
+      "source_id": "exec-84fe89e8-cfa8-408a-ade5-c68a5757308e",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1579",
+      "jpg_sha256": "485d5360fd58d5002904c6086e4f83be7cbc871b504170e8497d258de18531c2",
+      "receipt_sha256": "dbeb5acd6685ecf6cde9de9b7b8ead89391e9a5aab475c222e0c6cd94f6ed45e",
+      "source_id": "exec-a607ffe4-0259-47c6-bfce-9043ac286d2a",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1580",
+      "jpg_sha256": "e653b0f2de0acde41a37aeaa1050541679ee76a9ff79c3ccaf199f9988d108fd",
+      "receipt_sha256": "aa78259688b986b22cdd78621a57fed6552c86ee22044dea3fb9e86b4d5e83bc",
+      "source_id": "exec-6871f28e-a4f2-4c1c-9dbe-371a9787aaa1",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1581",
+      "jpg_sha256": "dc0f84f235ce4f536ada9997621f8220c6057e6c2ac7f64ad9903738061fe6e3",
+      "receipt_sha256": "821a65f3eb955dc72a0c684929b35387f8eb7aafd79fb6fe065dcd0bee1c2de1",
+      "source_id": "exec-9e5029c8-6b4b-43cf-a988-1b11c41ad1e2",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1582",
+      "jpg_sha256": "955bd1f95a25ba97047a87871d85470f5c56082d536802d87b2e8d57fffad1af",
+      "receipt_sha256": "0b8bec103b4077df96611570a4533b5668e39a0e697396e81628161610001ef2",
+      "source_id": "exec-9920ca41-bb79-4699-9f1b-24798492a635",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1583",
+      "jpg_sha256": "be6638404f387068c3f6e80eb7ffe101c044f3052143a2dcae5ab43ea446d2bd",
+      "receipt_sha256": "f3104857153b97fece76a8f525374583df25bbceceb7468815dc578a46b283d3",
+      "source_id": "exec-8e1d58a7-479e-4b25-9db5-53e4b62d5641",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1584",
+      "jpg_sha256": "526ffe8f6b0f37280c4119a4d5f0df7ceb432ab4b64f48ad3b255eb38c359919",
+      "receipt_sha256": "c4b5d65aff79eb59607ea100a52960695a09744983e3e522f8f85424fd69088f",
+      "source_id": "exec-fc6990bb-e453-484c-b2bd-3afc133d42cc",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1585",
+      "jpg_sha256": "afdca5a3b5fa52ee1f33ccaa20809356ff27e01573b07aede9bd823cc7fbc138",
+      "receipt_sha256": "69f72f87654b60b65412ac480cd754ffcbccbd097f45b377e9426170f0e9be35",
+      "source_id": "exec-174397ef-786e-48ec-be2f-5c8c01bdb89b",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1586",
+      "jpg_sha256": "d02cd2e43871bae0ef641ea07fec41684a50edd5021a813c5d10c22a836d1066",
+      "receipt_sha256": "cc80b16f02d8a71ec1e2b0e408a051a633d830097dbaa0a94d5259d643513a4d",
+      "source_id": "exec-7aa59622-6e2b-407f-b764-fb8419823e32",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1587",
+      "jpg_sha256": "9edae933b08fbee8fdd063bcffa3703b3dc3583bead3bf8fc300591de3bd3501",
+      "receipt_sha256": "6834c9bacf9adf5860fae4b48488485b84ca13dbfc5b781e59d0b9cee672297c",
+      "source_id": "exec-53296519-5098-42c2-92f7-002b87e407fc",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1588",
+      "jpg_sha256": "e8a78d08cb188652c2332fb1eaece676ad6f612883f4c6a3678f001f2511aa54",
+      "receipt_sha256": "618bf366732e0818d2b40ade76c0cf4d7852105727d5844cf21cda9d1ac9f445",
+      "source_id": "exec-3862c9da-1eb5-4a17-baee-0abf4a879744",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1589",
+      "jpg_sha256": "ba56a0191574a9385b138455410d2bff3b6e4fbcec50943ebe71ca63f22c38df",
+      "receipt_sha256": "8e7e3e5e391d31f63729b240c89be4dbb3ae99d86fbf9266ec53554867d87794",
+      "source_id": "exec-27e45ef1-2426-4c9f-9f54-50b7556f7f9d",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1590",
+      "jpg_sha256": "4d4f3d0ddd2f8e37dea4fef94508be23ad95685a37a0d96de0c0ed03c5ae5b12",
+      "receipt_sha256": "820182b8f4112f186faf1867f90a01a769476d22c6658966fd45ddcc342b2fe4",
+      "source_id": "exec-a05d029a-7958-445a-926d-3230ec1bbdd2",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1591",
+      "jpg_sha256": "91298bd986d026fbbdc29992fef7e94fb587172e369e907e09a7684bbb349aae",
+      "receipt_sha256": "ee593cbad5fead283a28d85cbe8fdec146f17c3a810d466ef7d65647dcdb9740",
+      "source_id": "exec-258a91fd-5473-43d4-9821-3e3802978081",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1592",
+      "jpg_sha256": "484d2f7282eb0a3d2d090d12f93c95154fa5df8f879fceb0c73db66d25ef6a35",
+      "receipt_sha256": "bd822b5cdd46e5e0713ae75beac8345c250cbe0b4d785d817484f0bfa55df6ea",
+      "source_id": "exec-490d70f5-1651-4d08-bb5a-6b4d463397d2",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1593",
+      "jpg_sha256": "554c75986cb2fe8a1417e858c08e23cc4d9cb999a549f5bea344a69ccbe33db3",
+      "receipt_sha256": "6305750eae42780ae57b444dd001164ef0803d9b20c0aba61df3b611735dc0de",
+      "source_id": "exec-2e7570c7-270e-4f91-b5cd-c54efc14519e",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1594",
+      "jpg_sha256": "67a2f38a2a7ab3010c378aaa035f1e68dbffd75db3ed7fff3f44fae6176f2ff0",
+      "receipt_sha256": "480cf24ba9e16fad0bdc4a615f22cb617eddb0dc7c4957dfc7229fe95565e7e2",
+      "source_id": "exec-59109e21-1621-4d0a-9eb4-f5bf704cb6cd",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1595",
+      "jpg_sha256": "1fa80766ab82bb8eb68efe19abd3c7855941361de3c5c723df21b18f3e89c61a",
+      "receipt_sha256": "8166cb5b45227ebd0a4240bd26de04d07092c5221575d56d51f6ad38ec3c9702",
+      "source_id": "exec-abe6f7ca-9dbf-4031-8315-b772b398802a",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1596",
+      "jpg_sha256": "febecfc2803b3889127dfbdf844be1c9d124d443f26e7f893282277cce354c16",
+      "receipt_sha256": "d7e24f73536a55aeaca0ef0641502e8744effa173e365a417ca2d98d48430a45",
+      "source_id": "exec-af8c5c85-0d44-431b-8fda-713c198686cb",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1597",
+      "jpg_sha256": "03e9c9e449ef52573dc6e8c29b592a2a3e5f6e39d2e924e1d0eb0b9d6e4670e6",
+      "receipt_sha256": "33372f4a3dac94a04dfa5a19759f981e0b5f06fec2a130c4735baf2f0b9e78d4",
+      "source_id": "exec-a42189c0-6666-40e6-9f12-f233a49c0b4c",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1598",
+      "jpg_sha256": "0edc6722d087414bb3ed76d5f142ac888fd17cf6c13f1733a6d8c63a0818fedf",
+      "receipt_sha256": "c5a31bb46edd4f9299c76cad0912b93eeea452cd6fd2d9dc0e9c27c4aeb4804c",
+      "source_id": "exec-209b257d-b617-4b61-9e50-7db3f31ab698",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1599",
+      "jpg_sha256": "5fabf3a27e58e216c929221d2db0c1f3a5993125b21b5821f7021c7446366a51",
+      "receipt_sha256": "d08ed3d1d9f57e714ef3ccadf17ff8f49a3907c65beadd72e4554c8b2608c1fb",
+      "source_id": "exec-477d4b5e-cd4f-42b3-b4eb-23b6853cd895",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1600",
+      "jpg_sha256": "7bd5a6d06123e22c1b38664247e07471b984a7633a8e62a21fe8337ef21e4700",
+      "receipt_sha256": "217833226a00a2b01c4f86d15afac653f925ddc56afc018b797ec799b368d9d5",
+      "source_id": "exec-6d22bdfd-28f1-4ca6-bcd7-1b0200100bb6",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1601",
+      "jpg_sha256": "022fdf04ac1a668358d7f5aa82f3a1608a16aeb086df1893ee60ee9af2787f95",
+      "receipt_sha256": "b72692f2fc081df0a4b25691408fdd7f977ce63e12b76d308661978067ccb286",
+      "source_id": "exec-0e3763c1-ee13-478f-b33e-aee7e537faaf",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1601_k1",
+      "jpg_sha256": "96732e9aac78542eb7f88a65131255124d86f0c2b64873265baa58342cc23b58",
+      "receipt_sha256": "dff209462fe132d22098362162bd6b7558a821b7dd75c6f073789cdfa5e7f68c",
+      "source_id": "exec-89ff7800-5279-4845-8c6d-2dc1753f20f7",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1601_k2",
+      "jpg_sha256": "feaec8d3e28c65de197a079d0aaed543a5876f79bc2ff61b3ffc7fb28cb618d2",
+      "receipt_sha256": "bf93e1b82900138caf061f61be81e1fd9b9a0b1ba31dd330036232557318fce6",
+      "source_id": "exec-00beba01-e947-4ce4-a3e4-cfa97f75fd5f",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1602",
+      "jpg_sha256": "f1123c54f6c9fc9e4ef55d7f6daf483e69da60a1e43680743552c73ee04d88c2",
+      "receipt_sha256": "b9fa111cf3742a8bc3c43fa26393965d6957d3b125f338c5783fbc8de5c647b6",
+      "source_id": "exec-bf8066cc-ed96-44a6-9d96-c2f8d944bd84",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1603",
+      "jpg_sha256": "1da7bf63e5639a231ab6e8566dbb74e626e534c21b6904b6d50547c845d2eabf",
+      "receipt_sha256": "ce97a42855e8a46bf36827a3650a3842cfff8de739c8e9f95c7311350a1befe1",
+      "source_id": "exec-849bb081-265f-4289-8071-91b8c4154aeb",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1604",
+      "jpg_sha256": "7aea12496aec17534bfe797820e7d5c728a235065919f3818501e429269f4118",
+      "receipt_sha256": "54b0ea9c8917584f630f78cd3e386b82e420b5699b53ab9175f06b35db278717",
+      "source_id": "exec-e6a983c8-58d8-46ef-961d-88fb206a9d9a",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1605",
+      "jpg_sha256": "467ebf0366c93767a15fb5b19863894bb04e1a0fab5332f24f8c0c210151cc6a",
+      "receipt_sha256": "6e8cfe75388c908a712b8c8f11e35a872516630d30e24e3700ce51aa3ca47e1d",
+      "source_id": "exec-86bc96b0-4568-49d7-ae7d-c1998c0c474e",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1606",
+      "jpg_sha256": "457b8982fb4d80a9f7c1c96d2c17abbf78227907a158231bb20105aa4781bbea",
+      "receipt_sha256": "1ec2a4c9e963ebb900cfde149575f49bc304e7d564dcad17a97f9c49378c1da3",
+      "source_id": "exec-e10cc5e0-33bf-4bb1-b898-4d554bca95e8",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1607",
+      "jpg_sha256": "233a24868db6373800dafaa87729f18e71e58593999cc480124c2081b7dc8873",
+      "receipt_sha256": "994683acb43f62fc3b19849a14237703d8f50a8791e84a78da674a1ef84f069a",
+      "source_id": "exec-e237c0cf-3eb1-4fbd-bd2d-e9268bfbdb97",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1608",
+      "jpg_sha256": "f048628c337a536ad378be80ed793c9fc89a422ddc13de0f051fdf80e5e9e131",
+      "receipt_sha256": "7dfe738895f7eaa4ea1fd20c32146c7abb7ff5dc8809859179f59c235d054a4d",
+      "source_id": "exec-7d032e32-9bc2-400d-a6fa-20aeabfeacd2",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1609",
+      "jpg_sha256": "5b4bc6beb301b2dc0d506f9d6c7bb5b5e6b6176c1979bf512d5e60fe44789f4b",
+      "receipt_sha256": "c29ec581c29a225d0cc3942e3a2f7d814efc38e890b00913b13481c076d6a801",
+      "source_id": "exec-177b7b65-9403-4189-831f-31be5032e37c",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1610",
+      "jpg_sha256": "0165e73c234804ee364d979548f6fa4971d34fe2b0b8c5f1b4e1a10206c75f2d",
+      "receipt_sha256": "7f8e7b4c6df9f7615e91928230e9fa1cfbe30378650d443154a4a000c43a6847",
+      "source_id": "exec-a1959669-4d14-4230-9c87-4455f9f093e5",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1611",
+      "jpg_sha256": "ab8bdf68757690409fd4b58e82fd9004b02fd454a1799a61a113abf7d9b98ec6",
+      "receipt_sha256": "0bfe8da4c6754d9b3531348c311432b1b338fbb4588077267eedfc81b22f4779",
+      "source_id": "exec-89e2186b-3c54-40d2-8587-2c1a80e5f28d",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1612",
+      "jpg_sha256": "ae571c53afd04d578a0d5b0edb108dc9ed62a5e7e47c355c193cd9d33b1adb3c",
+      "receipt_sha256": "c8cd4ce0c5c0256ac70ffd4275f7991f291e8a21c40d0cfe427c5eba68278596",
+      "source_id": "exec-33caee84-1da6-431e-af2b-8ab2343b1508",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1612_k1",
+      "jpg_sha256": "3ec514bc57d1fdc12dbd3182aa3d30b19974ec83d5959cf0cbe5f4861dc060f5",
+      "receipt_sha256": "979cd423971868ee514c3229a904ad1d765193a585d2b25926fb615c796b5bb7",
+      "source_id": "exec-8672860f-0adf-4028-a08d-6b655ddf4e78",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1612_k2",
+      "jpg_sha256": "3f0f8ead20157c240ba616c32deb1f5167c84507b18087ad4f4486be797e0074",
+      "receipt_sha256": "0f305614207bfae8d170082c133a26b8312080b796a0a12ad7d48ce34c7eb24e",
+      "source_id": "exec-1b4b7783-282d-4952-a082-393a39ae7350",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1613",
+      "jpg_sha256": "22a3d6e211bbdf9c87a9b1d942588e038b1d97c0f05066627ae058ddc2b120fd",
+      "receipt_sha256": "69c83afd4feaba8572dc30ca77d1260374cc8e3719d34db7bfe6bf8cf4382559",
+      "source_id": "exec-dd07e8ea-fdf6-4ad4-99aa-884ca00c66b6",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1614",
+      "jpg_sha256": "b06f02dd451ffd41bb29fc1ffadf1d0b6a53221c145aa0411a24d96ad3fcd863",
+      "receipt_sha256": "cc939709f06b92e508a9688c3f2681ad6d6f5567b3dfd757586b7208e6b97624",
+      "source_id": "exec-e448292e-658a-4731-ad63-30f22f0e37a9",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1615",
+      "jpg_sha256": "650c2d35da363b27d040f44fe143f9457625982def59d04222f3aab502f70fbf",
+      "receipt_sha256": "d4f13d6aca9e6a7b373bac4d00ddc3ee82e81f148e92e9626a99783bbc12bf36",
+      "source_id": "exec-be731618-8e2a-4fcc-92da-699975e3c3a0",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1616",
+      "jpg_sha256": "76122c875c1b67cf5084f1306faba7468744a872f817d229d5ba3c6fba611b84",
+      "receipt_sha256": "0d3ef51e38f9f30fd043291e43fc8a456a47a10b65b4fd5b15686b2a6fb251ca",
+      "source_id": "exec-f1a72a91-f07e-45ad-afbe-0db76bf44625",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1617",
+      "jpg_sha256": "334e6da707af7debfcf9a0e8161bc6c46a0cb3072d4a3e3265d102bbb92901e1",
+      "receipt_sha256": "e6b1e2c97dde7b8b0625621830c433b859b54ba795daf812e876708a2e1369e3",
+      "source_id": "exec-72583800-541c-43c6-9167-af0cf07e4497",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1618",
+      "jpg_sha256": "365bef83ef7055a942d09e776f764e1ece00c1a93d01ada5a4c182fc01356906",
+      "receipt_sha256": "0527393c5d920dc96c4f57dcd2423ab95dc7c25d999291987a494c51fd84e41a",
+      "source_id": "exec-00971629-3a73-4b68-ac33-2f96f65d3258",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1619",
+      "jpg_sha256": "1343706eabb55a2c4671d11848a828d1d3c6b594331f4083836dc977705cf095",
+      "receipt_sha256": "912955039719f52e8ad55a3825db5032857016016def740e517493b8a3f87457",
+      "source_id": "exec-07a8919b-55da-4348-ba49-6c6836b5a0e8",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1620",
+      "jpg_sha256": "22bff933b0e7e0430ce0ab9d068c78b7a5b84d21c73bbdf85c2653598838b59a",
+      "receipt_sha256": "fff0d2bf0abc1083f67a1aae631012fd3221fff655a6214d7cafb995c23c564c",
+      "source_id": "exec-e66d520e-fbdc-41b9-8592-7a4b07a5eae8",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1621",
+      "jpg_sha256": "620c0c1ec0d042f635b2dc2b9711e917515c4d213fc4e2e4882dce10bf8eaa87",
+      "receipt_sha256": "13ef8da5101bd2854e5630a1e983034419504fb00ba51ddd0fe1de81dbbf1dbd",
+      "source_id": "exec-0f117c9a-72bb-4728-a7e7-b340141c99fb",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1622",
+      "jpg_sha256": "17522247feecbfbb057bb277c8d0cb9eaac3cc1007a718afbc2e0d612b528c49",
+      "receipt_sha256": "c1466215c5694ffe147716c4d8aa2d6006168447910abc96312f1a96c3d58892",
+      "source_id": "exec-c0d34ca2-0046-49a0-a626-9530aab72590",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1623",
+      "jpg_sha256": "ae66485bfcea4747b59fafbf0c68020b4efb53f08f0763d4a1ea652df821c2c1",
+      "receipt_sha256": "21bfd9478a8e3b7b2841c1ed886b516f328e824b6807c0416e708a85a31ee082",
+      "source_id": "exec-b597fe0a-53de-4ace-bf3b-a40b2a3e5f7c",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1624",
+      "jpg_sha256": "90af5074a07377d03642e592407e8d033ca8e480cc1a6894d1d697e59e915b3c",
+      "receipt_sha256": "3d8de3bdb2223bd208b12837a1f8cdf02f5b926f81ad9554ef6413cdf832bae1",
+      "source_id": "exec-0f801ab5-571d-471e-b7f9-7abc0a1ca980",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1625",
+      "jpg_sha256": "ba8fb84f144e71cee17e20675dfc5b2b82c5e3a051d3fb8819bebdeaea0b2124",
+      "receipt_sha256": "d2c8f589876af23bf90880a5815b8473df7dd0991f1c173e7407f7038863ead9",
+      "source_id": "exec-751fa4de-0919-44bd-84e8-d971858c82ac",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1626",
+      "jpg_sha256": "4b70cbebd988d8071fb9c789726ba0d0a283b790e372e2f5a945f2bd499c16c1",
+      "receipt_sha256": "e53c06c8d571dbc4bc9e1fc908224402ca905eec97746918a0a9eee30306e82a",
+      "source_id": "exec-0200aa1c-7bae-4827-955b-ccbca7ea7c10",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1627",
+      "jpg_sha256": "a1baf4354c12bbb427431aef44abba3522f3bed0904b4e342acbc4fdbd641159",
+      "receipt_sha256": "e1628bea4d24c7e91d38237261cc3fd478c28985bd8395cc703616bdbed07a02",
+      "source_id": "exec-a0e15c7e-188a-45f6-a853-d6728d681a17",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1628",
+      "jpg_sha256": "7b7309099bc6ec7c4c66c14b5cb12ae69e6f10f02c5e8f46bd76c2da9dc44a87",
+      "receipt_sha256": "e689a8b05637e3c66b40943f53d151fb60626cf2ef91b1ff02c60f64cca0d28b",
+      "source_id": "exec-c8dd4b1e-48e2-4ac3-9e81-592f86344701",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1629",
+      "jpg_sha256": "62469fc3189522b2ff795ebd867255cdcc5fc11efcb688108cba04e5e76fd77b",
+      "receipt_sha256": "b1821e868bb41d3df4f0a29ebf6112a120d5a198d58396ea3a2798d2d88c962a",
+      "source_id": "exec-5f950da1-5d83-44f2-ad5f-2975f0e69cd4",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1630",
+      "jpg_sha256": "9648147eb006eeadd27a8b98966c6cd087145a006dca5e6dfb6ee23166c17b28",
+      "receipt_sha256": "ebc2f7fb9a8ed8a10378c268aacda4f303902036a5d937c09a3347d72d23fda4",
+      "source_id": "exec-ef747254-433c-45dc-8e7a-47ece4015d90",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1631",
+      "jpg_sha256": "8a983fa17bbce8b5c9ce7771ab433aac4ec340ea1b032344dfc476e3856ee80b",
+      "receipt_sha256": "5072bd9ea1297dc90fbe209f3d190547a4cccb0c37e66f6eb83339d87129f1e5",
+      "source_id": "exec-62cb8605-0407-45b0-a37b-4be0bb4ac12d",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1632",
+      "jpg_sha256": "70f8de07e30be6633a4f5109c33066b8367cf391470b9c7aeda12bd26de9b6f1",
+      "receipt_sha256": "e84ffebab5deccd014ec98eea74e505ca9f3088f9525f073ea6c119f5df52716",
+      "source_id": "exec-62cacb64-8469-4e4d-ad27-ea581fd82365",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1633",
+      "jpg_sha256": "298beaa9875f2891e1ddae7a0777407e6b19325ee24d2524070dd91c85f567e5",
+      "receipt_sha256": "6bfdd6b7bae82bf6e7b8bd25a20e11fd2e2a0604d6ce74037f85e28ef33bdc65",
+      "source_id": "exec-5b9fe02a-2060-4afa-b586-11aa0f177d08",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1634",
+      "jpg_sha256": "fddad4c86b943785db4f8711af076da4e0aa6906b0c8ff1d72ed7384a2f43fa9",
+      "receipt_sha256": "aaa760e39b2c4619a1f67feb803a5a171d90c0b31d4ad4228aa6e40e0f7116fd",
+      "source_id": "exec-fcf981c3-1067-45e1-b41d-c3a5057011a5",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1635",
+      "jpg_sha256": "03b7e5ddef7ea8c3f4501a979c6007b3fde6e7c5b206f70bcddcb09166455c3e",
+      "receipt_sha256": "8f1aabd0a76bd154da8a0336cc633f89a01f248525d8a50cc0fa423f52143e5e",
+      "source_id": "exec-d8b3314e-6cc7-4132-9f3a-fb9fda516a4a",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "stem": "RP2-1636",
+      "jpg_sha256": "78ea74413601140053f37134a1f9886a412c8714eca50d8f080658d736dd672d",
+      "receipt_sha256": "d37c9c85053c0ae9c4d2f484b4eef353c49d90d8c95e6315ae9bb729e1b5a303",
+      "source_id": "exec-fcb4f84f-0971-4f56-854e-af95dfe8d509",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    }
+  ]
+}
