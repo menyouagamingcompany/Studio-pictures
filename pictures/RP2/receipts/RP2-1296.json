@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1296",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1296.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "47313620c3c856fadf4ea0b2a1851b4d7dc1bff19a31cdfb705f1dd63e05c3e3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-11d318f1-850c-4c03-ac33-87de45cdf6c9",
+  "source_generation_receipt": {
+    "id": "exec-11d318f1-850c-4c03-ac33-87de45cdf6c9",
+    "source": "/workspace/generated_images/exec-11d318f1-850c-4c03-ac33-87de45cdf6c9.png",
+    "sha256": "2f801b1c1644bf51261a21e319900ea5be7b6d0736e32a969a60a2cc2117660a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:11:38.996407+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 101,
+  "verification": "Visual pass: vulnerable boy looks at Kiyo right red one-tomoe left blue, palm glow persistent no blood print."
+}

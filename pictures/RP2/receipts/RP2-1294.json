@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1294",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1294.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c50f0b78196299b432d383932f1c36c182ada126bd23bdb51ea77fa5d30aadd5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e37e864a-4dc8-407e-baff-88ffc605c5b2",
+  "source_generation_receipt": {
+    "id": "exec-e37e864a-4dc8-407e-baff-88ffc605c5b2",
+    "source": "/workspace/generated_images/exec-e37e864a-4dc8-407e-baff-88ffc605c5b2.png",
+    "sha256": "ab0d31d78ad90661065d0083795b2a0032e34f10957f446a1a4d0c54760c3f45",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:09:58.903634+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 99,
+  "verification": "Visual pass: Kiyo attentive to intact technique not actual break, green reflection awake blue boy eye edge, no print."
+}

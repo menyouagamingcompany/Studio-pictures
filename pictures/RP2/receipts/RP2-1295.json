@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1295",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1295.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "94d8d30fb1803478cabbd2a5984d2d5b93b9cbbf9ed1d527ae8eafb40e724001",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-03f4fdf5-9d2b-4825-ae70-37d2e8150514",
+  "source_generation_receipt": {
+    "id": "exec-03f4fdf5-9d2b-4825-ae70-37d2e8150514",
+    "source": "/workspace/generated_images/exec-03f4fdf5-9d2b-4825-ae70-37d2e8150514.png",
+    "sha256": "211628745b314a3e53b8598bbf099a1ba249f3cf8674d80f519902bfb8b784be",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:10:55.047244+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 100,
+  "verification": "Visual pass: anatomical right red one-tomoe reference motif viewer left, left pale blue, white hair hidden horn no blood, green reflection no print."
+}
