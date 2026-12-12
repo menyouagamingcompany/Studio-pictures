@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1684",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1684.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f22e0aded097c672dba1d9b71378671568b9ec66570eeffc281c0a085edddc07",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3a0f76a2-a858-4b77-a461-6809cd022430",
+  "source_generation_receipt": {
+    "id": "exec-3a0f76a2-a858-4b77-a461-6809cd022430",
+    "source": "/workspace/generated_images/exec-3a0f76a2-a858-4b77-a461-6809cd022430.png",
+    "sha256": "985428dfb6f4c561e4c4418ff5363d632f2bb6403c106665c09b63aecc14578a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:01:58.025724+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 63,
+  "verification": "Visual pass: Golden bud and roots in misty internal thought vignette above boy, no print."
+}

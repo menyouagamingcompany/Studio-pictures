@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1682",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1682.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ef55df24f2f87613161cb74f598dcbdcdfd8c1150a244a0cd469b82ccf5aaf75",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e001de77-4a52-4422-bfeb-14aacca210b5",
+  "source_generation_receipt": {
+    "id": "exec-e001de77-4a52-4422-bfeb-14aacca210b5",
+    "source": "/workspace/generated_images/exec-e001de77-4a52-4422-bfeb-14aacca210b5.png",
+    "sha256": "292a22d0ffbd50e1628d9d2cf307f71d54e0c068a1e361fda9506b0620015b7c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:01:57.150067+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 61,
+  "verification": "Visual pass: Cold grass and faint inner warmth surround motionless boy, no print."
+}
