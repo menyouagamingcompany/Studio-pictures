@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1583",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1583.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "be6638404f387068c3f6e80eb7ffe101c044f3052143a2dcae5ab43ea446d2bd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8e1d58a7-479e-4b25-9db5-53e4b62d5641",
+  "source_generation_receipt": {
+    "id": "exec-8e1d58a7-479e-4b25-9db5-53e4b62d5641",
+    "source": "/workspace/generated_images/exec-8e1d58a7-479e-4b25-9db5-53e4b62d5641.png",
+    "sha256": "c6ebe8ccb974f146f1377a40cf57523c4014a5ec6849758ef3634e5913302c06",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:00:00.112185+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Visual pass: dark recollection closed cloth packet handover, contents concealed no graphic detail or print."
+}

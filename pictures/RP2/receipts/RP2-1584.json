@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1584",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1584.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "526ffe8f6b0f37280c4119a4d5f0df7ceb432ab4b64f48ad3b255eb38c359919",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fc6990bb-e453-484c-b2bd-3afc133d42cc",
+  "source_generation_receipt": {
+    "id": "exec-fc6990bb-e453-484c-b2bd-3afc133d42cc",
+    "source": "/workspace/generated_images/exec-fc6990bb-e453-484c-b2bd-3afc133d42cc.png",
+    "sha256": "3ed495a846835e26bb2b78c218e9e3e71ecad99c3fb2d3dc06905236345df60b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:00:32.892280+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Visual pass: entrusted packet protected by Itachi, contents concealed, dark recollection tint, no print."
+}

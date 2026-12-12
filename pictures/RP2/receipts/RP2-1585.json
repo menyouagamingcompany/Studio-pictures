@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1585",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1585.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "afdca5a3b5fa52ee1f33ccaa20809356ff27e01573b07aede9bd823cc7fbc138",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-174397ef-786e-48ec-be2f-5c8c01bdb89b",
+  "source_generation_receipt": {
+    "id": "exec-174397ef-786e-48ec-be2f-5c8c01bdb89b",
+    "source": "/workspace/generated_images/exec-174397ef-786e-48ec-be2f-5c8c01bdb89b.png",
+    "sha256": "87eadf83502700071a0fd374341e4dd017ffe153d9bf272b9a5a928d4ab328f8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:01:17.449982+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 31,
+  "verification": "Visual pass: return to present four still plain-masked Root agents, no wounds or blood or print."
+}
