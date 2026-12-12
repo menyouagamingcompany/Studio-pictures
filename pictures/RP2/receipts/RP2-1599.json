@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1599",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1599.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5fabf3a27e58e216c929221d2db0c1f3a5993125b21b5821f7021c7446366a51",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-477d4b5e-cd4f-42b3-b4eb-23b6853cd895",
+  "source_generation_receipt": {
+    "id": "exec-477d4b5e-cd4f-42b3-b4eb-23b6853cd895",
+    "source": "/workspace/generated_images/exec-477d4b5e-cd4f-42b3-b4eb-23b6853cd895.png",
+    "sha256": "6828759e47fa30cf9924a2ed1a7d9a97239978f22035f82c9d4dac9f29f76912",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:11:26.550656+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Visual pass: standing Itachi quiet denial line, correct costume red eyes, no print."
+}

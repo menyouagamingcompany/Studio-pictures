@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1598",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1598.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0edc6722d087414bb3ed76d5f142ac888fd17cf6c13f1733a6d8c63a0818fedf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-209b257d-b617-4b61-9e50-7db3f31ab698",
+  "source_generation_receipt": {
+    "id": "exec-209b257d-b617-4b61-9e50-7db3f31ab698",
+    "source": "/workspace/generated_images/exec-209b257d-b617-4b61-9e50-7db3f31ab698.png",
+    "sha256": "f8f8080f48f9771455a3befe8cb38587b26198f50de8d00be069d7c439e30bbf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:10:40.599924+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 44,
+  "verification": "Visual pass: Itachi stands at narrated cue, boy remains on stones, matched yard, hidden pendant, no print."
+}

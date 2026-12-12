@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1600",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1600.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7bd5a6d06123e22c1b38664247e07471b984a7633a8e62a21fe8337ef21e4700",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6d22bdfd-28f1-4ca6-bcd7-1b0200100bb6",
+  "source_generation_receipt": {
+    "id": "exec-6d22bdfd-28f1-4ca6-bcd7-1b0200100bb6",
+    "source": "/workspace/generated_images/exec-6d22bdfd-28f1-4ca6-bcd7-1b0200100bb6.png",
+    "sha256": "f58c43cdce003b0a829fcba21722af200a817b5868457a3f7a84d5ed6a48a306",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:12:10.302325+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Visual pass: standing back view before departure, correct night vest with back mask as approved sheet; no print."
+}
