@@ -1,0 +1,1920 @@
+{
+  "scope": "K",
+  "range": [
+    "RP2-1117",
+    "RP2-1208"
+  ],
+  "verified_utc": "2026-12-12T00:25:22.485919+00:00",
+  "required_bases": 92,
+  "required_key_cels": 9,
+  "verified_slots": 101,
+  "missing_slots": [],
+  "included_generations_total": 107,
+  "accepted_generations": 101,
+  "superseded_generations": 6,
+  "paid_fallback": false,
+  "credits_used": false,
+  "originals_environment": "3f4b932ac9248191a7022d4c1f643210",
+  "originals_directory": "/workspace/generated_images",
+  "checks": [
+    "All required files decode as JPEG 1920x1080",
+    "All exact-stem receipts match delivered SHA-256",
+    "All source originals match source receipt SHA-256",
+    "Every delivered image visually reviewed in this thread",
+    "All generations including six superseded corrections counted"
+  ],
+  "files": [
+    {
+      "stem": "RP2-1117",
+      "sha256": "bbbcce248eff874fb31175252636f111aa5f77e6c4bf9750f90a8ce31fbfd773",
+      "receipt": "pictures/RP2/receipts/RP2-1117.json",
+      "source_receipt": "exec-8359ff20-a409-41e4-9208-197350e4ff40"
+    },
+    {
+      "stem": "RP2-1118",
+      "sha256": "9edb0a9dfecadeb7be6f103953b35abbd5c30b3cba2e17a06c7f6c44f48dafa2",
+      "receipt": "pictures/RP2/receipts/RP2-1118.json",
+      "source_receipt": "exec-f093669d-0035-4c7b-a2a8-9f71014171d6"
+    },
+    {
+      "stem": "RP2-1119",
+      "sha256": "89fe049e97b4e2b44d9bedf45457d47cff2209a000422a17e4de3bc8b4352c21",
+      "receipt": "pictures/RP2/receipts/RP2-1119.json",
+      "source_receipt": "exec-c392b896-5f4e-4442-8a21-add99fbca753"
+    },
+    {
+      "stem": "RP2-1120",
+      "sha256": "af539bdec5134e957c7746bf6cb8bf7cb49c4fd8d707dbce13fe9700b37a3671",
+      "receipt": "pictures/RP2/receipts/RP2-1120.json",
+      "source_receipt": "exec-77ec58ab-cd5c-404a-bea1-6d2b1afe49e2"
+    },
+    {
+      "stem": "RP2-1121",
+      "sha256": "d26847e740bca8db4cd521e5e91104a4c8e16fc33170e76f9eebb185f9bbec01",
+      "receipt": "pictures/RP2/receipts/RP2-1121.json",
+      "source_receipt": "exec-3375a133-594f-404c-b661-6dac2e2105bf"
+    },
+    {
+      "stem": "RP2-1122",
+      "sha256": "d739ff959a4ef2a3cb68c98932ec708dea4b30f1e4719dafc1b31e234921f05b",
+      "receipt": "pictures/RP2/receipts/RP2-1122.json",
+      "source_receipt": "exec-4d103de9-7ad3-4325-84ae-9d891c8e8e8a"
+    },
+    {
+      "stem": "RP2-1123",
+      "sha256": "2f5c920b574c539848ec80ddefa8309ee499f4a096c729c83da7af6905d8f10e",
+      "receipt": "pictures/RP2/receipts/RP2-1123.json",
+      "source_receipt": "exec-16309c7c-6c84-4278-870a-fe10591981cd"
+    },
+    {
+      "stem": "RP2-1124",
+      "sha256": "c301e603ae3ea3ba07b2ca044acf93743cf60b2ba7d9c2d7fb45fe12c5ed6ea1",
+      "receipt": "pictures/RP2/receipts/RP2-1124.json",
+      "source_receipt": "exec-50bfc9c9-3d70-4169-906d-3f20563d3b8c"
+    },
+    {
+      "stem": "RP2-1125",
+      "sha256": "dbd93d477c98ec0d7a0270abcdb07afcbd6796736b223ad9767c05799e933c74",
+      "receipt": "pictures/RP2/receipts/RP2-1125.json",
+      "source_receipt": "exec-875ea8f4-3dc6-4921-9696-90eed8a19bc2"
+    },
+    {
+      "stem": "RP2-1125_k1",
+      "sha256": "237abf5f4c9d56b83cd4f37fe14a90eb28f0fb541a94613959b558b5e2b673f2",
+      "receipt": "pictures/RP2/receipts/RP2-1125_k1.json",
+      "source_receipt": "exec-a6f37a76-93e2-4dd7-be32-c231cab483ee"
+    },
+    {
+      "stem": "RP2-1125_k2",
+      "sha256": "b7b3be373d435df34d82cf3462b5c4aeb69872dc6bbf4e5b530351a632eedfda",
+      "receipt": "pictures/RP2/receipts/RP2-1125_k2.json",
+      "source_receipt": "exec-a71321ba-0e3a-4ae1-b286-52baf684e39f"
+    },
+    {
+      "stem": "RP2-1125_k3",
+      "sha256": "34ee7b9865095eb3ee04b1cb2ad8691d01c1d0e7f36b65333ff21ac51bc9e7b9",
+      "receipt": "pictures/RP2/receipts/RP2-1125_k3.json",
+      "source_receipt": "exec-d371917f-6344-4c1a-bf92-7a68df69e627"
+    },
+    {
+      "stem": "RP2-1126",
+      "sha256": "14d4bd84319323c1933a537aa5fb9ea7f7159e1cabf2af116be67aaa75c7cfba",
+      "receipt": "pictures/RP2/receipts/RP2-1126.json",
+      "source_receipt": "exec-c4b9e3dd-089b-4a23-92c0-4146660e94dd"
+    },
+    {
+      "stem": "RP2-1127",
+      "sha256": "4f39627ac5a1024bfa8ad0503bf1df1e5421876fd8122251c7b1b7ca0362f6b3",
+      "receipt": "pictures/RP2/receipts/RP2-1127.json",
+      "source_receipt": "exec-1a2c0424-5327-4914-b227-16c44b33096b"
+    },
+    {
+      "stem": "RP2-1128",
+      "sha256": "b0e0e94ccc8528d805ae6ae6ef4c270dc2df12092d6bcc6d6265b9b23b401065",
+      "receipt": "pictures/RP2/receipts/RP2-1128.json",
+      "source_receipt": "exec-5437a928-77d8-4bd7-9c5a-c71045735175"
+    },
+    {
+      "stem": "RP2-1129",
+      "sha256": "5eb370a79c0d16a26b6f3c44c080c1b58fdfd34d357fcf9c20b119ff62eb7a2e",
+      "receipt": "pictures/RP2/receipts/RP2-1129.json",
+      "source_receipt": "exec-47f6ff9b-4deb-44dd-bb1e-c77ca17153ee"
+    },
+    {
+      "stem": "RP2-1130",
+      "sha256": "8e9ce0ea24e20e82baaf5042f8c384cac12fc6896acee7d244ea30da243e3778",
+      "receipt": "pictures/RP2/receipts/RP2-1130.json",
+      "source_receipt": "exec-11661533-5b21-4d8f-b846-805608d64e79"
+    },
+    {
+      "stem": "RP2-1131",
+      "sha256": "840d622ad004525f46b1b47d672e7cfa15f43b43e0eb9ad930efcb11647b3da1",
+      "receipt": "pictures/RP2/receipts/RP2-1131.json",
+      "source_receipt": "exec-44191902-a371-4be1-8c37-639f92b1d76d"
+    },
+    {
+      "stem": "RP2-1132",
+      "sha256": "83caa4239f70adb2509f56cfc1792bbffb60cec5c13ed64e608d0e14e226040a",
+      "receipt": "pictures/RP2/receipts/RP2-1132.json",
+      "source_receipt": "exec-ce5136b6-7034-4730-bddf-3ac5fd07b4db"
+    },
+    {
+      "stem": "RP2-1133",
+      "sha256": "4d61469b056fca9cb303c4f21b64c685c8fa0b95a76437e069847a4431c37dc2",
+      "receipt": "pictures/RP2/receipts/RP2-1133.json",
+      "source_receipt": "exec-5a3a7df7-6d2b-4271-8aeb-2fe8ce13faa2"
+    },
+    {
+      "stem": "RP2-1134",
+      "sha256": "0a49ac4185735f700b69a906a141bb35078bde344c0bcfd04ada51aa70ac5fb4",
+      "receipt": "pictures/RP2/receipts/RP2-1134.json",
+      "source_receipt": "exec-53f2b4cf-98dd-436e-af9f-5584409508d6"
+    },
+    {
+      "stem": "RP2-1135",
+      "sha256": "31f929533aa881c190fba69a583b908b103aa92619bc7df955ffa779585f684c",
+      "receipt": "pictures/RP2/receipts/RP2-1135.json",
+      "source_receipt": "exec-7e5ea389-174e-4dea-a285-a657877be1b5"
+    },
+    {
+      "stem": "RP2-1136",
+      "sha256": "8f7542dee0f62b69e445a68b9a39691cefeda86ed006d0a1267e38f19afaa61b",
+      "receipt": "pictures/RP2/receipts/RP2-1136.json",
+      "source_receipt": "exec-10bbfaa8-4514-4575-b7ed-65ce675af54a"
+    },
+    {
+      "stem": "RP2-1137",
+      "sha256": "4d5fb78ac39a2deab5f902296b67cddf37186c266fb749b3b5a393edc32db0af",
+      "receipt": "pictures/RP2/receipts/RP2-1137.json",
+      "source_receipt": "exec-51f3ea0c-8b71-40e1-a67d-67e4a37498de"
+    },
+    {
+      "stem": "RP2-1138",
+      "sha256": "25bbf7f9c598dfc17c13e55de68f41d928ebb62a04ea0095598356db60c40b83",
+      "receipt": "pictures/RP2/receipts/RP2-1138.json",
+      "source_receipt": "exec-bc8509f7-4da2-4791-8008-9d3c745eb18a"
+    },
+    {
+      "stem": "RP2-1139",
+      "sha256": "a9b4d5898c1e66e9079faad1712513a5db98033c6c0c1040d8b65a50d75f751b",
+      "receipt": "pictures/RP2/receipts/RP2-1139.json",
+      "source_receipt": "exec-293cbfb5-a3ce-4832-9d91-cb3feba5662f"
+    },
+    {
+      "stem": "RP2-1140",
+      "sha256": "d5ec274e572e9dff068e9f2f13e8879c031cbb18f299da27758d0bd81e32dba3",
+      "receipt": "pictures/RP2/receipts/RP2-1140.json",
+      "source_receipt": "exec-a95fcc6a-d69b-4847-88df-eb83787e7bd2"
+    },
+    {
+      "stem": "RP2-1141",
+      "sha256": "f058884e5b91290bf88837c825f7fee3b6cd6bb6a7d8114a7bcc3fa0f388b31c",
+      "receipt": "pictures/RP2/receipts/RP2-1141.json",
+      "source_receipt": "exec-5b58af6b-0f03-429f-b461-27b244c002de"
+    },
+    {
+      "stem": "RP2-1142",
+      "sha256": "b2597473a307357c245c597256ae1dced41dccb8ab4afd07d8e48ee023a665b9",
+      "receipt": "pictures/RP2/receipts/RP2-1142.json",
+      "source_receipt": "exec-045c4af8-2afb-40dd-a296-97fcf36eb321"
+    },
+    {
+      "stem": "RP2-1143",
+      "sha256": "3fac31fb0583e1b2cf6d754d087560b17036ea8808c7f1ad03f71b54a9823fd1",
+      "receipt": "pictures/RP2/receipts/RP2-1143.json",
+      "source_receipt": "exec-41fd4d41-c347-4f2f-b43b-fa34800feed6"
+    },
+    {
+      "stem": "RP2-1144",
+      "sha256": "d5e54799924903a6d865017e76e877f7b32bd1b60b3b121c43d96b4fb2de1e1c",
+      "receipt": "pictures/RP2/receipts/RP2-1144.json",
+      "source_receipt": "exec-5042c4c5-8236-40c2-8274-7a7861c08c55"
+    },
+    {
+      "stem": "RP2-1145",
+      "sha256": "1787b3455f6ac38ddb367d3eeb07a3524dd8665f3dbb0ac365403087bae2d32f",
+      "receipt": "pictures/RP2/receipts/RP2-1145.json",
+      "source_receipt": "exec-de758cc3-ab19-4021-aac8-25d9a5b35d63"
+    },
+    {
+      "stem": "RP2-1146",
+      "sha256": "0934359dde58499c75fddd26fd83fe3e19156db889f387b729150b7bd2c92ea2",
+      "receipt": "pictures/RP2/receipts/RP2-1146.json",
+      "source_receipt": "exec-8acbe83e-0cd8-443d-8279-177abaacffbb"
+    },
+    {
+      "stem": "RP2-1147",
+      "sha256": "23fc996decc3908186b393dda3968252a0e6adc12905e97c0588f885f11a37ad",
+      "receipt": "pictures/RP2/receipts/RP2-1147.json",
+      "source_receipt": "exec-83d459ef-6188-4804-a6bb-58e72767b769"
+    },
+    {
+      "stem": "RP2-1148",
+      "sha256": "98272e37a472aa2fb8a9673a4671bf0ec809be702e1edc04d96935f2329a9b82",
+      "receipt": "pictures/RP2/receipts/RP2-1148.json",
+      "source_receipt": "exec-6824c4cf-238c-4ec8-bd43-009edd7013d5"
+    },
+    {
+      "stem": "RP2-1149",
+      "sha256": "73c6bfad0a10efc57d58b7f688163ac550c32ef10b17f9576b2d18b606b4dc61",
+      "receipt": "pictures/RP2/receipts/RP2-1149.json",
+      "source_receipt": "exec-28de9bb9-4c56-4a08-8684-12fe6f57beb5"
+    },
+    {
+      "stem": "RP2-1150",
+      "sha256": "7133ce2e61db13ed2dc92877c7ed57121ba767daac7e65687d55e41446560236",
+      "receipt": "pictures/RP2/receipts/RP2-1150.json",
+      "source_receipt": "exec-d137ce71-614c-48d5-a9ba-5403677472b3"
+    },
+    {
+      "stem": "RP2-1151",
+      "sha256": "cc809275af1cfc9d30e320e39ab2eeb14f26d610b3bbd6dbc815b106587bb581",
+      "receipt": "pictures/RP2/receipts/RP2-1151.json",
+      "source_receipt": "exec-586dd3c5-bb75-4d3f-a888-b7f0912c8fa5"
+    },
+    {
+      "stem": "RP2-1152",
+      "sha256": "e731253d330a109899e994b5e55f1a60c544a349af6adb2177f891be5fea0a7e",
+      "receipt": "pictures/RP2/receipts/RP2-1152.json",
+      "source_receipt": "exec-d5e099b4-c3d4-4de9-b84d-81ce6094fabe"
+    },
+    {
+      "stem": "RP2-1153",
+      "sha256": "34612a01b84354cd650aac763708ab0a9737d776d783322138d752c178b1eb0a",
+      "receipt": "pictures/RP2/receipts/RP2-1153.json",
+      "source_receipt": "exec-8c2a5ab1-def4-40ba-aca5-ead5ea509cbd"
+    },
+    {
+      "stem": "RP2-1154",
+      "sha256": "afb6812d696176ddab300916e4fde441c08e03e76d7377275b586ba4544cab42",
+      "receipt": "pictures/RP2/receipts/RP2-1154.json",
+      "source_receipt": "exec-ee90a05b-b54e-497e-990c-c1eb0b26da9b"
+    },
+    {
+      "stem": "RP2-1155",
+      "sha256": "6b8e7a71af15c50ace5a795831f5b3c769ae27685282303ff24cdb169814a73a",
+      "receipt": "pictures/RP2/receipts/RP2-1155.json",
+      "source_receipt": "exec-27b5c634-2507-416f-959a-dec9a2fb7592"
+    },
+    {
+      "stem": "RP2-1156",
+      "sha256": "6952d8a4678c939a50303ca9ebf8781c481c05575d221c8b11a3a5c89848e1f9",
+      "receipt": "pictures/RP2/receipts/RP2-1156.json",
+      "source_receipt": "exec-96ceb6a3-df2d-40d1-ac61-2c3146b681b0"
+    },
+    {
+      "stem": "RP2-1157",
+      "sha256": "cc09b90fcb71edfb787ecee1cc66a3a40296120700f64d6f36e42429e1d8102c",
+      "receipt": "pictures/RP2/receipts/RP2-1157.json",
+      "source_receipt": "exec-524bee05-c8e8-4631-bedd-c9a401c0466a"
+    },
+    {
+      "stem": "RP2-1158",
+      "sha256": "9cf2a5fa0556f60acdb18a6a8d7b130efcc038f026e04576c4d985a22595d756",
+      "receipt": "pictures/RP2/receipts/RP2-1158.json",
+      "source_receipt": "exec-d95c5aa2-75ec-4698-99e5-929c30b88b2b"
+    },
+    {
+      "stem": "RP2-1159",
+      "sha256": "bff44307fb5efeb92a71385b78231e64a074f8cda08ff605f66e6da53fe15c42",
+      "receipt": "pictures/RP2/receipts/RP2-1159.json",
+      "source_receipt": "exec-351e2993-587f-4e5e-b786-13f4b82e9873"
+    },
+    {
+      "stem": "RP2-1160",
+      "sha256": "5cbd4b9ae82b0cfa4c206d0b20f326e729fcb02002369139bd475c5cf742e1b0",
+      "receipt": "pictures/RP2/receipts/RP2-1160.json",
+      "source_receipt": "exec-7d0f1d21-02f1-4645-a155-2974f59fd8c8"
+    },
+    {
+      "stem": "RP2-1161",
+      "sha256": "869e7f36aa3b6351cd40d9573327f9b1b8ae5c15d7b0dd1dfc46000917d9b290",
+      "receipt": "pictures/RP2/receipts/RP2-1161.json",
+      "source_receipt": "exec-8b2295d1-b887-4ff0-b7ae-282644cf7b67"
+    },
+    {
+      "stem": "RP2-1162",
+      "sha256": "e80f01901106f9869c5aa3e56e0e7ad141f34924ce0d6c3f98bc69b09efc0621",
+      "receipt": "pictures/RP2/receipts/RP2-1162.json",
+      "source_receipt": "exec-79dfadd1-2a11-4cc3-808e-800b4b68883e"
+    },
+    {
+      "stem": "RP2-1163",
+      "sha256": "060f2ea1d2afb344e8015dccc01717b258b82d77dac2d37a3f59fedbd318700b",
+      "receipt": "pictures/RP2/receipts/RP2-1163.json",
+      "source_receipt": "exec-41fa62d3-a3af-41ca-8b6a-97a41ba0d5b5"
+    },
+    {
+      "stem": "RP2-1164",
+      "sha256": "8698e6e8100bd908a0a10a42ce4dfec1f6ad7f62f840c3cb86efac45957f05c0",
+      "receipt": "pictures/RP2/receipts/RP2-1164.json",
+      "source_receipt": "exec-c47c5ac5-6c0f-4a19-af7c-67285e3cf455"
+    },
+    {
+      "stem": "RP2-1165",
+      "sha256": "ec875fce705745ed758e9652863baa5c99d3bb617a7097ea5161fdb4d55ab92c",
+      "receipt": "pictures/RP2/receipts/RP2-1165.json",
+      "source_receipt": "exec-abfe4cec-4687-47a1-bec4-d3dcaa0ebc14"
+    },
+    {
+      "stem": "RP2-1166",
+      "sha256": "4af26c1bb1e41d64b454f4ba3ed82512c320d30a362b50ab07ed539410340726",
+      "receipt": "pictures/RP2/receipts/RP2-1166.json",
+      "source_receipt": "exec-2a8524b2-22dc-44bd-83ec-6d4922038928"
+    },
+    {
+      "stem": "RP2-1167",
+      "sha256": "7f0074f6182c481c5dfddd77ee63a2b7369851ceec41bfc8af6e0f15862ae9c9",
+      "receipt": "pictures/RP2/receipts/RP2-1167.json",
+      "source_receipt": "exec-2cf5a3af-1592-4d61-88d0-0cca7bbcb804"
+    },
+    {
+      "stem": "RP2-1168",
+      "sha256": "3152a485857ce8e47bbdbbde5dbd9185df47cfcfbe41d13bd949b412ed4d939a",
+      "receipt": "pictures/RP2/receipts/RP2-1168.json",
+      "source_receipt": "exec-7ad56df7-8a03-4e76-a4c6-77e658973cba"
+    },
+    {
+      "stem": "RP2-1169",
+      "sha256": "847f4b9ada1493c2092ba5759ad58fa31a88f8fa53b494131dc850c7ea3cfade",
+      "receipt": "pictures/RP2/receipts/RP2-1169.json",
+      "source_receipt": "exec-98bcd804-c0b2-4b61-a17c-d27727e34908"
+    },
+    {
+      "stem": "RP2-1169_k1",
+      "sha256": "5f073f6c2ede9bdd511fe8e316d0829a7e2b5d0e79a294c2dae069889580a611",
+      "receipt": "pictures/RP2/receipts/RP2-1169_k1.json",
+      "source_receipt": "exec-d7179a97-0d29-4c19-a25d-dbe3750660b6"
+    },
+    {
+      "stem": "RP2-1169_k2",
+      "sha256": "bd00193bd60bfae97ce6c91902aafab0b9a48f7ab0595f08da90ba8290f636bf",
+      "receipt": "pictures/RP2/receipts/RP2-1169_k2.json",
+      "source_receipt": "exec-9eb8a85a-d4cd-4054-9cf2-ce6e799c8e07"
+    },
+    {
+      "stem": "RP2-1170",
+      "sha256": "33c7f28c0398c9b8ecac586217172085fe5a45c1b0c420a68f32e1b11e9ebd18",
+      "receipt": "pictures/RP2/receipts/RP2-1170.json",
+      "source_receipt": "exec-e661a919-ccba-497d-b9db-0eeea0dd2192"
+    },
+    {
+      "stem": "RP2-1171",
+      "sha256": "cd9520a3464dec018901c46edefb363c6ac615ad20c9e44ccb022b6cb1231b3d",
+      "receipt": "pictures/RP2/receipts/RP2-1171.json",
+      "source_receipt": "exec-848776f2-9a8f-4b90-a96c-f36b8e150c77"
+    },
+    {
+      "stem": "RP2-1172",
+      "sha256": "47a46632dd510b3598c5b7ad79054410acbd06f1f5c42fa520cc38f7364355b9",
+      "receipt": "pictures/RP2/receipts/RP2-1172.json",
+      "source_receipt": "exec-a1be3a0d-9fc2-4199-b2a5-c7799dbcd103"
+    },
+    {
+      "stem": "RP2-1173",
+      "sha256": "e1f3839e42cca234d2694182a24afd90bbf3c25b5402c639c473e5924296517f",
+      "receipt": "pictures/RP2/receipts/RP2-1173.json",
+      "source_receipt": "exec-08781615-7ab8-4126-a5d3-a6513ea2b794"
+    },
+    {
+      "stem": "RP2-1174",
+      "sha256": "887433639c895ddd695daedef2e87b991a0310201448fdcc8385ec209bcfd1be",
+      "receipt": "pictures/RP2/receipts/RP2-1174.json",
+      "source_receipt": "exec-88e1cf32-dfd7-4cc1-b975-fadb8a29ba2a"
+    },
+    {
+      "stem": "RP2-1175",
+      "sha256": "ebe332cebd976f19a0a9b5c7e925f9e21483e0eed084007a725645163546f599",
+      "receipt": "pictures/RP2/receipts/RP2-1175.json",
+      "source_receipt": "exec-28c41a2d-ad89-4a4a-a121-12d408f89789"
+    },
+    {
+      "stem": "RP2-1176",
+      "sha256": "848ac6509d039f4b4760b0ea81ef1f2eeb13bda1e2710cc778e7c7a8322fb1f5",
+      "receipt": "pictures/RP2/receipts/RP2-1176.json",
+      "source_receipt": "exec-285422d3-c4b4-4821-9774-47190c44fa5b"
+    },
+    {
+      "stem": "RP2-1177",
+      "sha256": "7db99e1fe6a79d79cdc89688faf711d7001084b3ee2a9e59dafeaef06df68614",
+      "receipt": "pictures/RP2/receipts/RP2-1177.json",
+      "source_receipt": "exec-b24a4feb-2093-44ca-83ca-6c8dc418b295"
+    },
+    {
+      "stem": "RP2-1178",
+      "sha256": "4396e7889b8caf303bff3d2564642f98367e2b2714718941536d5e5f5cc01b44",
+      "receipt": "pictures/RP2/receipts/RP2-1178.json",
+      "source_receipt": "exec-5481204d-0dc7-433a-9a00-5748b4d8dc10"
+    },
+    {
+      "stem": "RP2-1179",
+      "sha256": "040ca00469ec259c1a34134be36972dc84200b66013673a17a6060cba7f1c0cc",
+      "receipt": "pictures/RP2/receipts/RP2-1179.json",
+      "source_receipt": "exec-01250027-abae-4b83-bd33-c66c052629e2"
+    },
+    {
+      "stem": "RP2-1180",
+      "sha256": "ee07b6256ca587e4b8a35c21e923bc3ccc2ff9030e840411544248759ac1c67a",
+      "receipt": "pictures/RP2/receipts/RP2-1180.json",
+      "source_receipt": "exec-8d131473-d67c-4908-ba75-887a3fb39017"
+    },
+    {
+      "stem": "RP2-1181",
+      "sha256": "72831d7ab0b2f060457883aa47f6c0de7e42e631966eba065955f249868e3506",
+      "receipt": "pictures/RP2/receipts/RP2-1181.json",
+      "source_receipt": "exec-2d61fb46-b74f-470a-8873-9c86abc15451"
+    },
+    {
+      "stem": "RP2-1182",
+      "sha256": "3028afee8f3863f43e1249853856ba6184e4e5760000c14f822b5dba760148fb",
+      "receipt": "pictures/RP2/receipts/RP2-1182.json",
+      "source_receipt": "exec-224a388e-6908-4086-b265-0b6ef6948382"
+    },
+    {
+      "stem": "RP2-1183",
+      "sha256": "0a2d50dd007d2d4e399d48deb11b2190c8dd9417fa9d8084fd3fbe6dac6d4c79",
+      "receipt": "pictures/RP2/receipts/RP2-1183.json",
+      "source_receipt": "exec-ffce3ba8-8747-4db3-916f-af6c54bb864f"
+    },
+    {
+      "stem": "RP2-1183_k1",
+      "sha256": "402cc284f4d1d19a3537a65809008eda6939f6f11e17b9dbbd23a34e96630b89",
+      "receipt": "pictures/RP2/receipts/RP2-1183_k1.json",
+      "source_receipt": "exec-4288bd7d-2ea1-42c8-9d84-a8d16b56dbf4"
+    },
+    {
+      "stem": "RP2-1183_k2",
+      "sha256": "1cd4b5510611817c7d548c1a9956e7e20f509b752fd2762083c0590ff78a6c95",
+      "receipt": "pictures/RP2/receipts/RP2-1183_k2.json",
+      "source_receipt": "exec-6735e89e-e302-4aba-9595-a0522a885e71"
+    },
+    {
+      "stem": "RP2-1184",
+      "sha256": "e819b2f15d46ed9f28d0dfc927debcd3289de310f47b60db01bba586c715ee64",
+      "receipt": "pictures/RP2/receipts/RP2-1184.json",
+      "source_receipt": "exec-f52bddb0-e08e-46ee-b980-713f683490c2"
+    },
+    {
+      "stem": "RP2-1185",
+      "sha256": "4c3229929d2874c3e8aea5f38c72266468e3c64664cf01c2cb9aee81fcdb71fb",
+      "receipt": "pictures/RP2/receipts/RP2-1185.json",
+      "source_receipt": "exec-7d0a5647-538e-4ce7-a466-95d3a23995a3"
+    },
+    {
+      "stem": "RP2-1186",
+      "sha256": "d2b0b5be08d68a671e2e6725f2d153894b7bc0f1f888c26c49f52c3cecaac118",
+      "receipt": "pictures/RP2/receipts/RP2-1186.json",
+      "source_receipt": "exec-83578675-9cd7-490b-9331-db891313cf97"
+    },
+    {
+      "stem": "RP2-1187",
+      "sha256": "f3cc3d51ab1d1f7b495503259e46666e2ce8972db0df0df03ebf5abffc571558",
+      "receipt": "pictures/RP2/receipts/RP2-1187.json",
+      "source_receipt": "exec-627ba8c3-181c-45c6-ac69-514f3629039d"
+    },
+    {
+      "stem": "RP2-1188",
+      "sha256": "05317c0383f45c480ef7c386488a6c17fc6c88aa6f841874845a27c6936ab481",
+      "receipt": "pictures/RP2/receipts/RP2-1188.json",
+      "source_receipt": "exec-cf443bcd-214e-46ea-976d-fca69b6939fb"
+    },
+    {
+      "stem": "RP2-1189",
+      "sha256": "613a16bfc623fc94f693965b19212c8f0eb1f4d725485fae2921895634feac3e",
+      "receipt": "pictures/RP2/receipts/RP2-1189.json",
+      "source_receipt": "exec-4b06ea88-dbfd-47d3-9aaa-323f4424a13d"
+    },
+    {
+      "stem": "RP2-1190",
+      "sha256": "fb81c191322988df74e260961c56347764161dafcb5bdcb656eb43f108595c7a",
+      "receipt": "pictures/RP2/receipts/RP2-1190.json",
+      "source_receipt": "exec-17b791aa-eda3-4bfc-97d4-ce2b0ceb3f99"
+    },
+    {
+      "stem": "RP2-1191",
+      "sha256": "0eb45d55dd8cd9b1eff8cdf6bf155b03c40e13945bb2061aa32188abad56ebd8",
+      "receipt": "pictures/RP2/receipts/RP2-1191.json",
+      "source_receipt": "exec-99b71166-c762-4afd-916a-618bc77220c5"
+    },
+    {
+      "stem": "RP2-1192",
+      "sha256": "dfe8e81223852a8bb35ed35c2906e81a6cc3f62ae9609be2832153d5d0d22c34",
+      "receipt": "pictures/RP2/receipts/RP2-1192.json",
+      "source_receipt": "exec-fc4af74b-b7d4-4a93-8523-0df941b316ce"
+    },
+    {
+      "stem": "RP2-1193",
+      "sha256": "4f1e37277ee13beee663cd8b4579bc942cc7905a165d1016dc441f25acf84f54",
+      "receipt": "pictures/RP2/receipts/RP2-1193.json",
+      "source_receipt": "exec-1ea454aa-1d7f-4990-899d-18da778cd4f3"
+    },
+    {
+      "stem": "RP2-1194",
+      "sha256": "a1b411ff3b8ea94226dd44e07eabc90e46f5096e318ac4ac3d7cf2f9bd65f276",
+      "receipt": "pictures/RP2/receipts/RP2-1194.json",
+      "source_receipt": "exec-0ea6ac3a-fa9b-4665-a12e-c85111ef3ddd"
+    },
+    {
+      "stem": "RP2-1194_k1",
+      "sha256": "058f5428182dd3fef9085069d069510475fc8e96d19e6e5d7436cf54cc22dd7f",
+      "receipt": "pictures/RP2/receipts/RP2-1194_k1.json",
+      "source_receipt": "exec-7b3f2823-b792-41f4-8852-b148e03d7902"
+    },
+    {
+      "stem": "RP2-1194_k2",
+      "sha256": "90cd319e27c77090005c8978634a3008ce70c7a24ba694e40b492c9dfd927c71",
+      "receipt": "pictures/RP2/receipts/RP2-1194_k2.json",
+      "source_receipt": "exec-cf54deae-308a-426d-872d-9130e9f660b9"
+    },
+    {
+      "stem": "RP2-1195",
+      "sha256": "9179ec07a02a80b1431f08d116b8ee70231d51ca516569774bea5c1d60ba54a1",
+      "receipt": "pictures/RP2/receipts/RP2-1195.json",
+      "source_receipt": "exec-6b42a169-2be8-4374-8a0c-0f3cf65c3938"
+    },
+    {
+      "stem": "RP2-1196",
+      "sha256": "610cce7cc9e97f0bc53be7f0b81b74ecc28fc0483e69316651322d6ff7a4e0ec",
+      "receipt": "pictures/RP2/receipts/RP2-1196.json",
+      "source_receipt": "exec-a895fed4-883c-480f-a716-7dac9616d5ee"
+    },
+    {
+      "stem": "RP2-1197",
+      "sha256": "62e576726f2f65be3d4c6cdb522ee68186680eedd8390769a358900243b18139",
+      "receipt": "pictures/RP2/receipts/RP2-1197.json",
+      "source_receipt": "exec-81b3b34f-7b26-4649-84bf-73a1653fbaf7"
+    },
+    {
+      "stem": "RP2-1198",
+      "sha256": "692e7796740d9925300b97ae0081ce8d42d16cd32cba4229523539e7a62db889",
+      "receipt": "pictures/RP2/receipts/RP2-1198.json",
+      "source_receipt": "exec-546b74a6-0169-4a83-a516-3f7cab20d920"
+    },
+    {
+      "stem": "RP2-1199",
+      "sha256": "5c31b68ac5e230fb8dd91c256bc70a955183e5279a00976fa18333d7ebf834aa",
+      "receipt": "pictures/RP2/receipts/RP2-1199.json",
+      "source_receipt": "exec-d3aa8802-2b17-4e2c-8935-c139cde3ef68"
+    },
+    {
+      "stem": "RP2-1200",
+      "sha256": "174d291fa9431f3e2b91c63c79bef8e901260be46f07220e12e40127350d26e6",
+      "receipt": "pictures/RP2/receipts/RP2-1200.json",
+      "source_receipt": "exec-99eb0020-6542-42a7-8e17-cdfbb0741fcf"
+    },
+    {
+      "stem": "RP2-1201",
+      "sha256": "ed83a381b9a8828e02a6446cbd7c1b271d201a96c9d57897de9a2ef0850f92fb",
+      "receipt": "pictures/RP2/receipts/RP2-1201.json",
+      "source_receipt": "exec-de4b547c-2002-4ade-a60d-38075247760b"
+    },
+    {
+      "stem": "RP2-1202",
+      "sha256": "218445d8211911d38c3fa3efa55372b5008f6fec4f8a54cf4146728ffb1e030e",
+      "receipt": "pictures/RP2/receipts/RP2-1202.json",
+      "source_receipt": "exec-8e96cada-4426-44d3-ad00-1566d75e641d"
+    },
+    {
+      "stem": "RP2-1203",
+      "sha256": "124571f49c4921e2b55e44f4cc58058cc188fa4734d42241c46212c07957d3fe",
+      "receipt": "pictures/RP2/receipts/RP2-1203.json",
+      "source_receipt": "exec-1958bf9c-4f3e-4299-bd64-4fead026573d"
+    },
+    {
+      "stem": "RP2-1204",
+      "sha256": "adce20f534021c9623edb5d4c9cde03bc3b1241d3e4c173254f898aa750aa115",
+      "receipt": "pictures/RP2/receipts/RP2-1204.json",
+      "source_receipt": "exec-a316adf1-4b57-48c3-af00-a5131f6ff5b3"
+    },
+    {
+      "stem": "RP2-1205",
+      "sha256": "ee1891971c7700d6e924b8e62396997f82defef49b8f51795eca4d2f329d3aab",
+      "receipt": "pictures/RP2/receipts/RP2-1205.json",
+      "source_receipt": "exec-66f06a32-044d-4df7-96a8-19fd129e83d8"
+    },
+    {
+      "stem": "RP2-1206",
+      "sha256": "119296c13ec00fb6662fc115b565f7316bbc572ff999c8402a06525e44cff453",
+      "receipt": "pictures/RP2/receipts/RP2-1206.json",
+      "source_receipt": "exec-0981165b-4688-4230-ba70-41fbd53a704a"
+    },
+    {
+      "stem": "RP2-1207",
+      "sha256": "fe84a39cb2a3751d5f26794a46442a2aa959b516a9b7ca5c3c7777e155ba6eaf",
+      "receipt": "pictures/RP2/receipts/RP2-1207.json",
+      "source_receipt": "exec-e333250e-1912-4f22-ba27-02a14e11ba03"
+    },
+    {
+      "stem": "RP2-1208",
+      "sha256": "5f3061ffd02042822ec0491553bd958c0e4ef85022b307f07bd3c3af9ed6122f",
+      "receipt": "pictures/RP2/receipts/RP2-1208.json",
+      "source_receipt": "exec-81b8f328-25d9-475c-9209-0f7c435d8fe9"
+    }
+  ],
+  "generation_attempts": [
+    {
+      "generation": 1,
+      "id": "exec-8359ff20-a409-41e4-9208-197350e4ff40",
+      "path": "/workspace/generated_images/exec-8359ff20-a409-41e4-9208-197350e4ff40.png",
+      "sha256": "bba138cc03dcfb15991781121d488eff9b041dfad65eedcb65165dded63bdf11",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1117",
+      "status": "accepted"
+    },
+    {
+      "generation": 2,
+      "id": "exec-f093669d-0035-4c7b-a2a8-9f71014171d6",
+      "path": "/workspace/generated_images/exec-f093669d-0035-4c7b-a2a8-9f71014171d6.png",
+      "sha256": "7eda3cad1aec7d57b6f8d11272793009373c3c67daa61b15e1e45b829b650124",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1118",
+      "status": "accepted"
+    },
+    {
+      "generation": 3,
+      "id": "exec-c392b896-5f4e-4442-8a21-add99fbca753",
+      "path": "/workspace/generated_images/exec-c392b896-5f4e-4442-8a21-add99fbca753.png",
+      "sha256": "88573df57ec356662aaa4a193607f03d1f4a7fd4e1384058aa2df229e01ce105",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1119",
+      "status": "accepted"
+    },
+    {
+      "generation": 4,
+      "id": "exec-5f83f69c-8e18-4076-819c-f3d60ffff15c",
+      "path": "/workspace/generated_images/exec-5f83f69c-8e18-4076-819c-f3d60ffff15c.png",
+      "sha256": "6a4f10d8a0f59573acbc4aecc03964f9bc125e79cef39e29bd5bbfc87444cf6d",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": null,
+      "status": "superseded correction; not delivered"
+    },
+    {
+      "generation": 5,
+      "id": "exec-77ec58ab-cd5c-404a-bea1-6d2b1afe49e2",
+      "path": "/workspace/generated_images/exec-77ec58ab-cd5c-404a-bea1-6d2b1afe49e2.png",
+      "sha256": "93f0afad547738883577e9908937597c3ea40127111ba7d96fde155f9d695758",
+      "native_dimensions": [
+        1671,
+        941
+      ],
+      "accepted_slot": "RP2-1120",
+      "status": "accepted"
+    },
+    {
+      "generation": 6,
+      "id": "exec-3375a133-594f-404c-b661-6dac2e2105bf",
+      "path": "/workspace/generated_images/exec-3375a133-594f-404c-b661-6dac2e2105bf.png",
+      "sha256": "e17c72c39b7afa3610b04da3e2809bbc055753148cf5effec9a8f2adec7d40e3",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1121",
+      "status": "accepted"
+    },
+    {
+      "generation": 7,
+      "id": "exec-4d103de9-7ad3-4325-84ae-9d891c8e8e8a",
+      "path": "/workspace/generated_images/exec-4d103de9-7ad3-4325-84ae-9d891c8e8e8a.png",
+      "sha256": "7235785d8f8ce7254ee9d06ff05bc8edb2bcd8ab928ccb15d1fdedd012190d15",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1122",
+      "status": "accepted"
+    },
+    {
+      "generation": 8,
+      "id": "exec-16309c7c-6c84-4278-870a-fe10591981cd",
+      "path": "/workspace/generated_images/exec-16309c7c-6c84-4278-870a-fe10591981cd.png",
+      "sha256": "a11f54829babd67b88ef917979bbcf1884bb234eec7e1f09af85d7c649907e3e",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1123",
+      "status": "accepted"
+    },
+    {
+      "generation": 9,
+      "id": "exec-50bfc9c9-3d70-4169-906d-3f20563d3b8c",
+      "path": "/workspace/generated_images/exec-50bfc9c9-3d70-4169-906d-3f20563d3b8c.png",
+      "sha256": "c5ddec34745513554c8a896c2eb59d516ecbc3b1e75875aa7f79e010cc80f77b",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1124",
+      "status": "accepted"
+    },
+    {
+      "generation": 10,
+      "id": "exec-9f67e7cb-fbfd-4acb-87db-ff63a866218a",
+      "path": "/workspace/generated_images/exec-9f67e7cb-fbfd-4acb-87db-ff63a866218a.png",
+      "sha256": "39ec33d86c6c39f2792fb8aec0655c5fcdca1ba8cee712898d05054fd5aedfe6",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": null,
+      "status": "superseded correction; not delivered"
+    },
+    {
+      "generation": 11,
+      "id": "exec-875ea8f4-3dc6-4921-9696-90eed8a19bc2",
+      "path": "/workspace/generated_images/exec-875ea8f4-3dc6-4921-9696-90eed8a19bc2.png",
+      "sha256": "35b101d26f7747976922796594c964555192b3468d374a890d0883160a549bc1",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1125",
+      "status": "accepted"
+    },
+    {
+      "generation": 12,
+      "id": "exec-a6f37a76-93e2-4dd7-be32-c231cab483ee",
+      "path": "/workspace/generated_images/exec-a6f37a76-93e2-4dd7-be32-c231cab483ee.png",
+      "sha256": "846389bafd2dff0f8c185590ba44d092518c6a841d82c7a927755e206bccd3ad",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1125_k1",
+      "status": "accepted"
+    },
+    {
+      "generation": 13,
+      "id": "exec-a71321ba-0e3a-4ae1-b286-52baf684e39f",
+      "path": "/workspace/generated_images/exec-a71321ba-0e3a-4ae1-b286-52baf684e39f.png",
+      "sha256": "b9eaa4ef1f16108746373545ff09dc4d5bb71c2781f36ec1acdca6fcffd00488",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1125_k2",
+      "status": "accepted"
+    },
+    {
+      "generation": 14,
+      "id": "exec-d371917f-6344-4c1a-bf92-7a68df69e627",
+      "path": "/workspace/generated_images/exec-d371917f-6344-4c1a-bf92-7a68df69e627.png",
+      "sha256": "859747ef648d2f20bb3d495ce5f2a247dfed8be2c795af545c44c712cbfd3f18",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1125_k3",
+      "status": "accepted"
+    },
+    {
+      "generation": 15,
+      "id": "exec-c4b9e3dd-089b-4a23-92c0-4146660e94dd",
+      "path": "/workspace/generated_images/exec-c4b9e3dd-089b-4a23-92c0-4146660e94dd.png",
+      "sha256": "f4c62759a02ec0927e67bac66ae3a44ecc995da92b9665078b295049539a1178",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1126",
+      "status": "accepted"
+    },
+    {
+      "generation": 16,
+      "id": "exec-1a2c0424-5327-4914-b227-16c44b33096b",
+      "path": "/workspace/generated_images/exec-1a2c0424-5327-4914-b227-16c44b33096b.png",
+      "sha256": "1ff69c1352231a79aed218ab60bad7c49ceea902b382fee0c70eab6d5ff3789a",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1127",
+      "status": "accepted"
+    },
+    {
+      "generation": 17,
+      "id": "exec-5437a928-77d8-4bd7-9c5a-c71045735175",
+      "path": "/workspace/generated_images/exec-5437a928-77d8-4bd7-9c5a-c71045735175.png",
+      "sha256": "08fe8413844587f235763f7ab9e3b9be9a93ecfda57c1d2a3c6dd6480ec65f56",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1128",
+      "status": "accepted"
+    },
+    {
+      "generation": 18,
+      "id": "exec-47f6ff9b-4deb-44dd-bb1e-c77ca17153ee",
+      "path": "/workspace/generated_images/exec-47f6ff9b-4deb-44dd-bb1e-c77ca17153ee.png",
+      "sha256": "a37395ec1b1b4f4c97f30ad83e3be18098ca331a79135ae7adcb60db4a4c2edd",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1129",
+      "status": "accepted"
+    },
+    {
+      "generation": 19,
+      "id": "exec-11661533-5b21-4d8f-b846-805608d64e79",
+      "path": "/workspace/generated_images/exec-11661533-5b21-4d8f-b846-805608d64e79.png",
+      "sha256": "9677e1e9355d71bd5702aa47c793d41991abf13473835b1a5ffc2bad657a157f",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1130",
+      "status": "accepted"
+    },
+    {
+      "generation": 20,
+      "id": "exec-6f0d707f-d947-4821-95c5-779ad99c9aca",
+      "path": "/workspace/generated_images/exec-6f0d707f-d947-4821-95c5-779ad99c9aca.png",
+      "sha256": "aae643c2691f7c652ef4529306c8563b2d59c8ee1417bb80cec417844cffd139",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": null,
+      "status": "superseded correction; not delivered"
+    },
+    {
+      "generation": 21,
+      "id": "exec-ce5136b6-7034-4730-bddf-3ac5fd07b4db",
+      "path": "/workspace/generated_images/exec-ce5136b6-7034-4730-bddf-3ac5fd07b4db.png",
+      "sha256": "a701894d8767b4712c5176a58b7e8f1a61d90e731f42b788ea5af752af7f9def",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1132",
+      "status": "accepted"
+    },
+    {
+      "generation": 22,
+      "id": "exec-44191902-a371-4be1-8c37-639f92b1d76d",
+      "path": "/workspace/generated_images/exec-44191902-a371-4be1-8c37-639f92b1d76d.png",
+      "sha256": "0c056f087b6065a06e158f0f7ee8a32548252c4dbb4e4cd2634f76e9bc71d232",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1131",
+      "status": "accepted"
+    },
+    {
+      "generation": 23,
+      "id": "exec-5a3a7df7-6d2b-4271-8aeb-2fe8ce13faa2",
+      "path": "/workspace/generated_images/exec-5a3a7df7-6d2b-4271-8aeb-2fe8ce13faa2.png",
+      "sha256": "31b0c5aec54d02dbf95408db9e12c59a49f562dc5cb5b63dbfad5a9b9953e81e",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1133",
+      "status": "accepted"
+    },
+    {
+      "generation": 24,
+      "id": "exec-53f2b4cf-98dd-436e-af9f-5584409508d6",
+      "path": "/workspace/generated_images/exec-53f2b4cf-98dd-436e-af9f-5584409508d6.png",
+      "sha256": "7768d98a74081bd7d56890de7fcea6a7708f47b1e30107e5ea718587986696de",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1134",
+      "status": "accepted"
+    },
+    {
+      "generation": 25,
+      "id": "exec-7e5ea389-174e-4dea-a285-a657877be1b5",
+      "path": "/workspace/generated_images/exec-7e5ea389-174e-4dea-a285-a657877be1b5.png",
+      "sha256": "9f74d4018b7b9df06c2605f4ebc52f4c1ac52d9978b40cf99f15927517786845",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1135",
+      "status": "accepted"
+    },
+    {
+      "generation": 26,
+      "id": "exec-10bbfaa8-4514-4575-b7ed-65ce675af54a",
+      "path": "/workspace/generated_images/exec-10bbfaa8-4514-4575-b7ed-65ce675af54a.png",
+      "sha256": "30bb68ce242d4269d1f582be17ac399ad283c7b99102d3d7584fec7a7ac188b3",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1136",
+      "status": "accepted"
+    },
+    {
+      "generation": 27,
+      "id": "exec-51f3ea0c-8b71-40e1-a67d-67e4a37498de",
+      "path": "/workspace/generated_images/exec-51f3ea0c-8b71-40e1-a67d-67e4a37498de.png",
+      "sha256": "46057a2cfc69899db08ba184b9ed44aaa981154f96ff63343806f0f899ecc20a",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1137",
+      "status": "accepted"
+    },
+    {
+      "generation": 28,
+      "id": "exec-bc8509f7-4da2-4791-8008-9d3c745eb18a",
+      "path": "/workspace/generated_images/exec-bc8509f7-4da2-4791-8008-9d3c745eb18a.png",
+      "sha256": "56cd3df892c000832001336a1feda70dd3b43b0e4aec25bedcee15a54a2711ec",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1138",
+      "status": "accepted"
+    },
+    {
+      "generation": 29,
+      "id": "exec-293cbfb5-a3ce-4832-9d91-cb3feba5662f",
+      "path": "/workspace/generated_images/exec-293cbfb5-a3ce-4832-9d91-cb3feba5662f.png",
+      "sha256": "2a537740598a48d7c14382624af7c69a559e9c49c5b65f8d8e59b88e1f52078c",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1139",
+      "status": "accepted"
+    },
+    {
+      "generation": 30,
+      "id": "exec-a95fcc6a-d69b-4847-88df-eb83787e7bd2",
+      "path": "/workspace/generated_images/exec-a95fcc6a-d69b-4847-88df-eb83787e7bd2.png",
+      "sha256": "4e01e4b0168dd1ac9398396e2d4340e354099638ba4e557b7b596cee3dcd1fc5",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1140",
+      "status": "accepted"
+    },
+    {
+      "generation": 31,
+      "id": "exec-5b58af6b-0f03-429f-b461-27b244c002de",
+      "path": "/workspace/generated_images/exec-5b58af6b-0f03-429f-b461-27b244c002de.png",
+      "sha256": "c7d09c7b2287e9c3fd36189131060bfe6a1722a5f4c3436fe13ba3fca65d79d2",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1141",
+      "status": "accepted"
+    },
+    {
+      "generation": 32,
+      "id": "exec-045c4af8-2afb-40dd-a296-97fcf36eb321",
+      "path": "/workspace/generated_images/exec-045c4af8-2afb-40dd-a296-97fcf36eb321.png",
+      "sha256": "1ac86ad2f7679f73854f91ff234f8a983b66e25b7949bc85ad1ef4c0adf00ca2",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1142",
+      "status": "accepted"
+    },
+    {
+      "generation": 33,
+      "id": "exec-41fd4d41-c347-4f2f-b43b-fa34800feed6",
+      "path": "/workspace/generated_images/exec-41fd4d41-c347-4f2f-b43b-fa34800feed6.png",
+      "sha256": "e9e9606129ebc60d010be4f139265da16d949b1793d38388de41817adbd4cf30",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1143",
+      "status": "accepted"
+    },
+    {
+      "generation": 34,
+      "id": "exec-5042c4c5-8236-40c2-8274-7a7861c08c55",
+      "path": "/workspace/generated_images/exec-5042c4c5-8236-40c2-8274-7a7861c08c55.png",
+      "sha256": "af4139c102a1b5ebd02d16116f35af63ae40f63f839f71ab646ff01432e5e5c4",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1144",
+      "status": "accepted"
+    },
+    {
+      "generation": 35,
+      "id": "exec-de758cc3-ab19-4021-aac8-25d9a5b35d63",
+      "path": "/workspace/generated_images/exec-de758cc3-ab19-4021-aac8-25d9a5b35d63.png",
+      "sha256": "e10e07290cfb12bd091f5639f751728347c1acbd453293a8b8ed030f3c35b8b5",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1145",
+      "status": "accepted"
+    },
+    {
+      "generation": 36,
+      "id": "exec-8acbe83e-0cd8-443d-8279-177abaacffbb",
+      "path": "/workspace/generated_images/exec-8acbe83e-0cd8-443d-8279-177abaacffbb.png",
+      "sha256": "8302a37a4118e141f0af51d4b44d94dbf6370620e09832c476a537e9faf412a3",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1146",
+      "status": "accepted"
+    },
+    {
+      "generation": 37,
+      "id": "exec-83d459ef-6188-4804-a6bb-58e72767b769",
+      "path": "/workspace/generated_images/exec-83d459ef-6188-4804-a6bb-58e72767b769.png",
+      "sha256": "2b8afeabeb2c067bc255b5e19689246a11fe351a1106165dd9e71d53bc753bd8",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1147",
+      "status": "accepted"
+    },
+    {
+      "generation": 38,
+      "id": "exec-6824c4cf-238c-4ec8-bd43-009edd7013d5",
+      "path": "/workspace/generated_images/exec-6824c4cf-238c-4ec8-bd43-009edd7013d5.png",
+      "sha256": "4924247b48c09116d48bb4aa28cfb2097e85952d0c7ee2b175c17ac1ffcdbadb",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1148",
+      "status": "accepted"
+    },
+    {
+      "generation": 39,
+      "id": "exec-28de9bb9-4c56-4a08-8684-12fe6f57beb5",
+      "path": "/workspace/generated_images/exec-28de9bb9-4c56-4a08-8684-12fe6f57beb5.png",
+      "sha256": "3068e4443f9595fcdedeaeeee03ffdaae831018f3615db90b49ea041459582e4",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1149",
+      "status": "accepted"
+    },
+    {
+      "generation": 40,
+      "id": "exec-d137ce71-614c-48d5-a9ba-5403677472b3",
+      "path": "/workspace/generated_images/exec-d137ce71-614c-48d5-a9ba-5403677472b3.png",
+      "sha256": "8889fce778f25deb4a9ea4f79c7da1c63c3d66429d23af9dcc141acfb84773dd",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1150",
+      "status": "accepted"
+    },
+    {
+      "generation": 41,
+      "id": "exec-586dd3c5-bb75-4d3f-a888-b7f0912c8fa5",
+      "path": "/workspace/generated_images/exec-586dd3c5-bb75-4d3f-a888-b7f0912c8fa5.png",
+      "sha256": "026ebea27067d70344b7e91dfe3772e747451ae29b87424e6d54eb2990206566",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1151",
+      "status": "accepted"
+    },
+    {
+      "generation": 42,
+      "id": "exec-d5e099b4-c3d4-4de9-b84d-81ce6094fabe",
+      "path": "/workspace/generated_images/exec-d5e099b4-c3d4-4de9-b84d-81ce6094fabe.png",
+      "sha256": "fd20dbb1d1c3ffebaa6609e58bf6191d667018aa673a565e243694f85f72e998",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1152",
+      "status": "accepted"
+    },
+    {
+      "generation": 43,
+      "id": "exec-8c2a5ab1-def4-40ba-aca5-ead5ea509cbd",
+      "path": "/workspace/generated_images/exec-8c2a5ab1-def4-40ba-aca5-ead5ea509cbd.png",
+      "sha256": "8338b31d43bc82204a358108d383de573f373eafe9aa35527fdd395a1c2091ea",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1153",
+      "status": "accepted"
+    },
+    {
+      "generation": 44,
+      "id": "exec-ee90a05b-b54e-497e-990c-c1eb0b26da9b",
+      "path": "/workspace/generated_images/exec-ee90a05b-b54e-497e-990c-c1eb0b26da9b.png",
+      "sha256": "159fd575d367f36ef9e9935f780f4ec415ab43138e3308f2cf9150f0a16217a8",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1154",
+      "status": "accepted"
+    },
+    {
+      "generation": 45,
+      "id": "exec-27b5c634-2507-416f-959a-dec9a2fb7592",
+      "path": "/workspace/generated_images/exec-27b5c634-2507-416f-959a-dec9a2fb7592.png",
+      "sha256": "bede7fd53fcd41401a66b03bccb4c87fff01685dcc316f5ec90690fb53479eff",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1155",
+      "status": "accepted"
+    },
+    {
+      "generation": 46,
+      "id": "exec-96ceb6a3-df2d-40d1-ac61-2c3146b681b0",
+      "path": "/workspace/generated_images/exec-96ceb6a3-df2d-40d1-ac61-2c3146b681b0.png",
+      "sha256": "82c3ced90563dd47c818322433a66af25c2696a46fa50eb65878c00006b65649",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1156",
+      "status": "accepted"
+    },
+    {
+      "generation": 47,
+      "id": "exec-524bee05-c8e8-4631-bedd-c9a401c0466a",
+      "path": "/workspace/generated_images/exec-524bee05-c8e8-4631-bedd-c9a401c0466a.png",
+      "sha256": "9f15914810cf52570b1e771961c614a980b2705e73aab536e5ef418518b58243",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1157",
+      "status": "accepted"
+    },
+    {
+      "generation": 48,
+      "id": "exec-d95c5aa2-75ec-4698-99e5-929c30b88b2b",
+      "path": "/workspace/generated_images/exec-d95c5aa2-75ec-4698-99e5-929c30b88b2b.png",
+      "sha256": "7d11037da9086861d96dd77fbe2a500e52b187aed97bd42bb574d615d7fec450",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1158",
+      "status": "accepted"
+    },
+    {
+      "generation": 49,
+      "id": "exec-351e2993-587f-4e5e-b786-13f4b82e9873",
+      "path": "/workspace/generated_images/exec-351e2993-587f-4e5e-b786-13f4b82e9873.png",
+      "sha256": "02b0e012d2ebd1829d5636e2b0eeb385a9c4ef9dbbebf1230a53a637ad2ba8d4",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1159",
+      "status": "accepted"
+    },
+    {
+      "generation": 50,
+      "id": "exec-7d0f1d21-02f1-4645-a155-2974f59fd8c8",
+      "path": "/workspace/generated_images/exec-7d0f1d21-02f1-4645-a155-2974f59fd8c8.png",
+      "sha256": "eb4ce70e1b3b1d37a1b7f17fe75596a256133be082db53257d2ffb896d90bbed",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1160",
+      "status": "accepted"
+    },
+    {
+      "generation": 51,
+      "id": "exec-8b2295d1-b887-4ff0-b7ae-282644cf7b67",
+      "path": "/workspace/generated_images/exec-8b2295d1-b887-4ff0-b7ae-282644cf7b67.png",
+      "sha256": "85ca6e3fb6d03deadea1097c389ee94d67fab9095f2e0fe423e6ece23ab6c37e",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1161",
+      "status": "accepted"
+    },
+    {
+      "generation": 52,
+      "id": "exec-79dfadd1-2a11-4cc3-808e-800b4b68883e",
+      "path": "/workspace/generated_images/exec-79dfadd1-2a11-4cc3-808e-800b4b68883e.png",
+      "sha256": "2dfeaf17de5f7e0e4fa2e2baeab0c7688642a56d76430088177332d9c51bf05b",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1162",
+      "status": "accepted"
+    },
+    {
+      "generation": 53,
+      "id": "exec-41fa62d3-a3af-41ca-8b6a-97a41ba0d5b5",
+      "path": "/workspace/generated_images/exec-41fa62d3-a3af-41ca-8b6a-97a41ba0d5b5.png",
+      "sha256": "40280cf7ea35441b28a0031110c95b8769c0d541603b86a7ead6411fcdf5599a",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1163",
+      "status": "accepted"
+    },
+    {
+      "generation": 54,
+      "id": "exec-c47c5ac5-6c0f-4a19-af7c-67285e3cf455",
+      "path": "/workspace/generated_images/exec-c47c5ac5-6c0f-4a19-af7c-67285e3cf455.png",
+      "sha256": "275f89bc6c71684b0a6865fc0062f48408331fcab37f0cacab035525dff759df",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1164",
+      "status": "accepted"
+    },
+    {
+      "generation": 55,
+      "id": "exec-abfe4cec-4687-47a1-bec4-d3dcaa0ebc14",
+      "path": "/workspace/generated_images/exec-abfe4cec-4687-47a1-bec4-d3dcaa0ebc14.png",
+      "sha256": "250667d543e81c5afdb86dd1efb735d8221e5ed312dc980260f47c5b139ffcbe",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1165",
+      "status": "accepted"
+    },
+    {
+      "generation": 56,
+      "id": "exec-2a8524b2-22dc-44bd-83ec-6d4922038928",
+      "path": "/workspace/generated_images/exec-2a8524b2-22dc-44bd-83ec-6d4922038928.png",
+      "sha256": "0334fa9a86475d4c56ec67b5a0ff01a990a75003228d5581236f064e7d6ee4f7",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1166",
+      "status": "accepted"
+    },
+    {
+      "generation": 57,
+      "id": "exec-2cf5a3af-1592-4d61-88d0-0cca7bbcb804",
+      "path": "/workspace/generated_images/exec-2cf5a3af-1592-4d61-88d0-0cca7bbcb804.png",
+      "sha256": "b27287eacbb3abce070e5cbf1acd6527ee2f93f9a5d29fec76d2046f1a46a1f6",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1167",
+      "status": "accepted"
+    },
+    {
+      "generation": 58,
+      "id": "exec-7ad56df7-8a03-4e76-a4c6-77e658973cba",
+      "path": "/workspace/generated_images/exec-7ad56df7-8a03-4e76-a4c6-77e658973cba.png",
+      "sha256": "f80c808b6a1b7ab0549c164932cc6d649580f6bd029523be3ea143fe060b7321",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1168",
+      "status": "accepted"
+    },
+    {
+      "generation": 59,
+      "id": "exec-6edd08fd-90e9-471c-8b08-a594cee798af",
+      "path": "/workspace/generated_images/exec-6edd08fd-90e9-471c-8b08-a594cee798af.png",
+      "sha256": "ad257184454bf56af34120bec988ac2d8928fcb4364f78712af9de00b5d760ff",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": null,
+      "status": "superseded correction; not delivered"
+    },
+    {
+      "generation": 60,
+      "id": "exec-98bcd804-c0b2-4b61-a17c-d27727e34908",
+      "path": "/workspace/generated_images/exec-98bcd804-c0b2-4b61-a17c-d27727e34908.png",
+      "sha256": "3569c800b3b371ed6ab91f0eff353ba781f6dd5344efa3d41ec2559422349733",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1169",
+      "status": "accepted"
+    },
+    {
+      "generation": 61,
+      "id": "exec-d7179a97-0d29-4c19-a25d-dbe3750660b6",
+      "path": "/workspace/generated_images/exec-d7179a97-0d29-4c19-a25d-dbe3750660b6.png",
+      "sha256": "697fe3f5e85376b062fb28244504d1a9c079867b4b7270dab39f5f63ddd3d0f0",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1169_k1",
+      "status": "accepted"
+    },
+    {
+      "generation": 62,
+      "id": "exec-9eb8a85a-d4cd-4054-9cf2-ce6e799c8e07",
+      "path": "/workspace/generated_images/exec-9eb8a85a-d4cd-4054-9cf2-ce6e799c8e07.png",
+      "sha256": "8b93839eda2f3648783f0a4d381393be795d63fffaef3937c70fda90d8dc5c38",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1169_k2",
+      "status": "accepted"
+    },
+    {
+      "generation": 63,
+      "id": "exec-e661a919-ccba-497d-b9db-0eeea0dd2192",
+      "path": "/workspace/generated_images/exec-e661a919-ccba-497d-b9db-0eeea0dd2192.png",
+      "sha256": "dc7ff176d09e6cb5a0ae7f9273ca27c888a28d36268d203fbff9996e16f499f6",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1170",
+      "status": "accepted"
+    },
+    {
+      "generation": 64,
+      "id": "exec-848776f2-9a8f-4b90-a96c-f36b8e150c77",
+      "path": "/workspace/generated_images/exec-848776f2-9a8f-4b90-a96c-f36b8e150c77.png",
+      "sha256": "cd4dda7918589a667a5f192814da01198c4b317295907f145b69668b5d36f40b",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1171",
+      "status": "accepted"
+    },
+    {
+      "generation": 65,
+      "id": "exec-a1be3a0d-9fc2-4199-b2a5-c7799dbcd103",
+      "path": "/workspace/generated_images/exec-a1be3a0d-9fc2-4199-b2a5-c7799dbcd103.png",
+      "sha256": "029027234c93acecfef45a850eedb6b28d39f3447ccbe446bac080f90c2d5bb2",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1172",
+      "status": "accepted"
+    },
+    {
+      "generation": 66,
+      "id": "exec-08781615-7ab8-4126-a5d3-a6513ea2b794",
+      "path": "/workspace/generated_images/exec-08781615-7ab8-4126-a5d3-a6513ea2b794.png",
+      "sha256": "775e2580b2bbf17c66dcbee23d6207fe474999de899e91c76a2aa3ed3985dd04",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1173",
+      "status": "accepted"
+    },
+    {
+      "generation": 67,
+      "id": "exec-88e1cf32-dfd7-4cc1-b975-fadb8a29ba2a",
+      "path": "/workspace/generated_images/exec-88e1cf32-dfd7-4cc1-b975-fadb8a29ba2a.png",
+      "sha256": "05dc4b3a456d9ae302506e9f7c1889f462ce9881119c6288b3c7ec3870197cd1",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1174",
+      "status": "accepted"
+    },
+    {
+      "generation": 68,
+      "id": "exec-28c41a2d-ad89-4a4a-a121-12d408f89789",
+      "path": "/workspace/generated_images/exec-28c41a2d-ad89-4a4a-a121-12d408f89789.png",
+      "sha256": "af3214daa23b64aea6b885ace05f13afa77c683f73889f353ba4d6b90de6ed1b",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1175",
+      "status": "accepted"
+    },
+    {
+      "generation": 69,
+      "id": "exec-285422d3-c4b4-4821-9774-47190c44fa5b",
+      "path": "/workspace/generated_images/exec-285422d3-c4b4-4821-9774-47190c44fa5b.png",
+      "sha256": "d1e019cdea38b00bc82b03e7599ce250462ae25d00d8f5f57a40d182f41f002f",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1176",
+      "status": "accepted"
+    },
+    {
+      "generation": 70,
+      "id": "exec-b24a4feb-2093-44ca-83ca-6c8dc418b295",
+      "path": "/workspace/generated_images/exec-b24a4feb-2093-44ca-83ca-6c8dc418b295.png",
+      "sha256": "8a7fffab20368f65808a4c566a746ed24804142a3cbce9d98be6ed8cd72eed72",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1177",
+      "status": "accepted"
+    },
+    {
+      "generation": 71,
+      "id": "exec-5481204d-0dc7-433a-9a00-5748b4d8dc10",
+      "path": "/workspace/generated_images/exec-5481204d-0dc7-433a-9a00-5748b4d8dc10.png",
+      "sha256": "7f5d0224714718cc0075e9313f2eaf1b8166531e7030d12af21036adf3b0476b",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1178",
+      "status": "accepted"
+    },
+    {
+      "generation": 72,
+      "id": "exec-01250027-abae-4b83-bd33-c66c052629e2",
+      "path": "/workspace/generated_images/exec-01250027-abae-4b83-bd33-c66c052629e2.png",
+      "sha256": "6da78ef53b8bd51ac603fcbfaeb397320600c23179d21d9c84ffc5c52f0f028c",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1179",
+      "status": "accepted"
+    },
+    {
+      "generation": 73,
+      "id": "exec-8d131473-d67c-4908-ba75-887a3fb39017",
+      "path": "/workspace/generated_images/exec-8d131473-d67c-4908-ba75-887a3fb39017.png",
+      "sha256": "a3cf23a21ce16e0419ea63d1f18983af7716ed9dc545a02813441b23ee1e5ea2",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1180",
+      "status": "accepted"
+    },
+    {
+      "generation": 74,
+      "id": "exec-2d61fb46-b74f-470a-8873-9c86abc15451",
+      "path": "/workspace/generated_images/exec-2d61fb46-b74f-470a-8873-9c86abc15451.png",
+      "sha256": "6062432862b6d55e4523328ee00d25679f8d2cef1cb280750c4763fd627799df",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1181",
+      "status": "accepted"
+    },
+    {
+      "generation": 75,
+      "id": "exec-224a388e-6908-4086-b265-0b6ef6948382",
+      "path": "/workspace/generated_images/exec-224a388e-6908-4086-b265-0b6ef6948382.png",
+      "sha256": "d06f3ec5e361c78e0434b3ce83404e8b7e24d1c75b604186bd3a2b4f9b7adfb6",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1182",
+      "status": "accepted"
+    },
+    {
+      "generation": 76,
+      "id": "exec-ffce3ba8-8747-4db3-916f-af6c54bb864f",
+      "path": "/workspace/generated_images/exec-ffce3ba8-8747-4db3-916f-af6c54bb864f.png",
+      "sha256": "8384ca12190a3618adea7f64a8b597fa857afea672fbe0d9c6840348b06ec2b6",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1183",
+      "status": "accepted"
+    },
+    {
+      "generation": 77,
+      "id": "exec-4288bd7d-2ea1-42c8-9d84-a8d16b56dbf4",
+      "path": "/workspace/generated_images/exec-4288bd7d-2ea1-42c8-9d84-a8d16b56dbf4.png",
+      "sha256": "426254d90ae9c98d351705d9ac90860f41d40eb17bd4dea87b19e9acc490acdc",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1183_k1",
+      "status": "accepted"
+    },
+    {
+      "generation": 78,
+      "id": "exec-6735e89e-e302-4aba-9595-a0522a885e71",
+      "path": "/workspace/generated_images/exec-6735e89e-e302-4aba-9595-a0522a885e71.png",
+      "sha256": "d36dbd7801d278922a485b9cdcd77bceedf1b63ed1477ffca34edeab5922dcc3",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1183_k2",
+      "status": "accepted"
+    },
+    {
+      "generation": 79,
+      "id": "exec-f52bddb0-e08e-46ee-b980-713f683490c2",
+      "path": "/workspace/generated_images/exec-f52bddb0-e08e-46ee-b980-713f683490c2.png",
+      "sha256": "8a461e9e9ad3db4c9ffed2e09f994eeb6c660939f1f67d3aaab6bd621ab6d4e6",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1184",
+      "status": "accepted"
+    },
+    {
+      "generation": 80,
+      "id": "exec-7d0a5647-538e-4ce7-a466-95d3a23995a3",
+      "path": "/workspace/generated_images/exec-7d0a5647-538e-4ce7-a466-95d3a23995a3.png",
+      "sha256": "e41739beb2269cca7d4819b792d8cc5472a4bc894df9046adf365a532da488d5",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1185",
+      "status": "accepted"
+    },
+    {
+      "generation": 81,
+      "id": "exec-83578675-9cd7-490b-9331-db891313cf97",
+      "path": "/workspace/generated_images/exec-83578675-9cd7-490b-9331-db891313cf97.png",
+      "sha256": "99291f9238b51c276bb6ef34f1bc314f716c6708ef5dff29675f496bcbb9a4ef",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1186",
+      "status": "accepted"
+    },
+    {
+      "generation": 82,
+      "id": "exec-627ba8c3-181c-45c6-ac69-514f3629039d",
+      "path": "/workspace/generated_images/exec-627ba8c3-181c-45c6-ac69-514f3629039d.png",
+      "sha256": "35a32c4b513bb2c336d3d32b1254a1ec7ca4d42a0785b9218944126c925e9cc9",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1187",
+      "status": "accepted"
+    },
+    {
+      "generation": 83,
+      "id": "exec-cf443bcd-214e-46ea-976d-fca69b6939fb",
+      "path": "/workspace/generated_images/exec-cf443bcd-214e-46ea-976d-fca69b6939fb.png",
+      "sha256": "dc2ad3972e5abb85bec407e85ff12c978d17fee216f4d18e5e40e4dacb0eb684",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1188",
+      "status": "accepted"
+    },
+    {
+      "generation": 84,
+      "id": "exec-4b06ea88-dbfd-47d3-9aaa-323f4424a13d",
+      "path": "/workspace/generated_images/exec-4b06ea88-dbfd-47d3-9aaa-323f4424a13d.png",
+      "sha256": "891fa19acbe62524646bed7ea7b5f964fcafaa196f634cff5f85ee85249a9539",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1189",
+      "status": "accepted"
+    },
+    {
+      "generation": 85,
+      "id": "exec-17b791aa-eda3-4bfc-97d4-ce2b0ceb3f99",
+      "path": "/workspace/generated_images/exec-17b791aa-eda3-4bfc-97d4-ce2b0ceb3f99.png",
+      "sha256": "c4f0f5a0ecdc99121d06a8136fc5ebeaeef2b8bf16f984febe9849aeb8595e6b",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1190",
+      "status": "accepted"
+    },
+    {
+      "generation": 86,
+      "id": "exec-99b71166-c762-4afd-916a-618bc77220c5",
+      "path": "/workspace/generated_images/exec-99b71166-c762-4afd-916a-618bc77220c5.png",
+      "sha256": "7a3a93ac505b6d89ed0d1dd1333b1e38b9ab2db4c00851eacd78c5a1c3a500de",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1191",
+      "status": "accepted"
+    },
+    {
+      "generation": 87,
+      "id": "exec-fc4af74b-b7d4-4a93-8523-0df941b316ce",
+      "path": "/workspace/generated_images/exec-fc4af74b-b7d4-4a93-8523-0df941b316ce.png",
+      "sha256": "f673f7f90365f8a22fe137c01b2e2ea6161400473aaefe78a6de015b924bb2ca",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1192",
+      "status": "accepted"
+    },
+    {
+      "generation": 88,
+      "id": "exec-1ea454aa-1d7f-4990-899d-18da778cd4f3",
+      "path": "/workspace/generated_images/exec-1ea454aa-1d7f-4990-899d-18da778cd4f3.png",
+      "sha256": "6b4cf18dfd19a167a2531dd5cca9f2cfff23eb632617e47974c0db35ff31e5be",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1193",
+      "status": "accepted"
+    },
+    {
+      "generation": 89,
+      "id": "exec-11e4dc74-ea73-47d6-8c2c-16c2966481bb",
+      "path": "/workspace/generated_images/exec-11e4dc74-ea73-47d6-8c2c-16c2966481bb.png",
+      "sha256": "0d7ffbf46fd226c58be5650339b80f7717882338afa1441e8a1b8c7288c17b67",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": null,
+      "status": "superseded correction; not delivered"
+    },
+    {
+      "generation": 90,
+      "id": "exec-6899ab42-5199-4faf-973b-bb9619f5eec9",
+      "path": "/workspace/generated_images/exec-6899ab42-5199-4faf-973b-bb9619f5eec9.png",
+      "sha256": "49420fb7903fe9509a31bea4bbb1f083f6500816aae7d2ccbe94779a0947746d",
+      "native_dimensions": [
+        1671,
+        941
+      ],
+      "accepted_slot": null,
+      "status": "superseded correction; not delivered"
+    },
+    {
+      "generation": 91,
+      "id": "exec-0ea6ac3a-fa9b-4665-a12e-c85111ef3ddd",
+      "path": "/workspace/generated_images/exec-0ea6ac3a-fa9b-4665-a12e-c85111ef3ddd.png",
+      "sha256": "2b9e5555abef9ca52d500c16ae44b393962543d64f5c9be98ac97862ff5d1829",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1194",
+      "status": "accepted"
+    },
+    {
+      "generation": 92,
+      "id": "exec-7b3f2823-b792-41f4-8852-b148e03d7902",
+      "path": "/workspace/generated_images/exec-7b3f2823-b792-41f4-8852-b148e03d7902.png",
+      "sha256": "873948d8ebc225ffc276070237e58e4d1fa9e60b304855919777707acb1b7c1f",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1194_k1",
+      "status": "accepted"
+    },
+    {
+      "generation": 93,
+      "id": "exec-cf54deae-308a-426d-872d-9130e9f660b9",
+      "path": "/workspace/generated_images/exec-cf54deae-308a-426d-872d-9130e9f660b9.png",
+      "sha256": "6cb87eea0f72e6b10f3659010c5b5bc782a5745f7193102723a6351f23efecaf",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1194_k2",
+      "status": "accepted"
+    },
+    {
+      "generation": 94,
+      "id": "exec-6b42a169-2be8-4374-8a0c-0f3cf65c3938",
+      "path": "/workspace/generated_images/exec-6b42a169-2be8-4374-8a0c-0f3cf65c3938.png",
+      "sha256": "6daba08e8a958a737ec15eb561230cde2aaf5e24272b0c5b4ab32470245566a4",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1195",
+      "status": "accepted"
+    },
+    {
+      "generation": 95,
+      "id": "exec-a895fed4-883c-480f-a716-7dac9616d5ee",
+      "path": "/workspace/generated_images/exec-a895fed4-883c-480f-a716-7dac9616d5ee.png",
+      "sha256": "0a1bea91c8d20e5d771e0ef7642e270a02ee943c73f7c6c1102a1d31ec54349a",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1196",
+      "status": "accepted"
+    },
+    {
+      "generation": 96,
+      "id": "exec-81b3b34f-7b26-4649-84bf-73a1653fbaf7",
+      "path": "/workspace/generated_images/exec-81b3b34f-7b26-4649-84bf-73a1653fbaf7.png",
+      "sha256": "9022ba17e95986aa2b609aa39598b54f017ae20edc269112a6192a3d7186f417",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1197",
+      "status": "accepted"
+    },
+    {
+      "generation": 97,
+      "id": "exec-546b74a6-0169-4a83-a516-3f7cab20d920",
+      "path": "/workspace/generated_images/exec-546b74a6-0169-4a83-a516-3f7cab20d920.png",
+      "sha256": "fd78a97b9cfb5b9e837048e8575fe2e6e7865f1b73474b26bbf56a1f835e9660",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1198",
+      "status": "accepted"
+    },
+    {
+      "generation": 98,
+      "id": "exec-d3aa8802-2b17-4e2c-8935-c139cde3ef68",
+      "path": "/workspace/generated_images/exec-d3aa8802-2b17-4e2c-8935-c139cde3ef68.png",
+      "sha256": "afcaf4669a2b2fb8e500fcf06e6dbcfaf4f43287121ebfce1416d9e0f0563b85",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1199",
+      "status": "accepted"
+    },
+    {
+      "generation": 99,
+      "id": "exec-99eb0020-6542-42a7-8e17-cdfbb0741fcf",
+      "path": "/workspace/generated_images/exec-99eb0020-6542-42a7-8e17-cdfbb0741fcf.png",
+      "sha256": "1fd15007fe085303d67b10565186eff25ac20133ad07c4a7aa4f1c7a7863bfa6",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1200",
+      "status": "accepted"
+    },
+    {
+      "generation": 100,
+      "id": "exec-de4b547c-2002-4ade-a60d-38075247760b",
+      "path": "/workspace/generated_images/exec-de4b547c-2002-4ade-a60d-38075247760b.png",
+      "sha256": "b8dbf35547844cd66522a0557efd4c082b7498babfbea0334a20560810f86956",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1201",
+      "status": "accepted"
+    },
+    {
+      "generation": 101,
+      "id": "exec-8e96cada-4426-44d3-ad00-1566d75e641d",
+      "path": "/workspace/generated_images/exec-8e96cada-4426-44d3-ad00-1566d75e641d.png",
+      "sha256": "2f0152d09cc0d34b23f3674b10aeac359cfdcc0f6bc47057b891487aafdb1e12",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1202",
+      "status": "accepted"
+    },
+    {
+      "generation": 102,
+      "id": "exec-1958bf9c-4f3e-4299-bd64-4fead026573d",
+      "path": "/workspace/generated_images/exec-1958bf9c-4f3e-4299-bd64-4fead026573d.png",
+      "sha256": "3da72acde744b51aa1d7d4ee086f5452813c84b6399059092c19a31e3479b1fc",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1203",
+      "status": "accepted"
+    },
+    {
+      "generation": 103,
+      "id": "exec-a316adf1-4b57-48c3-af00-a5131f6ff5b3",
+      "path": "/workspace/generated_images/exec-a316adf1-4b57-48c3-af00-a5131f6ff5b3.png",
+      "sha256": "1c38095e18b01ecab65a4fe9567009bd73ebf323ce0ffce6de4001c5fecc25e2",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1204",
+      "status": "accepted"
+    },
+    {
+      "generation": 104,
+      "id": "exec-66f06a32-044d-4df7-96a8-19fd129e83d8",
+      "path": "/workspace/generated_images/exec-66f06a32-044d-4df7-96a8-19fd129e83d8.png",
+      "sha256": "280940a7acdef921e60621d540a72dd6eb798ff14833207b1a035c00b088e0a1",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1205",
+      "status": "accepted"
+    },
+    {
+      "generation": 105,
+      "id": "exec-0981165b-4688-4230-ba70-41fbd53a704a",
+      "path": "/workspace/generated_images/exec-0981165b-4688-4230-ba70-41fbd53a704a.png",
+      "sha256": "cbb63281dda7af114e212c93cecc6bec90a000915f8b349ffac5135c124acc2c",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1206",
+      "status": "accepted"
+    },
+    {
+      "generation": 106,
+      "id": "exec-e333250e-1912-4f22-ba27-02a14e11ba03",
+      "path": "/workspace/generated_images/exec-e333250e-1912-4f22-ba27-02a14e11ba03.png",
+      "sha256": "5707fe036eca89f8891e00b21e2a2826b597b1607e1e1fdad024f68f1f1904b7",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1207",
+      "status": "accepted"
+    },
+    {
+      "generation": 107,
+      "id": "exec-81b8f328-25d9-475c-9209-0f7c435d8fe9",
+      "path": "/workspace/generated_images/exec-81b8f328-25d9-475c-9209-0f7c435d8fe9.png",
+      "sha256": "d373feacd4bd44ba8d32e4da550df410b8109cd2b63bfc8ab1abb74c1d2d9014",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "accepted_slot": "RP2-1208",
+      "status": "accepted"
+    }
+  ]
+}

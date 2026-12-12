@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1208",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1208.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5f3061ffd02042822ec0491553bd958c0e4ef85022b307f07bd3c3af9ed6122f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-81b8f328-25d9-475c-9209-0f7c435d8fe9",
+  "source_generation_receipt": {
+    "id": "exec-81b8f328-25d9-475c-9209-0f7c435d8fe9",
+    "source": "/workspace/generated_images/exec-81b8f328-25d9-475c-9209-0f7c435d8fe9.png",
+    "sha256": "d373feacd4bd44ba8d32e4da550df410b8109cd2b63bfc8ab1abb74c1d2d9014",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:25:14.893531+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 107,
+  "verification": "Visual pass: final Kiyo practical nerves reply unsmiling softly released face same shawl doorstep, no next-row action no print."
+}
