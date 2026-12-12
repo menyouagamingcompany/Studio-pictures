@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1782",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1782.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9b682558dd4d7f87e292f055cc20468ab7cd6ad3808a396dbfa4d0f6a5b4c391",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-44b53c20-53d0-43b2-81d0-5c4fc9d3ddc8",
+  "source_generation_receipt": {
+    "id": "exec-44b53c20-53d0-43b2-81d0-5c4fc9d3ddc8",
+    "source": "pictures/RP2/originals/R/exec-44b53c20-53d0-43b2-81d0-5c4fc9d3ddc8.png",
+    "sha256": "487250bb0ff95f90f7fa01af52211c4ec43fbdc61b14b0d99c2fcf0369981e23",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:38:21.107056+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Visual pass: requesting gesture above desk, ledger remains CLOSED untouched, silhouette only, no print."
+}

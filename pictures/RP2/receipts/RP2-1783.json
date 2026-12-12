@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1783",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1783.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d2c9da3e25dfbe19449dc80a9cfcaf4952ae65fb872186996a4d74c848ebe09c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e38e837c-b761-4eff-9a76-e1d7dabb4ae2",
+  "source_generation_receipt": {
+    "id": "exec-e38e837c-b761-4eff-9a76-e1d7dabb4ae2",
+    "source": "pictures/RP2/originals/R/exec-e38e837c-b761-4eff-9a76-e1d7dabb4ae2.png",
+    "sha256": "a6b6a75d24eebe7934cd4059ac908931a583ec324051ff07c4359169ca372f99",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:38:21.343013+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 66,
+  "verification": "Visual pass: boy direct viewer gaze tea both hands coat cloth round lantern, symbolic distant silhouette and soil stain, closed book, no print."
+}

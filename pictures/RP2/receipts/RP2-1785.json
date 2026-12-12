@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1785",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1785.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e43c15a5e4eb2012551c14e243e267509b43d7ecfda03500926e90090f52039c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9f9bcc29-cd33-43be-8c03-667b09d7a324",
+  "source_generation_receipt": {
+    "id": "exec-9f9bcc29-cd33-43be-8c03-667b09d7a324",
+    "source": "pictures/RP2/originals/R/exec-9f9bcc29-cd33-43be-8c03-667b09d7a324.png",
+    "sha256": "d3d0e6ae732816959cc41f3fc1dcb3d8452f482d9a553349439e6b29cf6ed714",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:40:04.321277+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 68,
+  "verification": "Visual pass: high wider audience questioning gaze, both hands tea and fixed props, symbolic threats no actual arrival, no print."
+}

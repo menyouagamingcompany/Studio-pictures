@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1784",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1784.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dac878d9749c96fa2ad2331437bb3baab97021069cdae3924729c5230c48c9e5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bff4fc27-f124-44da-8096-e5e35cbe22ff",
+  "source_generation_receipt": {
+    "id": "exec-bff4fc27-f124-44da-8096-e5e35cbe22ff",
+    "source": "pictures/RP2/originals/R/exec-bff4fc27-f124-44da-8096-e5e35cbe22ff.png",
+    "sha256": "ca4e2d441eed96455e24b7a3b70acf644e2b212a60ac46efa2d4ca1bf7e2191e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:40:04.055104+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 67,
+  "verification": "Visual pass: closer direct gaze end-card, tea both hands, coat cloth round lantern, symbolic threats only, no print."
+}
