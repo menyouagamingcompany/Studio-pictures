@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1668",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1668.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b8dea304aae03f18206f7a55668f9e4053e561817b1a6a5088bfdec4390fe2e1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0c503a5b-6398-4720-ac3f-c2a3f30ab99a",
+  "source_generation_receipt": {
+    "id": "exec-0c503a5b-6398-4720-ac3f-c2a3f30ab99a",
+    "source": "/workspace/generated_images/exec-0c503a5b-6398-4720-ac3f-c2a3f30ab99a.png",
+    "sha256": "ad3aed4e75cc2196e68f7316a8bf019120d5134307a22b89c598bda76b107f78",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:38:50.685344+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Visual pass: Extreme close reaction to inward pressure, correct single face, no print."
+}

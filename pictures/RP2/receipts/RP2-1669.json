@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1669",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1669.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "081c5689b6ed3acbc92376e91bbb80c3acbb7f6159cbc80d570287f9ed02d019",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c09cf35a-fabd-410f-9efb-06e2d4586ef2",
+  "source_generation_receipt": {
+    "id": "exec-c09cf35a-fabd-410f-9efb-06e2d4586ef2",
+    "source": "/workspace/generated_images/exec-c09cf35a-fabd-410f-9efb-06e2d4586ef2.png",
+    "sha256": "5fa8200d6bbdb09658bdcdc6237041f447b5fab1e453b57e9555c2d30da72b36",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:38:51.086645+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 37,
+  "verification": "Visual pass: Stone fissure metaphor with dark water, no print."
+}

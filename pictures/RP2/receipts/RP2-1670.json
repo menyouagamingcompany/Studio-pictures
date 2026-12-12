@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1670",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1670.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8eb0a3f0aae55129ccf1f604d4f292255c51bbcd8054ad8642d211cc69f45b00",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f16dd7fa-f788-4dcb-8192-3aa455590b99",
+  "source_generation_receipt": {
+    "id": "exec-f16dd7fa-f788-4dcb-8192-3aa455590b99",
+    "source": "/workspace/generated_images/exec-f16dd7fa-f788-4dcb-8192-3aa455590b99.png",
+    "sha256": "b5914cb54e44f3f9c93d6b95c008a31f3f3d2f0d27922a7a98be63658dd8e000",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:38:51.561996+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Visual pass: Boy braced at wall with ink at ankle and empty Sage window, no print."
+}
