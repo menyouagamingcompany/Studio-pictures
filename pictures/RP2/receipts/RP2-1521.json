@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1521",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1521.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "484d4c52c97187f757845d28d9e8d81e49ac35463bedd84b80d99368cf303bac",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d339c190-3fe8-463b-8bc2-7048d4431559",
+  "source_generation_receipt": {
+    "id": "exec-d339c190-3fe8-463b-8bc2-7048d4431559",
+    "source": "/workspace/generated_images/exec-d339c190-3fe8-463b-8bc2-7048d4431559.png",
+    "sha256": "5c4ec8f29a046d9ce5c79d3bef500367eb3f2ab3ea535505a003fa5f4118b59c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:17:42.881276+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 66,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. LOW GATEWAY shot of Rimuru unmoved bare feet amid gravel: stone restraint has fallen apart, half broken stone-finger remnants and falling chunks at ankles. Match 1515 low camera and gateposts/dark outside road. NO other people, house, case or objects. No blue energy now."
+}

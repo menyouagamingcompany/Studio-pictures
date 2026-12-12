@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1519",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1519.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6a7691fd06f1750f61a0b90158f8eb4a31949f674d986b7de0e8f0a8ac4f0565",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e582de1d-6b5f-48f9-9824-a373377b9292",
+  "source_generation_receipt": {
+    "id": "exec-e582de1d-6b5f-48f9-9824-a373377b9292",
+    "source": "/workspace/generated_images/exec-e582de1d-6b5f-48f9-9824-a373377b9292.png",
+    "sha256": "0c3f2b499d59c49b47463dcfa6b87ecad8a360b8e4c1decba5a6176b286f6249",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:16:38.895147+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 64,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. SUBJECTIVE MACRO INSERT of ONE stone finger contacting child bare lower leg, with fine blue chakra energy pulling inward from stone into skin. Crop extremely close: stone and intact skin ONLY. No feet, no people, no room/yard architecture, no props or masks. Non-graphic symbolic chakra flow, not physical wires."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1520",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1520.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7f1fb940ffa6fe165776cd79a439c6e5f0801dffca3de4c8a78b5bceca0a8ec3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9a326b8b-628f-4088-a8f1-d8debb549f9b",
+  "source_generation_receipt": {
+    "id": "exec-9a326b8b-628f-4088-a8f1-d8debb549f9b",
+    "source": "/workspace/generated_images/exec-9a326b8b-628f-4088-a8f1-d8debb549f9b.png",
+    "sha256": "aa5a22c23b49e833005ad1f31eaa8964aee6223daead5655b0236396df18b56a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:17:04.984117+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Tight strained Rimuru face as inward energy feels burning; subtle warm/cool light on face, NO literal boiling water, flames or mouth imagery. Grey sleep collar, thin right-eye cheek trace only, no nose blood yet. Only diffuse paving background, no other people or architecture."
+}

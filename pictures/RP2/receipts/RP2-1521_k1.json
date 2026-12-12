@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1521",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1521_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "91619c1e0ad9224e7436a8002266b491b9818be5ae45070a7247c8d961d8afc3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b9f0ca21-ff22-4760-a23e-e002463f64b2",
+  "source_generation_receipt": {
+    "id": "exec-b9f0ca21-ff22-4760-a23e-e002463f64b2",
+    "source": "/workspace/generated_images/exec-b9f0ca21-ff22-4760-a23e-e002463f64b2.png",
+    "sha256": "95d044514753f9371954266038acd7ed5c431a999c9b346bedd81a826d2c099e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:18:10.214495+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 67,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked low shot as base: stone hands still WHOLE and holding lower legs, only first fine cracks appearing. No gravel piles yet."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1521",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-1521_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "248139065ba3fa45b2d8de8ca4b3f5c4f6c02d0b1a1d3530d1334d02b3911632",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6176466c-e8b7-42cd-b5c0-2135b01f07b3",
+  "source_generation_receipt": {
+    "id": "exec-6176466c-e8b7-42cd-b5c0-2135b01f07b3",
+    "source": "/workspace/generated_images/exec-6176466c-e8b7-42cd-b5c0-2135b01f07b3.png",
+    "sha256": "70b0b071b5dbe6bf25b99ae850e2b6a06b927e9866541e3c92f499e090bae6a1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:19:06.651263+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 69,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. Same locked low shot as base: stone hands GONE, only gravel pile around unmoved bare feet."
+}
