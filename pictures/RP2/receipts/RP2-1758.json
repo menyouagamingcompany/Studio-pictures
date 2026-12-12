@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1758",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1758.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a78d63ea6164d29ca3d5c25c3be4ad66e49394da9db4ee7ccca5cac10a2ad0cf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bf9ddb91-530d-4f6c-8b58-b7fd40ad0562",
+  "source_generation_receipt": {
+    "id": "exec-bf9ddb91-530d-4f6c-8b58-b7fd40ad0562",
+    "source": "pictures/RP2/originals/R/exec-bf9ddb91-530d-4f6c-8b58-b7fd40ad0562.png",
+    "sha256": "4ed4970cf08292f4c58d0ab36ff5dd79cdb8c4a3951196ac068bc3c2f8e7a7ab",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:19:03.993242+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Visual pass: tinted memory cutting cloth corner, normal Sachi hands scissors clipped triangle, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1757",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1757.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ce655105734ad0f15f94da3f171376a3caa1b81a25d9a92bbfa663722bde484c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bb6b420c-c6ce-4a20-83a8-8939d55f6276",
+  "source_generation_receipt": {
+    "id": "exec-bb6b420c-c6ce-4a20-83a8-8939d55f6276",
+    "source": "pictures/RP2/originals/R/exec-bb6b420c-c6ce-4a20-83a8-8939d55f6276.png",
+    "sha256": "709f0ef22869365318c2ed99eb6889b8078cb66a24ac1484e0cdd6ed8544f528",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:19:03.761322+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 37,
+  "verification": "Visual pass: cloth recognition insert in boy hand, clipped corner and woven material, no print."
+}

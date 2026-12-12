@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1755",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1755.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6d07558529699cfac32ccba91505b02c12d90d1ace446c4854927a9f2a6b9449",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dea29fc2-97c4-4d0c-9cdc-a137e6da3bea",
+  "source_generation_receipt": {
+    "id": "exec-dea29fc2-97c4-4d0c-9cdc-a137e6da3bea",
+    "source": "pictures/RP2/originals/R/exec-dea29fc2-97c4-4d0c-9cdc-a137e6da3bea.png",
+    "sha256": "b2637c4b6c8719e54f8268f84525d1fc47166e137cdd4bbe39b35d2f6b174d16",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:17:55.673003+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 35,
+  "verification": "Visual pass: Sachi tired from waiting, sober, grey shawl and lantern glow, no print."
+}

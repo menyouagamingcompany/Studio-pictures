@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1756",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1756.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7dff6813d9f107ac52cca83a27e47daabd68adc700b6e78579722c1a0336646b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8fc23801-4b7e-4ce9-8c27-0d5a1552fb35",
+  "source_generation_receipt": {
+    "id": "exec-8fc23801-4b7e-4ce9-8c27-0d5a1552fb35",
+    "source": "pictures/RP2/originals/R/exec-8fc23801-4b7e-4ce9-8c27-0d5a1552fb35.png",
+    "sha256": "c6b8d835db5186f9329fb52b4e0a2bf5e001881e97c7b325fd2607bf0ab7b77a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:17:55.902504+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Visual pass: correct red eye side, cut-corner woven cloth held by boy, round lantern on table, tucked pendant, no print."
+}
