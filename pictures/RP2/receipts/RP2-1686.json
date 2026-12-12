@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1686",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1686.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dcc0ddbc5953d474766b029dbb1f0bc086d6b46dfd0b03371dee33b0d91ed6db",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-86a47cf7-bfe9-4189-acd4-2c57909fd09b",
+  "source_generation_receipt": {
+    "id": "exec-86a47cf7-bfe9-4189-acd4-2c57909fd09b",
+    "source": "/workspace/generated_images/exec-86a47cf7-bfe9-4189-acd4-2c57909fd09b.png",
+    "sha256": "872e6f80954f6c6c4e615636f50996545cef58a2a9ba82833136514d0b84e75f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:04:06.652358+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Visual pass: Baby memory Moon through wooden window, blanket edge, no print."
+}

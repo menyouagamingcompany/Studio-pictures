@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1685",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1685.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "73722ae71639611882e00cb21bdd20648ce96ed01369e1ea5b33264ab153bac1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b6a21d47-326e-4631-bfc6-47f6ad02c530",
+  "source_generation_receipt": {
+    "id": "exec-b6a21d47-326e-4631-bfc6-47f6ad02c530",
+    "source": "/workspace/generated_images/exec-b6a21d47-326e-4631-bfc6-47f6ad02c530.png",
+    "sha256": "d7066a3450bd9037a1003d11fe3d1381df95e330a1fe13d6c1378531f731252c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:04:06.152194+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 64,
+  "verification": "Visual pass: Tinted three-month baby at window, both pale-blue eyes, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1687",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1687.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7c2a2bb76ece4900ee22caa3720754b09f1c94e01b5b922b365b58b9bc4961ba",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c9dc4102-476e-4772-b51f-670653c0981d",
+  "source_generation_receipt": {
+    "id": "exec-c9dc4102-476e-4772-b51f-670653c0981d",
+    "source": "/workspace/generated_images/exec-c9dc4102-476e-4772-b51f-670653c0981d.png",
+    "sha256": "6e715ca351fb13b71849ed17050b011192fc3ef6c7fcb7493537ac6895110fb0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:04:07.171659+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 66,
+  "verification": "Visual pass: Tinted infant close profile, decisive gaze, no injury, no print."
+}

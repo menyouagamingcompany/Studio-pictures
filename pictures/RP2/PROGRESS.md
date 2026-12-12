@@ -1719,3 +1719,6 @@ Scope O: through RP2-1554; 103/108 exact files and SHA/provenance receipts saved
 DONE RP2-1682 | Scope Q | 2026-12-12T02:01:57.150067+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Cold grass and faint inner warmth surround motionless boy, no print.
 DONE RP2-1683 | Scope Q | 2026-12-12T02:01:57.633807+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Pale-blue left eye sharpens with alarming thought, no print.
 DONE RP2-1684 | Scope Q | 2026-12-12T02:01:58.025724+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Golden bud and roots in misty internal thought vignette above boy, no print.
+DONE RP2-1685 | Scope Q | 2026-12-12T02:04:06.152194+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Tinted three-month baby at window, both pale-blue eyes, no print.
+DONE RP2-1686 | Scope Q | 2026-12-12T02:04:06.652358+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Baby memory Moon through wooden window, blanket edge, no print.
+DONE RP2-1687 | Scope Q | 2026-12-12T02:04:07.171659+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Tinted infant close profile, decisive gaze, no injury, no print.
