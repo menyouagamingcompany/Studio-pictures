@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1434",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1434.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "62b1ac91beddb164a19878430d6495f1d32e31699c51da83cd424e0bebbd6ecf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-79c78d13-9f50-4219-a35f-32b2b082ac4d",
+  "source_generation_receipt": {
+    "id": "exec-79c78d13-9f50-4219-a35f-32b2b082ac4d",
+    "source": "/workspace/generated_images/exec-79c78d13-9f50-4219-a35f-32b2b082ac4d.png",
+    "sha256": "f1291707d92218171c1766ce6d79b01fbfb83060937995250516bd82a891a3dd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:46:08.522397+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Visual pass: motionless upright Kiyo folded hands, closed sealed lids, same black kimono/obi, no injury or print."
+}

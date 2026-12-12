@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1433",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1433.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0de93ba0bce7687446311aa68c2c087a5ff3d418eb67469328db58d019fa4ea8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-72c1c49b-266a-40b9-8edc-144e6a1b1058",
+  "source_generation_receipt": {
+    "id": "exec-72c1c49b-266a-40b9-8edc-144e6a1b1058",
+    "source": "/workspace/generated_images/exec-72c1c49b-266a-40b9-8edc-144e6a1b1058.png",
+    "sha256": "2d45f4abee87fde3b839885d1aa350ba595306e4c4760ccbccc4d1b1039747ac",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:45:27.053921+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Visual pass: open empty two-hollow case beside gloved hand, no collection/contact or print."
+}

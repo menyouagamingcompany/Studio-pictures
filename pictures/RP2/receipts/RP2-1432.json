@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1432",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1432.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "21d203c965b0d897c701ad2759cdac98e063220ae94e5643731fd9866c816820",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b1830d29-994c-4b37-96af-74566686d147",
+  "source_generation_receipt": {
+    "id": "exec-b1830d29-994c-4b37-96af-74566686d147",
+    "source": "/workspace/generated_images/exec-b1830d29-994c-4b37-96af-74566686d147.png",
+    "sha256": "13833afd39579c5f6c09c0057041aaef118173c86fd2477cf07ab1f3915d7601",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:44:58.745240+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Visual pass: second masked agent speaks in present yard, plain wood and grey cloak, no print/action."
+}
