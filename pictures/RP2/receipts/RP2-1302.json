@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1302",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1302.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b3c127b52ab2616a59131ee004f3b157df57559157fd4792a58b1d67d083964a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2211bcaf-d1f3-40a7-8ca0-0995028e8c5a",
+  "source_generation_receipt": {
+    "id": "exec-2211bcaf-d1f3-40a7-8ca0-0995028e8c5a",
+    "source": "/workspace/generated_images/exec-2211bcaf-d1f3-40a7-8ca0-0995028e8c5a.png",
+    "sha256": "9ad538f3516e8cb8b804c4d649c44bb650c546decbe4336c9a6acef6c43ac544",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:18:49.703658+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 109,
+  "verification": "Visual pass: boy grateful understanding heavy pale-blue eyes viewed over Kiyo shoulder, green technique bedding sleepwear stable no print."
+}

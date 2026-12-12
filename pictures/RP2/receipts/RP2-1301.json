@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1301",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1301.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4133aec08be5d7d29ada80ed8c2a4dc8b078e99c74948d556fb96af9064c0813",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f88e8a9e-80df-449b-9256-0039e2d7b0af",
+  "source_generation_receipt": {
+    "id": "exec-f88e8a9e-80df-449b-9256-0039e2d7b0af",
+    "source": "/workspace/generated_images/exec-f88e8a9e-80df-449b-9256-0039e2d7b0af.png",
+    "sha256": "8c3a7d4a18014fc187aad0a8898f9ed25d87d3f32673533df19d44ba0c15818b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:17:55.730224+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 108,
+  "verification": "Visual pass: Sage reminder single blank pale-blue gold window, boy both blue eyes hand green glow stable no print."
+}

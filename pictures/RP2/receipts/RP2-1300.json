@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1300",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1300.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8a3e478aaf20c69fbd354ebeeabbe10e0ac51889713232dd077da7a052ac7ecb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0ed6d897-4879-4220-93c7-174d0fc19a0c",
+  "source_generation_receipt": {
+    "id": "exec-0ed6d897-4879-4220-93c7-174d0fc19a0c",
+    "source": "/workspace/generated_images/exec-0ed6d897-4879-4220-93c7-174d0fc19a0c.png",
+    "sha256": "77b61df3d6e74031d75d2f23a107f1e454f410319b5eede2cbb6000c7b9dafbf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:16:37.715588+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 107,
+  "verification": "Visual pass: restrained approving Kiyo no smile after suppression boy blue eye, palm green intact, no print."
+}
