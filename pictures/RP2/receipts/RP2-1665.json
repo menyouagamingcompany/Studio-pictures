@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1665",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1665.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "04e61929cff82433d811e53b818a6b859b36394e1311a5b9a83f68c742b75cd7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2fdeb625-81ef-4eb1-a80d-da93e9aa794b",
+  "source_generation_receipt": {
+    "id": "exec-2fdeb625-81ef-4eb1-a80d-da93e9aa794b",
+    "source": "/workspace/generated_images/exec-2fdeb625-81ef-4eb1-a80d-da93e9aa794b.png",
+    "sha256": "af2060e56245fc23100cc270810c1123db977aee08e344c7534cb3251c6f0899",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:35:31.013070+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Visual pass: Wet glossy ink seeping from soil around right ankle, no creature body, print or injury."
+}

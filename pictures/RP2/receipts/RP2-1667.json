@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1667",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1667.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8797c347d0e5196b275935f9552b030e613d539e9a1a74cc691a8ebd81b34485",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bd1b9e45-154b-421d-86ce-4df46c12744c",
+  "source_generation_receipt": {
+    "id": "exec-bd1b9e45-154b-421d-86ce-4df46c12744c",
+    "source": "/workspace/generated_images/exec-bd1b9e45-154b-421d-86ce-4df46c12744c.png",
+    "sha256": "dd4b10ebe9e33b8fb3cf6b68ed67a2798d55a6ef59e4197ef1ee535028507fa3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:35:32.088228+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 34,
+  "verification": "Visual pass: Boy braces wall with gaze up, internal pressure begins, no creature body, print or injury."
+}

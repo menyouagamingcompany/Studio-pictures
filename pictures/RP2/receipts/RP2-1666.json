@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1666",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1666.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c229ae82ce97dedcc44f34bb9d56f0ebd57cde3f213b45d06d7dafe900e4e877",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5efef395-0ef8-4219-9581-07f2ffe967a9",
+  "source_generation_receipt": {
+    "id": "exec-5efef395-0ef8-4219-9581-07f2ffe967a9",
+    "source": "/workspace/generated_images/exec-5efef395-0ef8-4219-9581-07f2ffe967a9.png",
+    "sha256": "c485841177916305f24628214addd41b16ad900d92776e54512e172f3f089a28",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:35:31.531201+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 33,
+  "verification": "Visual pass: Wider ankle and bare foot wrapped in liquid ink, no creature body, print or injury."
+}
