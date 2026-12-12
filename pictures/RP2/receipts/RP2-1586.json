@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1586",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1586.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d02cd2e43871bae0ef641ea07fec41684a50edd5021a813c5d10c22a836d1066",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7aa59622-6e2b-407f-b764-fb8419823e32",
+  "source_generation_receipt": {
+    "id": "exec-7aa59622-6e2b-407f-b764-fb8419823e32",
+    "source": "/workspace/generated_images/exec-7aa59622-6e2b-407f-b764-fb8419823e32.png",
+    "sha256": "6fd8275f6b1e0a0a167c8447f4cd258bfef2c96a06ac88afde305c268690c973",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:02:25.231462+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Visual pass: current open case two empty red-lined wells; boy/Itachi distant, no taking action, no print."
+}

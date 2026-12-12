@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1587",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1587.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9edae933b08fbee8fdd063bcffa3703b3dc3583bead3bf8fc300591de3bd3501",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-53296519-5098-42c2-92f7-002b87e407fc",
+  "source_generation_receipt": {
+    "id": "exec-53296519-5098-42c2-92f7-002b87e407fc",
+    "source": "/workspace/generated_images/exec-53296519-5098-42c2-92f7-002b87e407fc.png",
+    "sha256": "de3c083ffe3abef1c3e477f6cae2501785be0914f14ebff26732f386ed9bacb5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:03:07.106532+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 33,
+  "verification": "Visual pass: quiet Itachi question, crouch correct outfit, matched yard, no print."
+}

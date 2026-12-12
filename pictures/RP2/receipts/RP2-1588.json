@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1588",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1588.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e8a78d08cb188652c2332fb1eaece676ad6f612883f4c6a3678f001f2511aa54",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3862c9da-1eb5-4a17-baee-0abf4a879744",
+  "source_generation_receipt": {
+    "id": "exec-3862c9da-1eb5-4a17-baee-0abf4a879744",
+    "source": "/workspace/generated_images/exec-3862c9da-1eb5-4a17-baee-0abf4a879744.png",
+    "sha256": "97486cd3fa49f4103f2518b630f108fa36c4420d2a100ff3e7d1bc4710dc30e0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:03:45.213367+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 34,
+  "verification": "Visual pass: quiet level profile speaking, night costume and tired face, no print."
+}
