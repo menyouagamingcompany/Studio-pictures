@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1639",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1639.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0179f116c8e43bfb8c9620b8af93cc95bf659befca7d5ecc132f9eae22030ec5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-44d74ceb-dfce-4cef-8806-9a31f2099182",
+  "source_generation_receipt": {
+    "id": "exec-44d74ceb-dfce-4cef-8806-9a31f2099182",
+    "source": "/workspace/generated_images/exec-44d74ceb-dfce-4cef-8806-9a31f2099182.png",
+    "sha256": "30afe65a4b655d3af6e46a93326e6c9b42e179d5c359d2be424bf99ed97798c7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:11:13.038382+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 3,
+  "verification": "Visual pass: palm-up hand lowered to matching stones, gentle support, no print."
+}

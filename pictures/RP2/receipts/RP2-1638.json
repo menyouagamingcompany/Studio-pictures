@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1638",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1638.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8854ce19035f261d533aed74cf098cce0f9daa2b0d86d987239d453af9480bb0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-42e957da-047b-4895-994d-5423a3407a77",
+  "source_generation_receipt": {
+    "id": "exec-42e957da-047b-4895-994d-5423a3407a77",
+    "source": "/workspace/generated_images/exec-42e957da-047b-4895-994d-5423a3407a77.png",
+    "sha256": "b09f43eca149469e8144b12796bb6369e8037373348fd9a2661adacdb60c535d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:10:40.224068+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 2,
+  "verification": "Visual pass: resigned downcast close portrait, same held hand and lamp, right-only red eye, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1640",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1640.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4c15e085f0250ebacba789fb258830bcd277a6cf4f61a1dd1f9b374f3b610e1a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d556b6ff-abaf-4377-81df-f80bd4f0289c",
+  "source_generation_receipt": {
+    "id": "exec-d556b6ff-abaf-4377-81df-f80bd4f0289c",
+    "source": "/workspace/generated_images/exec-d556b6ff-abaf-4377-81df-f80bd4f0289c.png",
+    "sha256": "31b07505041f9706ad262bfbe2b5a18bdfd22f972954acfa96eac9442cbf4f4f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:12:09.483558+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 4,
+  "verification": "Visual pass: palm rests alone foreground while boy leaves toward gate, same lamp and pine, no print."
+}

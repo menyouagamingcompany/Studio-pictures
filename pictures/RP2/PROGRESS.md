@@ -1561,3 +1561,6 @@ DONE RP2-1598 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 DONE RP2-1599 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 45
 
 DONE RP2-1600 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 46
+DONE RP2-1638 | Scope Q | 2026-12-12T01:10:40.224068+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: resigned downcast close portrait, same held hand and lamp, right-only red eye, no print.
+DONE RP2-1639 | Scope Q | 2026-12-12T01:11:13.038382+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: palm-up hand lowered to matching stones, gentle support, no print.
+DONE RP2-1640 | Scope Q | 2026-12-12T01:12:09.483558+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: palm rests alone foreground while boy leaves toward gate, same lamp and pine, no print.
