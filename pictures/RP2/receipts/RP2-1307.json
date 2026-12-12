@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1307",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1307.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3122391215761bd705458e5f3f12b2cd4669f52a9b35ea04e3cf13f852656d5d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-21681198-4e27-45b5-ad8a-788ad6cefb2a",
+  "source_generation_receipt": {
+    "id": "exec-21681198-4e27-45b5-ad8a-788ad6cefb2a",
+    "source": "/workspace/generated_images/exec-21681198-4e27-45b5-ad8a-788ad6cefb2a.png",
+    "sha256": "fb8058b87593e3817a5011696b2029427bd38c71ceb392e8552c09585c279c04",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:23:48.664826+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 115,
+  "verification": "Visual pass: extreme Kiyo grave speaking face exact lines black eyes no smile green reflection no print."
+}

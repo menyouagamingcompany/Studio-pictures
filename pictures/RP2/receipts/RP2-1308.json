@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1308",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1308.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5ef3a3a8f95cf8831551e659bc3a99c24d4d853ce420bda699d670405f70683b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9057a3ed-57d9-4e85-a4b1-49666c8c7193",
+  "source_generation_receipt": {
+    "id": "exec-9057a3ed-57d9-4e85-a4b1-49666c8c7193",
+    "source": "/workspace/generated_images/exec-9057a3ed-57d9-4e85-a4b1-49666c8c7193.png",
+    "sha256": "fc867e5de348e40474e53e59c1cbb3e85b4a5b26da8b1920c622d6c52ab1431d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:24:33.326978+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 116,
+  "verification": "Visual pass: drowsy boy softly requests name, both pale-blue eyes grey collar tucked sparrow quilt stable no print."
+}
