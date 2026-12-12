@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1198",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1198.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "692e7796740d9925300b97ae0081ce8d42d16cd32cba4229523539e7a62db889",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-546b74a6-0169-4a83-a516-3f7cab20d920",
+  "source_generation_receipt": {
+    "id": "exec-546b74a6-0169-4a83-a516-3f7cab20d920",
+    "source": "/workspace/generated_images/exec-546b74a6-0169-4a83-a516-3f7cab20d920.png",
+    "sha256": "fd78a97b9cfb5b9e837048e8575fe2e6e7865f1b73474b26bbf56a1f835e9660",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:15:54.942066+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 97,
+  "verification": "Visual pass: soft warm seven-years-earlier baby memory on exact family step, approved white-haired swaddle, no present cast or print."
+}

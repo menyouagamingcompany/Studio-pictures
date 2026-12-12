@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1196",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1196.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "610cce7cc9e97f0bc53be7f0b81b74ecc28fc0483e69316651322d6ff7a4e0ec",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a895fed4-883c-480f-a716-7dac9616d5ee",
+  "source_generation_receipt": {
+    "id": "exec-a895fed4-883c-480f-a716-7dac9616d5ee",
+    "source": "/workspace/generated_images/exec-a895fed4-883c-480f-a716-7dac9616d5ee.png",
+    "sha256": "0a1bea91c8d20e5d771e0ef7642e270a02ee943c73f7c6c1102a1d31ec54349a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:15:08.315838+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 95,
+  "verification": "Visual pass: trio silently walks toward approved home, Daisuke carries bundle jacket no apron, Kiyo shawl stays on, no print."
+}

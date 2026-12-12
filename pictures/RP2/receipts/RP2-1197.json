@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1197",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1197.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "62e576726f2f65be3d4c6cdb522ee68186680eedd8390769a358900243b18139",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-81b3b34f-7b26-4649-84bf-73a1653fbaf7",
+  "source_generation_receipt": {
+    "id": "exec-81b3b34f-7b26-4649-84bf-73a1653fbaf7",
+    "source": "/workspace/generated_images/exec-81b3b34f-7b26-4649-84bf-73a1653fbaf7.png",
+    "sha256": "9022ba17e95986aa2b609aa39598b54f017ae20edc269112a6192a3d7186f417",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:15:08.507572+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 96,
+  "verification": "Visual pass: Sachi approved green top white apron waits on same family stone step, house workshop right dusk, no print."
+}
