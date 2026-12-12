@@ -1757,3 +1757,6 @@ DONE RP2-1716 | Scope Q | 2026-12-12T02:32:11.306845+00:00 | verified JPEG 1920x
 DONE RP2-1717 | Scope Q | 2026-12-12T02:34:39.206686+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Dark subjective yard replay, tiny child silhouette with right-eye light, no injury or print.
 DONE RP2-1718 | Scope Q | 2026-12-12T02:34:39.640751+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Shadowed right-only red eye and contained sealed-chakra glow, no injury or print.
 DONE RP2-1719 | Scope Q | 2026-12-12T02:34:40.035802+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Earlier rooftop Itachi silhouette arrival, no attack shown, no injury or print.
+DONE RP2-1720 | Scope Q | 2026-12-12T02:37:05.623758+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Four masked sensed presences fade in dark vignette, no physical violence, no injury or print.
+DONE RP2-1721 | Scope Q | 2026-12-12T02:37:06.231725+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Earlier ink reaches toward same bare ankle at wall, no injury or print.
+DONE RP2-1722 | Scope Q | 2026-12-12T02:37:06.734961+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Long-ago sleeping adult back and ink reach, face hidden, no injury or print.

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1720",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1720.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c246b8f0417752ce29d305d8cdd07b45c1fb7408868f3401f753dc471f65fb1e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c18749be-7c02-4761-a721-77195618cc38",
+  "source_generation_receipt": {
+    "id": "exec-c18749be-7c02-4761-a721-77195618cc38",
+    "source": "/workspace/generated_images/exec-c18749be-7c02-4761-a721-77195618cc38.png",
+    "sha256": "44a5e2e4d59d0fe858992923ee7064a46e31ccfde195d782fc18a22aadffba15",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:37:05.623758+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 102,
+  "verification": "Visual pass: Four masked sensed presences fade in dark vignette, no physical violence, no injury or print."
+}
