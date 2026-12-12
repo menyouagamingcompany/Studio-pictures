@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1491",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1491.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "13fdaf37e73b9fbd01dd2ab3905c762cca33a93f8cf63e467eb6eee9a61debff",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a2ac6636-c2bd-4fb5-b8a0-96d350ef5640",
+  "source_generation_receipt": {
+    "id": "exec-a2ac6636-c2bd-4fb5-b8a0-96d350ef5640",
+    "source": "/workspace/generated_images/exec-a2ac6636-c2bd-4fb5-b8a0-96d350ef5640.png",
+    "sha256": "19111f0f38ccbd2ab63c75630737068b94507cdee4d7123d4faab5f9f7b50bea",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:41:41.390172+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 12,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Close Rimuru squinting with effort, right-only seven-hook red iris and left pale blue, no blood yet, ordinary yard behind."
+}

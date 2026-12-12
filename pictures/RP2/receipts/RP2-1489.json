@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1489",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1489.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c4423b1417eda1516466270a0df475b3b24346d979897a3701a1747bed851d0e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c33375dd-9416-4a2f-90ab-19030b7a5e98",
+  "source_generation_receipt": {
+    "id": "exec-c33375dd-9416-4a2f-90ab-19030b7a5e98",
+    "source": "/workspace/generated_images/exec-c33375dd-9416-4a2f-90ab-19030b7a5e98.png",
+    "sha256": "21c2b1cf6d0d1ad9cb993953be4d5826f8a47c0e9576bac75127211fdafdc921",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:40:27.114495+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 10,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Closer subjective torso internal chakra threads: thousands of very fine branching blue lines, no anatomy gore."
+}

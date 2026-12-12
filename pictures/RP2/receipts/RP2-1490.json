@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1490",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1490.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a41b4afdd2b814eefe35b016960f46571606b1a01f80d5fefd037baafa104c7a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-492c1880-e9ae-4baa-9202-26e73a81130d",
+  "source_generation_receipt": {
+    "id": "exec-492c1880-e9ae-4baa-9202-26e73a81130d",
+    "source": "/workspace/generated_images/exec-492c1880-e9ae-4baa-9202-26e73a81130d.png",
+    "sha256": "9253f4359a8cb3268ce33f331e7b25ca9d3296c87c89d50fca6f78e0b9ba7ffa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:41:04.553742+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Extreme subjective detail of fine lines branching and rejoining in an abstract intricate network; no readable symbols."
+}
