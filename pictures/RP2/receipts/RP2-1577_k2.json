@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1577",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1577_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "05b5c8f596ab317d5ac1b90da488b9445aed556e4ebf5f124f1e2817de9a2121",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ba9136a4-e281-4fea-9983-ed83a30c3f9f",
+  "source_generation_receipt": {
+    "id": "exec-ba9136a4-e281-4fea-9983-ed83a30c3f9f",
+    "source": "/workspace/generated_images/exec-ba9136a4-e281-4fea-9983-ed83a30c3f9f.png",
+    "sha256": "af0818e04caeabc365b80f53dddeaf5b417b83e3f49f4b0e2d14ce679dcda342",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:55:31.331904+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Visual pass: matched crouch endpoint, background boy and camera anchored to k1; hidden pendant, print-free."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1579",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1579.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "485d5360fd58d5002904c6086e4f83be7cbc871b504170e8497d258de18531c2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a607ffe4-0259-47c6-bfce-9043ac286d2a",
+  "source_generation_receipt": {
+    "id": "exec-a607ffe4-0259-47c6-bfce-9043ac286d2a",
+    "source": "/workspace/generated_images/exec-a607ffe4-0259-47c6-bfce-9043ac286d2a.png",
+    "sha256": "8ed7d8600cd5e059388a6b3158877af21bd4e009f07d95964c13321161c0ea8f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:56:55.428360+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Visual pass: watchful boy on side new close camera, correct eyes and limited traces, pendant hidden, no print."
+}

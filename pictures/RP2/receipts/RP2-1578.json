@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1578",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1578.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "512940077e3a011102d71f35a547ae7f0802e204746e27c652fa7e014e191b75",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-84fe89e8-cfa8-408a-ade5-c68a5757308e",
+  "source_generation_receipt": {
+    "id": "exec-84fe89e8-cfa8-408a-ade5-c68a5757308e",
+    "source": "/workspace/generated_images/exec-84fe89e8-cfa8-408a-ade5-c68a5757308e.png",
+    "sha256": "e0961e77dd74ae2ba2370bb1fd50ddda77243d226acd295cd3c31dce18885220",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:56:16.116570+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Visual pass: new close over-shoulder of unreadable Itachi crouch, correct costume, hidden boy pendant, print-free."
+}

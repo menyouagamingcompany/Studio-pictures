@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1577",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1577_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d950647cff347fe476db663f229a03db74b70468c58686297573e9b693661a7c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ff294526-4529-442a-8bd4-8b5167a97a01",
+  "source_generation_receipt": {
+    "id": "exec-ff294526-4529-442a-8bd4-8b5167a97a01",
+    "source": "/workspace/generated_images/exec-ff294526-4529-442a-8bd4-8b5167a97a01.png",
+    "sha256": "ef189335c39985bcbb372f507ebb08b6c0f59d7dac62974f310a8f379b2700c9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:54:50.572670+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Visual pass: standing cel matched to 1577 camera/background/boy position and costumes, pendant hidden, no print."
+}
