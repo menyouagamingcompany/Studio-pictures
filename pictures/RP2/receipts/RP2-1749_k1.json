@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1749",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1749_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b03b9de89617986fe400001c60bab13d30a1938f35a192acc5b8b524fe74422c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e6e8d47b-411f-4d8f-a778-10f4dc1dd6a4",
+  "source_generation_receipt": {
+    "id": "exec-e6e8d47b-411f-4d8f-a778-10f4dc1dd6a4",
+    "source": "pictures/RP2/originals/R/exec-e6e8d47b-411f-4d8f-a778-10f4dc1dd6a4.png",
+    "sha256": "19f116a7cb5e2e47d273aca3d3cbbcd27e3f09717b8bd6cd61c58081d19b99f3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:05:35.080104+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Visual pass: vest on table before kneeling, consistent wide kitchen and doorway boy, no print; far left hand detail small."
+}

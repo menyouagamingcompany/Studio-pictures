@@ -1730,3 +1730,5 @@ DONE RP2-1690 | Scope Q | 2026-12-12T02:06:47.766306+00:00 | verified JPEG 1920x
 DONE RP2-1691 | Scope Q | 2026-12-12T02:10:18.986126+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Questioning face, anatomical right red and left pale blue, no print.
 DONE RP2-1692 | Scope Q | 2026-12-12T02:10:19.443391+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Empty Sage window and contained internal gold glow, no print.
 DONE RP2-1693 | Scope Q | 2026-12-12T02:10:19.810304+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Skeptical tired face lying in grass, no print.
+
+R CHECKPOINT 2026-12-12: RP2-1735–1750 bases and seven cels through 1750_k2 saved with JPG/SHA receipts and preserved originals. Next RP2-1751. Review notes in 1736/1738 receipts; scope R only.

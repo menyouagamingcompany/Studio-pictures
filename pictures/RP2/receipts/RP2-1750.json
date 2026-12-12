@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1750",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1750.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "57790d93419f37909a340606bd979ed76345e10d65215044bf75d78735301437",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ae176666-96cf-4000-b33f-c4bf9888d8ee",
+  "source_generation_receipt": {
+    "id": "exec-ae176666-96cf-4000-b33f-c4bf9888d8ee",
+    "source": "pictures/RP2/originals/R/exec-ae176666-96cf-4000-b33f-c4bf9888d8ee.png",
+    "sha256": "6772a28600fab79c58e4c94e8be33061c1222a9f3b48e0b9b2f8105149d2f256",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:08:31.659940+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 24,
+  "verification": "Visual pass: kneeling with hand on boy head, vest on table, cloth held, pendant hidden, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1750",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1750_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "319ebb7b3c3f55cceec2335b5d488453cab1a7fb26b024aac5adca34fa80666b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c4ab08ab-f3f4-4cd6-aeb5-b6a12b7c5f79",
+  "source_generation_receipt": {
+    "id": "exec-c4ab08ab-f3f4-4cd6-aeb5-b6a12b7c5f79",
+    "source": "pictures/RP2/originals/R/exec-c4ab08ab-f3f4-4cd6-aeb5-b6a12b7c5f79.png",
+    "sha256": "264ba2cd893977803633cddb3df496a59f532f2c41a8f175b514b2369d21e6c4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:11:07.654733+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Visual pass: anchored embrace with hand on head, restored table and vest, cloth held and pendant hidden, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1749",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1749.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ba5c5a479dacf4fbd5432ef9fbfa209f8a9304dbddbf4095f6f765cfefb36b68",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-36209350-dc3c-45fc-ad9a-1fe051a36aff",
+  "source_generation_receipt": {
+    "id": "exec-36209350-dc3c-45fc-ad9a-1fe051a36aff",
+    "source": "pictures/RP2/originals/R/exec-36209350-dc3c-45fc-ad9a-1fe051a36aff.png",
+    "sha256": "69c43550778b1075880672aeb6734bd0ab489201bc5d34f9bb195ba5812be92a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:05:34.835658+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Visual pass: removed vest laid on table, grey shirt, doorway boy and cloth, no print."
+}

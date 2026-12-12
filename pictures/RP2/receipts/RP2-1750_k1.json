@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1750",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1750_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ba476348fd0912d7d0e17f7ab78979ff5a9ad7cee5ecf07068752cf90cb0e03c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-54094d7d-1eaa-41d4-9ece-87f95629b2c1",
+  "source_generation_receipt": {
+    "id": "exec-54094d7d-1eaa-41d4-9ece-87f95629b2c1",
+    "source": "pictures/RP2/originals/R/exec-54094d7d-1eaa-41d4-9ece-87f95629b2c1.png",
+    "sha256": "ac9ff237aa051a5c1f63d654138f468ba957da1e79434731199e2a4f15785d61",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:11:07.491334+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Visual pass: anchored reaching before touch, raised three-digit hand, vest persists, cloth held, no print."
+}

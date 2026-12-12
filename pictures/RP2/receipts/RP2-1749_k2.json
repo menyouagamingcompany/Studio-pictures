@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1749",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1749_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "05851c7bd3a80909a49150c8241c286dca380ed9f862bd3035949a229436f594",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f472b46b-7f9d-47c0-9948-a71e3274ccbb",
+  "source_generation_receipt": {
+    "id": "exec-f472b46b-7f9d-47c0-9948-a71e3274ccbb",
+    "source": "pictures/RP2/originals/R/exec-f472b46b-7f9d-47c0-9948-a71e3274ccbb.png",
+    "sha256": "f0191153afbea71cfe48e6d4744f18b5b20fe047f8b1e67df174c192c4d4c7d4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:08:31.395684+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 23,
+  "verification": "Visual pass: anchored kitchen and vest, Daisuke kneeling at boy, left hand hidden, no print."
+}
