@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1591",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1591.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "91298bd986d026fbbdc29992fef7e94fb587172e369e907e09a7684bbb349aae",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-258a91fd-5473-43d4-9821-3e3802978081",
+  "source_generation_receipt": {
+    "id": "exec-258a91fd-5473-43d4-9821-3e3802978081",
+    "source": "/workspace/generated_images/exec-258a91fd-5473-43d4-9821-3e3802978081.png",
+    "sha256": "7ecbbd08de0d72af2322c43d0d5cdc831c7049ccf54d596da19aeb4f4fc0ea1a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:05:55.577302+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 37,
+  "verification": "Visual pass: tinted cloth recollection with blank strip for edit, no baked writing or exposed pendant."
+}

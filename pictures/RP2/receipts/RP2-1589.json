@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1589",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1589.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ba56a0191574a9385b138455410d2bff3b6e4fbcec50943ebe71ca63f22c38df",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-27e45ef1-2426-4c9f-9f54-50b7556f7f9d",
+  "source_generation_receipt": {
+    "id": "exec-27e45ef1-2426-4c9f-9f54-50b7556f7f9d",
+    "source": "/workspace/generated_images/exec-27e45ef1-2426-4c9f-9f54-50b7556f7f9d.png",
+    "sha256": "becd944f15cded5a67a6c9b060c076c09edd4b7077dea9a814563e1565b5f28b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:04:42.363296+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 35,
+  "verification": "Visual pass: relaxed hand and lowered blade during quiet question, no print."
+}

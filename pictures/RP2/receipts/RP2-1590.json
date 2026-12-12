@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1590",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1590.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4d4f3d0ddd2f8e37dea4fef94508be23ad95685a37a0d96de0c0ed03c5ae5b12",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a05d029a-7958-445a-926d-3230ec1bbdd2",
+  "source_generation_receipt": {
+    "id": "exec-a05d029a-7958-445a-926d-3230ec1bbdd2",
+    "source": "/workspace/generated_images/exec-a05d029a-7958-445a-926d-3230ec1bbdd2.png",
+    "sha256": "fc0b50c8ee27fb95c6044fb26373130f6c4f0f6db3b38262228e75d59dc808a0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:05:29.290316+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Visual pass: closed-mouth silence, correct eye sides, limited fine traces and hidden pendant, no print."
+}
