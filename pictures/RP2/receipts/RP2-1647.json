@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1647",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1647.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "15ba31fa3213ae18205e5d8fb5f322b6615017e366f75748eb3965dcd4889205",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4aa0f6d1-fb83-4f98-a53c-84b851b75709",
+  "source_generation_receipt": {
+    "id": "exec-4aa0f6d1-fb83-4f98-a53c-84b851b75709",
+    "source": "/workspace/generated_images/exec-4aa0f6d1-fb83-4f98-a53c-84b851b75709.png",
+    "sha256": "9b156ae45e13b4dd832caff3e2f20f933375eced21aea248f28772237629627f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:19:24.082838+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Visual pass: tinted daylight gate memory, healthy Sasuke independent with Iruka distant, no print."
+}

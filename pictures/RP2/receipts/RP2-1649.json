@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1649",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1649.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a531823d590d42add23965f879cd2d2a81caaf7f633521793dd3cc1a37a5f35b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7ad7fe86-e416-40af-84db-68408417c007",
+  "source_generation_receipt": {
+    "id": "exec-7ad7fe86-e416-40af-84db-68408417c007",
+    "source": "/workspace/generated_images/exec-7ad7fe86-e416-40af-84db-68408417c007.png",
+    "sha256": "7745c26b8c6bd9ddf7b9d61f3e6b73ccdb94effcd608801fca0eddb3c88340b8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:19:24.944496+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 13,
+  "verification": "Visual pass: night return, running boy head turns toward sound while legs continue, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1648",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1648.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "60ea8969a570599d6a23f26ec0d8d684f2e5df89ad114e7f99918da05489eb21",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cf3c1cae-4df0-42b1-a306-2ad00e98b1ce",
+  "source_generation_receipt": {
+    "id": "exec-cf3c1cae-4df0-42b1-a306-2ad00e98b1ce",
+    "source": "/workspace/generated_images/exec-cf3c1cae-4df0-42b1-a306-2ad00e98b1ce.png",
+    "sha256": "01e70dbaeda9e736f23ebdfb8623d251f727042681e5f1d64056a45725a86767",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:19:24.500915+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 12,
+  "verification": "Visual pass: daylight memory of confident Sasuke declining escort from Iruka, no injuries or print."
+}
