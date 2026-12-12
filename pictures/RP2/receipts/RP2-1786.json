@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1786",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1786.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "563ed7b61cb212031ca7d0f89021e466ac54dee62c8de960875c1ab487540342",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e87b7dd7-b947-4184-8a80-0ab5b0663967",
+  "source_generation_receipt": {
+    "id": "exec-e87b7dd7-b947-4184-8a80-0ab5b0663967",
+    "source": "pictures/RP2/originals/R/exec-e87b7dd7-b947-4184-8a80-0ab5b0663967.png",
+    "sha256": "d8884f42b2cdd39d90547dd057a1434b432ae94a82f3588a2dff7726e00cc81c",
+    "native_dimensions": [
+      1671,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:41:51.438495+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 70,
+  "verification": "Visual pass: final unresolved audience question, curved seven-hook right iris, left blue, both hands tea dark coat cloth round lantern symbolic possibilities, no action or print."
+}
