@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1636",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1636.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "78ea74413601140053f37134a1f9886a412c8714eca50d8f080658d736dd672d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fcb4f84f-0971-4f56-854e-af95dfe8d509",
+  "source_generation_receipt": {
+    "id": "exec-fcb4f84f-0971-4f56-854e-af95dfe8d509",
+    "source": "/workspace/generated_images/exec-fcb4f84f-0971-4f56-854e-af95dfe8d509.png",
+    "sha256": "a4e4ca1cdcc4563919d865f50eb02d3c940e70acc5440a184ca56e47df117e43",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:42:40.026263+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 86,
+  "verification": "Visual pass: final quiet stay hand contact maintained Kiyo face hidden dim guttering lamp, no departure sunrise or print."
+}

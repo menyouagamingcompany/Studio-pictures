@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1634",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1634.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fddad4c86b943785db4f8711af076da4e0aa6906b0c8ff1d72ed7384a2f43fa9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fcf981c3-1067-45e1-b41d-c3a5057011a5",
+  "source_generation_receipt": {
+    "id": "exec-fcf981c3-1067-45e1-b41d-c3a5057011a5",
+    "source": "/workspace/generated_images/exec-fcf981c3-1067-45e1-b41d-c3a5057011a5.png",
+    "sha256": "0c369eae007e37a47c83f00b65af2f5f0aa8cf82bb9ad58e2b404a3530dfda8b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:41:26.746842+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 84,
+  "verification": "Visual pass: rear still tableau contact persists Kiyo face hidden no print. Editorial: generator closed background gate and widened yard with extra pine; preserved without reroll."
+}
