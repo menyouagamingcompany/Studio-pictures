@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1770",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1770.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3265c14ba92eb2ac6502293be19f0bcbc322de75bbac072323e6a6d7836ef737",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7a144390-4519-48c2-9bf2-20488b08a07d",
+  "source_generation_receipt": {
+    "id": "exec-7a144390-4519-48c2-9bf2-20488b08a07d",
+    "source": "pictures/RP2/originals/R/exec-7a144390-4519-48c2-9bf2-20488b08a07d.png",
+    "sha256": "178d8d0c3dfa1b68d13fc5532f27345589f4d964cfb9fc402a034eba19056bb7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:29:03.155867+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 53,
+  "verification": "Visual pass: Sachi back toward boy stove tea pot, no print."
+}

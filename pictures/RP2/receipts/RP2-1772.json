@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1772",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1772.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "54a35cb037c8dc026294f58fba40f2e830aa971a411362dc30b3438a6a31a54b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a9d397f9-958c-4cab-9393-7f5eef97c489",
+  "source_generation_receipt": {
+    "id": "exec-a9d397f9-958c-4cab-9393-7f5eef97c489",
+    "source": "pictures/RP2/originals/R/exec-a9d397f9-958c-4cab-9393-7f5eef97c489.png",
+    "sha256": "4ea6fec7a95f5e38e58d1aa4a79c52495896d93089e9e3074904408358d47514",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:30:38.432127+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Visual pass: Sachi back turned at stove for quiet answer, boy holds cloth, round lantern table, no print."
+}

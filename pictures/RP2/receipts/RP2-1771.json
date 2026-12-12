@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1771",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1771.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "51c9a6493385b6100c900f14eb4bd5e0baa5587382d7c7bcc5d04d055260e5ff",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c0bc019f-65c6-405a-b8e8-79ce3491646d",
+  "source_generation_receipt": {
+    "id": "exec-c0bc019f-65c6-405a-b8e8-79ce3491646d",
+    "source": "pictures/RP2/originals/R/exec-c0bc019f-65c6-405a-b8e8-79ce3491646d.png",
+    "sha256": "d942bf121133582b2e6fa01ddfab8605088265b36ba1534cb7c38e3c695b7564",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:29:03.482828+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 54,
+  "verification": "Visual pass: close shoulders slightly uneven under grey shawl, same simmering pot, no print."
+}
