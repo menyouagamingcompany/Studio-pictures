@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1748",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1748.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c8247980aecd2481a63d6a3f718761da825f13f11c8f1470073f7894510fc962",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8f2fb3bc-73f0-4745-bfce-988c153cfbd8",
+  "source_generation_receipt": {
+    "id": "exec-8f2fb3bc-73f0-4745-bfce-988c153cfbd8",
+    "source": "pictures/RP2/originals/R/exec-8f2fb3bc-73f0-4745-bfce-988c153cfbd8.png",
+    "sha256": "57e41224ea7f757576fe59a352d4c60ba39c644e7a686311e6a49b1f53a8042c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:01:30.890320+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 17,
+  "verification": "Visual pass: lowest buckle begins undoing, upper two closed, left three digits, no print."
+}

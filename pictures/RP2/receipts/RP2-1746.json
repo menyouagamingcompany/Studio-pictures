@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1746",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1746.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5839228b9945ae8497663a508aaeae7db397ed96b67b0f43d85158e16cec5463",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d7f99d20-4d31-4cb2-aeb0-77cf523473cf",
+  "source_generation_receipt": {
+    "id": "exec-d7f99d20-4d31-4cb2-aeb0-77cf523473cf",
+    "source": "pictures/RP2/originals/R/exec-d7f99d20-4d31-4cb2-aeb0-77cf523473cf.png",
+    "sha256": "6c94eda21d3cbdbad5bfc139cf49bbf1070825cc5ce9e1717ab99f5d98863d2b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:00:03.072923+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Visual pass: doorway reverse on correct right red eye and blood line, hidden pendant, cloth, no print."
+}

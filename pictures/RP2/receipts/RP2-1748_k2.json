@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1748",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1748_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "60032539cc6295895246fcce1bfa5eee0753d038ffbeed9018db203a05fc8517",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0a90716d-a097-4234-beb2-ceaf8d3062fc",
+  "source_generation_receipt": {
+    "id": "exec-0a90716d-a097-4234-beb2-ceaf8d3062fc",
+    "source": "pictures/RP2/originals/R/exec-0a90716d-a097-4234-beb2-ceaf8d3062fc.png",
+    "sha256": "39fa5c0877991a46e9477e013ed1edce5dbefcc10cff0988d0c1ab4c62cdcc2b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:03:06.932208+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Visual pass: anchored cel, lower buckle open, middle releasing, left thumb index middle, no print."
+}

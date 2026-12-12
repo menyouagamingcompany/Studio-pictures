@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1748",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1748_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2d832127016c3bc219920f2a2f7a556d6da4ab7936382110de9a59fa070a0352",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5faaabce-a287-4802-880c-5b3156781f81",
+  "source_generation_receipt": {
+    "id": "exec-5faaabce-a287-4802-880c-5b3156781f81",
+    "source": "pictures/RP2/originals/R/exec-5faaabce-a287-4802-880c-5b3156781f81.png",
+    "sha256": "7fca3bff77eb116ccfd0e51dd3b2a2319af7c9f7d74dbcdc4d7155fde1d32f50",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:01:31.133110+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Visual pass: fingers on lowest closed buckle, left three digits, fixed frontal kitchen setup, no print."
+}

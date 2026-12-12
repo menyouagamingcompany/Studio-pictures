@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1748",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-1748_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "35c873a3a7d49cdc69318719101f39cf47366d84ae7e5b3082ad24b6a8768192",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f12b2588-938a-49b7-b998-4c7b38b260b3",
+  "source_generation_receipt": {
+    "id": "exec-f12b2588-938a-49b7-b998-4c7b38b260b3",
+    "source": "pictures/RP2/originals/R/exec-f12b2588-938a-49b7-b998-4c7b38b260b3.png",
+    "sha256": "beef38c02b21d2d290e98c9fb4959df17b660154991245b571ff377ba4e6a986",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:03:07.193319+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 20,
+  "verification": "Visual pass: anchored cel, all three buckles open, vest sliding off grey shirt, left three digits, no print."
+}

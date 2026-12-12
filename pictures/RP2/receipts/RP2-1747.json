@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1747",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1747.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "433bafbffafb0c7ef16a94e89facfa9cd3023c41e0852588eba1368d30c12d13",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a44492ec-e038-4736-ac9b-1d10ddfec2be",
+  "source_generation_receipt": {
+    "id": "exec-a44492ec-e038-4736-ac9b-1d10ddfec2be",
+    "source": "pictures/RP2/originals/R/exec-a44492ec-e038-4736-ac9b-1d10ddfec2be.png",
+    "sha256": "91d97e262e4365f37190829de4846630e4fa844f90783f68b12c8b6da4ccab6a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:00:03.327213+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 16,
+  "verification": "Visual pass: final lowest buckle fastened, three-digit left hand, upper buckles remain closed, no print."
+}
