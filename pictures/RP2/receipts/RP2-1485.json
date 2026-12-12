@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1485",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1485.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1d172019226728e2e233d86bc679ae6b5313a2dd555e409231542c9c513cd845",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d4c13397-bfbf-4810-b71c-9ff1ab838464",
+  "source_generation_receipt": {
+    "id": "exec-d4c13397-bfbf-4810-b71c-9ff1ab838464",
+    "source": "/workspace/generated_images/exec-d4c13397-bfbf-4810-b71c-9ff1ab838464.png",
+    "sha256": "3fb17799a2ed89ef29fdfbda91ef9fc08b622b166bd2388366cdab0859de28c0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:36:18.212956+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 4,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Rimuru face in three-quarter at gate, right red seven-hook iris left pale blue; one empty pale blue/gold glass window. No blood yet. Background advancing mask remains normal."
+}

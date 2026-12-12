@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1484",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1484.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b23dd2edc0f4545fbcf9d6e766d9d4d15cf5f700e80f913bac55ad29a930421c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1ffe9970-2070-4d69-ac1b-6b279e9422db",
+  "source_generation_receipt": {
+    "id": "exec-1ffe9970-2070-4d69-ac1b-6b279e9422db",
+    "source": "/workspace/generated_images/exec-1ffe9970-2070-4d69-ac1b-6b279e9422db.png",
+    "sha256": "0b05d310eab8e83f867699a622a7a3ef5c6f5d2cca932b980bbec61b677fe169",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:34:40.093798+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 2,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Low close view of the approaching boots and hem at ordinary walking pace; Kiyo beyond, no collision."
+}
