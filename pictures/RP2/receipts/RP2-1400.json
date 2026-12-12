@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1400",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1400.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "094ccc4034e78b2fc4cde12e0b187e7acefea10e352263029080ae80c91571a9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c3006bbf-1560-4968-ba24-9536bf8c9b35",
+  "source_generation_receipt": {
+    "id": "exec-c3006bbf-1560-4968-ba24-9536bf8c9b35",
+    "source": "/workspace/generated_images/exec-c3006bbf-1560-4968-ba24-9536bf8c9b35.png",
+    "sha256": "7b6aaa3efd53e7a95b5de553f4ecdaa68fbc1f7d78e5997c3e621a7eda8d9a1d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:12:38.253596+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 105,
+  "verification": "Visual pass: tipped wicker basket five white radishes on empty moonlit stone road, no bodies blood or print."
+}

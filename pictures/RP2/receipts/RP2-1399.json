@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1399",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1399.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "043bf54d1f208bbbdc32db8c8e1580d914651839daa63d511bd597176a9b66cf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5e295f02-9819-4159-b882-055f8874a951",
+  "source_generation_receipt": {
+    "id": "exec-5e295f02-9819-4159-b882-055f8874a951",
+    "source": "/workspace/generated_images/exec-5e295f02-9819-4159-b882-055f8874a951.png",
+    "sha256": "15c3c5c2f9ab7660ff502d7cedb0f3c58915dda5745972817432306d966ab6d9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:12:00.099361+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 104,
+  "verification": "Visual pass: single abandoned child sandal in empty road, approved dark red straps no bodies blood or text."
+}

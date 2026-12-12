@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1401",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1401.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3bf7aa7462cdcd729dee2bde13f4a4ffbc2ca9eabf34e04144583bba10da02d3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e1d055b9-47db-44b9-b38e-01ad01a817c9",
+  "source_generation_receipt": {
+    "id": "exec-e1d055b9-47db-44b9-b38e-01ad01a817c9",
+    "source": "/workspace/generated_images/exec-e1d055b9-47db-44b9-b38e-01ad01a817c9.png",
+    "sha256": "7f45cadbe807966fb6875d6c62a93dce77c8fc1b263811f6d9f6fdd82b2e130e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:13:11.882490+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 106,
+  "verification": "Visual pass: paper door open lamp at threshold, interior hidden in darkness no people bodies blood or print."
+}
