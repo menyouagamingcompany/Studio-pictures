@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1549",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1549.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f919bef4baf013372662d29ac00d5c5a40c1d44521c623cd1c674a3ac251f017",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0a108364-de9e-484e-a275-7c88bbfbb59d",
+  "source_generation_receipt": {
+    "id": "exec-0a108364-de9e-484e-a275-7c88bbfbb59d",
+    "source": "/workspace/generated_images/exec-0a108364-de9e-484e-a275-7c88bbfbb59d.png",
+    "sha256": "3533841d4f7f7fb6ff414a417c5dae8d2ad7320a46dd425c0b9d728c0bf219b9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:54:05.394396+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 117,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Wide north-facing tableau from south gateway: EXACTLY FOUR adult grey-cloaked wooden-masked Root agents lying motionless on stones, intact/non-graphic, NO blood or wounds. Slim twelve-year-old Itachi stands distant center among them in grey Anbu vest over black sleeveless suit, arm guards, clean short sword held low; face entirely shadowed, NO eyes visible. Rimuru small low at south gateway edge, Kiyo folded by north step. Lamp west, pine west gate, case stays OPEN south-central with two hollows. Unlit unthrown flare lies beside east agent open hand. No clear pinwheel yet."
+}

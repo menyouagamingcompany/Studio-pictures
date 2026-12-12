@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1551",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1551.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "be5d6db1bdef64d866c5845cc84ff7e2d4fe3da9dbf7699f543510a1148b1dac",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-352a2ab4-aed8-4f86-874e-f6998ddcee89",
+  "source_generation_receipt": {
+    "id": "exec-352a2ab4-aed8-4f86-874e-f6998ddcee89",
+    "source": "/workspace/generated_images/exec-352a2ab4-aed8-4f86-874e-f6998ddcee89.png",
+    "sha256": "951733bf2eebdd4a8872dc8d9e82e769317a85630c397fb44ddd8b1e5c062d90",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:55:33.713098+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 119,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. EXTREME close UNTHROWN UNLIT reddish cylindrical flare lying in dust beside open gloved hand by east wall. Match 1539 flare prop. Grey sleeve edge only, no wounds/blood. Case OUTSIDE close framing; no other people."
+}
