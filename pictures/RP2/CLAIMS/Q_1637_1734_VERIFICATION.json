@@ -1,0 +1,583 @@
+{
+  "scope": "Q",
+  "range": [
+    "RP2-1637",
+    "RP2-1734"
+  ],
+  "audited_main_commit": "b6d2df0e42ee8238e19a50b00a36c5359a2d99c0",
+  "audited_utc": "2026-12-12T02:51:54.936123+00:00",
+  "canonical_sha256": "165d0eb037a866d21d2250515f377b2fbf5203d24182aea562a493e03a32ffe2",
+  "required_bases": 98,
+  "required_cels": 12,
+  "verified_pairs": 110,
+  "missing": [],
+  "errors": [],
+  "unexpected_slots": [],
+  "generation_attempts": 119,
+  "accepted_generations": 110,
+  "rejected_or_declined_attempts": 9,
+  "paid_fallback": false,
+  "credits_used": false,
+  "first_save_remote_readback": "PASS RP2-1637 ecfb96e0d6ce2abb8f3f672eb4bd4e4a764db55bddbea82c79568a6855115330",
+  "stop_boundary": "RP2-1734; no RP2-1735 work",
+  "continuity_notes": [
+    "Yard exit -> district escape -> north wall -> exterior field",
+    "1708 begins explicitly earlier out-of-order black-thing viewpoint, not present-time reveal",
+    "1711-1716 are older mint-test memory; no visitor arrives",
+    "1729-1730 stay spoken lie, not proof of Itachi action",
+    "1695 uses newly authorized original quiet star-field alternate; no retry of declined composition"
+  ],
+  "visual_review": "All accepted source images reviewed before save; exact cel sequences reviewed for anatomy, costume, scale, camera/background and action progression; print-free review completed.",
+  "verified": [
+    {
+      "stem": "RP2-1637",
+      "sha256": "ecfb96e0d6ce2abb8f3f672eb4bd4e4a764db55bddbea82c79568a6855115330",
+      "generation_receipt_id": "exec-cd5aca4f-7fa9-4d94-bf24-96eaf0ebb40c"
+    },
+    {
+      "stem": "RP2-1638",
+      "sha256": "8854ce19035f261d533aed74cf098cce0f9daa2b0d86d987239d453af9480bb0",
+      "generation_receipt_id": "exec-42e957da-047b-4895-994d-5423a3407a77"
+    },
+    {
+      "stem": "RP2-1639",
+      "sha256": "0179f116c8e43bfb8c9620b8af93cc95bf659befca7d5ecc132f9eae22030ec5",
+      "generation_receipt_id": "exec-44d74ceb-dfce-4cef-8806-9a31f2099182"
+    },
+    {
+      "stem": "RP2-1640",
+      "sha256": "4c15e085f0250ebacba789fb258830bcd277a6cf4f61a1dd1f9b374f3b610e1a",
+      "generation_receipt_id": "exec-d556b6ff-abaf-4377-81df-f80bd4f0289c"
+    },
+    {
+      "stem": "RP2-1641",
+      "sha256": "5f60deab61571bb362621ac2a4fcc72ab11d0955b961b733cc8ac4bbe2cbd460",
+      "generation_receipt_id": "exec-7f1acd1d-f48d-41ac-88cd-5d55feda7ff1"
+    },
+    {
+      "stem": "RP2-1642",
+      "sha256": "42cc55c37e1297cd19de08528fea0ff4df3069a96c67359b0e34f222e73e06a7",
+      "generation_receipt_id": "exec-d9e06dd0-db1d-4b8e-813d-351b37feca07"
+    },
+    {
+      "stem": "RP2-1643",
+      "sha256": "147003883f3eb8800147a9d9e7dd358d62d8f5e9501f31fd3d2a22739e39cdbd",
+      "generation_receipt_id": "exec-eb2ee56f-30cd-4f13-9ccc-897b20fcf750"
+    },
+    {
+      "stem": "RP2-1644",
+      "sha256": "f4e532283272c52242ca709110c0cab69d2cab551a8d6428ffc904bf79697887",
+      "generation_receipt_id": "exec-95fa2aaf-75ed-4b27-8f57-56d90109d401"
+    },
+    {
+      "stem": "RP2-1645",
+      "sha256": "2438813f8390a8c622f9f5589873ce1d18d2fa6ad7e4b44dce98ba91bd09d757",
+      "generation_receipt_id": "exec-fb7a5208-bb6c-400f-8e67-b40ca79d0529"
+    },
+    {
+      "stem": "RP2-1646",
+      "sha256": "88e0985db0d68df18e0fae985b9690c7e0a6efd651542916efae7682c28d645d",
+      "generation_receipt_id": "exec-35cf4756-f616-4ba9-a726-a584b1bf3b1d"
+    },
+    {
+      "stem": "RP2-1647",
+      "sha256": "15ba31fa3213ae18205e5d8fb5f322b6615017e366f75748eb3965dcd4889205",
+      "generation_receipt_id": "exec-4aa0f6d1-fb83-4f98-a53c-84b851b75709"
+    },
+    {
+      "stem": "RP2-1648",
+      "sha256": "60ea8969a570599d6a23f26ec0d8d684f2e5df89ad114e7f99918da05489eb21",
+      "generation_receipt_id": "exec-cf3c1cae-4df0-42b1-a306-2ad00e98b1ce"
+    },
+    {
+      "stem": "RP2-1649",
+      "sha256": "a531823d590d42add23965f879cd2d2a81caaf7f633521793dd3cc1a37a5f35b",
+      "generation_receipt_id": "exec-7ad7fe86-e416-40af-84db-68408417c007"
+    },
+    {
+      "stem": "RP2-1650",
+      "sha256": "b9f147b3c78e4e86fefc8ccab9d50190b972b34eded9998c9096ccabea7c9894",
+      "generation_receipt_id": "exec-d8ef9576-37a2-44a6-9167-99610111053b"
+    },
+    {
+      "stem": "RP2-1651",
+      "sha256": "d8d72be369e529b07d49eb547536442ff3936308e51a93934a9e90c50a293553",
+      "generation_receipt_id": "exec-21cd347e-355e-4e55-afd8-f6e437f433a0"
+    },
+    {
+      "stem": "RP2-1652",
+      "sha256": "11c4c3b4b4ca1148b680a7e78315d74e12912064e1d5014f6557563789fdc7c2",
+      "generation_receipt_id": "exec-25fc78f2-993d-4ba3-9758-5c40a205bd0b"
+    },
+    {
+      "stem": "RP2-1653",
+      "sha256": "e350f85a7693487ec62d38a26ca63acc8f0aeab6d9ddcdfd42dc6d5ba12645f2",
+      "generation_receipt_id": "exec-3431bc4d-c9fc-445a-b923-42c9102df659"
+    },
+    {
+      "stem": "RP2-1654",
+      "sha256": "e57cc38b1e2cb5dad7db378693bbce1fa5e3b4a54e39a470b23e72f0589fa78d",
+      "generation_receipt_id": "exec-98a7927c-c11a-4e9c-8166-b43d1cf24dcd"
+    },
+    {
+      "stem": "RP2-1655",
+      "sha256": "1b7bb8f048d48bd24f8e888c28dc74b4b76567b7be4bcf7258d102692ea8093b",
+      "generation_receipt_id": "exec-f535a6d3-0499-413b-a952-82d4a22f3d00"
+    },
+    {
+      "stem": "RP2-1656",
+      "sha256": "f574683cf32dffd39799ca5acfb8343004b4134d0dc6624f9cd89921fb33400e",
+      "generation_receipt_id": "exec-6bdfbae7-6654-4dac-bf72-c08686a6636e"
+    },
+    {
+      "stem": "RP2-1657",
+      "sha256": "db2a96d2af1899ab0c10f731bb231573479a251b9abc952bddd0fc76ab94b52a",
+      "generation_receipt_id": "exec-1497a6e6-201e-4374-849f-4fbe823debb2"
+    },
+    {
+      "stem": "RP2-1658",
+      "sha256": "192dcbcb472280bbb9590affd5708f51ca44cd819add52ab4fdaab6feacfd95f",
+      "generation_receipt_id": "exec-7c44647b-a9ae-4321-a312-a61fd2780ebc"
+    },
+    {
+      "stem": "RP2-1659",
+      "sha256": "aab4deea6c4525419c7807a8a136e8f4c2b021108f6389b74962f4c0a877d686",
+      "generation_receipt_id": "exec-d2f667cc-931f-470f-9136-a0d35389b1a6"
+    },
+    {
+      "stem": "RP2-1660",
+      "sha256": "a9eb8d3101683af9486ead682f71f1218a5d9802f82ac3ba7cbef85b70f06940",
+      "generation_receipt_id": "exec-e36e05db-cc34-4589-9926-521a55cdfb7a"
+    },
+    {
+      "stem": "RP2-1661",
+      "sha256": "0f806973eb2d33356fdb9c866fc4827f571aed4e916b2ce10234d186ea00a7fb",
+      "generation_receipt_id": "exec-adea35a0-f7ca-45e8-95b9-97c20b061065"
+    },
+    {
+      "stem": "RP2-1662",
+      "sha256": "a0cf15bc594cb098f8d1fd414ca7c87a773153454c1078fb68d3833b93154a9a",
+      "generation_receipt_id": "exec-0176298e-a0c1-4064-8c4f-b2872481b8ce"
+    },
+    {
+      "stem": "RP2-1663",
+      "sha256": "a526828473dd1f25ba82879e83e593461a3ad9e1e4f09c5602d2de598af9de99",
+      "generation_receipt_id": "exec-73426936-9baf-48a1-951d-ebbee94573a6"
+    },
+    {
+      "stem": "RP2-1664",
+      "sha256": "c33fdda4c6612bd509a74a52300a88d9055292e6216b6b6c7f14eb9ff69673b5",
+      "generation_receipt_id": "exec-2e2cd12d-cd51-4d2f-b8e2-ba48d187f671"
+    },
+    {
+      "stem": "RP2-1664_k1",
+      "sha256": "53879519b9661db3c7ca51e914c7d269f7213d1b204db24e9de85282d0554000",
+      "generation_receipt_id": "exec-d1ebe628-4621-4da2-bc17-35b3108e2a8d"
+    },
+    {
+      "stem": "RP2-1664_k2",
+      "sha256": "65504128f57f541d60891cfdd62aa6736e115c7a64e3431695a6fdaf388daa3b",
+      "generation_receipt_id": "exec-aed72e58-7689-4c13-8601-ef6a9a7db55d"
+    },
+    {
+      "stem": "RP2-1664_k3",
+      "sha256": "44442edcce27ed0f09ecfa7c4b5a820a8c923d9a3a20714355db4119d8b60125",
+      "generation_receipt_id": "exec-49b949aa-8db3-4d0a-950b-2f54fc9da13b"
+    },
+    {
+      "stem": "RP2-1665",
+      "sha256": "04e61929cff82433d811e53b818a6b859b36394e1311a5b9a83f68c742b75cd7",
+      "generation_receipt_id": "exec-2fdeb625-81ef-4eb1-a80d-da93e9aa794b"
+    },
+    {
+      "stem": "RP2-1666",
+      "sha256": "c229ae82ce97dedcc44f34bb9d56f0ebd57cde3f213b45d06d7dafe900e4e877",
+      "generation_receipt_id": "exec-5efef395-0ef8-4219-9581-07f2ffe967a9"
+    },
+    {
+      "stem": "RP2-1667",
+      "sha256": "8797c347d0e5196b275935f9552b030e613d539e9a1a74cc691a8ebd81b34485",
+      "generation_receipt_id": "exec-bd1b9e45-154b-421d-86ce-4df46c12744c"
+    },
+    {
+      "stem": "RP2-1668",
+      "sha256": "b8dea304aae03f18206f7a55668f9e4053e561817b1a6a5088bfdec4390fe2e1",
+      "generation_receipt_id": "exec-0c503a5b-6398-4720-ac3f-c2a3f30ab99a"
+    },
+    {
+      "stem": "RP2-1669",
+      "sha256": "081c5689b6ed3acbc92376e91bbb80c3acbb7f6159cbc80d570287f9ed02d019",
+      "generation_receipt_id": "exec-c09cf35a-fabd-410f-9efb-06e2d4586ef2"
+    },
+    {
+      "stem": "RP2-1670",
+      "sha256": "8eb0a3f0aae55129ccf1f604d4f292255c51bbcd8054ad8642d211cc69f45b00",
+      "generation_receipt_id": "exec-f16dd7fa-f788-4dcb-8192-3aa455590b99"
+    },
+    {
+      "stem": "RP2-1671",
+      "sha256": "69465491b92813ab2c24d2430360a8c397eb78e09aabf65ece6dd4d5dd985d24",
+      "generation_receipt_id": "exec-5597ab29-b240-493a-b6e9-7127f9ab8da2"
+    },
+    {
+      "stem": "RP2-1672",
+      "sha256": "b32dac015f23323354b4e1f8a6e881eec00a71017a8187c11b9b1c10efd2b412",
+      "generation_receipt_id": "exec-9ae5c846-9eba-4be1-ac9d-ad6a01a14dd2"
+    },
+    {
+      "stem": "RP2-1672_k1",
+      "sha256": "ea22b94ea0b4d38a302c6a4427cbd051ccb5ea8688efcda81a77ee3eb44d9366",
+      "generation_receipt_id": "exec-d357a672-b9e9-4ff4-8066-11c35e834890"
+    },
+    {
+      "stem": "RP2-1672_k2",
+      "sha256": "6cebd898bc71519d281908251e4b905002bcf6624ac74a397644cb6c3988a104",
+      "generation_receipt_id": "exec-04b41aff-3fdb-4b92-a219-24bf539ca03b"
+    },
+    {
+      "stem": "RP2-1673",
+      "sha256": "48d2575e6b7c0dc54df945c4c26d4ed6602d8208498ebaa27f644699af19cfe9",
+      "generation_receipt_id": "exec-61d10244-389b-44b0-9281-30f8bfa757e7"
+    },
+    {
+      "stem": "RP2-1674",
+      "sha256": "1b976ffa0e0d3114412f02a7ccf82feccde221297ade4551df2173736a4d3a86",
+      "generation_receipt_id": "exec-901fb89d-ab30-449f-9477-2119a617acf9"
+    },
+    {
+      "stem": "RP2-1674_k1",
+      "sha256": "6d66d3140a1ec1dd4eb77a5e43d6005752fae3aa2c3adb3460bceae6181dff92",
+      "generation_receipt_id": "exec-ea453ba0-1827-4485-a0fb-7c980ddd28ce"
+    },
+    {
+      "stem": "RP2-1674_k2",
+      "sha256": "7705f5972eb6c3a98baff7c76860461d2cdddd79d8fde47ffd3abb2d05b043c5",
+      "generation_receipt_id": "exec-8fd4f2d3-bec2-4fe3-a9ff-9865174c6a2e"
+    },
+    {
+      "stem": "RP2-1674_k3",
+      "sha256": "be5357d4baf5b11b6f2a65e84e392885d0a7f7a022ad68d9ff01e77563ae01b8",
+      "generation_receipt_id": "exec-0b367794-fd91-4a47-8c56-37453434d3cd"
+    },
+    {
+      "stem": "RP2-1675",
+      "sha256": "ca5b2ea67374d9b89b7a7f66f3f93e2072dae026878ce884e80495d37ff253fb",
+      "generation_receipt_id": "exec-8a0feaa8-bfbd-4584-9404-0b23041dfe57"
+    },
+    {
+      "stem": "RP2-1675_k1",
+      "sha256": "8fd9626d32be958c1bbf372511d68beed07892c88b265c2afdd50f2633980396",
+      "generation_receipt_id": "exec-d4e3573e-e5ea-4356-bf5b-6d3304a360f5"
+    },
+    {
+      "stem": "RP2-1675_k2",
+      "sha256": "0bb2c958c8ff715eab50bdca716253593e1364a190f4b7c04eacbde40868788b",
+      "generation_receipt_id": "exec-57f91f06-d71a-4bcc-a2e1-1c456389178d"
+    },
+    {
+      "stem": "RP2-1676",
+      "sha256": "67d93b15efdac7ae6db0c39165b0c36114ec3aeb8493ce5a93230b7f14ddb9ef",
+      "generation_receipt_id": "exec-c1d0f2ef-620d-4cf8-8aa4-c3247199414f"
+    },
+    {
+      "stem": "RP2-1677",
+      "sha256": "9032a029aabba336031046fe75538b784504b8db05dfe7659e83477d08552aaa",
+      "generation_receipt_id": "exec-a3cc9fd6-ee81-47e6-9301-cfa64101d2d4"
+    },
+    {
+      "stem": "RP2-1678",
+      "sha256": "2d4acd0100bf2b38a2b07660148d480d19c30ca5e5d326c59e70c952bc17c126",
+      "generation_receipt_id": "exec-bb71968e-f2c2-44a0-b606-c2401b897e6d"
+    },
+    {
+      "stem": "RP2-1679",
+      "sha256": "60f4c3b91fa6100183c3ad8ab8a60d20e9069657d5b0a12ce0dad795b9d24e93",
+      "generation_receipt_id": "exec-a01d7cec-c351-47a7-800c-26649ef93f7e"
+    },
+    {
+      "stem": "RP2-1680",
+      "sha256": "423a6b5d8c4e439ac7bbe4335e4cd36efed366a1fbd7bcf6d3cb2f4cf1c38c30",
+      "generation_receipt_id": "exec-119cc55e-8090-4154-a27f-74130e5466f2"
+    },
+    {
+      "stem": "RP2-1681",
+      "sha256": "cf1691abade5a9db488c7ca5f64e1d09c7ebf4597c6c2a2e214fa2929e860f72",
+      "generation_receipt_id": "exec-60e524d0-46a1-4e5e-93af-0c62d8fa3be6"
+    },
+    {
+      "stem": "RP2-1682",
+      "sha256": "ef55df24f2f87613161cb74f598dcbdcdfd8c1150a244a0cd469b82ccf5aaf75",
+      "generation_receipt_id": "exec-e001de77-4a52-4422-bfeb-14aacca210b5"
+    },
+    {
+      "stem": "RP2-1683",
+      "sha256": "924dbde41ca43e15dc93d41b25f6fa92bffa496ecd7edd2e2f075fa0ca23f24d",
+      "generation_receipt_id": "exec-43ce4ec1-20c6-4ca0-8183-8bdc18f621a3"
+    },
+    {
+      "stem": "RP2-1684",
+      "sha256": "f22e0aded097c672dba1d9b71378671568b9ec66570eeffc281c0a085edddc07",
+      "generation_receipt_id": "exec-3a0f76a2-a858-4b77-a461-6809cd022430"
+    },
+    {
+      "stem": "RP2-1685",
+      "sha256": "73722ae71639611882e00cb21bdd20648ce96ed01369e1ea5b33264ab153bac1",
+      "generation_receipt_id": "exec-b6a21d47-326e-4631-bfc6-47f6ad02c530"
+    },
+    {
+      "stem": "RP2-1686",
+      "sha256": "dcc0ddbc5953d474766b029dbb1f0bc086d6b46dfd0b03371dee33b0d91ed6db",
+      "generation_receipt_id": "exec-86a47cf7-bfe9-4189-acd4-2c57909fd09b"
+    },
+    {
+      "stem": "RP2-1687",
+      "sha256": "7c2a2bb76ece4900ee22caa3720754b09f1c94e01b5b922b365b58b9bc4961ba",
+      "generation_receipt_id": "exec-c9dc4102-476e-4772-b51f-670653c0981d"
+    },
+    {
+      "stem": "RP2-1688",
+      "sha256": "cb7cb954a67a0e9d8ae4182ce09ff0fcd4e5e71febf08ab2f8bd5f73e590ed2f",
+      "generation_receipt_id": "exec-cb7bb033-fba2-4e43-bfa2-e3bb32e5aab0"
+    },
+    {
+      "stem": "RP2-1689",
+      "sha256": "158b4bc8ba96512d0a23cf0059731f80baa3ccf5a8f2bdcb88f968c178944f4a",
+      "generation_receipt_id": "exec-b20ef2ef-4bdc-47e7-9658-e0d39d30a3b0"
+    },
+    {
+      "stem": "RP2-1690",
+      "sha256": "f5876a97d6310117668b960b53d2a0009a7204f8c2f431cc7105bb1d2add7b40",
+      "generation_receipt_id": "exec-170351c8-ff64-4712-8f71-1aeaa381ba56"
+    },
+    {
+      "stem": "RP2-1691",
+      "sha256": "3dacf72132456b385598a6f67aa8db9311804a59d481fbc6899c00bee07c00fd",
+      "generation_receipt_id": "exec-5329c876-9f83-4939-9c29-2e51d6ba75d2"
+    },
+    {
+      "stem": "RP2-1692",
+      "sha256": "3b3ed9e0cf4ed78ddf4d5720f6b83f0b726b21d4177d8c089f1e3197856b66cd",
+      "generation_receipt_id": "exec-07cee81d-3787-479c-a264-c048611a62c4"
+    },
+    {
+      "stem": "RP2-1693",
+      "sha256": "ae2f40a6b0a43ed3613cbaa17f918169597a8dc00849601c8e75ab119e424354",
+      "generation_receipt_id": "exec-12166e91-fe08-4ccd-a01a-20c1bff9db4c"
+    },
+    {
+      "stem": "RP2-1694",
+      "sha256": "013c983cf441a4a472a6782f7ec5492ec86e4fd2f41e8712187dc15e843045fc",
+      "generation_receipt_id": "exec-f100aa39-1926-4db4-bbf2-fd093e6b4229"
+    },
+    {
+      "stem": "RP2-1695",
+      "sha256": "691d3c3bad343dbde5bdf7fee857e7b29e241e3f439b4d8b498b5975f127aacd",
+      "generation_receipt_id": "exec-45c3e79b-182e-4433-8a24-a449cf9da61a"
+    },
+    {
+      "stem": "RP2-1696",
+      "sha256": "081304108054966530fcbb73c28f2924bc5bd373ba9e37cf2430c01f91ac2aaf",
+      "generation_receipt_id": "exec-ab83802d-124f-4c20-85c7-c7925f03230b"
+    },
+    {
+      "stem": "RP2-1697",
+      "sha256": "b3cb1ddb0e584bf47b8166cc02bd186946bc0e2a8717845d2292c68b5b79a955",
+      "generation_receipt_id": "exec-bde83c71-fccd-476c-949e-e8e3abb67614"
+    },
+    {
+      "stem": "RP2-1698",
+      "sha256": "7c0eec38e5253dd3135876cb80636e76055d6ceae784c28934597ed6d3ac4082",
+      "generation_receipt_id": "exec-166f3599-a73a-4b9b-8fba-f73ed7c23051"
+    },
+    {
+      "stem": "RP2-1699",
+      "sha256": "b100da9ffbec38964204be521b25d1c015a69275a6cac69fbcd72ce759b21793",
+      "generation_receipt_id": "exec-839b486a-9889-4ab1-ac13-c6747c95cec9"
+    },
+    {
+      "stem": "RP2-1700",
+      "sha256": "c07ca9387b7272d6c61c2a536a09fffa1341558cb00c2efafbbc3a125f7da0ee",
+      "generation_receipt_id": "exec-6ff42d08-c7c4-42b8-816e-f35465ca49ec"
+    },
+    {
+      "stem": "RP2-1701",
+      "sha256": "e26e5df43712cfa2f1a715f0cb3290a6d3dfd2755bdb46e34d63c7343834168c",
+      "generation_receipt_id": "exec-cc12da5f-361f-4598-a452-5eb5760ef4bb"
+    },
+    {
+      "stem": "RP2-1702",
+      "sha256": "ef4fc2afa249010d78a391f6a3ba61afad683d72d0d7f3e8c78e23e28559c99d",
+      "generation_receipt_id": "exec-9278ed3c-74c9-46ec-a85a-c9351e42998b"
+    },
+    {
+      "stem": "RP2-1703",
+      "sha256": "bb494e9ba770f5fd9706443f491ce39a6fcd95fa8054b7d2b8bbea56318d779a",
+      "generation_receipt_id": "exec-a6ecbc7c-8327-4e04-9e2d-ef5f1fc47eae"
+    },
+    {
+      "stem": "RP2-1704",
+      "sha256": "45630a48b4ac6f93a9b2d8811d20d4cf48aa1a8aacbdca2c5b0072f3063916b5",
+      "generation_receipt_id": "exec-a249ac61-49ac-41a1-b52b-c93cc29daa57"
+    },
+    {
+      "stem": "RP2-1705",
+      "sha256": "7d6fc5106e92406803a599bfa58d3029f452da6be3e6f26e2d913b7cf09e3904",
+      "generation_receipt_id": "exec-e5398839-d6e8-4f08-8bf4-6205a7bde6d3"
+    },
+    {
+      "stem": "RP2-1706",
+      "sha256": "f28506ce2a35b011fbcd2cf85cf1208696625a7d7476e2ce076757a93646a741",
+      "generation_receipt_id": "exec-1ad13bb5-6115-481a-9d5d-7aa24a618e8b"
+    },
+    {
+      "stem": "RP2-1707",
+      "sha256": "b4b22bb470657998aeba193279396dfb97ad69722519ca9df26fbeaef837165b",
+      "generation_receipt_id": "exec-481fbd90-92e6-40d4-b412-27ae50f2c6bd"
+    },
+    {
+      "stem": "RP2-1708",
+      "sha256": "d2d5ccf1ded6d91a1333a05b92c9dfce6b0946cadfe164c025aec48ff70b123d",
+      "generation_receipt_id": "exec-fffe5bd8-71c7-423f-9a87-a35a91b72d08"
+    },
+    {
+      "stem": "RP2-1709",
+      "sha256": "3f4ba06812f81aab1a73b0603165760ee313942189cc8681dbbef764ca2b3481",
+      "generation_receipt_id": "exec-40d83437-6cd4-46ec-8169-5316d98d7baf"
+    },
+    {
+      "stem": "RP2-1710",
+      "sha256": "89b24af88dee3b351e61301ffdb95703d14e0814784f96b4ebe665fdee37d2f0",
+      "generation_receipt_id": "exec-cb12ea18-96b7-498e-b765-c87cab7aad9d"
+    },
+    {
+      "stem": "RP2-1711",
+      "sha256": "13fd9ac01db6cc7ba3e9f1b22a6d02bad31e93deecdadb0a4cfea85ca0d07210",
+      "generation_receipt_id": "exec-12a4910d-e000-454a-b922-441c2e42b120"
+    },
+    {
+      "stem": "RP2-1712",
+      "sha256": "28f934d2b881fd964d9af29f3c654b92c4581aae85af803a697d237076a233ed",
+      "generation_receipt_id": "exec-179891fe-b18b-477b-82e1-9906da9e245a"
+    },
+    {
+      "stem": "RP2-1713",
+      "sha256": "a293be901da6bfd2348c8807bb893e1a72b8579be6c1a288b3b018d38cd7cef2",
+      "generation_receipt_id": "exec-10fde961-f0de-4725-b641-32992fdb76bb"
+    },
+    {
+      "stem": "RP2-1714",
+      "sha256": "60fd241283576ec50af8e00ee764bd082b034fc55269f47eabdb12d948cd746b",
+      "generation_receipt_id": "exec-0f2f31bf-39ca-4cb6-82c2-94642de29e4e"
+    },
+    {
+      "stem": "RP2-1715",
+      "sha256": "25d25e90dc859abebb9df9fbef3e5be54b4160ab1f431979d8cedf7dc3596f85",
+      "generation_receipt_id": "exec-444835c2-a55c-401d-bcb1-7f4d37fdda0f"
+    },
+    {
+      "stem": "RP2-1716",
+      "sha256": "050a13e0f1e37546d8d95e26cfafcedabdeccdf01df5e0c50ee2e679df039144",
+      "generation_receipt_id": "exec-71c29fcc-d226-4b9e-821f-e83ab3b9a6a6"
+    },
+    {
+      "stem": "RP2-1717",
+      "sha256": "b9ee574a71b50d73de14d78f926d6e8afea4c279e45691e8fbfee73d8f3fff20",
+      "generation_receipt_id": "exec-b3641d01-28cd-4c8b-9848-7c77c7865216"
+    },
+    {
+      "stem": "RP2-1718",
+      "sha256": "d67ad00c991daa94e362bf3d2c477e8dd9c56366e2b20b043efc941b97f5dd62",
+      "generation_receipt_id": "exec-e0f89364-0f04-4a74-87a9-c295a27ef656"
+    },
+    {
+      "stem": "RP2-1719",
+      "sha256": "452f415ee100155cd8ab09d42bd353ced59a1d7f9a83be710994c1939c3426b0",
+      "generation_receipt_id": "exec-c5c10b71-46a6-4e1b-af1b-91ac56ff9566"
+    },
+    {
+      "stem": "RP2-1720",
+      "sha256": "c246b8f0417752ce29d305d8cdd07b45c1fb7408868f3401f753dc471f65fb1e",
+      "generation_receipt_id": "exec-c18749be-7c02-4761-a721-77195618cc38"
+    },
+    {
+      "stem": "RP2-1721",
+      "sha256": "30a29c7b86c9a686f4eec415b4929493a5b0b420796957c9339d95b24ad297da",
+      "generation_receipt_id": "exec-52b790bb-b3aa-45d0-8a76-f7d5c8409ce3"
+    },
+    {
+      "stem": "RP2-1722",
+      "sha256": "20a826dd877342a797de95c691802513b8ec6ceb0eca069d9537eeb73a0acca7",
+      "generation_receipt_id": "exec-66923e66-6a92-43e5-b622-9dd3d5ed1946"
+    },
+    {
+      "stem": "RP2-1723",
+      "sha256": "47e21e533731d68e60afcb3d97c8f85301509eed721ad90cfc8ca69f7e4be191",
+      "generation_receipt_id": "exec-3bbd9d21-b675-4e80-8957-75668c6eb39b"
+    },
+    {
+      "stem": "RP2-1724",
+      "sha256": "7980f044f54b30447d4cbc2e44d5283cb11ecd8f8d773c6d7f91583ffb280291",
+      "generation_receipt_id": "exec-f691f828-0131-4acf-8978-d627a122f17f"
+    },
+    {
+      "stem": "RP2-1725",
+      "sha256": "bd6ae56f7ef05e15600ca38be55eb8d96f4a0fdef5f25442d34f2614fc00b926",
+      "generation_receipt_id": "exec-77872577-0924-40f3-b6d0-f77f5ed963c4"
+    },
+    {
+      "stem": "RP2-1725_k1",
+      "sha256": "d02dab2beaa9f48dc29532c9a3595b9766a2a7a5b7c5fd3c80680760d57ce5a4",
+      "generation_receipt_id": "exec-9bff9175-4576-4f4c-9048-05de05f3c5e0"
+    },
+    {
+      "stem": "RP2-1725_k2",
+      "sha256": "658de1ed378eceaa37bc705c8d2470f66accb7e31c845f607b5f46eae9bf4bbd",
+      "generation_receipt_id": "exec-9d13cf66-5c12-4ded-b91e-87f755d376a9"
+    },
+    {
+      "stem": "RP2-1726",
+      "sha256": "fabce596f6b0a9150460582aaa5d85ed3953448048a109e7dd39036260a5fd7b",
+      "generation_receipt_id": "exec-ea83a67b-6101-4446-acda-6cce32fe990f"
+    },
+    {
+      "stem": "RP2-1727",
+      "sha256": "fa1e2934076ddaa9b8d2b211ff387e977f92c9df611f1172700f7ac3bf6d9a61",
+      "generation_receipt_id": "exec-568c4990-28ab-417f-9324-4ea8f6c468c7"
+    },
+    {
+      "stem": "RP2-1728",
+      "sha256": "68adf3d3587fad5e0cc7d0a3b6c1c7d7cab1c88e9905b6a0b8e29e6b3cf31fc8",
+      "generation_receipt_id": "exec-ffdb4149-aa50-4eb2-bce3-4dab0b3221a9"
+    },
+    {
+      "stem": "RP2-1729",
+      "sha256": "aa696c90aeb09d3052a2d6c1cf5e423a21d687b41309d72b19d480db616d62b6",
+      "generation_receipt_id": "exec-76a7cb88-25ee-4773-8114-4f6a73c488ca"
+    },
+    {
+      "stem": "RP2-1730",
+      "sha256": "498e67a236312a915f4cac8fef79f91b104e7ae2a96732204ec3c1a603c40387",
+      "generation_receipt_id": "exec-27180a38-2d22-4e6d-8962-81a0cddb7943"
+    },
+    {
+      "stem": "RP2-1731",
+      "sha256": "19be3eaa9d394ee6ed2f37e706b54cce71d29acba93ca52078a92bf08a43768d",
+      "generation_receipt_id": "exec-82f96f59-280e-4371-9413-0ee7df21507b"
+    },
+    {
+      "stem": "RP2-1732",
+      "sha256": "3aec7c9483339a3a60d0956ac006910738d6f529fc1230bfadbcbc5e004cda23",
+      "generation_receipt_id": "exec-1a0bbc72-b181-432d-bf18-a3d5e2bb86e0"
+    },
+    {
+      "stem": "RP2-1733",
+      "sha256": "4190a8f4629b232f34ca745c785478657d94f6145c74f7677a9a42d5d4956a55",
+      "generation_receipt_id": "exec-fd1fc56b-aa20-4f57-bee1-a92b96fde37d"
+    },
+    {
+      "stem": "RP2-1734",
+      "sha256": "cc1560c6557270b52616c1b9132610c9edddbfd50d54d835286758ffd0e3ca9b",
+      "generation_receipt_id": "exec-3751a4b9-7b5e-400a-842d-2fa3daef491f"
+    }
+  ]
+}
