@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1292",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1292.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d4a2c5826bca45ef25305ab0ed3fa3aca9b64f32a51e5b99de977526aee3b157",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c125031e-6a51-4253-b110-ab6d77f41b26",
+  "source_generation_receipt": {
+    "id": "exec-c125031e-6a51-4253-b110-ab6d77f41b26",
+    "source": "/workspace/generated_images/exec-c125031e-6a51-4253-b110-ab6d77f41b26.png",
+    "sha256": "5f654edf9b2da7d6d18732b0cd81d918cd40a90805ba1703e063829c34750e56",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:07:53.206535+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 97,
+  "verification": "Visual pass: thought of Kiyo alone own back room approved jar shelves candle cat blank labels, no visitors or future harm print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1291",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1291.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2f8567becc01a910fde59e944fd42aec6de1f562734ac547494b82870d0717cd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-534d97ec-2c91-46a3-b1ee-8400e5c888dd",
+  "source_generation_receipt": {
+    "id": "exec-534d97ec-2c91-46a3-b1ee-8400e5c888dd",
+    "source": "/workspace/generated_images/exec-534d97ec-2c91-46a3-b1ee-8400e5c888dd.png",
+    "sha256": "d987f30e24c10abcb483281d5e73070ef17d431f775cf29e672e6a2e4b8405af",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:07:00.019033+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 96,
+  "verification": "Visual pass: painful understanding boy pale-blue eyes with palm and glow persistent, no early eye effect or print."
+}

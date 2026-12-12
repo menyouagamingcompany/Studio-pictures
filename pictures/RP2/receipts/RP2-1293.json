@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1293",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1293.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "08f6d503ef8e650f660740acbb2a255c3aad509c0036514dcfe980016c973e35",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c5c539a3-e0e5-4d33-b46c-77226fdebaf1",
+  "source_generation_receipt": {
+    "id": "exec-c5c539a3-e0e5-4d33-b46c-77226fdebaf1",
+    "source": "/workspace/generated_images/exec-c5c539a3-e0e5-4d33-b46c-77226fdebaf1.png",
+    "sha256": "86b3194012dcad11aa5b1aceb9aa5a340a8fc158b13fc67d3a720adcacd65cae",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:08:52.292485+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 98,
+  "verification": "Visual pass: boy fingers tense considering resistance, Kiyo palm green technique intact, quilt and grey sleepwear no print."
+}
