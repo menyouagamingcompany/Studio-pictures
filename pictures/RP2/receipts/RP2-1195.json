@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1195",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1195.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9179ec07a02a80b1431f08d116b8ee70231d51ca516569774bea5c1d60ba54a1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6b42a169-2be8-4374-8a0c-0f3cf65c3938",
+  "source_generation_receipt": {
+    "id": "exec-6b42a169-2be8-4374-8a0c-0f3cf65c3938",
+    "source": "/workspace/generated_images/exec-6b42a169-2be8-4374-8a0c-0f3cf65c3938.png",
+    "sha256": "6daba08e8a958a737ec15eb561230cde2aaf5e24272b0c5b4ab32470245566a4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:12:20.172799+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 94,
+  "verification": "Visual pass: dignified small head incline final Kiyo face shawl retained, no smile or print."
+}

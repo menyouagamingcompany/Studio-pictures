@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1194",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1194.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a1b411ff3b8ea94226dd44e07eabc90e46f5096e318ac4ac3d7cf2f9bd65f276",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0ea6ac3a-fa9b-4665-a12e-c85111ef3ddd",
+  "source_generation_receipt": {
+    "id": "exec-0ea6ac3a-fa9b-4665-a12e-c85111ef3ddd",
+    "source": "/workspace/generated_images/exec-0ea6ac3a-fa9b-4665-a12e-c85111ef3ddd.png",
+    "sha256": "2b9e5555abef9ca52d500c16ae44b393962543d64f5c9be98ac97862ff5d1829",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:10:37.965997+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 91,
+  "verification": "Visual pass: corrected shawl retained, initial respectful inclination fixed camera trio and right-hand bundle, no print."
+}

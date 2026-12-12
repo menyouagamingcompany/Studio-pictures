@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1194",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1194_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "90cd319e27c77090005c8978634a3008ce70c7a24ba694e40b492c9dfd927c71",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cf54deae-308a-426d-872d-9130e9f660b9",
+  "source_generation_receipt": {
+    "id": "exec-cf54deae-308a-426d-872d-9130e9f660b9",
+    "source": "/workspace/generated_images/exec-cf54deae-308a-426d-872d-9130e9f660b9.png",
+    "sha256": "6cb87eea0f72e6b10f3659010c5b5bc782a5745f7193102723a6351f23efecaf",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:11:22.911485+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 93,
+  "verification": "Visual pass: measured Kiyo head incline torso upright shawl retained, Daisuke rises with same bundle fixed camera, no print."
+}

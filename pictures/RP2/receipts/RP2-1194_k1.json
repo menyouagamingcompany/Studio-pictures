@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1194",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1194_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "058f5428182dd3fef9085069d069510475fc8e96d19e6e5d7436cf54cc22dd7f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7b3f2823-b792-41f4-8852-b148e03d7902",
+  "source_generation_receipt": {
+    "id": "exec-7b3f2823-b792-41f4-8852-b148e03d7902",
+    "source": "/workspace/generated_images/exec-7b3f2823-b792-41f4-8852-b148e03d7902.png",
+    "sha256": "873948d8ebc225ffc276070237e58e4d1fa9e60b304855919777707acb1b7c1f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:11:22.656153+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 92,
+  "verification": "Visual pass: proper moderate Daisuke bow bundle retained, Kiyo shawl on upright, camera and boy held, no print."
+}
