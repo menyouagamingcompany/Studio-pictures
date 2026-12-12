@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1717",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1717.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b9ee574a71b50d73de14d78f926d6e8afea4c279e45691e8fbfee73d8f3fff20",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b3641d01-28cd-4c8b-9848-7c77c7865216",
+  "source_generation_receipt": {
+    "id": "exec-b3641d01-28cd-4c8b-9848-7c77c7865216",
+    "source": "/workspace/generated_images/exec-b3641d01-28cd-4c8b-9848-7c77c7865216.png",
+    "sha256": "714372205fddb2d212a6e8629b6292fff1839c240a8f28e5bbde70824cdd8e1c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:34:39.206686+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 99,
+  "verification": "Visual pass: Dark subjective yard replay, tiny child silhouette with right-eye light, no injury or print."
+}

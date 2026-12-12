@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1718",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1718.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d67ad00c991daa94e362bf3d2c477e8dd9c56366e2b20b043efc941b97f5dd62",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e0f89364-0f04-4a74-87a9-c295a27ef656",
+  "source_generation_receipt": {
+    "id": "exec-e0f89364-0f04-4a74-87a9-c295a27ef656",
+    "source": "/workspace/generated_images/exec-e0f89364-0f04-4a74-87a9-c295a27ef656.png",
+    "sha256": "b092d13e144223efe0420cc10100b435ebe49c83c9e9594e5eed8aadbeb333d1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:34:39.640751+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 100,
+  "verification": "Visual pass: Shadowed right-only red eye and contained sealed-chakra glow, no injury or print."
+}

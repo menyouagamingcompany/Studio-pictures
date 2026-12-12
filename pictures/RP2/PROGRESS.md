@@ -1754,3 +1754,6 @@ DONE RP2-1713 | Scope Q | 2026-12-12T02:28:26.777003+00:00 | verified JPEG 1920x
 DONE RP2-1714 | Scope Q | 2026-12-12T02:32:10.458576+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Closed garden gate and untouched latch, no visitors, no print.
 DONE RP2-1715 | Scope Q | 2026-12-12T02:32:10.919381+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Closed raised window watched from quiet garden, no print.
 DONE RP2-1716 | Scope Q | 2026-12-12T02:32:11.306845+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Subsurface ink and one gold eye waiting among roots, no above-ground duplicate patch, no print.
+DONE RP2-1717 | Scope Q | 2026-12-12T02:34:39.206686+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Dark subjective yard replay, tiny child silhouette with right-eye light, no injury or print.
+DONE RP2-1718 | Scope Q | 2026-12-12T02:34:39.640751+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Shadowed right-only red eye and contained sealed-chakra glow, no injury or print.
+DONE RP2-1719 | Scope Q | 2026-12-12T02:34:40.035802+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Earlier rooftop Itachi silhouette arrival, no attack shown, no injury or print.

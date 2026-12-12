@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1719",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1719.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "452f415ee100155cd8ab09d42bd353ced59a1d7f9a83be710994c1939c3426b0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c5c10b71-46a6-4e1b-af1b-91ac56ff9566",
+  "source_generation_receipt": {
+    "id": "exec-c5c10b71-46a6-4e1b-af1b-91ac56ff9566",
+    "source": "/workspace/generated_images/exec-c5c10b71-46a6-4e1b-af1b-91ac56ff9566.png",
+    "sha256": "8f65232edbd256c2e4d9ae2a51e91b3afa539f1b0b0ec9406c134bcc6bb1aa07",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:34:40.035802+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 101,
+  "verification": "Visual pass: Earlier rooftop Itachi silhouette arrival, no attack shown, no injury or print."
+}
