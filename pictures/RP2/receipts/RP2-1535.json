@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1535",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1535.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c71d76803a382a3d4cf3c59cf471b0223b0f7a2cad217c55ce3741fb7a593ae1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0c025dc2-134b-46d5-8c42-0b50e4ed9652",
+  "source_generation_receipt": {
+    "id": "exec-0c025dc2-134b-46d5-8c42-0b50e4ed9652",
+    "source": "/workspace/generated_images/exec-0c025dc2-134b-46d5-8c42-0b50e4ed9652.png",
+    "sha256": "532619994a0308310abec06e9b748cc3539376342fb09e09ce71adcac9631864",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:39:11.463915+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 98,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Medium close Rimuru LOW on paving at gate, one palm braced on stones; white hair, grey sleep clothes, strained narrowed right red eye, pale blue left, thin right-cheek/nose traces. ONE EMPTY pale blue/gold floating glass window beside him. Diffuse gravel/pine shadows only behind, no other figures or architecture."
+}

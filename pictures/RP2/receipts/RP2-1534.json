@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1534",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1534.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "232534fd3147cc381aa11880a5edc5ebfb21ea867b5b59038930b1f551d6168d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ac789dce-a9e9-4e30-b0ea-4cc15ae748be",
+  "source_generation_receipt": {
+    "id": "exec-ac789dce-a9e9-4e30-b0ea-4cc15ae748be",
+    "source": "/workspace/generated_images/exec-ac789dce-a9e9-4e30-b0ea-4cc15ae748be.png",
+    "sha256": "48ab1e3666264dd38a3c9cab457ae61d19361f20d0ed00f857323009aff97594",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:38:23.439155+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 97,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. SUBJECTIVE ground-level yard view tilted slightly RIGHT, persistent north house/lamp/pine geometry overlaps with a faint offset double image ONLY on right half. No red splash, no literal second yard or extra people. Left half clearer; four adult silhouettes and Kiyo folded shape by north step remain indistinct."
+}

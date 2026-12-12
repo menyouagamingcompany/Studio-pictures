@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1536",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1536.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d9ef379dd5619b68fa2ffc96be11556586223a60594f431e6fd1c09436ee982b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b35aafcf-6926-4068-81d8-8a335fe73096",
+  "source_generation_receipt": {
+    "id": "exec-b35aafcf-6926-4068-81d8-8a335fe73096",
+    "source": "/workspace/generated_images/exec-b35aafcf-6926-4068-81d8-8a335fe73096.png",
+    "sha256": "5bcbc4589d501fe2f6999214816b3275051979ab6bc0b6bfff5665a9518185f3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:39:50.902517+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 99,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. ONE west masked adult caster advancing toward camera/south gate, short clean blade held LOW at side, medium close hip-to-head. Grey cloak/plain wooden mask, intact body, no contact. Pine/west wall dim background; NO child, other agents, case or house in framing."
+}

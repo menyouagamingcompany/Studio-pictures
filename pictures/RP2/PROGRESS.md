@@ -1674,3 +1674,4 @@ DONE RP2-1630 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 DONE RP2-1668 | Scope Q | 2026-12-12T01:38:50.685344+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Extreme close reaction to inward pressure, correct single face, no print.
 DONE RP2-1669 | Scope Q | 2026-12-12T01:38:51.086645+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Stone fissure metaphor with dark water, no print.
 DONE RP2-1670 | Scope Q | 2026-12-12T01:38:51.561996+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy braced at wall with ink at ankle and empty Sage window, no print.
+Scope O: through RP2-1536; 82/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 99. Next RP2-1537.jpg.
