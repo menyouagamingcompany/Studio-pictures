@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1501",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-1501_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d3b1c995ac9f4821c0f9e7324a854e360b95a64970903e3e515560274186cdc6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-761b8de4-e2cc-4d08-ba1a-41075e4e4639",
+  "source_generation_receipt": {
+    "id": "exec-761b8de4-e2cc-4d08-ba1a-41075e4e4639",
+    "source": "/workspace/generated_images/exec-761b8de4-e2cc-4d08-ba1a-41075e4e4639.png",
+    "sha256": "312cddb1e04c82e62cac9f4eaff189a6fcfc1fcc66de387105c2e4d2c5d47099",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:53:17.028729+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Same locked external medium composition as base: nearest agent DOWN ON ONE KNEE on stones, right leg weak, head starting downward. NO blue threads."
+}

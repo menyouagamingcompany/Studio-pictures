@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1501",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1501.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d5c7999bcd972349184daee3a98e280021afb697ce4ba80ad037ce6a3dbd9be9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9deea395-1b2a-40f7-a5ee-a2131b64c3b6",
+  "source_generation_receipt": {
+    "id": "exec-9deea395-1b2a-40f7-a5ee-a2131b64c3b6",
+    "source": "/workspace/generated_images/exec-9deea395-1b2a-40f7-a5ee-a2131b64c3b6.png",
+    "sha256": "848f1bb647fa010a0fd236175a2a8bf11d68ff871c81d44c7d8420fa7ff301c7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:51:30.083392+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; External MEDIUM SHOT of ONE masked Root agent ONLY, from front three-quarter: his anatomical RIGHT knee (viewer left) buckles midstride, torso loses balance. LEFT leg still supports him. Crop to this one adult agent and paving, background out of focus. No other figures, no Kiyo, no child, no case. No blue threads. Stone yard and warm lamp spill stay consistent."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1503",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1503.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3a89e7d6d31559893191305091463f49e7e881aa10e8a499d7e6ecb3b79c441b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5482cff5-1d33-4f1c-9b3d-04183b331ed1",
+  "source_generation_receipt": {
+    "id": "exec-5482cff5-1d33-4f1c-9b3d-04183b331ed1",
+    "source": "/workspace/generated_images/exec-5482cff5-1d33-4f1c-9b3d-04183b331ed1.png",
+    "sha256": "3c2ebb3ff768cd7727ea480bd35098a67a0661649fb15e6b85a86632a3001c25",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:54:29.832636+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 34,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Tight plain wooden mask held silent, agent kneeling; no mouth visible, no expression painted on mask."
+}

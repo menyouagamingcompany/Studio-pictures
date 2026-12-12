@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1501",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1501_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "187143fddefbcf77baf3ce1f6b918752c5dea222f08331ec190bc09d790708ac",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cbfb48dc-0549-4352-9dbb-42cfd021d11c",
+  "source_generation_receipt": {
+    "id": "exec-cbfb48dc-0549-4352-9dbb-42cfd021d11c",
+    "source": "/workspace/generated_images/exec-cbfb48dc-0549-4352-9dbb-42cfd021d11c.png",
+    "sha256": "249321dcbcb5e129842f8fdb90a7d986edc9d339dca199d82495105677e62768",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:52:29.598635+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 30,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Same locked external medium composition as base, but BEFORE collapse: nearest agent full normal stride upright, BOTH knees straight/weight supported, right foot forward and off ground, no kneeling. NO blue threads."
+}

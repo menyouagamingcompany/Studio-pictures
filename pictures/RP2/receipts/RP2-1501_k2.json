@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1501",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1501_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d5494b15664605ec50d5393cac7f4b87425671882e9c54b28b363c44a91d32c5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5cd46918-913b-44e9-b9c0-4c148f30588a",
+  "source_generation_receipt": {
+    "id": "exec-5cd46918-913b-44e9-b9c0-4c148f30588a",
+    "source": "/workspace/generated_images/exec-5cd46918-913b-44e9-b9c0-4c148f30588a.png",
+    "sha256": "ae8f5ff03b78cf68729aec4dd6d98246e05c5f0978e24fbd89f2d8b4d8e80419",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:52:55.346780+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 31,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Same locked external medium composition as base: nearest agent right knee begins to buckle under him, torso dropping, neither knee has touched stones yet. NO blue threads."
+}

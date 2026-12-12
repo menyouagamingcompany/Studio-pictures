@@ -1481,3 +1481,4 @@ DONE RP2-1574 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 DONE RP2-1575 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 19
 
 DONE RP2-1576 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 20
+Scope O: through RP2-1503; 28/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 34. Next RP2-1504.jpg.

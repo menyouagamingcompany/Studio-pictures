@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1502",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1502.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9f9bbefed0a780793c9368a9ac07fd8a117dedd4774e9a90449936ee8e87f9b0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-42712218-fd7a-48f3-bf8d-0929941c427b",
+  "source_generation_receipt": {
+    "id": "exec-42712218-fd7a-48f3-bf8d-0929941c427b",
+    "source": "/workspace/generated_images/exec-42712218-fd7a-48f3-bf8d-0929941c427b.png",
+    "sha256": "421e5a2cef78fa7ef07816d85c26fb08856a515a2e2a004b1f4de8c3b8ecd150",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:53:55.987586+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 33,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Low side view same nearest agent landing on one knee on paving, no wound."
+}
