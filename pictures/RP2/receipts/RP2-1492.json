@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1492",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1492.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f29f4ed3f75d99a165157dc0e9c171e927b1e40234606eedbad4ab9a637d0cbf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-467231d4-20b8-4b88-bd13-f9840baa3686",
+  "source_generation_receipt": {
+    "id": "exec-467231d4-20b8-4b88-bd13-f9840baa3686",
+    "source": "/workspace/generated_images/exec-467231d4-20b8-4b88-bd13-f9840baa3686.png",
+    "sha256": "52d19543e3bbaf78ac15520597244d9bbd1e124c2a583a4dd6a5f9b90c453a5e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:42:24.134469+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 13,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Warm soft-edged memory cutaway in windowless back room: elderly Kiyo DAY at candlelit low table and ONE thin old grey cat. Only a simple outer chakra glow like a coat; no internal thread vision. This is memory, no agents present."
+}

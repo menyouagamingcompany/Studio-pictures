@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1494",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1494.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6db2a665ff690102f8971878f641bd6872541d88e7b69dff8c001dd80062fec7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-05b6aaea-6a53-4468-8b19-7c4f23b26926",
+  "source_generation_receipt": {
+    "id": "exec-05b6aaea-6a53-4468-8b19-7c4f23b26926",
+    "source": "/workspace/generated_images/exec-05b6aaea-6a53-4468-8b19-7c4f23b26926.png",
+    "sha256": "09f84de08477dc27e80ac00269e4d0ffd779b210de68cec8a8dc9a133e5d72c6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:43:35.182512+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Subjective narrow focus finding ONE thicker blue line amid the web, through intact clothed leg."
+}
