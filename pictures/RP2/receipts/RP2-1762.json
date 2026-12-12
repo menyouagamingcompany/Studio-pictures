@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1762",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1762.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "17002a4ee7232068314a6ad042f21443a4800738ace504266449eb75e9f72f94",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ba1fbc36-74b6-45c5-8e93-36c11d44f22a",
+  "source_generation_receipt": {
+    "id": "exec-ba1fbc36-74b6-45c5-8e93-36c11d44f22a",
+    "source": "pictures/RP2/originals/R/exec-ba1fbc36-74b6-45c5-8e93-36c11d44f22a.png",
+    "sha256": "6bdc095682a47d538dbe61719507a63779431f6e3c4d550633e0466e0f8b1bb3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:22:32.208441+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 43,
+  "verification": "Visual pass: exact seven separate curved hooks and white rim in right eye macro, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1765",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1765.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bd0dd2f86ba7ba1d61e4cdb2dac0c2a74f8ea2a0072b6f4a5256d644564e853d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-888697f4-1fe2-4808-b9ea-40e07901dae3",
+  "source_generation_receipt": {
+    "id": "exec-888697f4-1fe2-4808-b9ea-40e07901dae3",
+    "source": "pictures/RP2/originals/R/exec-888697f4-1fe2-4808-b9ea-40e07901dae3.png",
+    "sha256": "7e649dd07bd820dca1f08fc4d842fc29b6a2052f501d7ae3d1186fb381a444d4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:23:49.053524+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Visual pass: present Sachi about to ask, boy retains cloth, round lantern, no tea or print."
+}

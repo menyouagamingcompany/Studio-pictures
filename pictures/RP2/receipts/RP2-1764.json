@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1764",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1764.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8fc03ba6cf19b6e053efa1b986b6f99b1e4be57c84383bab40f0a2ab8e61b8df",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b0096a13-0bac-4193-a596-1d6333e422a3",
+  "source_generation_receipt": {
+    "id": "exec-b0096a13-0bac-4193-a596-1d6333e422a3",
+    "source": "pictures/RP2/originals/R/exec-b0096a13-0bac-4193-a596-1d6333e422a3.png",
+    "sha256": "329ca578ee83c35e92f832521625ed20972e4a41e28082cd74cc375815d25330",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:23:48.796879+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Visual pass: distinct age-four tinted red-eye bowl recollection, Sachi calm, no blood or print."
+}

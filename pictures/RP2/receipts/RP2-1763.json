@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1763",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1763.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0b765bca72ad22e5a655cf163a43bd9426d6a94402d45d94ac032960792100a4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3454162d-47a3-4ebc-8489-36f4bd46ceb7",
+  "source_generation_receipt": {
+    "id": "exec-3454162d-47a3-4ebc-8489-36f4bd46ceb7",
+    "source": "pictures/RP2/originals/R/exec-3454162d-47a3-4ebc-8489-36f4bd46ceb7.png",
+    "sha256": "8533eeb618ceaae187086b52809ab035c40368c79dc643c00ade3d8841a480fd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:22:32.477446+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 44,
+  "verification": "Visual pass: exhausted open eyes red right blue left, cloth in hand, pendant hidden, round lantern, no print."
+}
