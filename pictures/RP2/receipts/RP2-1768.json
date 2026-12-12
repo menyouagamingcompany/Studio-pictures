@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1768",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1768.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e6aab4dedcdb454c06d5029761b15ca3cc7d899d8274c64b0c6de39936c99d8c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-52c72be9-1ec9-4f5d-ba79-63caa7a1b537",
+  "source_generation_receipt": {
+    "id": "exec-52c72be9-1ec9-4f5d-ba79-63caa7a1b537",
+    "source": "pictures/RP2/originals/R/exec-52c72be9-1ec9-4f5d-ba79-63caa7a1b537.png",
+    "sha256": "e78614115543778892a9a03397c341fbe5b820cac23c58ae53ae7b8014759ec3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:26:36.126273+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 49,
+  "verification": "Visual pass: Sachi moves pot to stove, boy holds cloth, round lantern on table, no drinking or print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1769",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1769.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "9252503d2f60a4fa6a18a71450583f01747469c68b17573bbbda4f9136f3444a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-96e91002-7306-410d-981f-5a67d36cffe0",
+  "source_generation_receipt": {
+    "id": "exec-96e91002-7306-410d-981f-5a67d36cffe0",
+    "source": "pictures/RP2/originals/R/exec-96e91002-7306-410d-981f-5a67d36cffe0.png",
+    "sha256": "6079e1f20a10de189c7e6527c6d4185834307f445bf6f91f95cc4391746cef82",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:27:52.511223+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 52,
+  "verification": "Visual pass: same white handled tea pot, red dates simmer, Sachi green sleeve grey shawl, no print."
+}

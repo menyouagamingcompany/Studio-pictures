@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1766",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1766.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b7d0b582575cae81d31e6b60138d740bb822d6fdcfd863e984d9f9d0fa148799",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-42da4486-cdd2-4a48-bd0d-edf29ade84aa",
+  "source_generation_receipt": {
+    "id": "exec-42da4486-cdd2-4a48-bd0d-edf29ade84aa",
+    "source": "pictures/RP2/originals/R/exec-42da4486-cdd2-4a48-bd0d-edf29ade84aa.png",
+    "sha256": "cc2fa07bab0ad5b62421fcafc4abf1f0199fea5ce37c71b65fb9541fd372102c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:25:06.134507+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Visual pass: Sachi asks softly, seated, round lantern, no subtitles."
+}

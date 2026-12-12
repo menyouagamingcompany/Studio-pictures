@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1768",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1768_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "629c08a02a934e0888b4d7832e630e22dea686d6ba39baf76cdc55e249f070b0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-68728b09-3a10-4eab-9454-7804e9a8db4d",
+  "source_generation_receipt": {
+    "id": "exec-68728b09-3a10-4eab-9454-7804e9a8db4d",
+    "source": "pictures/RP2/originals/R/exec-68728b09-3a10-4eab-9454-7804e9a8db4d.png",
+    "sha256": "6243fc46a29ca0f04f900697eb815b0a8c5ae44a5c08742222a45af4bbce60aa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:26:36.376599+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 50,
+  "verification": "Visual pass: Sachi turned stoveward holding white tea pot before setting it down, fixed kitchen and cloth, no print."
+}

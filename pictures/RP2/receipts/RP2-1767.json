@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1767",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1767.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "990af87c74369e24f2f4ed8fd74a2d0917e63db02c53e94571aa0f0b00657250",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-346e99ff-656d-4c88-88f8-b9889d6d4ac3",
+  "source_generation_receipt": {
+    "id": "exec-346e99ff-656d-4c88-88f8-b9889d6d4ac3",
+    "source": "pictures/RP2/originals/R/exec-346e99ff-656d-4c88-88f8-b9889d6d4ac3.png",
+    "sha256": "1277b515eb21915eee65ccf41054655b7705f02a719a3e9e25542313e5e030c3",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:25:06.371344+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 48,
+  "verification": "Visual pass: boy answers quietly, cloth held, correct eye sides, no pendant or print."
+}
