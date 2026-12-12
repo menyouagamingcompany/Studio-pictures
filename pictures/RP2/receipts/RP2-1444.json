@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1444",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1444.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ea09b057298279c5ed644a32faf928702d101a7376a1e569e30f87153af1f13e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1697a921-47a5-4d92-a1ad-4a15c11353c5",
+  "source_generation_receipt": {
+    "id": "exec-1697a921-47a5-4d92-a1ad-4a15c11353c5",
+    "source": "/workspace/generated_images/exec-1697a921-47a5-4d92-a1ad-4a15c11353c5.png",
+    "sha256": "228189038246c362dfe1d8d1a53b7d40bab79c189c463afdbd0512d2331d0dcb",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:53:30.808580+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 36,
+  "verification": "Visual: deliberate head turn away, closed profile and grey bun. Editorial note: back-facing crop omits fan crest; preserved for review. No wound or print."
+}

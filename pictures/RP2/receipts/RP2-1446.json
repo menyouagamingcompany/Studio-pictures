@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1446",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1446.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e548e87db5d380aa9a27c731a3b1fe308ad01c73cbd74d122231ba0a98e3e444",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c4c08e3a-6c41-4973-baa9-a20e4664c304",
+  "source_generation_receipt": {
+    "id": "exec-c4c08e3a-6c41-4973-baa9-a20e4664c304",
+    "source": "/workspace/generated_images/exec-c4c08e3a-6c41-4973-baa9-a20e4664c304.png",
+    "sha256": "da619be6632db21a095e66c71cc579b4bf5fc22759939023d116b6719425822e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:54:57.884602+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Visual pass: agent glances to empty wall, mask plain wood, no boy in diverted direction, open two-hollow case crop; no print."
+}
