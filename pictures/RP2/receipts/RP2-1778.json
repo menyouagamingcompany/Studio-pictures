@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1778",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1778.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "153373b1e404c20e10c45611e9fe5219026a854b8744af00c8bda4a9d06be5c8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-b5effaf4-c205-4a7d-90fb-4849edeb7b62",
+  "source_generation_receipt": {
+    "id": "exec-b5effaf4-c205-4a7d-90fb-4849edeb7b62",
+    "source": "pictures/RP2/originals/R/exec-b5effaf4-c205-4a7d-90fb-4849edeb7b62.png",
+    "sha256": "8e6395d6946a8e469d4d1a84a9ab387bede5eda70fea62f85baec49e40721b0a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:35:33.413118+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 61,
+  "verification": "Visual pass: Kiyo face turned wallward closed lids partly hidden, spotted palm up, no wound blood or print."
+}

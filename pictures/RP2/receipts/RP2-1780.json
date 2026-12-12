@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1780",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1780.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f60d541b31d4411b6e1eaebf3a42f3d98997b66c5da5512f44599feb9f0b4395",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-361afafb-c936-413d-8b2c-ad56dee2e5a8",
+  "source_generation_receipt": {
+    "id": "exec-361afafb-c936-413d-8b2c-ad56dee2e5a8",
+    "source": "pictures/RP2/originals/R/exec-361afafb-c936-413d-8b2c-ad56dee2e5a8.png",
+    "sha256": "1a7aa2de0480356563f7eb9aabc2a2f6278082c7003c6080d3864c96bdba4573",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:36:45.005180+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 63,
+  "verification": "Visual pass: Danzo silhouette reads blank report, closed book, oil lamp jars, no print."
+}

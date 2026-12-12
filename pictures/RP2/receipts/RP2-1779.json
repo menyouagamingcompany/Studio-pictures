@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1779",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1779.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f3cdfc2db37041aa91458dabb7fdb919c40381fef0ab483d094aa79b43f432a9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-61ae51d7-47bf-4844-b9f5-0ae55e8b2afa",
+  "source_generation_receipt": {
+    "id": "exec-61ae51d7-47bf-4844-b9f5-0ae55e8b2afa",
+    "source": "pictures/RP2/originals/R/exec-61ae51d7-47bf-4844-b9f5-0ae55e8b2afa.png",
+    "sha256": "9d844cf5f3f7f882af95006f9c9a8827feb25d7d77175acd8a70f019ced8f954",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:35:33.648769+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 62,
+  "verification": "Visual pass: prospective vignetted underground room, Danzo silhouette only, report and closed book, no print."
+}

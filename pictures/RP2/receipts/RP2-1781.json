@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1781",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1781.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "28a0ced246129f2a3b0ff2cf11e4f83e31d604694fce14e824bd7a425f57a4a8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-197e9e99-ded1-4a21-b6db-3078224b58b7",
+  "source_generation_receipt": {
+    "id": "exec-197e9e99-ded1-4a21-b6db-3078224b58b7",
+    "source": "pictures/RP2/originals/R/exec-197e9e99-ded1-4a21-b6db-3078224b58b7.png",
+    "sha256": "b94611f7d738a9f7b22ec2bcd9236f7ff98dba94e384b17dff3b8ac6e99ee3e0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:36:45.245037+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 64,
+  "verification": "Visual pass: report shadow insert, closed book and silhouette, no bodies blood or print."
+}
