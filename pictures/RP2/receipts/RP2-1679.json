@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1679",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1679.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "60f4c3b91fa6100183c3ad8ab8a60d20e9069657d5b0a12ce0dad795b9d24e93",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a01d7cec-c351-47a7-800c-26649ef93f7e",
+  "source_generation_receipt": {
+    "id": "exec-a01d7cec-c351-47a7-800c-26649ef93f7e",
+    "source": "/workspace/generated_images/exec-a01d7cec-c351-47a7-800c-26649ef93f7e.png",
+    "sha256": "b993b27534118e0198cae15dc52e48e76fe3d40500e6ebe9584a9bdf5e6ab7e4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:59:11.272612+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Visual pass: Empty System window with small contained gold light beneath shirt, no print."
+}

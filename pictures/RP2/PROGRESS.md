@@ -1711,3 +1711,6 @@ Scope O: through RP2-1551; 100/108 exact files and SHA/provenance receipts saved
 DONE RP2-1676 | Scope Q | 2026-12-12T01:56:33.969388+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Wide exhausted boy motionless in wall shadow, no print.
 DONE RP2-1677 | Scope Q | 2026-12-12T01:56:34.569889+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Grass-level face with thin right-eye trace and pale-blue left eye, no print.
 DONE RP2-1678 | Scope Q | 2026-12-12T01:56:35.332924+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Trial-complete empty glass window beside collapsed boy, no print.
+DONE RP2-1679 | Scope Q | 2026-12-12T01:59:11.272612+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Empty System window with small contained gold light beneath shirt, no print.
+DONE RP2-1680 | Scope Q | 2026-12-12T01:59:11.735585+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Crash leaves boy flat and slack in grass, no print.
+DONE RP2-1681 | Scope Q | 2026-12-12T01:59:12.205446+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Limp palm-up forearm in grass, no wounds, no print.

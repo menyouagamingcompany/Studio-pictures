@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1680",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1680.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "423a6b5d8c4e439ac7bbe4335e4cd36efed366a1fbd7bcf6d3cb2f4cf1c38c30",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-119cc55e-8090-4154-a27f-74130e5466f2",
+  "source_generation_receipt": {
+    "id": "exec-119cc55e-8090-4154-a27f-74130e5466f2",
+    "source": "/workspace/generated_images/exec-119cc55e-8090-4154-a27f-74130e5466f2.png",
+    "sha256": "7e67c8bdaf5edb01944ac82c6df963764952ba3d906a7b80a86d4efb0a8bcc3d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:59:11.735585+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 59,
+  "verification": "Visual pass: Crash leaves boy flat and slack in grass, no print."
+}
