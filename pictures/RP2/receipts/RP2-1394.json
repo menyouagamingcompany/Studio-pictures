@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1394",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1394.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0d3e38a1ec8d3ce4035aad08157a5553f19dda14e281057546de898522fa1caf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ade070c1-5397-4bdb-a822-ce2744c4668a",
+  "source_generation_receipt": {
+    "id": "exec-ade070c1-5397-4bdb-a822-ce2744c4668a",
+    "source": "/workspace/generated_images/exec-ade070c1-5397-4bdb-a822-ce2744c4668a.png",
+    "sha256": "32ec74cb06e0b7df52375067a5af0efaa6b7ca759568ab20073e6cca3b6126c5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:05:33.954105+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 96,
+  "verification": "Visual pass: boy physical climb rough stones with bare foot braced, held wall exterior and blue eyes grey pajamas, print-free."
+}

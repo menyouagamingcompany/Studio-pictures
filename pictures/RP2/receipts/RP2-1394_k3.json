@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1394",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-1394_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2344a1426eeed5b559331d252634e6055adb0ff0a7c5b61b988a45d9dd8b347d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a585ab62-88e8-46a0-a85c-160e18972b86",
+  "source_generation_receipt": {
+    "id": "exec-a585ab62-88e8-46a0-a85c-160e18972b86",
+    "source": "/workspace/generated_images/exec-a585ab62-88e8-46a0-a85c-160e18972b86.png",
+    "sha256": "20560fb029548922c9828d1194c82e9f85aedf5c8c0bdc106790278b360c4761",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:07:34.019551+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 99,
+  "verification": "Visual pass: final cel boy lowers down inner side out of view, only hands and hair over cap, fixed exterior background no print."
+}

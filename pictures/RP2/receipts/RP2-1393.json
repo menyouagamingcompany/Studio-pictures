@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1393",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1393.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cf649ed0b6830df449f677178ffe35a28e9cf49d674ad6ab9872aff576659027",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a52e223c-fe22-4839-aeb9-155a4da3f76c",
+  "source_generation_receipt": {
+    "id": "exec-a52e223c-fe22-4839-aeb9-155a4da3f76c",
+    "source": "/workspace/generated_images/exec-a52e223c-fe22-4839-aeb9-155a4da3f76c.png",
+    "sha256": "99023228469f18352fb14a814d6e0428170cfb69d98cd27b0e74a9323fe3757b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:04:40.866372+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 95,
+  "verification": "Visual pass: sentry far turn boy rises quietly from ditch, spacing and moonlit wall held, no print."
+}

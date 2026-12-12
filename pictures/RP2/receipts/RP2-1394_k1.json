@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1394",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1394_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a614c5aff73234634275d26668f43be518d342ec0ef9ed746343a9db84365248",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-093a0bde-a36c-470b-a3c3-6e095bcee97a",
+  "source_generation_receipt": {
+    "id": "exec-093a0bde-a36c-470b-a3c3-6e095bcee97a",
+    "source": "/workspace/generated_images/exec-093a0bde-a36c-470b-a3c3-6e095bcee97a.png",
+    "sha256": "0e27beab8e3f0e68fcb1f3b5f75a70ff5dbc2805e3db81aa364a3fa419b2a5b1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:06:13.197326+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 97,
+  "verification": "Visual pass: fingers in rough stone higher climb, fixed wall camera background and boy scale, no effects or print."
+}

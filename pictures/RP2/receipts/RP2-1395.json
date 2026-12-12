@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1395",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1395.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "381c07bb68856848982eb044c9c6ba70e7c8683dc99cbf696e8153812dd3aa18",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0eea57dc-6f40-4350-a9f1-de93524d0400",
+  "source_generation_receipt": {
+    "id": "exec-0eea57dc-6f40-4350-a9f1-de93524d0400",
+    "source": "/workspace/generated_images/exec-0eea57dc-6f40-4350-a9f1-de93524d0400.png",
+    "sha256": "82b8c7fab940fb5cd4625dcee5170685dfef7988f9b860b73a43f2f69d3b8c05",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:08:23.350658+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 100,
+  "verification": "Visual pass: matched inner wall reverse boy drops to empty storehouse lane, correct barefoot grey pajamas blue eyes, no print."
+}

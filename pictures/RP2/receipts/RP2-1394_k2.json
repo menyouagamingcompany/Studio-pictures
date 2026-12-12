@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1394",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1394_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7a92c753951879f4e853fb0bd95bde18f748eb2a451906934b0f7ed9298427f9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c014126f-63e6-489d-b0db-d3abac119ddd",
+  "source_generation_receipt": {
+    "id": "exec-c014126f-63e6-489d-b0db-d3abac119ddd",
+    "source": "/workspace/generated_images/exec-c014126f-63e6-489d-b0db-d3abac119ddd.png",
+    "sha256": "87ee668264fcc421f8ec7ca84a1581a5a1d9b3ee7d9b2f03daea0382a25a1eb9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:07:02.100181+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 98,
+  "verification": "Visual pass: boy reaches same wall top knee over cap, anchored exterior camera stones and costume, no print."
+}
