@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1412",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1412.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8951666499661a0511bdb35bb6e4688c32b11466a795a30ba98e9d94744b8e26",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-90488b67-6498-4b4b-92d1-d4cdae72245f",
+  "source_generation_receipt": {
+    "id": "exec-90488b67-6498-4b4b-92d1-d4cdae72245f",
+    "source": "/workspace/generated_images/exec-90488b67-6498-4b4b-92d1-d4cdae72245f.png",
+    "sha256": "2216e790342d21e572693ccd3656afa38c6bbf36cee31115cddb778600a07c82",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:29:51.371296+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Visual pass: Kiyo upright folded hands, four plain wooden masks, open two-hollow case, boy hidden at pine, lamp behind; no print or injury."
+}
