@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1530",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1530.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "757113c5a2c44d2891961f3a3d7d866119259b199a5fb51b9a415a5a87b2bf41",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f5e65277-d3ff-4d05-abc0-7ef39cf1df00",
+  "source_generation_receipt": {
+    "id": "exec-f5e65277-d3ff-4d05-abc0-7ef39cf1df00",
+    "source": "/workspace/generated_images/exec-f5e65277-d3ff-4d05-abc0-7ef39cf1df00.png",
+    "sha256": "6ed9de45074651527f74239ada59bc0182ea569aa68b7b5284070785ab0c637b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:29:01.465119+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 83,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. SUBJECTIVE close insert of ONE clothed adult arm holding child across chest, one fine BLUE chakra line seen running from shoulder through upper arm; intact dark sleeve, grey shirt edge. No other figures, no architecture, no physical wire, no exposed anatomy. This is Rimuru inner vision."
+}

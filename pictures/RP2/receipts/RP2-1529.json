@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1529",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1529.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "88be9a7439103bcfd53bcd3fb8de21c24bfa436580df297be47a7d79c653d7af",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4512ab1c-b931-4816-9847-d7a141313ce6",
+  "source_generation_receipt": {
+    "id": "exec-4512ab1c-b931-4816-9847-d7a141313ce6",
+    "source": "/workspace/generated_images/exec-4512ab1c-b931-4816-9847-d7a141313ce6.png",
+    "sha256": "582de2f49908772ea3a5f1cdb2544953e18b245aa5cd9500814e77341e6a70c0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:28:21.949882+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 82,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Tight Rimuru face taking ONE measured breath while held. Visible grey-cloaked adult arm remains across CHEST below armpits, safely away from neck; boy grey shirt/cord, white hair, thin right cheek and nose traces. Crop face/shoulder/holding arm only; no new wound or graphic distress. Gate dark road diffuse behind."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1528",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1528_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6c8110b82bd30ec0820b2725eb33a517d20f44056aa97556200d2446ca29489c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-af19d55c-4670-4ac6-96f2-5380ecea2c00",
+  "source_generation_receipt": {
+    "id": "exec-af19d55c-4670-4ac6-96f2-5380ecea2c00",
+    "source": "/workspace/generated_images/exec-af19d55c-4670-4ac6-96f2-5380ecea2c00.png",
+    "sha256": "99ec8eda4791f4d1d770a05f93f777494b9189a12b49713fff5a60772103a8ee",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:27:00.558684+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 80,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked camera and two figures as base. MID phase: adult arm closes across child CHEST below armpits, away from neck; child feet still planted, not lifted yet."
+}

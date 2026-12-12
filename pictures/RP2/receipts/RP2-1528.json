@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1528",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1528.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c894352a5e44b272504bb01001d8275f1d79697de377988fcb4fa66c4ce5eedc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4c6e77dd-517e-4ab6-94f8-ae5b46ae5f65",
+  "source_generation_receipt": {
+    "id": "exec-4c6e77dd-517e-4ab6-94f8-ae5b46ae5f65",
+    "source": "/workspace/generated_images/exec-4c6e77dd-517e-4ab6-94f8-ae5b46ae5f65.png",
+    "sha256": "23502e1c1adaf460b8aacbd58d6c32ecfd56ff1f8e76992af798b7915a433f3d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:25:56.588863+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 78,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. External side three-quarter full shot ONLY Rimuru and ONE adult Root at SOUTH gateway, dark outside road behind. Grey-cloaked adult behind boy with arm wrapped across CHEST BELOW ARMPITS, safely away from neck, lifting small boy a few inches off paving. Bare feet visibly above gravel. Boy grey sleep clothes, white hair, right-eye/nose thin traces, no new injury, no weapon. No stone grips remaining."
+}

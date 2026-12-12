@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1528",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1528_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "20b283b253b95c283be64033259321af45fb64dc28271d6026803c99a3287edf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bd01ae5a-3306-4ca8-8b6c-7607533b4497",
+  "source_generation_receipt": {
+    "id": "exec-bd01ae5a-3306-4ca8-8b6c-7607533b4497",
+    "source": "/workspace/generated_images/exec-bd01ae5a-3306-4ca8-8b6c-7607533b4497.png",
+    "sha256": "8fe9c89d093b6d889ee7ac705a38bc59fcf116d4708c4139478bf180afc29064",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:26:27.646282+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 79,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked camera, two figures, gate and road as base. EARLY phase: child bare feet still planted on gravel, adult arm REACHING toward chest from behind but NOT touching yet."
+}

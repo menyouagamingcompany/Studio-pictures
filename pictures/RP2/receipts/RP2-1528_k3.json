@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1528",
+  "slot": "k3",
+  "file": "pictures/RP2/RP2-1528_k3.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5c0ffd2214b024673d3e874e17f06abadd0e1cf73ad1154eb85e8d5ba7c676be",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-291b83c6-4f0b-4682-ad59-3cd7468c1faf",
+  "source_generation_receipt": {
+    "id": "exec-291b83c6-4f0b-4682-ad59-3cd7468c1faf",
+    "source": "/workspace/generated_images/exec-291b83c6-4f0b-4682-ad59-3cd7468c1faf.png",
+    "sha256": "659d7cd27fc38b978baa1f6ec5d65bea94a81f000590cabbf0120882355daf35",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:27:53.971911+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 81,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked camera and two figures as base. LATE phase: adult arm secured across CHEST below armpits, small boy bare feet just LEAVING ground. No choking or wound."
+}
