@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1419",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1419.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "521f3f8f8548a0786c68796531c65cb7b668ee0abfb0c7c1688043f9f95cfe13",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-34b5ec03-2f91-4631-9521-2e2045b9496f",
+  "source_generation_receipt": {
+    "id": "exec-34b5ec03-2f91-4631-9521-2e2045b9496f",
+    "source": "/workspace/generated_images/exec-34b5ec03-2f91-4631-9521-2e2045b9496f.png",
+    "sha256": "5dd3682bf5bbea1e7d54af3d129980157865b3fc8a81e3105a4c189d99461e93",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:35:22.347651+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 8,
+  "verification": "Visual pass: lamp behind Kiyo illuminates four masked fronts, open case; high reverse angle, no print or wound."
+}

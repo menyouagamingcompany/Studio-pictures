@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1418",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1418.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6a1691f33a12cebb2b0f88f0951b27cfb7ce07ed2a1454791bf5007ea30017ec",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c38f7167-b0a5-4bd9-86c3-24184241f97b",
+  "source_generation_receipt": {
+    "id": "exec-c38f7167-b0a5-4bd9-86c3-24184241f97b",
+    "source": "/workspace/generated_images/exec-c38f7167-b0a5-4bd9-86c3-24184241f97b.png",
+    "sha256": "6c11d9445eecf0e66ad3de518b9b1d944690b58d08517d1c91f62d1b35984ea9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:34:32.186680+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Visual pass: upright straight-backed Kiyo side profile, grey low bun, closed ink-sealed lid and lamp behind; no wound or print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1420",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1420.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cef9646e550b6bbbc825e2855a3b737ed35fbeaf9e9ed729795d465309cc29b2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6eef6e86-a972-4c00-8906-a5ca8d76125b",
+  "source_generation_receipt": {
+    "id": "exec-6eef6e86-a972-4c00-8906-a5ca8d76125b",
+    "source": "/workspace/generated_images/exec-6eef6e86-a972-4c00-8906-a5ca8d76125b.png",
+    "sha256": "2a8a202d6676d7656db66da557e38f083423da802c400b36c7fd5f46d252fa30",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:35:58.491484+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 9,
+  "verification": "Visual pass: four long shadows lead toward gate from lamp direction, cropped cloaks and boots, no print."
+}
