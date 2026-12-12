@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1525",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1525.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "464a70a01b066b54e663777a7b60898997e6c4a29ea2ded564daabb3e9f13aac",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-906a92c3-529c-4182-8fe4-4b333f98ca66",
+  "source_generation_receipt": {
+    "id": "exec-906a92c3-529c-4182-8fe4-4b333f98ca66",
+    "source": "/workspace/generated_images/exec-906a92c3-529c-4182-8fe4-4b333f98ca66.png",
+    "sha256": "d935691826eb3d49e685794b8b48177e3a5aeac68068ae60819e97128121494b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:23:42.278369+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 75,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Tight side view Rimuru startled awareness, white hair and cheek/nose traces; grey cloak edge just behind shoulder. He remains standing, NO arm across him yet. Blurred gatepost/outside dark road, no other figures or architecture."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1527",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1527.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c380f8d2c0954c171be55280c6de42a4b221ff61217057dba0be30504b89a410",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c486c477-9a78-45da-b52f-31a8416779dd",
+  "source_generation_receipt": {
+    "id": "exec-c486c477-9a78-45da-b52f-31a8416779dd",
+    "source": "/workspace/generated_images/exec-c486c477-9a78-45da-b52f-31a8416779dd.png",
+    "sha256": "6305da131f85a984ad210e834c46e0edfb87c0a1432ece10f84f456f9589ab80",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:25:01.828094+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 77,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. Medium UPPER BODY only: Rimuru begins a slow turn at gate, ONE adult Root already directly behind, grey cloak/plain wooden mask. Boy still standing, arms untouched, grab has NOT happened. Gatepost edge and dark outside road behind. No other people, case or house."
+}
