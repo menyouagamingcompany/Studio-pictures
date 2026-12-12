@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1632",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1632.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "70f8de07e30be6633a4f5109c33066b8367cf391470b9c7aeda12bd26de9b6f1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-62cacb64-8469-4e4d-ad27-ea581fd82365",
+  "source_generation_receipt": {
+    "id": "exec-62cacb64-8469-4e4d-ad27-ea581fd82365",
+    "source": "/workspace/generated_images/exec-62cacb64-8469-4e4d-ad27-ea581fd82365.png",
+    "sha256": "1386530b7bccf5e0fdba2086f734e9aea9a8d00602b712d79f9a53bfa5e75543",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:39:56.275767+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 82,
+  "verification": "MATERIAL EDITORIAL EXCEPTION: generator exposed Kiyo face with apparently open eyes and absent seals, despite request to crop face. Contact held no wound/blood/print. Preserved without reroll per steering, not a continuity pass."
+}

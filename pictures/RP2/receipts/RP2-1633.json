@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1633",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1633.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "298beaa9875f2891e1ddae7a0777407e6b19325ee24d2524070dd91c85f567e5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5b9fe02a-2060-4afa-b586-11aa0f177d08",
+  "source_generation_receipt": {
+    "id": "exec-5b9fe02a-2060-4afa-b586-11aa0f177d08",
+    "source": "/workspace/generated_images/exec-5b9fe02a-2060-4afa-b586-11aa0f177d08.png",
+    "sha256": "e91defa85fe9856678d111a93685cc0d5d4e22b47e7ffa7666d073bd42011f14",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:40:33.192031+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 83,
+  "verification": "Visual pass: bowed regret rear close-up, contact maintained, Kiyo face cropped, hidden pendant no print."
+}

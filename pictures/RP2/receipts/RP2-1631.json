@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1631",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1631.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "8a983fa17bbce8b5c9ce7771ab433aac4ec340ea1b032344dfc476e3856ee80b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-62cb8605-0407-45b0-a37b-4be0bb4ac12d",
+  "source_generation_receipt": {
+    "id": "exec-62cb8605-0407-45b0-a37b-4be0bb4ac12d",
+    "source": "/workspace/generated_images/exec-62cb8605-0407-45b0-a37b-4be0bb4ac12d.png",
+    "sha256": "6278151184d6291bac258f785f6426aca41d7a94977afef309eb021bd09bd7f9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:39:15.749417+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 81,
+  "verification": "Visual pass: relaxed still contact hands, no asking gesture or release, no print."
+}

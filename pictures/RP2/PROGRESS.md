@@ -1675,3 +1675,9 @@ DONE RP2-1668 | Scope Q | 2026-12-12T01:38:50.685344+00:00 | verified JPEG 1920x
 DONE RP2-1669 | Scope Q | 2026-12-12T01:38:51.086645+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Stone fissure metaphor with dark water, no print.
 DONE RP2-1670 | Scope Q | 2026-12-12T01:38:51.561996+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy braced at wall with ink at ankle and empty Sage window, no print.
 Scope O: through RP2-1536; 82/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 99. Next RP2-1537.jpg.
+
+DONE RP2-1631 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 81
+
+DONE RP2-1632 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 82
+
+DONE RP2-1633 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 83
