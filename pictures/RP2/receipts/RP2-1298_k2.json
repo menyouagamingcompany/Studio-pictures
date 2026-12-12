@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1298",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1298_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "14b5ed54cea787c7fd1062268c98d6b99e54224b9d34fb769b737a97dbec0616",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a03bf825-caef-4ee8-a7c9-482ec9b1ae58",
+  "source_generation_receipt": {
+    "id": "exec-a03bf825-caef-4ee8-a7c9-482ec9b1ae58",
+    "source": "/workspace/generated_images/exec-a03bf825-caef-4ee8-a7c9-482ec9b1ae58.png",
+    "sha256": "55fc9f61e5682a0c6dd768faea6842db0faf66159fa1d647e938830d85f7c5ce",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:14:52.143580+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 105,
+  "verification": "Visual pass: right eye fading red to blue single motif dissolves left remains blue, exact camera face anatomy costume scale pillow quilt background locked no blood print."
+}

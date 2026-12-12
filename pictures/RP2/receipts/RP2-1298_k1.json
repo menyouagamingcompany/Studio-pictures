@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1298",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1298_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7f8999fcbbfd9db6dc6194056b705bcd0cdd1cb14cb3e2fdf9052a2b0073b683",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-aee0c06e-9881-463c-a787-51a175ddf99d",
+  "source_generation_receipt": {
+    "id": "exec-aee0c06e-9881-463c-a787-51a175ddf99d",
+    "source": "/workspace/generated_images/exec-aee0c06e-9881-463c-a787-51a175ddf99d.png",
+    "sha256": "39a37df91a70356a4fcfe657e82ccde2938d8a033ead6652e89a5997ca692508",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:14:14.354435+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 104,
+  "verification": "Visual pass: anatomical right red one-tomoe flare left pale blue, exact camera face costume scale pillow quilt background light match base no blood print."
+}

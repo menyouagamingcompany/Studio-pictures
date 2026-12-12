@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1298",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1298.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f95698bbee1e158cfb6016b5b4389c9e918b6204ea4cee08feffa62af773c735",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7763e982-9691-44ef-8a27-fb28502dc7d8",
+  "source_generation_receipt": {
+    "id": "exec-7763e982-9691-44ef-8a27-fb28502dc7d8",
+    "source": "/workspace/generated_images/exec-7763e982-9691-44ef-8a27-fb28502dc7d8.png",
+    "sha256": "03123cabf31c9c06afae64b05f590744f36744fe5baf2974cb65940a57a5f879",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:13:23.979501+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 103,
+  "verification": "Visual pass: boy first controlled breath both eyes pale blue suppression complete, no blood/horn, pillow quilt green reflection anchor for cels no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1297",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1297.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7e05a073b9af7a29162190b43c73d6eb5c0a9ba4938d91627d1c9e2d354a7194",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-81ac7da2-d4e3-4633-bf39-d1032cada885",
+  "source_generation_receipt": {
+    "id": "exec-81ac7da2-d4e3-4633-bf39-d1032cada885",
+    "source": "/workspace/generated_images/exec-81ac7da2-d4e3-4633-bf39-d1032cada885.png",
+    "sha256": "eeed8a5b9b5d2d9880835ddc4650d8ab845081cf5e7dcc1397b05f999bba64b5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:12:41.557267+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 102,
+  "verification": "Visual pass: fear focused on palm chest with quilt gripping, right one-tomoe red left blue, intact green technique no blood print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1299",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1299.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "64121649116f6188c4c979811111a8cd6294cbbde23266c7e6a4f722e58c6506",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-53de9ee3-32e3-4e0f-9ffd-4340942d54d9",
+  "source_generation_receipt": {
+    "id": "exec-53de9ee3-32e3-4e0f-9ffd-4340942d54d9",
+    "source": "/workspace/generated_images/exec-53de9ee3-32e3-4e0f-9ffd-4340942d54d9.png",
+    "sha256": "28302df91c334180b0bff75b09a86e41a350ea8f01ed5d3a1101e62139f01b80",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:15:37.844639+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 106,
+  "verification": "Visual pass: Kiyo sensing chakra settle palm softening over covered chest intact gentle green technique no print."
+}
