@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1309",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1309.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4a4ada48ff36b47faa974dd1bbf700c23d4b1785e9c088e4b528e79aeede1777",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-523e0d4e-6996-4d63-96d4-8d995f9b911c",
+  "source_generation_receipt": {
+    "id": "exec-523e0d4e-6996-4d63-96d4-8d995f9b911c",
+    "source": "/workspace/generated_images/exec-523e0d4e-6996-4d63-96d4-8d995f9b911c.png",
+    "sha256": "27ecfdd44285bc1cee086406b224325f095d3c0e2f6d4c0a79e7f98d14809a0f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:25:18.771609+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 117,
+  "verification": "Visual pass: voice fading drowsy eyes thin pale-blue slits, quiet open mouth white bangs hidden horn stable pillow quilt grey collar no print."
+}

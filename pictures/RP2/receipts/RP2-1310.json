@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1310",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1310.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "17a3ac30ea0bd995af842dc0bd439e87536d7ee9c5d940d80a22346a8594300d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-10aa548d-a8a1-4d91-962e-cd0388eb6d44",
+  "source_generation_receipt": {
+    "id": "exec-10aa548d-a8a1-4d91-962e-cd0388eb6d44",
+    "source": "/workspace/generated_images/exec-10aa548d-a8a1-4d91-962e-cd0388eb6d44.png",
+    "sha256": "b274277def8a433316f08c0cd5bd173e21de5896a1f91d4299cddfae50fd0cc4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:26:13.579557+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 118,
+  "verification": "Visual pass: Kiyo quietly says Sleep, drowsy boy quilt pillow room stable, right palm faint green ending no print."
+}

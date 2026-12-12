@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1311",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1311.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "79768347b223006394975ad175bcf3afb7b59a29c8b49eb5156feea773594c9e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-742cbd75-6953-48dd-ac8a-fa11b943f69d",
+  "source_generation_receipt": {
+    "id": "exec-742cbd75-6953-48dd-ac8a-fa11b943f69d",
+    "source": "/workspace/generated_images/exec-742cbd75-6953-48dd-ac8a-fa11b943f69d.png",
+    "sha256": "d41eea4f4fb599dec0821ed2bf08f9333201a2255ed7d507d2e9cfcb07e4de41",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:27:14.559598+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 119,
+  "verification": "Visual pass: right hand now on thick white hair no horn visible, eyes closing peacefully blue quilt cream pillow no glow print."
+}
