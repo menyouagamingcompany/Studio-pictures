@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1694",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1694.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "013c983cf441a4a472a6782f7ec5492ec86e4fd2f41e8712187dc15e843045fc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f100aa39-1926-4db4-bbf2-fd093e6b4229",
+  "source_generation_receipt": {
+    "id": "exec-f100aa39-1926-4db4-bbf2-fd093e6b4229",
+    "source": "/workspace/generated_images/exec-f100aa39-1926-4db4-bbf2-fd093e6b4229.png",
+    "sha256": "1a3e3e1590392141e3164a75a749599cfe1699bf6769f4e5a2de90e85fadca7f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:11:50.002907+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 74,
+  "verification": "Visual pass: contained golden bud glow beneath shirt, boy lies still, no print."
+}

@@ -1732,3 +1732,7 @@ DONE RP2-1692 | Scope Q | 2026-12-12T02:10:19.443391+00:00 | verified JPEG 1920x
 DONE RP2-1693 | Scope Q | 2026-12-12T02:10:19.810304+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Skeptical tired face lying in grass, no print.
 
 R CHECKPOINT 2026-12-12: RP2-1735–1750 bases and seven cels through 1750_k2 saved with JPG/SHA receipts and preserved originals. Next RP2-1751. Review notes in 1736/1738 receipts; scope R only.
+DONE RP2-1694 | Scope Q | 2026-12-12T02:11:50.002907+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: contained golden bud glow beneath shirt, boy lies still, no print.
+DONE RP2-1696 | Scope Q | 2026-12-12T02:15:49.538431+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Vast indifferent stars from grass-level subjective view, no print.
+DONE RP2-1697 | Scope Q | 2026-12-12T02:15:50.013176+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Tiny bud and roots contained as internal golden glow beneath grey shirt, no print.
+DONE RP2-1698 | Scope Q | 2026-12-12T02:15:50.386648+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Faceless Otsutsuki silhouette and fruit in violet recollection, no print.

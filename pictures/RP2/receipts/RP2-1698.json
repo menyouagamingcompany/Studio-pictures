@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1698",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1698.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7c0eec38e5253dd3135876cb80636e76055d6ceae784c28934597ed6d3ac4082",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-166f3599-a73a-4b9b-8fba-f73ed7c23051",
+  "source_generation_receipt": {
+    "id": "exec-166f3599-a73a-4b9b-8fba-f73ed7c23051",
+    "source": "/workspace/generated_images/exec-166f3599-a73a-4b9b-8fba-f73ed7c23051.png",
+    "sha256": "8cf5683b6050fc9b3423dc2128dcd07b5a77860ae9422abc7de872322bb23253",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:15:50.386648+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 78,
+  "verification": "Visual pass: Faceless Otsutsuki silhouette and fruit in violet recollection, no print."
+}

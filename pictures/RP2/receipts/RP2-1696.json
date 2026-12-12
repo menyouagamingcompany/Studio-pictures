@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1696",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1696.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "081304108054966530fcbb73c28f2924bc5bd373ba9e37cf2430c01f91ac2aaf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ab83802d-124f-4c20-85c7-c7925f03230b",
+  "source_generation_receipt": {
+    "id": "exec-ab83802d-124f-4c20-85c7-c7925f03230b",
+    "source": "/workspace/generated_images/exec-ab83802d-124f-4c20-85c7-c7925f03230b.png",
+    "sha256": "2070dbf18f4a67642396cf0532906c3fcfa89d36a9038183f8ddb094b8dcb0aa",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:15:49.538431+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 76,
+  "verification": "Visual pass: Vast indifferent stars from grass-level subjective view, no print."
+}
