@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1580",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1580.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e653b0f2de0acde41a37aeaa1050541679ee76a9ff79c3ccaf199f9988d108fd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6871f28e-a4f2-4c1c-9dbe-371a9787aaa1",
+  "source_generation_receipt": {
+    "id": "exec-6871f28e-a4f2-4c1c-9dbe-371a9787aaa1",
+    "source": "/workspace/generated_images/exec-6871f28e-a4f2-4c1c-9dbe-371a9787aaa1.png",
+    "sha256": "89f164090202e3574cbbb768d9640aab3e36aa229d11f9615a3b28c76d91446a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:57:49.170805+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Visual pass: reflective hand insert on current stones, no pendant or print."
+}

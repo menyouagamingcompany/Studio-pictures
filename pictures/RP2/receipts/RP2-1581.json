@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1581",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1581.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dc0f84f235ce4f536ada9997621f8220c6057e6c2ac7f64ad9903738061fe6e3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9e5029c8-6b4b-43cf-a988-1b11c41ad1e2",
+  "source_generation_receipt": {
+    "id": "exec-9e5029c8-6b4b-43cf-a988-1b11c41ad1e2",
+    "source": "/workspace/generated_images/exec-9e5029c8-6b4b-43cf-a988-1b11c41ad1e2.png",
+    "sha256": "0a5fcfc59658c133513b2d28eede2c062f8d8f539fbe3158a735b59efdf86f65",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:58:26.217707+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 27,
+  "verification": "Visual pass: dark imagined river recollection Shisui one visible eye other covered, no injury detail or print."
+}

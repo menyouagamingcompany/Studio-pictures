@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1582",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1582.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "955bd1f95a25ba97047a87871d85470f5c56082d536802d87b2e8d57fffad1af",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9920ca41-bb79-4699-9f1b-24798492a635",
+  "source_generation_receipt": {
+    "id": "exec-9920ca41-bb79-4699-9f1b-24798492a635",
+    "source": "/workspace/generated_images/exec-9920ca41-bb79-4699-9f1b-24798492a635.png",
+    "sha256": "9f935d9ad6c3de40990c92afb1e074c21d3d4414cb42579cfc98f16714c6590d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:59:04.419463+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Visual pass: dark imagined Danzo silhouette and closed symbolic case, no clear face or graphic action, no print."
+}
