@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1613",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1613.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "22a3d6e211bbdf9c87a9b1d942588e038b1d97c0f05066627ae058ddc2b120fd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dd07e8ea-fdf6-4ad4-99aa-884ca00c66b6",
+  "source_generation_receipt": {
+    "id": "exec-dd07e8ea-fdf6-4ad4-99aa-884ca00c66b6",
+    "source": "/workspace/generated_images/exec-dd07e8ea-fdf6-4ad4-99aa-884ca00c66b6.png",
+    "sha256": "b4a5a329f054392ead1d3f3141094c4a8404117b3c92106e43b32fb168a7d67c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:23:58.451556+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 63,
+  "verification": "Visual pass: warm hand-contact detail same palm orientation, no injury or print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1615",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1615.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "650c2d35da363b27d040f44fe143f9457625982def59d04222f3aab502f70fbf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-be731618-8e2a-4fcc-92da-699975e3c3a0",
+  "source_generation_receipt": {
+    "id": "exec-be731618-8e2a-4fcc-92da-699975e3c3a0",
+    "source": "/workspace/generated_images/exec-be731618-8e2a-4fcc-92da-699975e3c3a0.png",
+    "sha256": "44d8e4962b7c17848d23ae2d5696dc4ba3f86a8c64396e5fa21692470ce4bcf4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:26:06.422934+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 65,
+  "verification": "Visual pass: lesson memory both eyes closed navy shirt, one candle blank labels hidden pendant, no print."
+}
