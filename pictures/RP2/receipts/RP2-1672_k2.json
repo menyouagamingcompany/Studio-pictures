@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1672",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1672_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6cebd898bc71519d281908251e4b905002bcf6624ac74a397644cb6c3988a104",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-04b41aff-3fdb-4b92-a219-24bf539ca03b",
+  "source_generation_receipt": {
+    "id": "exec-04b41aff-3fdb-4b92-a219-24bf539ca03b",
+    "source": "/workspace/generated_images/exec-04b41aff-3fdb-4b92-a219-24bf539ca03b.png",
+    "sha256": "8061f080fef5c4ef8b634b29776a90b97c52350bd15f6adbc3d4cef19af5e1a6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:41:40.568424+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 42,
+  "verification": "Visual pass: Ink snaps away with clear gap, anchored foot/background, no print or injury."
+}

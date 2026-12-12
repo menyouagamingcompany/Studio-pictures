@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1672",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1672_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ea22b94ea0b4d38a302c6a4427cbd051ccb5ea8688efcda81a77ee3eb44d9366",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d357a672-b9e9-4ff4-8066-11c35e834890",
+  "source_generation_receipt": {
+    "id": "exec-d357a672-b9e9-4ff4-8066-11c35e834890",
+    "source": "/workspace/generated_images/exec-d357a672-b9e9-4ff4-8066-11c35e834890.png",
+    "sha256": "821403f072e1900cdfa5db6d0aae8d8a65732973435e1618786dc1299da4c398",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:41:40.113180+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 41,
+  "verification": "Visual pass: Grip before rejection, anchored foot/background, no print or injury."
+}

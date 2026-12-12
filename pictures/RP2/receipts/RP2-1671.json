@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1671",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1671.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "69465491b92813ab2c24d2430360a8c397eb78e09aabf65ece6dd4d5dd985d24",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5597ab29-b240-493a-b6e9-7127f9ab8da2",
+  "source_generation_receipt": {
+    "id": "exec-5597ab29-b240-493a-b6e9-7127f9ab8da2",
+    "source": "/workspace/generated_images/exec-5597ab29-b240-493a-b6e9-7127f9ab8da2.png",
+    "sha256": "8a1daf68de55e2da96366831bd8dc8184ac3e216547e4ee9369d771bb945d918",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:40:16.713946+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Visual pass: Absolute refusal close portrait and one empty Sage window, no print."
+}

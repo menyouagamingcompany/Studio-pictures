@@ -1691,3 +1691,9 @@ DONE RP2-1636 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 Scope O: through RP2-1542; 88/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 105. Next RP2-1543.jpg.
 
 SCOPE P DRAWING PASS COMPLETE WITH EDITORIAL EXCEPTIONS | RP2-1558–1636 | 79 bases + 6 exact KEY cels = 85/85 JPG/receipt pairs; all decode 1920x1080 JPEG q90, SHA/source provenance and 170 origin/main blobs match | 86 included ImageGen attempts (85 saved, 1 rejected duplicate), no paid fallback/credits | stopped at 1636, no next slot in P | NOT clean visual signoff: see SCOPE_P_EDITORIAL_AUDIT.md, especially 1576, 1596, 1618/1621, 1632, 1634.
+DONE RP2-1671 | Scope Q | 2026-12-12T01:40:16.713946+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Absolute refusal close portrait and one empty Sage window, no print.
+DONE RP2-1672 | Scope Q | 2026-12-12T01:40:17.176538+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Black ink recoils away from bare ankle, no flame or burn, no print.
+DONE RP2-1672_k1 | Scope Q | 2026-12-12T01:41:40.113180+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Grip before rejection, anchored foot/background, no print or injury.
+DONE RP2-1672_k2 | Scope Q | 2026-12-12T01:41:40.568424+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Ink snaps away with clear gap, anchored foot/background, no print or injury.
+DONE RP2-1673 | Scope Q | 2026-12-12T01:45:36.447080+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy looks up only toward wall cap, no print.
+DONE RP2-1674 | Scope Q | 2026-12-12T01:45:36.981600+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy straddles cap, field near side and village far side, fixed wide crossing geography, no print.

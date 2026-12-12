@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1672",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1672.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b32dac015f23323354b4e1f8a6e881eec00a71017a8187c11b9b1c10efd2b412",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9ae5c846-9eba-4be1-ac9d-ad6a01a14dd2",
+  "source_generation_receipt": {
+    "id": "exec-9ae5c846-9eba-4be1-ac9d-ad6a01a14dd2",
+    "source": "/workspace/generated_images/exec-9ae5c846-9eba-4be1-ac9d-ad6a01a14dd2.png",
+    "sha256": "130e842b19f39e98ae37a7b231715bb31ead1bcd1d792a78870455b370b9178c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:40:17.176538+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 40,
+  "verification": "Visual pass: Black ink recoils away from bare ankle, no flame or burn, no print."
+}

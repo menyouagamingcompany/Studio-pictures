@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1673",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1673.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "48d2575e6b7c0dc54df945c4c26d4ed6602d8208498ebaa27f644699af19cfe9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-61d10244-389b-44b0-9281-30f8bfa757e7",
+  "source_generation_receipt": {
+    "id": "exec-61d10244-389b-44b0-9281-30f8bfa757e7",
+    "source": "/workspace/generated_images/exec-61d10244-389b-44b0-9281-30f8bfa757e7.png",
+    "sha256": "71a6e19a222089c6eee6aba1f51c28498314fbebf3960f2717a639815e1d574a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:45:36.447080+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Visual pass: Boy looks up only toward wall cap, no print."
+}

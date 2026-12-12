@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1674",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1674.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1b976ffa0e0d3114412f02a7ccf82feccde221297ade4551df2173736a4d3a86",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-901fb89d-ab30-449f-9477-2119a617acf9",
+  "source_generation_receipt": {
+    "id": "exec-901fb89d-ab30-449f-9477-2119a617acf9",
+    "source": "/workspace/generated_images/exec-901fb89d-ab30-449f-9477-2119a617acf9.png",
+    "sha256": "520a5ff40e2ae2735adb111469f9003890810dad5f0808fc45ed02d978c11ab4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:45:36.981600+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Visual pass: Boy straddles cap, field near side and village far side, fixed wide crossing geography, no print."
+}
