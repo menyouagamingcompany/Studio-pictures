@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1304",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1304.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "82c26dffcc219a5f12bacf74a61ed302b72edda2231b3949c89396825c5adae2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f9b93a05-c559-47c5-843d-558dc423b9ce",
+  "source_generation_receipt": {
+    "id": "exec-f9b93a05-c559-47c5-843d-558dc423b9ce",
+    "source": "/workspace/generated_images/exec-f9b93a05-c559-47c5-843d-558dc423b9ce.png",
+    "sha256": "e34849bb2cf1bbcd63e6aac8535c0aa5efafc248e58158e41d3570cbeeef743b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:21:08.506881+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 112,
+  "verification": "Visual pass: gentle spotted palm and boy open hand near it, bare forearm corrected short sleep sleeve, intact green glow covered chest no print."
+}

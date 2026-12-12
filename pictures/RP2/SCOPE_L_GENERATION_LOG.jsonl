@@ -107,3 +107,7 @@
 {"attempt": 107, "slot": "RP2-1300", "source": "/workspace/generated_images/exec-0ed6d897-4879-4220-93c7-174d0fc19a0c.png", "status": "accepted", "included_imagegen_only": true}
 {"attempt": 108, "slot": "RP2-1301", "source": "/workspace/generated_images/exec-f88e8a9e-80df-449b-9256-0039e2d7b0af.png", "status": "accepted", "included_imagegen_only": true}
 {"attempt": 109, "slot": "RP2-1302", "source": "/workspace/generated_images/exec-2211bcaf-d1f3-40a7-8ca0-0995028e8c5a.png", "status": "accepted", "included_imagegen_only": true}
+{"attempt": 110, "slot": "RP2-1303", "source": "/workspace/generated_images/exec-735d983b-4e18-44d2-a9dc-fd5d374b5f86.png", "status": "accepted", "included_imagegen_only": true}
+{"attempt": 111, "slot": "RP2-1304", "source": "/workspace/generated_images/exec-919d751c-57d2-4a10-8f5f-472862352dc3.png", "status": "superseded", "reason": "Boy wrist cuff contradicted short-sleeve sleepwear; corrected bare forearm", "included_imagegen_only": true}
+{"attempt": 112, "slot": "RP2-1304", "source": "/workspace/generated_images/exec-f9b93a05-c559-47c5-843d-558dc423b9ce.png", "status": "accepted", "included_imagegen_only": true}
+{"attempt": 113, "slot": "RP2-1305", "source": "/workspace/generated_images/exec-f8bd608c-13bd-4795-b6bf-03ed10391a2a.png", "status": "accepted", "included_imagegen_only": true}

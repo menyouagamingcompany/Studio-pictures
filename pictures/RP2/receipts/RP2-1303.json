@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1303",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1303.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3c5038f39d69b573dc825d540914293aebe081d72555a7412a2a7396277e91ae",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-735d983b-4e18-44d2-a9dc-fd5d374b5f86",
+  "source_generation_receipt": {
+    "id": "exec-735d983b-4e18-44d2-a9dc-fd5d374b5f86",
+    "source": "/workspace/generated_images/exec-735d983b-4e18-44d2-a9dc-fd5d374b5f86.png",
+    "sha256": "9b7c324b17c06896d987febcc4e25f70a20cf14494c4b39714d313a4f7735155",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:19:49.359780+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 110,
+  "verification": "Visual pass: Kiyo quiet patient face and boy normal blue eye, reflection on never asking, green technique no print."
+}

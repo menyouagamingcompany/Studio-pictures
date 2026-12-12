@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1305",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1305.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "89d788b3009cc1495440bc8546ebc5886e7a52be1921d14582f363c460d7280a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f8bd608c-13bd-4795-b6bf-03ed10391a2a",
+  "source_generation_receipt": {
+    "id": "exec-f8bd608c-13bd-4795-b6bf-03ed10391a2a",
+    "source": "/workspace/generated_images/exec-f8bd608c-13bd-4795-b6bf-03ed10391a2a.png",
+    "sha256": "d8635635daa4dac52898b2ad1f49bdcfd852b240f9ad2400962f3c182e966f17",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:22:05.845611+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 113,
+  "verification": "Visual pass: acceptance of sleep relaxed boy hand and pale-blue eye, short grey sleeve intact green palm, no resistance or print."
+}
