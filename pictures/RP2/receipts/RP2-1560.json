@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1560",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1560.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "987c03b486f12d9efd860147036acf960f26dba50c4b27c35be955729347b7a1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ef90f160-20bc-433e-b16c-8d3774e02963",
+  "source_generation_receipt": {
+    "id": "exec-ef90f160-20bc-433e-b16c-8d3774e02963",
+    "source": "/workspace/generated_images/exec-ef90f160-20bc-433e-b16c-8d3774e02963.png",
+    "sha256": "cb33086ab00a64fe157c45565926d257076e1431a4fdc7d990a723614fba8608",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:40:55.572782+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 3,
+  "verification": "Visual pass: current night, boy prone on stones, correct eye sides and limited facial traces, no print."
+}

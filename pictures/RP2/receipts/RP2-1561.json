@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1561",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1561.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0c82f550c91a9904568c0cb8c6f42590909e1f7d6ec7d284b7a0a8cda024f51e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a6667ce6-b16f-4c08-824a-b347b78add0f",
+  "source_generation_receipt": {
+    "id": "exec-a6667ce6-b16f-4c08-824a-b347b78add0f",
+    "source": "/workspace/generated_images/exec-a6667ce6-b16f-4c08-824a-b347b78add0f.png",
+    "sha256": "acb04640d327781bfd9eb28d9afa1d8fbbb5aae969426be137ccaf685d15e569",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:41:52.614532+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 4,
+  "verification": "Visual pass: empty street, open paper door and single abandoned sandal, no bodies or blood, print-free."
+}

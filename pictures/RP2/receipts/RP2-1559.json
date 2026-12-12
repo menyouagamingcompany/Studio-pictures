@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1559",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1559.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fb13851d31b37510332a39dbda4c6c21ac3221b9963c96b3125e9ef700815cb3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-463dffb0-c7dd-4ce2-98fa-651c9ec78d37",
+  "source_generation_receipt": {
+    "id": "exec-463dffb0-c7dd-4ce2-98fa-651c9ec78d37",
+    "source": "/workspace/generated_images/exec-463dffb0-c7dd-4ce2-98fa-651c9ec78d37.png",
+    "sha256": "afd020a8ff27b2b380912b045125c70ccf568ab2dce99e5486904f7d1cf655ae",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:39:06.530581+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 2,
+  "verification": "Visual pass: spring memory two-finger forehead poke, normal eyes, matched costumes, no print."
+}
