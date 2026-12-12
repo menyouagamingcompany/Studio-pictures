@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1692",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1692.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3b3ed9e0cf4ed78ddf4d5720f6b83f0b726b21d4177d8c089f1e3197856b66cd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-07cee81d-3787-479c-a264-c048611a62c4",
+  "source_generation_receipt": {
+    "id": "exec-07cee81d-3787-479c-a264-c048611a62c4",
+    "source": "/workspace/generated_images/exec-07cee81d-3787-479c-a264-c048611a62c4.png",
+    "sha256": "0f2c8de04a6cb0b4617a34a2b66549e7cac11e3fc44035f2fd48ae9906e30a49",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:10:19.443391+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 72,
+  "verification": "Visual pass: Empty Sage window and contained internal gold glow, no print."
+}

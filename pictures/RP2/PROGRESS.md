@@ -1727,3 +1727,6 @@ SCOPE O FILES COMPLETE WITH EDITORIAL FLAGS | RP2-1483–1557 | 75 bases + 33 ex
 DONE RP2-1688 | Scope Q | 2026-12-12T02:06:46.824531+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Faceless pale-robed Otsutsuki silhouettes with fruit and great tree in tinted recollection, no print.
 DONE RP2-1689 | Scope Q | 2026-12-12T02:06:47.295603+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy refuses predation through quiet expression lying in field, no print.
 DONE RP2-1690 | Scope Q | 2026-12-12T02:06:47.766306+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Low view across motionless boy toward stars, internal question, no print.
+DONE RP2-1691 | Scope Q | 2026-12-12T02:10:18.986126+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Questioning face, anatomical right red and left pale blue, no print.
+DONE RP2-1692 | Scope Q | 2026-12-12T02:10:19.443391+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Empty Sage window and contained internal gold glow, no print.
+DONE RP2-1693 | Scope Q | 2026-12-12T02:10:19.810304+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Skeptical tired face lying in grass, no print.

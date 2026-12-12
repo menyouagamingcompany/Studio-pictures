@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1691",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1691.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3dacf72132456b385598a6f67aa8db9311804a59d481fbc6899c00bee07c00fd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-5329c876-9f83-4939-9c29-2e51d6ba75d2",
+  "source_generation_receipt": {
+    "id": "exec-5329c876-9f83-4939-9c29-2e51d6ba75d2",
+    "source": "/workspace/generated_images/exec-5329c876-9f83-4939-9c29-2e51d6ba75d2.png",
+    "sha256": "9c214901e980b1869b836154c4ea7d99ce0acbdeb5ed840d4d4f4ba562ae6d6b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:10:18.986126+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 71,
+  "verification": "Visual pass: Questioning face, anatomical right red and left pale blue, no print."
+}

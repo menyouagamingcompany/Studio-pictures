@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1693",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1693.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ae2f40a6b0a43ed3613cbaa17f918169597a8dc00849601c8e75ab119e424354",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-12166e91-fe08-4ccd-a01a-20c1bff9db4c",
+  "source_generation_receipt": {
+    "id": "exec-12166e91-fe08-4ccd-a01a-20c1bff9db4c",
+    "source": "/workspace/generated_images/exec-12166e91-fe08-4ccd-a01a-20c1bff9db4c.png",
+    "sha256": "1a21a78c35784859db650e9a4bbcc6afd6c80310ea9e6f2b99b36db8558f41e6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:10:19.810304+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 73,
+  "verification": "Visual pass: Skeptical tired face lying in grass, no print."
+}
