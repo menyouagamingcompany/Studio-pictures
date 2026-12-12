@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1564",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1564.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "de87b9573e4bdd325e493e90ec7c855cda52c63575d98b647eb1dbb8bff05dea",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-060917c3-8f40-46e9-b10f-3663d4aa4937",
+  "source_generation_receipt": {
+    "id": "exec-060917c3-8f40-46e9-b10f-3663d4aa4937",
+    "source": "/workspace/generated_images/exec-060917c3-8f40-46e9-b10f-3663d4aa4937.png",
+    "sha256": "9ce63c89a899ea672095b1c545fe753205dcd2116d70500915fa4c7d2f9515a9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:44:16.906000+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Visual pass: boy thinking on stones, Itachi standing clean blade low; no invented order scene or lettering."
+}

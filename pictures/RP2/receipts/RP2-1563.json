@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1563",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1563.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c8473146fde9c7a1cf224aee6bd0c911f2e8115285b9f1adacec5954644e117a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dc68c717-5913-4513-ae7e-64ff1816ecfd",
+  "source_generation_receipt": {
+    "id": "exec-dc68c717-5913-4513-ae7e-64ff1816ecfd",
+    "source": "/workspace/generated_images/exec-dc68c717-5913-4513-ae7e-64ff1816ecfd.png",
+    "sha256": "0b8375ef359e318c4e6085ebfa8ecae4dcce78e6b60ca797c6612fa0e1193228",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:43:34.292441+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 6,
+  "verification": "Visual pass: open paper doors and vacant interiors, no people or street blood, print-free."
+}

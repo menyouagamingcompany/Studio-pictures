@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1562",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1562.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "86ece0af64bb3bdd61914cfe911a074825b2687eb47804292768ecb0f6df44a6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-12d6ed78-0104-4ed2-bffe-e1a82e7f0887",
+  "source_generation_receipt": {
+    "id": "exec-12d6ed78-0104-4ed2-bffe-e1a82e7f0887",
+    "source": "/workspace/generated_images/exec-12d6ed78-0104-4ed2-bffe-e1a82e7f0887.png",
+    "sha256": "016a9b920ad2016a5f375941bef9c8ade9bb92971734f9c824f0da42a1df7877",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:42:49.218159+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visual pass: wide empty district junction and radishes, no bodies or blood, no print."
+}
