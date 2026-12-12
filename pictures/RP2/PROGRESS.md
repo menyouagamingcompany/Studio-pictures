@@ -1760,3 +1760,8 @@ DONE RP2-1719 | Scope Q | 2026-12-12T02:34:40.035802+00:00 | verified JPEG 1920x
 DONE RP2-1720 | Scope Q | 2026-12-12T02:37:05.623758+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Four masked sensed presences fade in dark vignette, no physical violence, no injury or print.
 DONE RP2-1721 | Scope Q | 2026-12-12T02:37:06.231725+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Earlier ink reaches toward same bare ankle at wall, no injury or print.
 DONE RP2-1722 | Scope Q | 2026-12-12T02:37:06.734961+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Long-ago sleeping adult back and ink reach, face hidden, no injury or print.
+DONE RP2-1723 | Scope Q | 2026-12-12T02:39:58.838898+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Earlier ink thrown off ankle with clear separation, no print.
+DONE RP2-1724 | Scope Q | 2026-12-12T02:39:59.290372+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Still refusal through quiet eye and contained collar glow, no print.
+DONE RP2-1725 | Scope Q | 2026-12-12T02:39:59.765585+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Orange spiral-masked man approaches ink along inside wall, one eyehole and fixed camera, no print.
+DONE RP2-1725_k1 | Scope Q | 2026-12-12T02:41:35.085013+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Next walking step, same camera scale and background, one masked man and one ink eye, no print.
+DONE RP2-1725_k2 | Scope Q | 2026-12-12T02:41:35.472844+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Stopped beside ink, feet planted cloak settled, same anchors, one masked man and one ink eye, no print.

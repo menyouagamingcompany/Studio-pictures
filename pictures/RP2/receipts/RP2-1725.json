@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1725",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1725.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "bd6ae56f7ef05e15600ca38be55eb8d96f4a0fdef5f25442d34f2614fc00b926",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-77872577-0924-40f3-b6d0-f77f5ed963c4",
+  "source_generation_receipt": {
+    "id": "exec-77872577-0924-40f3-b6d0-f77f5ed963c4",
+    "source": "/workspace/generated_images/exec-77872577-0924-40f3-b6d0-f77f5ed963c4.png",
+    "sha256": "60ff86d3f957b8ae26a1063737e8c4e856ce4e2e02cc587df9c77c6069840266",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:39:59.765585+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 107,
+  "verification": "Visual pass: Orange spiral-masked man approaches ink along inside wall, one eyehole and fixed camera, no print."
+}

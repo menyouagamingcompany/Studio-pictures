@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1723",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1723.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "47e21e533731d68e60afcb3d97c8f85301509eed721ad90cfc8ca69f7e4be191",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3bbd9d21-b675-4e80-8957-75668c6eb39b",
+  "source_generation_receipt": {
+    "id": "exec-3bbd9d21-b675-4e80-8957-75668c6eb39b",
+    "source": "/workspace/generated_images/exec-3bbd9d21-b675-4e80-8957-75668c6eb39b.png",
+    "sha256": "5c53bdfafc98c24f3282bc38b955941b43eee69440e6574467b8eee0587a83fd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:39:58.838898+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 105,
+  "verification": "Visual pass: Earlier ink thrown off ankle with clear separation, no print."
+}

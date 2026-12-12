@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1725",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1725_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d02dab2beaa9f48dc29532c9a3595b9766a2a7a5b7c5fd3c80680760d57ce5a4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9bff9175-4576-4f4c-9048-05de05f3c5e0",
+  "source_generation_receipt": {
+    "id": "exec-9bff9175-4576-4f4c-9048-05de05f3c5e0",
+    "source": "/workspace/generated_images/exec-9bff9175-4576-4f4c-9048-05de05f3c5e0.png",
+    "sha256": "c7ef1a35bcac9083377587cf5122ba2cb85c679bf4121f550f11b29601e9d03a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:41:35.085013+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 108,
+  "verification": "Visual pass: Next walking step, same camera scale and background, one masked man and one ink eye, no print."
+}

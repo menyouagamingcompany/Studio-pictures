@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1725",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1725_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "658de1ed378eceaa37bc705c8d2470f66accb7e31c845f607b5f46eae9bf4bbd",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9d13cf66-5c12-4ded-b91e-87f755d376a9",
+  "source_generation_receipt": {
+    "id": "exec-9d13cf66-5c12-4ded-b91e-87f755d376a9",
+    "source": "/workspace/generated_images/exec-9d13cf66-5c12-4ded-b91e-87f755d376a9.png",
+    "sha256": "5636dbff74fb86b8d1ce9db3b7cf791216fb1b3aa07f07736202ab94e5ccdd7c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:41:35.472844+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 109,
+  "verification": "Visual pass: Stopped beside ink, feet planted cloak settled, same anchors, one masked man and one ink eye, no print."
+}
