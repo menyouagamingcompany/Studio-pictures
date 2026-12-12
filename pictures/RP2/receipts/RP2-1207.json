@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1207",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1207.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fe84a39cb2a3751d5f26794a46442a2aa959b516a9b7ca5c3c7777e155ba6eaf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e333250e-1912-4f22-ba27-02a14e11ba03",
+  "source_generation_receipt": {
+    "id": "exec-e333250e-1912-4f22-ba27-02a14e11ba03",
+    "source": "/workspace/generated_images/exec-e333250e-1912-4f22-ba27-02a14e11ba03.png",
+    "sha256": "5707fe036eca89f8891e00b21e2a2826b597b1607e1e1fdad024f68f1f1904b7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:23:50.709702+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 106,
+  "verification": "Visual pass: Kiyo practical second-pot offer small hand gesture and softened unsmiling face, Sachi same step, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1205",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1205.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ee1891971c7700d6e924b8e62396997f82defef49b8f51795eca4d2f329d3aab",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-66f06a32-044d-4df7-96a8-19fd129e83d8",
+  "source_generation_receipt": {
+    "id": "exec-66f06a32-044d-4df7-96a8-19fd129e83d8",
+    "source": "/workspace/generated_images/exec-66f06a32-044d-4df7-96a8-19fd129e83d8.png",
+    "sha256": "280940a7acdef921e60621d540a72dd6eb798ff14833207b1a035c00b088e0a1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:23:06.721707+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 104,
+  "verification": "Visual pass: Kiyo held closed-mouth gaze before release exact face shawl, no print."
+}
