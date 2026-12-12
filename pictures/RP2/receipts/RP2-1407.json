@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1407",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1407.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "17e5b0afdd25bf0cbebb78dea438bc769b689b1b8c4b73a5e4da16bb601a7764",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c252bbe6-23f9-4bbd-a40c-b57e0dee3d11",
+  "source_generation_receipt": {
+    "id": "exec-c252bbe6-23f9-4bbd-a40c-b57e0dee3d11",
+    "source": "/workspace/generated_images/exec-c252bbe6-23f9-4bbd-a40c-b57e0dee3d11.png",
+    "sha256": "cf46db8c942566ce960332f230d1278bf5abaed69153e9b8169d624ca85ae007",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:18:26.566035+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 113,
+  "verification": "Visual pass: boy turns into narrow Kiyo side street, pine west gate and sign east glimpsed, no premature figures or print."
+}

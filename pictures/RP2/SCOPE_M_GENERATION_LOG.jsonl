@@ -107,3 +107,7 @@
 {"slot": "RP2-1402", "generation": 107, "source": "/workspace/generated_images/exec-0fe86cd4-bc17-4fc1-9518-39635728c4a1.png", "status": "accepted"}
 {"slot": "RP2-1403", "generation": 108, "source": "/workspace/generated_images/exec-6cba9517-ecc9-42f8-91af-784b80b559f5.png", "status": "accepted"}
 {"slot": "RP2-1404", "generation": 109, "source": "/workspace/generated_images/exec-2654fe60-fb67-4b32-81aa-8f1f7583db8a.png", "status": "accepted"}
+{"slot": "RP2-1405", "generation": 110, "source": "/workspace/generated_images/exec-1c357e11-1eb3-4eae-a11a-5d49e0c282fa.png", "status": "rejected: long cuff on short sleeve costume"}
+{"slot": "RP2-1405", "generation": 111, "source": "/workspace/generated_images/exec-4641f8f7-954c-41f1-a6bb-ae9adf6232c1.png", "status": "accepted"}
+{"slot": "RP2-1406", "generation": 112, "source": "/workspace/generated_images/exec-68e4ce69-8ef5-4048-b561-c1c44a5ab705.png", "status": "accepted"}
+{"slot": "RP2-1407", "generation": 113, "source": "/workspace/generated_images/exec-c252bbe6-23f9-4bbd-a40c-b57e0dee3d11.png", "status": "accepted"}

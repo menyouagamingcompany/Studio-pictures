@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1406",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1406.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "02ae5bf9926d690a1cfb3c30037490235f2492a4c5488c993fda936769c6913f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-68e4ce69-8ef5-4048-b561-c1c44a5ab705",
+  "source_generation_receipt": {
+    "id": "exec-68e4ce69-8ef5-4048-b561-c1c44a5ab705",
+    "source": "/workspace/generated_images/exec-68e4ce69-8ef5-4048-b561-c1c44a5ab705.png",
+    "sha256": "7b15865d5000bf2d4bb63907f5181b05f93fdff67bb0321519c600a87a511319",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:17:23.292011+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 112,
+  "verification": "Visual pass: boy alone in empty district with one empty blue gold glass pane, no signatures marked or print."
+}

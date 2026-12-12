@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1405",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1405.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d7278285fa3a43d04d60ed5900f8d0a93a54102d869f636ee7ded7132b34c8aa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4641f8f7-954c-41f1-a6bb-ae9adf6232c1",
+  "source_generation_receipt": {
+    "id": "exec-4641f8f7-954c-41f1-a6bb-ae9adf6232c1",
+    "source": "/workspace/generated_images/exec-4641f8f7-954c-41f1-a6bb-ae9adf6232c1.png",
+    "sha256": "20c3a48705e3d74b7e13db75dd86ae3833c868efaa270df791d9680d380c0a35",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:16:44.862568+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 111,
+  "verification": "Visual pass: present smell reaction, blue eyes grey short sleeve corrected bare forearm, no visible source or print."
+}
