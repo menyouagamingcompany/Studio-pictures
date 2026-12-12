@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1538",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1538.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ac90099a4b8d8e924cb8428931f7c4b882ae07f8f90839f3b8844aa263595908",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-93441145-6cb9-4d0d-adb1-add071afad04",
+  "source_generation_receipt": {
+    "id": "exec-93441145-6cb9-4d0d-adb1-add071afad04",
+    "source": "/workspace/generated_images/exec-93441145-6cb9-4d0d-adb1-add071afad04.png",
+    "sha256": "1095fa7d633689f2abdc41992001c47bb0b7d68bfa3c248ca2c2ec78aa84ce86",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:41:13.118695+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 101,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. ONE first masked adult Root hauling himself up from one knee on GOOD LEFT leg; RIGHT leg weak. Medium side framing, palm on left knee pushing upward, plain wooden mask angled down. Paving/wall blurred behind, no other figures or house."
+}

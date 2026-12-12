@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1537",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1537.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1da9b80b1984426f2529ee5a3063d48f342984506d0710f70afa9fbf079b6b0a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2ff22c11-b6df-45b4-a588-a1c272e8e68f",
+  "source_generation_receipt": {
+    "id": "exec-2ff22c11-b6df-45b4-a588-a1c272e8e68f",
+    "source": "/workspace/generated_images/exec-2ff22c11-b6df-45b4-a588-a1c272e8e68f.png",
+    "sha256": "e3fbb02c102c635456c37067b1edd65c7be044450a59b053bf7290927281124b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:40:44.501711+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 100,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. TIGHT INSERT of third masked adult Root agent waist and hands: one arm hangs SLACK and low while OTHER hand draws kunai from belt. Dark sleeve, grey cloak, no blood/contact. No child, architecture or other people in framing."
+}

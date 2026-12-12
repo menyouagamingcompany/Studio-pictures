@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1539",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1539.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "13042abea5a2187c40ad18b85146d854a782701a32ad047dc5874ca5e94715aa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-05b14cbc-3d01-4bff-a8b5-739182331f9f",
+  "source_generation_receipt": {
+    "id": "exec-05b14cbc-3d01-4bff-a8b5-739182331f9f",
+    "source": "/workspace/generated_images/exec-05b14cbc-3d01-4bff-a8b5-739182331f9f.png",
+    "sha256": "be57ea7afb2e87e484ccb0a2707ffff3d70a76c40afc4f03fe57ebbf5b04eb81",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:41:53.366561+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 102,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. TIGHT ONE case-side masked adult by EAST stone wall, raises hand holding SMALL UNLIT cylindrical signal flare ready for throw but STILL IN HAND. Grey cloak/plain wood mask, no sparks/fire or released object. East wall only behind, no other people, house or case in framing."
+}
