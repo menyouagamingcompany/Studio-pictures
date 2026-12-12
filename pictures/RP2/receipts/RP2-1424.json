@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1424",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1424.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "87ad9c8a0f56311216464b4c87059b2b74977d58bf0c8d5d7c2d0d00c63e9d57",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c980b6f8-cc70-449e-ac87-f75ae3b0f794",
+  "source_generation_receipt": {
+    "id": "exec-c980b6f8-cc70-449e-ac87-f75ae3b0f794",
+    "source": "/workspace/generated_images/exec-c980b6f8-cc70-449e-ac87-f75ae3b0f794.png",
+    "sha256": "b9504afd801e3b4d1daf40d33db08c1270892758047491e1b178d8fd23095d14",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:40:15.854773+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 15,
+  "verification": "Visual pass: final Kiyo lined face, both lids closed with small square-dot ink seals, no injuries or print."
+}
