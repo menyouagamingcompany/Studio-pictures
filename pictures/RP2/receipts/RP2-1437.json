@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1437",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1437.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "29f8d7f24135038d9eb3ea566b6bd7215bd4c7dde04ad46faa0eda62aff9c878",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-08ae9cb0-340e-4aea-8965-399438793772",
+  "source_generation_receipt": {
+    "id": "exec-08ae9cb0-340e-4aea-8965-399438793772",
+    "source": "/workspace/generated_images/exec-08ae9cb0-340e-4aea-8965-399438793772.png",
+    "sha256": "13b595e5f42ec47ebadf7f15f1d416e0b19aa7a4ecc5fb7da39652fe9ef1ba4d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:48:33.233404+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 29,
+  "verification": "Visual pass: boy realizes blindness, blue eyes white hair grey sleepwear pine shadow, sparrow edge at collar, no print."
+}

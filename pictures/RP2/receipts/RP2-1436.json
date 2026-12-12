@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1436",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1436.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b632bbdb05e4e7ba66ba335e1b11a7a0ea37a854317bbbd0a4ed1e93d5feb022",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4b57493c-ab0c-40df-8ff8-1e3da12e7fed",
+  "source_generation_receipt": {
+    "id": "exec-4b57493c-ab0c-40df-8ff8-1e3da12e7fed",
+    "source": "/workspace/generated_images/exec-4b57493c-ab0c-40df-8ff8-1e3da12e7fed.png",
+    "sha256": "f7ae7871ff5c14414412d3094d1ee0d6c9e2d17cef27bdbc7fc2aa34ebb0a637",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:48:06.671609+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 28,
+  "verification": "Visual pass: head toward hidden boy, both lids fully closed ink seals, fixed shoulders; no injury/print."
+}

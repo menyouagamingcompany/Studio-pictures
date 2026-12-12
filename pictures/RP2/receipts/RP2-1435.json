@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1435",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1435.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "6c09f0e9c09df78da44c1069b581309a76be19aecb81843d80815fb8d5cdf0fa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a0f0d5e9-6001-4dcc-9058-995c4ebe442e",
+  "source_generation_receipt": {
+    "id": "exec-a0f0d5e9-6001-4dcc-9058-995c4ebe442e",
+    "source": "/workspace/generated_images/exec-a0f0d5e9-6001-4dcc-9058-995c4ebe442e.png",
+    "sha256": "87b6b4800f07659f263be9fbbb142af23e4cf28852b91b35d71569af61aef28f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:46:44.542975+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Visual pass: head begins turning toward gate offscreen, shoulders and folded hands remain anchored, sealed closed lids, no print."
+}
