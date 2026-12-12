@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1713",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1713.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a293be901da6bfd2348c8807bb893e1a72b8579be6c1a288b3b018d38cd7cef2",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-10fde961-f0de-4725-b641-32992fdb76bb",
+  "source_generation_receipt": {
+    "id": "exec-10fde961-f0de-4725-b641-32992fdb76bb",
+    "source": "/workspace/generated_images/exec-10fde961-f0de-4725-b641-32992fdb76bb.png",
+    "sha256": "8b5120790ff2b4bcdc7ff13957d0047e88ae42225be1d318b9a5cfaf50e2331a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:28:26.777003+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 94,
+  "verification": "Visual pass: Reverse from far mint bed to raised window ten steps away, no observer, no visitor or print."
+}

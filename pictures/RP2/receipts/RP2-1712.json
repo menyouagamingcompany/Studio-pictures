@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1712",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1712.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "28f934d2b881fd964d9af29f3c654b92c4581aae85af803a697d237076a233ed",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-179891fe-b18b-477b-82e1-9906da9e245a",
+  "source_generation_receipt": {
+    "id": "exec-179891fe-b18b-477b-82e1-9906da9e245a",
+    "source": "/workspace/generated_images/exec-179891fe-b18b-477b-82e1-9906da9e245a.png",
+    "sha256": "91335b2f4ecc3e4956fe9244f5c44e06a91d5920f471ade67627d72dd9e4b23c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:28:26.379917+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 93,
+  "verification": "Visual pass: Dry grey mint leaves by fence with healthy herbs elsewhere, no visitor or print."
+}

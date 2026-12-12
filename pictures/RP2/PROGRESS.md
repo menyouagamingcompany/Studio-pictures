@@ -1748,3 +1748,6 @@ DONE RP2-1707 | Scope Q | 2026-12-12T02:23:38.714770+00:00 | verified JPEG 1920x
 DONE RP2-1708 | Scope Q | 2026-12-12T02:25:52.659605+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Earlier unobserved dark viewpoint at inside north-wall foot, tiny ink eye, no boy, full body or print.
 DONE RP2-1709 | Scope Q | 2026-12-12T02:25:53.036475+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Closer wall footing and ink stain with one dim eye, no boy, full body or print.
 DONE RP2-1710 | Scope Q | 2026-12-12T02:25:53.499839+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Ink sinks among soil grains, eye nearly submerged, no boy, full body or print.
+DONE RP2-1711 | Scope Q | 2026-12-12T02:28:25.907553+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Grey dawn memory, one dead patch in far right bed beside fence, no visitor or print.
+DONE RP2-1712 | Scope Q | 2026-12-12T02:28:26.379917+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Dry grey mint leaves by fence with healthy herbs elsewhere, no visitor or print.
+DONE RP2-1713 | Scope Q | 2026-12-12T02:28:26.777003+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Reverse from far mint bed to raised window ten steps away, no observer, no visitor or print.

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1711",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1711.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "13fd9ac01db6cc7ba3e9f1b22a6d02bad31e93deecdadb0a4cfea85ca0d07210",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-12a4910d-e000-454a-b922-441c2e42b120",
+  "source_generation_receipt": {
+    "id": "exec-12a4910d-e000-454a-b922-441c2e42b120",
+    "source": "/workspace/generated_images/exec-12a4910d-e000-454a-b922-441c2e42b120.png",
+    "sha256": "5ac5b0d23eedc2a04c9b757549eb4630a199d40d7b73599ef214d8a5211be3e8",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:28:25.907553+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 92,
+  "verification": "Visual pass: Grey dawn memory, one dead patch in far right bed beside fence, no visitor or print."
+}
