@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1439",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1439.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1f2939c5ecfd795ccda8f507e684ccf4121daeb0f587de6fca1b20d754dc3545",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-636f0eda-ce6b-42b2-9327-852f24e28259",
+  "source_generation_receipt": {
+    "id": "exec-636f0eda-ce6b-42b2-9327-852f24e28259",
+    "source": "/workspace/generated_images/exec-636f0eda-ce6b-42b2-9327-852f24e28259.png",
+    "sha256": "26624b489edc784f74ee39b9dbb8cacefc2fa4056ae95ac0aa027e8aa7cba58f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:49:53.181572+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 31,
+  "verification": "Visual pass: earlier training cutaway boy eyes shut counting steps, Kiyo DAY no seals, empty daylight lane, no print."
+}

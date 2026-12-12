@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1440",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1440.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2e86d3eaaf80791568bc2bf1865c44cb89fe5391a0e6fab12ec5578a05a83dc5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-83ff31a7-0494-4705-8a29-de602df69abf",
+  "source_generation_receipt": {
+    "id": "exec-83ff31a7-0494-4705-8a29-de602df69abf",
+    "source": "/workspace/generated_images/exec-83ff31a7-0494-4705-8a29-de602df69abf.png",
+    "sha256": "4f9c7b30b9aa3d312e51ac0719478d435967c692a462c49b871b07daeaeb9c1a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:50:40.044930+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 32,
+  "verification": "Visual pass: older memory Kiyo darker grey-streaked bun eyes closed without seals, solitary measured walk, sepia edges no print."
+}
