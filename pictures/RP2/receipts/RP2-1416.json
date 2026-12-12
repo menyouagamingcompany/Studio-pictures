@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1416",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1416.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d98c4aa3116d627add82631b79c4fe6ed34a181f62e514c63242c0efd5fb34f7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-02254fb9-3233-4736-932d-e19eaad7d684",
+  "source_generation_receipt": {
+    "id": "exec-02254fb9-3233-4736-932d-e19eaad7d684",
+    "source": "/workspace/generated_images/exec-02254fb9-3233-4736-932d-e19eaad7d684.png",
+    "sha256": "19f4be2866bce0fa754f832e6f46bcfffa2cb1eb25c3e3e6ba0fa922bf3be1f0",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:33:10.648269+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visual pass: OPEN steel case two empty burgundy round hollows, four agents boots, warm lamp behind, no text."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1417",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1417.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1c5908445a8463d9277064ebf8409c3061cd962976d9ba38e2dfecb43d73bc55",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f49e3bd0-fc71-49d4-813b-073d878ecd99",
+  "source_generation_receipt": {
+    "id": "exec-f49e3bd0-fc71-49d4-813b-073d878ecd99",
+    "source": "/workspace/generated_images/exec-f49e3bd0-fc71-49d4-813b-073d878ecd99.png",
+    "sha256": "751ce2aaf64ffe491a3777413bf3f6a6b06be1dd95f1ae8c47848bba89d709a9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:33:35.182206+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 6,
+  "verification": "Visual pass: correctly folded long age-spotted hands at grey obi, black sleeves, upright posture, no wound or print."
+}
