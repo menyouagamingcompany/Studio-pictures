@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1730",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1730.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "498e67a236312a915f4cac8fef79f91b104e7ae2a96732204ec3c1a603c40387",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-27180a38-2d22-4e6d-8962-81a0cddb7943",
+  "source_generation_receipt": {
+    "id": "exec-27180a38-2d22-4e6d-8962-81a0cddb7943",
+    "source": "/workspace/generated_images/exec-27180a38-2d22-4e6d-8962-81a0cddb7943.png",
+    "sha256": "fb5f1e547c4d09d81700ae85dbcf80437d6e79ce769516ad75606dac66d19645",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:46:59.645097+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 114,
+  "verification": "Visual pass: Reserved masked listener beside small ink presence, hidden face and no print."
+}

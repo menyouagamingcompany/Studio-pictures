@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1731",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1731.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "19be3eaa9d394ee6ed2f37e706b54cce71d29acba93ca52078a92bf08a43768d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-82f96f59-280e-4371-9413-0ee7df21507b",
+  "source_generation_receipt": {
+    "id": "exec-82f96f59-280e-4371-9413-0ee7df21507b",
+    "source": "/workspace/generated_images/exec-82f96f59-280e-4371-9413-0ee7df21507b.png",
+    "sha256": "3878236e835782ba2ec4ddda1aec205db5530f3ea633fb098bad927e027f620e",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:47:00.116926+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 115,
+  "verification": "Visual pass: Dark recollection of masked back with ink trailing at heel, hidden face and no print."
+}

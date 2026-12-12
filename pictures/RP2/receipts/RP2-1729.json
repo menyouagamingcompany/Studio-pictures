@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1729",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1729.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "aa696c90aeb09d3052a2d6c1cf5e423a21d687b41309d72b19d480db616d62b6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-76a7cb88-25ee-4773-8114-4f6a73c488ca",
+  "source_generation_receipt": {
+    "id": "exec-76a7cb88-25ee-4773-8114-4f6a73c488ca",
+    "source": "/workspace/generated_images/exec-76a7cb88-25ee-4773-8114-4f6a73c488ca.png",
+    "sha256": "e4fb46dbdf19c673b1b5fd12ee35c1420a49bfb62b17fe8f759b0add930244e5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:46:59.138987+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 113,
+  "verification": "Visual pass: Overhead lie remains wall conversation, no Itachi corroboration, hidden face and no print."
+}

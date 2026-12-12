@@ -1770,3 +1770,6 @@ R AUDIT 2026-12-12T02:42:25.566609+00:00: STOPPED at RP2-1786. All 52 bases + 9 
 DONE RP2-1726 | Scope Q | 2026-12-12T02:44:15.409496+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Stopped feet and cloak hem beside ink and triangle stone, no full ink body or print.
 DONE RP2-1727 | Scope Q | 2026-12-12T02:44:15.881412+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Masked question close-up, single eyehole and hidden face, no full ink body or print.
 DONE RP2-1728 | Scope Q | 2026-12-12T02:44:16.367511+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Low ink reply at wall seam, one eye and cloak edge, no full ink body or print.
+DONE RP2-1729 | Scope Q | 2026-12-12T02:46:59.138987+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Overhead lie remains wall conversation, no Itachi corroboration, hidden face and no print.
+DONE RP2-1730 | Scope Q | 2026-12-12T02:46:59.645097+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Reserved masked listener beside small ink presence, hidden face and no print.
+DONE RP2-1731 | Scope Q | 2026-12-12T02:47:00.116926+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Dark recollection of masked back with ink trailing at heel, hidden face and no print.
