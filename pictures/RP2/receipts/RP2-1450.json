@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1450",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1450.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "843df8923ee0beb5fa9e4c3ce05c82b86b7bacc20adf1dc984f4228a1e1fff3d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3ddab1bb-1815-4a1f-b058-42a4d1938a85",
+  "source_generation_receipt": {
+    "id": "exec-3ddab1bb-1815-4a1f-b058-42a4d1938a85",
+    "source": "/workspace/generated_images/exec-3ddab1bb-1815-4a1f-b058-42a4d1938a85.png",
+    "sha256": "df67664df612a6f323ce43977c9439940c1baccd6b2189777160b293148eb827",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:59:23.172269+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 45,
+  "verification": "Visual pass: lowering empty gloved hand beside cloak, contact concealed, no blade wound blood or print."
+}

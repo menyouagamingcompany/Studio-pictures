@@ -1521,3 +1521,11 @@ DONE RP2-1584 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 
 DONE RP2-1585 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 31
 Scope O: through RP2-1509; 36/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 45. Next RP2-1510.jpg.
+
+DONE RP2-1450 | scope N | JPEG q90 1920x1080, exact receipt verified | included ImageGen 45
+
+DONE RP2-1451 | scope N | JPEG q90 1920x1080, exact receipt verified | included ImageGen 46
+
+DONE RP2-1451_k1 | scope N | JPEG q90 1920x1080, exact receipt verified | included ImageGen 47
+
+SCOPE N PAUSED after user-interrupted1451_k2 generation |40 bases +3 exact cels =43 verified JPG/receipt pairs |48 included attempts:43 accepted,4 corrections,1 interrupted unsaved |next RP2-1451_k2.jpg |47 slots remain in N; no work beyond1482 |audit SCOPE_N_AUDIT_20261212.json

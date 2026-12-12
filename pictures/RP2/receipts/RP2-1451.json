@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1451",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1451.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0dd0c2307e5e66675a639b7c1da00989501ec44f06c96295bb231b37b26ce420",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-63c14f49-e406-40c2-9213-a37e500e5ebc",
+  "source_generation_receipt": {
+    "id": "exec-63c14f49-e406-40c2-9213-a37e500e5ebc",
+    "source": "/workspace/generated_images/exec-63c14f49-e406-40c2-9213-a37e500e5ebc.png",
+    "sha256": "0f89751e962308ce5bfd95338f6d5a2eb2c94b76096b8abc5ee94fa8c8422ead",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:00:07.527415+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 46,
+  "verification": "Visual pass: collapse base Kiyo sag begins hands loosen, no injury or blood, full body anchored to door/lamp/paving."
+}

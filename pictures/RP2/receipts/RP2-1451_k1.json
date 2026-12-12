@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1451",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1451_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "cc5a752806e7cd155f367c3541c9203701ef1ea60a560c3a7ed39d5e2016938c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-37fcb27f-aaa6-4db4-8c17-6e812606e9ca",
+  "source_generation_receipt": {
+    "id": "exec-37fcb27f-aaa6-4db4-8c17-6e812606e9ca",
+    "source": "/workspace/generated_images/exec-37fcb27f-aaa6-4db4-8c17-6e812606e9ca.png",
+    "sha256": "56083d41cc080593f05f5606296534c35c4cae2498f6a5ab7f45de0961156416",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:00:50.618992+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 47,
+  "verification": "Motion pass: knees giving lower body, same camera feet door lamp paving, no wound/blood/print."
+}
