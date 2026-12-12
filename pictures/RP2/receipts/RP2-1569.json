@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1569",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1569.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "42d638088234be93513c6e4cb6ca2b6a7144840b118331bdbf4c2debf50ea480",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a661349c-8502-4f3f-b647-ddf9b84e6e1a",
+  "source_generation_receipt": {
+    "id": "exec-a661349c-8502-4f3f-b647-ddf9b84e6e1a",
+    "source": "/workspace/generated_images/exec-a661349c-8502-4f3f-b647-ddf9b84e6e1a.png",
+    "sha256": "6e47b9ed143e6df37792f3afac4a7d4872967253f2fcdb2484e11396e0dcd5e9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:48:19.919418+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 13,
+  "verification": "Visual pass: seven hooked black blades and white rim in right eye, restrained fine trace, print-free."
+}

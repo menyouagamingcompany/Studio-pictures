@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1570",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1570.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "caf66cded4d0bbe49b235abe1dc192f9293476a9e895b9ef35c98154c8a00bf8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-162824b4-a694-4d43-ae02-22dd73a31304",
+  "source_generation_receipt": {
+    "id": "exec-162824b4-a694-4d43-ae02-22dd73a31304",
+    "source": "/workspace/generated_images/exec-162824b4-a694-4d43-ae02-22dd73a31304.png",
+    "sha256": "faf8075274c633a04820e2e626715906e037986d70a5e2608980a71a873c8769",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:49:02.611796+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Visual pass: one empty pale-blue gold window, correct eye sides, print-free. Generated before pendant steering arrived; exposed pendant preserved."
+}

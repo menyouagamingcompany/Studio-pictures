@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1568",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1568.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "57b44fe71a2946800bd065edd6ebabab86b0154b0131bcb5326e9728c2d15d1d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8777bb1d-ad2f-4ecb-b3f7-18b98418702f",
+  "source_generation_receipt": {
+    "id": "exec-8777bb1d-ad2f-4ecb-b3f7-18b98418702f",
+    "source": "/workspace/generated_images/exec-8777bb1d-ad2f-4ecb-b3f7-18b98418702f.png",
+    "sha256": "73ba68e9e4979e0c7c53d201c043547ef2a7dd203bc91eda79a64e38fb53c248",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:47:38.010541+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 12,
+  "verification": "Visual pass: boy rigid with anger lying on stones, barefoot sleep look, no attack or print; high overhead framing."
+}
