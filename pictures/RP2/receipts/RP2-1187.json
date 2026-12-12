@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1187",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1187.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f3cc3d51ab1d1f7b495503259e46666e2ce8972db0df0df03ebf5abffc571558",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-627ba8c3-181c-45c6-ac69-514f3629039d",
+  "source_generation_receipt": {
+    "id": "exec-627ba8c3-181c-45c6-ac69-514f3629039d",
+    "source": "/workspace/generated_images/exec-627ba8c3-181c-45c6-ac69-514f3629039d.png",
+    "sha256": "35a32c4b513bb2c336d3d32b1254a1ec7ca4d42a0785b9218944126c925e9cc9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:02:38.989044+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 82,
+  "verification": "Visual pass: Kenji resigned door-story reaction looks only at Daisuke, green vest headband no crest, no print."
+}

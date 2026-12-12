@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1188",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1188.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "05317c0383f45c480ef7c386488a6c17fc6c88aa6f841874845a27c6936ab481",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-cf443bcd-214e-46ea-976d-fca69b6939fb",
+  "source_generation_receipt": {
+    "id": "exec-cf443bcd-214e-46ea-976d-fca69b6939fb",
+    "source": "/workspace/generated_images/exec-cf443bcd-214e-46ea-976d-fca69b6939fb.png",
+    "sha256": "dc2ad3972e5abb85bec407e85ff12c978d17fee216f4d18e5e40e4dacb0eb684",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:02:39.294537+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 83,
+  "verification": "Visual pass: passing Kiyo boy bundle while men keep eye contact with each other, no acknowledgement, jacket no apron, no print."
+}

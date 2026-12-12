@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1189",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1189.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "613a16bfc623fc94f693965b19212c8f0eb1f4d725485fae2921895634feac3e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4b06ea88-dbfd-47d3-9aaa-323f4424a13d",
+  "source_generation_receipt": {
+    "id": "exec-4b06ea88-dbfd-47d3-9aaa-323f4424a13d",
+    "source": "/workspace/generated_images/exec-4b06ea88-dbfd-47d3-9aaa-323f4424a13d.png",
+    "sha256": "891fa19acbe62524646bed7ea7b5f964fcafaa196f634cff5f85ee85249a9539",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:03:28.999218+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 84,
+  "verification": "Visual pass: pair walks onto family road bundle retained, men at corner keep attention together, dusk no print."
+}
