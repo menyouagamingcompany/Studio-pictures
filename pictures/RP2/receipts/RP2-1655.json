@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1655",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1655.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1b7bb8f048d48bd24f8e888c28dc74b4b76567b7be4bcf7258d102692ea8093b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-f535a6d3-0499-413b-a952-82d4a22f3d00",
+  "source_generation_receipt": {
+    "id": "exec-f535a6d3-0499-413b-a952-82d4a22f3d00",
+    "source": "/workspace/generated_images/exec-f535a6d3-0499-413b-a952-82d4a22f3d00.png",
+    "sha256": "b820e54d9786fbaabdc5d12b6bfc87d5e74c0487cc6880d1217fb9d140af7a89",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:24:13.369371+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Visual pass: Focused running face, ledger remains internal, no print or street blood."
+}

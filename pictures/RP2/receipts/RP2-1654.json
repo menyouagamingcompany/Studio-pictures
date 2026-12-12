@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1654",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1654.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "e57cc38b1e2cb5dad7db378693bbce1fa5e3b4a54e39a470b23e72f0589fa78d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-98a7927c-c11a-4e9c-8166-b43d1cf24dcd",
+  "source_generation_receipt": {
+    "id": "exec-98a7927c-c11a-4e9c-8166-b43d1cf24dcd",
+    "source": "/workspace/generated_images/exec-98a7927c-c11a-4e9c-8166-b43d1cf24dcd.png",
+    "sha256": "97ddd3a361fd3f51afec12b01db40fdd0c85021e472d9928703b68bd627675e9",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:24:12.912766+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 18,
+  "verification": "Visual pass: Rear view runs toward rough north wall, no print or street blood."
+}

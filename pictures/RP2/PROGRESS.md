@@ -1614,3 +1614,6 @@ DONE RP2-1612 | scope P | JPEG q90 1920x1080, exact receipt verified | included 
 DONE RP2-1612_k1 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 61
 
 DONE RP2-1612_k2 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 62
+DONE RP2-1653 | Scope Q | 2026-12-12T01:24:12.437769+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Wide shot dwarfs running boy against district and moon, no print or street blood.
+DONE RP2-1654 | Scope Q | 2026-12-12T01:24:12.912766+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Rear view runs toward rough north wall, no print or street blood.
+DONE RP2-1655 | Scope Q | 2026-12-12T01:24:13.369371+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Focused running face, ledger remains internal, no print or street blood.
