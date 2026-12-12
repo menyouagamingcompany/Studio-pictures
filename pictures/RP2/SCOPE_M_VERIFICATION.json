@@ -1,0 +1,26 @@
+{
+  "scope": "M",
+  "range": [
+    "RP2-1315",
+    "RP2-1411"
+  ],
+  "verified_utc": "2026-12-12T00:22:10.419642+00:00",
+  "required_bases": 97,
+  "required_exact_key_cels": 13,
+  "verified_images": 110,
+  "verified_receipts": 110,
+  "missing": [],
+  "unexpected": [],
+  "included_generations": 117,
+  "accepted_generations": 110,
+  "rejected_generations": 7,
+  "paid_fallback": false,
+  "checks": [
+    "All JPEG files decode at 1920x1080",
+    "Exact image SHA-256 matches each receipt",
+    "Source generation originals exist and hashes match",
+    "Exact required base and KEY stem set reconciles",
+    "Each accepted image visually reviewed at generation",
+    "Only scope M claimed and generated"
+  ]
+}

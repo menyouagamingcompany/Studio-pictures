@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1411",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1411.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "81e94dfdffa9ba4bd759a2b0889a8cf317189fdfe50609b93faba8d72b07b7cf",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e1d14247-4260-4c76-8fc1-aee650376e78",
+  "source_generation_receipt": {
+    "id": "exec-e1d14247-4260-4c76-8fc1-aee650376e78",
+    "source": "/workspace/generated_images/exec-e1d14247-4260-4c76-8fc1-aee650376e78.png",
+    "sha256": "2ca4c0f1bf67e597418a189d00ede77c2ae20c56e217d5497045a08ff2dec2f5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:22:08.652418+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 117,
+  "verification": "Visual pass: lamplight in same stone yard lamp west step shadows toward gate, no premature figures or print."
+}
