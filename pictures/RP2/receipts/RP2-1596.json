@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1596",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1596.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "febecfc2803b3889127dfbdf844be1c9d124d443f26e7f893282277cce354c16",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-af8c5c85-0d44-431b-8fda-713c198686cb",
+  "source_generation_receipt": {
+    "id": "exec-af8c5c85-0d44-431b-8fda-713c198686cb",
+    "source": "/workspace/generated_images/exec-af8c5c85-0d44-431b-8fda-713c198686cb.png",
+    "sha256": "8d302b873bed1cad968a139c41b6895b8463f8537f58db085b30b3ad21c59e8f",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:09:22.454380+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 42,
+  "verification": "Editorial exception: correct Itachi costume no print/blood, but four distant Root shapes appear propped/sitting instead of lying; raised whisper hand unrequested. Preserved without reroll."
+}

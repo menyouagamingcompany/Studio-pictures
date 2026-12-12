@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1597",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1597.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "03e9c9e449ef52573dc6e8c29b592a2a3e5f6e39d2e924e1d0eb0b9d6e4670e6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a42189c0-6666-40e6-9f12-f233a49c0b4c",
+  "source_generation_receipt": {
+    "id": "exec-a42189c0-6666-40e6-9f12-f233a49c0b4c",
+    "source": "/workspace/generated_images/exec-a42189c0-6666-40e6-9f12-f233a49c0b4c.png",
+    "sha256": "eea5f921e958e5707feb7f3e309fad7b5a81ea033be6b5ad32f608f8726a3971",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:09:44.208211+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 43,
+  "verification": "Visual pass: hypothetical empty jar warning, no contents injury or print."
+}

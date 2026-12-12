@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1595",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1595.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1fa80766ab82bb8eb68efe19abd3c7855941361de3c5c723df21b18f3e89c61a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-abe6f7ca-9dbf-4031-8315-b772b398802a",
+  "source_generation_receipt": {
+    "id": "exec-abe6f7ca-9dbf-4031-8315-b772b398802a",
+    "source": "/workspace/generated_images/exec-abe6f7ca-9dbf-4031-8315-b772b398802a.png",
+    "sha256": "40849d6307ce1214b116a11c9aa907a698d3c6bd0da092c1cd92feb32a41ba53",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:08:35.038081+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 41,
+  "verification": "Visual pass: boy listens eye still awake, limited marks, pendant concealed, no print."
+}
