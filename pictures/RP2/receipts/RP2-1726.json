@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1726",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1726.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fabce596f6b0a9150460582aaa5d85ed3953448048a109e7dd39036260a5fd7b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ea83a67b-6101-4446-acda-6cce32fe990f",
+  "source_generation_receipt": {
+    "id": "exec-ea83a67b-6101-4446-acda-6cce32fe990f",
+    "source": "/workspace/generated_images/exec-ea83a67b-6101-4446-acda-6cce32fe990f.png",
+    "sha256": "637a51b6dbfc4b94d4f971b9dd2d5950fb07ef80cc94286e1c50a18dda68b1fe",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:44:15.409496+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 110,
+  "verification": "Visual pass: Stopped feet and cloak hem beside ink and triangle stone, no full ink body or print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1728",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1728.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "68adf3d3587fad5e0cc7d0a3b6c1c7d7cab1c88e9905b6a0b8e29e6b3cf31fc8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ffdb4149-aa50-4eb2-bce3-4dab0b3221a9",
+  "source_generation_receipt": {
+    "id": "exec-ffdb4149-aa50-4eb2-bce3-4dab0b3221a9",
+    "source": "/workspace/generated_images/exec-ffdb4149-aa50-4eb2-bce3-4dab0b3221a9.png",
+    "sha256": "3324551af3f27ea068c7eda440d06309e7a7cfc5dcebbd89b9733eb1b1e26a35",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:44:16.367511+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 112,
+  "verification": "Visual pass: Low ink reply at wall seam, one eye and cloak edge, no full ink body or print."
+}

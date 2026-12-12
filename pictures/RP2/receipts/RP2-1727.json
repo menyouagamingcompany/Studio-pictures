@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1727",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1727.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "fa1e2934076ddaa9b8d2b211ff387e977f92c9df611f1172700f7ac3bf6d9a61",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-568c4990-28ab-417f-9324-4ea8f6c468c7",
+  "source_generation_receipt": {
+    "id": "exec-568c4990-28ab-417f-9324-4ea8f6c468c7",
+    "source": "/workspace/generated_images/exec-568c4990-28ab-417f-9324-4ea8f6c468c7.png",
+    "sha256": "e5e65d543762270aa7a5ec3c803c1434faba6d42b2bbf641b809c680eed66d14",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:44:15.881412+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 111,
+  "verification": "Visual pass: Masked question close-up, single eyehole and hidden face, no full ink body or print."
+}
