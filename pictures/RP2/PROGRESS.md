@@ -1742,3 +1742,6 @@ DONE RP2-1701 | Scope Q | 2026-12-12T02:18:11.593731+00:00 | verified JPEG 1920x
 DONE RP2-1702 | Scope Q | 2026-12-12T02:21:26.641479+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy remains flat in grass, promise under stars, no print.
 DONE RP2-1703 | Scope Q | 2026-12-12T02:21:27.217036+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: One entirely empty pane over night field, no body shown, no print.
 DONE RP2-1704 | Scope Q | 2026-12-12T02:21:27.597868+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Warm tinted memory of spotted hand folding cream blanket corner, no print.
+DONE RP2-1705 | Scope Q | 2026-12-12T02:23:37.844124+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Same cream corner smoothed under by Kiyo spotted hand, no print.
+DONE RP2-1706 | Scope Q | 2026-12-12T02:23:38.337700+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Boy quietly names Enkiri lying flat in grass, no print.
+DONE RP2-1707 | Scope Q | 2026-12-12T02:23:38.714770+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: One empty acknowledgement pane in oblique field view, no print.

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1705",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1705.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7d6fc5106e92406803a599bfa58d3029f452da6be3e6f26e2d913b7cf09e3904",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e5398839-d6e8-4f08-8bf4-6205a7bde6d3",
+  "source_generation_receipt": {
+    "id": "exec-e5398839-d6e8-4f08-8bf4-6205a7bde6d3",
+    "source": "/workspace/generated_images/exec-e5398839-d6e8-4f08-8bf4-6205a7bde6d3.png",
+    "sha256": "3bed262ee6d657cb7e9e2c8ddfcb03d865c7f7f29c4a762672891e701b0fc57a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:23:37.844124+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 86,
+  "verification": "Visual pass: Same cream corner smoothed under by Kiyo spotted hand, no print."
+}

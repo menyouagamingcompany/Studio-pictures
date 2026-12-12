@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1706",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1706.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f28506ce2a35b011fbcd2cf85cf1208696625a7d7476e2ce076757a93646a741",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1ad13bb5-6115-481a-9d5d-7aa24a618e8b",
+  "source_generation_receipt": {
+    "id": "exec-1ad13bb5-6115-481a-9d5d-7aa24a618e8b",
+    "source": "/workspace/generated_images/exec-1ad13bb5-6115-481a-9d5d-7aa24a618e8b.png",
+    "sha256": "0acdf850c097d024de7b16a45f58f40ae3afad97dd2f2a3cddbfbfdaeca1b863",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:23:38.337700+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 87,
+  "verification": "Visual pass: Boy quietly names Enkiri lying flat in grass, no print."
+}

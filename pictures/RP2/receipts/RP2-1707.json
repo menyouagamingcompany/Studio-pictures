@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1707",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1707.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b4b22bb470657998aeba193279396dfb97ad69722519ca9df26fbeaef837165b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-481fbd90-92e6-40d4-b412-27ae50f2c6bd",
+  "source_generation_receipt": {
+    "id": "exec-481fbd90-92e6-40d4-b412-27ae50f2c6bd",
+    "source": "/workspace/generated_images/exec-481fbd90-92e6-40d4-b412-27ae50f2c6bd.png",
+    "sha256": "2d43fd8655cb2e1abcdb1e519a6b735af6f597f4173227077b71979a810c41cd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:23:38.714770+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 88,
+  "verification": "Visual pass: One empty acknowledgement pane in oblique field view, no print."
+}
