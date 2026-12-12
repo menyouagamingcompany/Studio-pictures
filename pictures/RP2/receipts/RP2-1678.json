@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1678",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1678.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "2d4acd0100bf2b38a2b07660148d480d19c30ca5e5d326c59e70c952bc17c126",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bb71968e-f2c2-44a0-b606-c2401b897e6d",
+  "source_generation_receipt": {
+    "id": "exec-bb71968e-f2c2-44a0-b606-c2401b897e6d",
+    "source": "/workspace/generated_images/exec-bb71968e-f2c2-44a0-b606-c2401b897e6d.png",
+    "sha256": "17635a36c63a9e6450d5125a1e3c504cfc3f660a1aee062660716bdd6a2f9bac",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:56:35.332924+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 57,
+  "verification": "Visual pass: Trial-complete empty glass window beside collapsed boy, no print."
+}

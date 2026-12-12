@@ -1708,3 +1708,6 @@ DONE RP2-1675_k2 | Scope Q | 2026-12-12T01:52:03.252790+00:00 | verified JPEG 19
 Scope O: through RP2-1548; 97/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 116. Next RP2-1549.jpg.
 
 Scope O: through RP2-1551; 100/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 119. Next RP2-1552.jpg.
+DONE RP2-1676 | Scope Q | 2026-12-12T01:56:33.969388+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Wide exhausted boy motionless in wall shadow, no print.
+DONE RP2-1677 | Scope Q | 2026-12-12T01:56:34.569889+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Grass-level face with thin right-eye trace and pale-blue left eye, no print.
+DONE RP2-1678 | Scope Q | 2026-12-12T01:56:35.332924+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Trial-complete empty glass window beside collapsed boy, no print.

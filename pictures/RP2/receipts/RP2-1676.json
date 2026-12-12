@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1676",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1676.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "67d93b15efdac7ae6db0c39165b0c36114ec3aeb8493ce5a93230b7f14ddb9ef",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c1d0f2ef-620d-4cf8-8aa4-c3247199414f",
+  "source_generation_receipt": {
+    "id": "exec-c1d0f2ef-620d-4cf8-8aa4-c3247199414f",
+    "source": "/workspace/generated_images/exec-c1d0f2ef-620d-4cf8-8aa4-c3247199414f.png",
+    "sha256": "0c7e5eb5a84413bedb76a2536cdb7b93f466bfb0c4073b994bb3df143940c634",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:56:33.969388+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Visual pass: Wide exhausted boy motionless in wall shadow, no print."
+}
