@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1607",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1607.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "233a24868db6373800dafaa87729f18e71e58593999cc480124c2081b7dc8873",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e237c0cf-3eb1-4fbd-bd2d-e9268bfbdb97",
+  "source_generation_receipt": {
+    "id": "exec-e237c0cf-3eb1-4fbd-bd2d-e9268bfbdb97",
+    "source": "/workspace/generated_images/exec-e237c0cf-3eb1-4fbd-bd2d-e9268bfbdb97.png",
+    "sha256": "38cf4a88ac127e033117678e58e52ac82ca6f6ef2c9bcda2cb82b750ceffb7bd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:18:44.940742+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 55,
+  "verification": "Visual pass: knee approach clear gap no contact, hidden pendant. Editorial: kimono edge on step with unrequested embroidery; preserved without reroll."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1609",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1609.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5b4bc6beb301b2dc0d506f9d6c7bb5b5e6b6176c1979bf512d5e60fe44789f4b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-177b7b65-9403-4189-831f-31be5032e37c",
+  "source_generation_receipt": {
+    "id": "exec-177b7b65-9403-4189-831f-31be5032e37c",
+    "source": "/workspace/generated_images/exec-177b7b65-9403-4189-831f-31be5032e37c.png",
+    "sha256": "9a69db6c6c11ca230b3c6b8f15995b6dfae1ca021ef85db7451e3c13bffd5b1d",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:20:17.253192+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 57,
+  "verification": "Visual pass: gaze down away from Kiyo face, hands on own knees no contact; pendant hidden, no print."
+}

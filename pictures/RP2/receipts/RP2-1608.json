@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1608",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1608.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f048628c337a536ad378be80ed793c9fc89a422ddc13de0f051fdf80e5e9e131",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7d032e32-9bc2-400d-a6fa-20aeabfeacd2",
+  "source_generation_receipt": {
+    "id": "exec-7d032e32-9bc2-400d-a6fa-20aeabfeacd2",
+    "source": "/workspace/generated_images/exec-7d032e32-9bc2-400d-a6fa-20aeabfeacd2.png",
+    "sha256": "3ea83af2dd6d74dc7a9154adb656dbc300102e645b900bd5fa6350f6a309ed80",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:19:35.024748+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 56,
+  "verification": "Visual pass: kneels beside side-lying Kiyo on paving, plain kimono, open palm separate from boy hands on knees, no contact or print. Seals small at this scale."
+}

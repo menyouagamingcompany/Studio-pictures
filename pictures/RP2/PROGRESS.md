@@ -1593,3 +1593,9 @@ Scope O: through RP2-1521; 54/108 exact files and SHA/provenance receipts saved;
 DONE RP2-1647 | Scope Q | 2026-12-12T01:19:24.082838+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: tinted daylight gate memory, healthy Sasuke independent with Iruka distant, no print.
 DONE RP2-1648 | Scope Q | 2026-12-12T01:19:24.500915+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: daylight memory of confident Sasuke declining escort from Iruka, no injuries or print.
 DONE RP2-1649 | Scope Q | 2026-12-12T01:19:24.944496+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: night return, running boy head turns toward sound while legs continue, no print.
+
+DONE RP2-1607 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 55
+
+DONE RP2-1608 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 56
+
+DONE RP2-1609 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 57
