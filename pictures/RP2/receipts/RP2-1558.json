@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1558",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1558.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ca9a7f2869666ed1fb6ade77e9206d14d0eb2391d6be7fdae36316b65104e4c5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-9682e205-d2ed-4966-8de3-76c56cb97d5a",
+  "source_generation_receipt": {
+    "id": "exec-9682e205-d2ed-4966-8de3-76c56cb97d5a",
+    "source": "/workspace/generated_images/exec-9682e205-d2ed-4966-8de3-76c56cb97d5a.png",
+    "sha256": "c51e466daf319023758fbd1d787896162d25422338449676483336927e52dd94",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:37:18.068469+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 1,
+  "verification": "Visual pass: spring memory, two approved brothers approaching Academy gate, ordinary dark eyes, print-free."
+}
