@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1500",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1500_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "a3fe52d19163a2c4b1de2ee4540df667a4e2a8a10217ca4298772cd6df70528c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dc579ecb-bd66-4a5e-9d2c-5a51f0620843",
+  "source_generation_receipt": {
+    "id": "exec-dc579ecb-bd66-4a5e-9d2c-5a51f0620843",
+    "source": "/workspace/generated_images/exec-dc579ecb-bd66-4a5e-9d2c-5a51f0620843.png",
+    "sha256": "5cc1212e89209f7155fd6bb0380a9d91def7c45f89fa5b409e7485fea9608086",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:49:51.526772+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 26,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Subjective insert of single blue chakra thread separating into two ends; intact clothed leg only suggested dark behind."
+}

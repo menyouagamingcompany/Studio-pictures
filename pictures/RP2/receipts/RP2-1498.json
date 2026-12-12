@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1498",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1498.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "559e171b43e1f10032c35466e1c76f62b50bf21ca2a24d57c1c91fe141093063",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-3ec4c01c-9acd-45db-ae47-1d58738c7062",
+  "source_generation_receipt": {
+    "id": "exec-3ec4c01c-9acd-45db-ae47-1d58738c7062",
+    "source": "/workspace/generated_images/exec-3ec4c01c-9acd-45db-ae47-1d58738c7062.png",
+    "sha256": "3849faf351aef6fee19e72d7d8eec00cb33b45e252e3adf891ee7b5a5620794a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:46:17.691675+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 19,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Close his small hand lifting, thumb and index held delicately together as if holding a sewing needle; no actual needle."
+}

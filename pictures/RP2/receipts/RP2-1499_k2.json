@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1499",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1499_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "babc4defd21e4a9dd77938ed33479c73dff4c77075c0af973defc6cfc5782a22",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-54dce095-c640-43bd-836f-a1c3ee121859",
+  "source_generation_receipt": {
+    "id": "exec-54dce095-c640-43bd-836f-a1c3ee121859",
+    "source": "/workspace/generated_images/exec-54dce095-c640-43bd-836f-a1c3ee121859.png",
+    "sha256": "eff5c0c210dbdb57ff63a9add570e1abcf7a15938b15b3041db263a8d4014218",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:47:59.412196+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; Close hand with thumb/index pinched making ONE short sideways tug. No actual wire in physical space."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1500",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1500_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "4cfaf681ec41ebed21e66f8e59f08ae919c60d71781b7665f0e03b3de43b6e40",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c8928de0-b4dc-4ae0-94a3-15c76a57a946",
+  "source_generation_receipt": {
+    "id": "exec-c8928de0-b4dc-4ae0-94a3-15c76a57a946",
+    "source": "/workspace/generated_images/exec-c8928de0-b4dc-4ae0-94a3-15c76a57a946.png",
+    "sha256": "b926c92f74a1410f8095ed66b3573d3174b7606271edd958786ca170be6545a1",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:49:14.981256+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 25,
+  "verification": "Visual pass: exact voice/action phase; approved identity and anchored yard; no print; non-graphic. Case open where in frame; KEY CEL BEFORE BREAK: one single continuous UNBROKEN blue chakra thread, spanning left to right with NO gap, NO separated ends, NO particles or break. Match base camera, leg/trouser backdrop, thread path, color. The base shows later separation; this cel must restore continuity of thread before snapping."
+}
