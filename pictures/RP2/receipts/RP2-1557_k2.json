@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1557",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1557_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "1e30785d716164d518836840e3e4ac1698cbf2458efd4c47e6c9d7147ccb9aad",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-35e73e43-c365-4add-983d-602de9d7175c",
+  "source_generation_receipt": {
+    "id": "exec-35e73e43-c365-4add-983d-602de9d7175c",
+    "source": "/workspace/generated_images/exec-35e73e43-c365-4add-983d-602de9d7175c.png",
+    "sha256": "4fb340c19be21be9198923b7b0006c193fb397b60c395d98ae3b0b4ba030ab10",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:04:01.677988+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 130,
+  "verification": "Visual pass: exact voice/action phase; print-free, non-graphic. Same locked extreme Itachi-eye close-up as base. FINAL phase: red irises BLACK THREE-BLADED PINWHEEL Mangekyo, matching Itachi sheet. Preserve all face/camera/background; no blood."
+}

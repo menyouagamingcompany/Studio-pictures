@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1557",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1557.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "98b9f4f0d065bcbdbbfa8ddfbbc5a185cd4e2a77dc260f4a1c34bdf96107a12c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2428cd49-b9fd-4250-b070-3bda7c0074df",
+  "source_generation_receipt": {
+    "id": "exec-2428cd49-b9fd-4250-b070-3bda7c0074df",
+    "source": "/workspace/generated_images/exec-2428cd49-b9fd-4250-b070-3bda7c0074df.png",
+    "sha256": "947a806705608f47359bc400b9290955fa638b2ba09ee8ae68db6849415b359a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:01:57.116328+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 127,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. FIRST clear Itachi iris reveal: extreme close young Itachi eyes RED with BLACK THREE-BLADED PINWHEEL Mangekyo around each black pupil, matching approved Itachi sheet; tired lines beneath eyes, black bangs. Distinct from Rimuru seven hooked blades. No blood, no writing, no panels."
+}

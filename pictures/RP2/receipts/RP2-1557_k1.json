@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1557",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1557_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "65507a21543c0229c38768de64a5c916ddae8791abf7ebcebd2ba043f756496b",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-11cad305-f82c-40d7-a474-a1c39ee4f5eb",
+  "source_generation_receipt": {
+    "id": "exec-11cad305-f82c-40d7-a474-a1c39ee4f5eb",
+    "source": "/workspace/generated_images/exec-11cad305-f82c-40d7-a474-a1c39ee4f5eb.png",
+    "sha256": "12851900c68695301c2d67476795b0d9d2accd141c09465de10642d701bafbce",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:03:09.848294+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 129,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked extreme Itachi-eye close-up as base. SPLIT-SECOND earlier phase: red irises with exactly THREE BLACK TOMOE each, simple comma shapes spaced evenly, NOT pinwheel yet. This phase occurs at 1557 only. Preserve all face/camera/background. REQUIRED: each eye retains a SMALL ROUND BLACK CENTRAL PUPIL surrounded by the THREE separate comma tomoe. Do not leave an empty red center."
+}

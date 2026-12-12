@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1555",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1555.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dc048765726b50062e25cb24c3348413d31f2d6968e5e93cac7feda64652ea16",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-dd032cd9-14f1-42a2-9d96-a29eb72df835",
+  "source_generation_receipt": {
+    "id": "exec-dd032cd9-14f1-42a2-9d96-a29eb72df835",
+    "source": "/workspace/generated_images/exec-dd032cd9-14f1-42a2-9d96-a29eb72df835.png",
+    "sha256": "2870dc991e7b4afa6e788785c2aac51c254c414240026e52bf972754eeb86e71",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:00:34.280004+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 125,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Close Itachi very YOUNG TIRED twelve-year-old face, low-tied black hair and fine lines below eyes; grey Anbu collar. Eyelids DOWNCAST and iris surfaces fully in deep shadow, no legible iris pattern/red-eye reveal yet. No mask on face, no blood."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1556",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1556.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b69b5d2f45d4c0da16269c9b5407524533e231a753407ef9e3afc4b2eb607176",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2bc0d7dc-381d-4020-bb14-2f7b0f97c284",
+  "source_generation_receipt": {
+    "id": "exec-2bc0d7dc-381d-4020-bb14-2f7b0f97c284",
+    "source": "/workspace/generated_images/exec-2bc0d7dc-381d-4020-bb14-2f7b0f97c284.png",
+    "sha256": "b2422b32c5c9ed002ac2b4e74e1ee44c64d1d454d14d70ab1a0d06bf77ed4fd2",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T02:01:19.154773+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 126,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Itachi young tired face at medium close distance, eyes RED as tiny glints with pattern deliberately UNREADABLE in shadow/soft focus. Do NOT show black pinwheel or tomoe detail at this cue. Grey Anbu collar and low ponytail, warm/cold night light."
+}
