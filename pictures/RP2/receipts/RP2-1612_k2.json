@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1612",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1612_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3f0f8ead20157c240ba616c32deb1f5167c84507b18087ad4f4486be797e0074",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1b4b7783-282d-4952-a082-393a39ae7350",
+  "source_generation_receipt": {
+    "id": "exec-1b4b7783-282d-4952-a082-393a39ae7350",
+    "source": "/workspace/generated_images/exec-1b4b7783-282d-4952-a082-393a39ae7350.png",
+    "sha256": "1def9f77e3dd0cf790fd14a2e73aba3c8e54ee1ace4758d5e19a543cdc29118a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:23:10.528754+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 62,
+  "verification": "Visual pass: matched resting-contact endpoint, hand anatomy sleeve knee and stones anchored, no print."
+}

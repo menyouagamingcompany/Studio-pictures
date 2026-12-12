@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1612",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1612.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ae571c53afd04d578a0d5b0edb108dc9ed62a5e7e47c355c193cd9d33b1adb3c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-33caee84-1da6-431e-af2b-8ab2343b1508",
+  "source_generation_receipt": {
+    "id": "exec-33caee84-1da6-431e-af2b-8ab2343b1508",
+    "source": "/workspace/generated_images/exec-33caee84-1da6-431e-af2b-8ab2343b1508.png",
+    "sha256": "e9a1cb5ec423c9075b589cc2b74230952006630bae60a2df4384663774590945",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:22:11.172089+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 60,
+  "verification": "Visual pass: first contact at 1612 small hand palm-down in her open palm, anchored to 1611, no print."
+}

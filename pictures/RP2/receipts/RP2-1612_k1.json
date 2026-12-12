@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1612",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1612_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "3ec514bc57d1fdc12dbd3182aa3d30b19974ec83d5959cf0cbe5f4861dc060f5",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8672860f-0adf-4028-a08d-6b655ddf4e78",
+  "source_generation_receipt": {
+    "id": "exec-8672860f-0adf-4028-a08d-6b655ddf4e78",
+    "source": "/workspace/generated_images/exec-8672860f-0adf-4028-a08d-6b655ddf4e78.png",
+    "sha256": "2c7878e0c3ec55890b746419ec8207fa9c7693822f1065cb7e1378e53c853a9c",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:22:46.509813+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 61,
+  "verification": "Visual pass: reach cel clear air gap, palm sleeve knee and background matched, no print."
+}

@@ -1604,3 +1604,13 @@ DONE RP2-1651 | Scope Q | 2026-12-12T01:21:43.512970+00:00 | verified JPEG 1920x
 DONE RP2-1652 | Scope Q | 2026-12-12T01:21:43.984388+00:00 | verified JPEG 1920x1080 q90 + SHA256 receipt | Visual pass: Tense close portrait while running, brother only in thought, no print or street blood.
 
 Scope O: through RP2-1524; 59/108 exact files and SHA/provenance receipts saved; JPEG q90 1920x1080; included ImageGen count 74. Next RP2-1525.jpg.
+
+DONE RP2-1610 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 58
+
+DONE RP2-1611 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 59
+
+DONE RP2-1612 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 60
+
+DONE RP2-1612_k1 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 61
+
+DONE RP2-1612_k2 | scope P | JPEG q90 1920x1080, exact receipt verified | included ImageGen 62

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1610",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1610.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0165e73c234804ee364d979548f6fa4971d34fe2b0b8c5f1b4e1a10206c75f2d",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-a1959669-4d14-4230-9c87-4455f9f093e5",
+  "source_generation_receipt": {
+    "id": "exec-a1959669-4d14-4230-9c87-4455f9f093e5",
+    "source": "/workspace/generated_images/exec-a1959669-4d14-4230-9c87-4455f9f093e5.png",
+    "sha256": "2e08c10d68224e71b68075eeded1e9e9b61e6d8f118c22ebcf6ae9f4aa143e40",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:21:04.385930+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 58,
+  "verification": "Visual pass: open age-spotted palm alone, no object or boy hand contact, plain black sleeve, no print."
+}
