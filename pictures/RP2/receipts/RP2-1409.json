@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1409",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1409.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dc58a39b4c2272a33b0f4710eef22bc4af0ad87c64a89848381beeef72d9a3e8",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-511c12f6-5a41-4499-9001-8dbb1f1f255f",
+  "source_generation_receipt": {
+    "id": "exec-511c12f6-5a41-4499-9001-8dbb1f1f255f",
+    "source": "/workspace/generated_images/exec-511c12f6-5a41-4499-9001-8dbb1f1f255f.png",
+    "sha256": "bd1cde992860d3b7a53d65a448db4aa440834eefbeb437cd06ee40a7ed952c1a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:20:08.049354+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 115,
+  "verification": "Visual pass: single painted closed-eye medic sign east/right of door, approved design no letters, warm west lamp light."
+}

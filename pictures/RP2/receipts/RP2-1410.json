@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1410",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1410.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "7b8219100f2b3abbd831e10e025a023100745572309d15b83462aeac210750d1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8e6c5991-f368-4be1-91e2-5d3addd10983",
+  "source_generation_receipt": {
+    "id": "exec-8e6c5991-f368-4be1-91e2-5d3addd10983",
+    "source": "/workspace/generated_images/exec-8e6c5991-f368-4be1-91e2-5d3addd10983.png",
+    "sha256": "24052241251e76145073f4b01651c8825f14d6608d207f9f24f064b294ea32d6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:20:54.884149+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 116,
+  "verification": "Visual pass: approved open gate pine west sign east lamp west step, no people bodies blood or lettering."
+}

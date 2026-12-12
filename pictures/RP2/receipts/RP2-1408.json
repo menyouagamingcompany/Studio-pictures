@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1408",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1408.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "d8797fa93c0d386ed19f0c69bfb5d432be90f36913aa2c7525947492148f24ca",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-af89247e-5f94-427b-9ebd-ccb2b06870ac",
+  "source_generation_receipt": {
+    "id": "exec-af89247e-5f94-427b-9ebd-ccb2b06870ac",
+    "source": "/workspace/generated_images/exec-af89247e-5f94-427b-9ebd-ccb2b06870ac.png",
+    "sha256": "0090428449314f43210cc57dd3c1dc29f72a1a9413734aab75e931cbc79116ca",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:19:34.185196+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 114,
+  "verification": "Visual pass: crooked pine west of gate and low stone wall, approved geometry and night lamp light, no figures or print."
+}
