@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1449",
+  "slot": "k2",
+  "file": "pictures/RP2/RP2-1449_k2.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f57ec1461478e3d21207013bf9179209dab33c57156b96b45b89f36ebe8713dc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-85f8033b-25ba-46e5-a451-19c70e1e08fb",
+  "source_generation_receipt": {
+    "id": "exec-85f8033b-25ba-46e5-a451-19c70e1e08fb",
+    "source": "/workspace/generated_images/exec-85f8033b-25ba-46e5-a451-19c70e1e08fb.png",
+    "sha256": "c56d7670cf0353ef48001cd514331aec67bc2502d57b6de94ea88ac08f0c826e",
+    "native_dimensions": [
+      1671,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:58:38.309700+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 44,
+  "verification": "Motion pass: fixed camera agent/lattice/light, Kiyo shoulders jolt and chin dips, closed seals maintained, no contact or wound visible."
+}

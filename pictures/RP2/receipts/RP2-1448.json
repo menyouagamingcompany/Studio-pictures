@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1448",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1448.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ddba69b3cf59b9e8b4199abe2504a57ad5e8d19ef22cf867efcd483d536b2ff7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-e1a5acbe-a805-40e9-8996-879e7a4ac1ce",
+  "source_generation_receipt": {
+    "id": "exec-e1a5acbe-a805-40e9-8996-879e7a4ac1ce",
+    "source": "/workspace/generated_images/exec-e1a5acbe-a805-40e9-8996-879e7a4ac1ce.png",
+    "sha256": "a7e8e7c376d18fc4acc9b2cf566d7f41d17e65bfb87bc513690c3f15a7c75ff6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:56:21.911694+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 40,
+  "verification": "Visual pass: earlier back-room oath, one hand bears weight on low table, candle jars blank labels screen cat. Editorial: boy long sleeve follows 0278 source; preserve. No present doorway action."
+}

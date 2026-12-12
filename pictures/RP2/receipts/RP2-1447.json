@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1447",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1447.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f55aa8f4f3dcaf67dc50ab8de5b50b7f858bc7d7160faf6b7c07c952d405f6cc",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-86228da1-5de9-44cb-93f7-637a74a010bd",
+  "source_generation_receipt": {
+    "id": "exec-86228da1-5de9-44cb-93f7-637a74a010bd",
+    "source": "/workspace/generated_images/exec-86228da1-5de9-44cb-93f7-637a74a010bd.png",
+    "sha256": "c008c3a3678c7596ea7332d8af3d5733dc872876c60b3fa70e09632d79b5250a",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:55:33.530352+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Visual pass: agent looks back at Kiyo while her sealed profile remains wallward, hands folded, no wound/print."
+}

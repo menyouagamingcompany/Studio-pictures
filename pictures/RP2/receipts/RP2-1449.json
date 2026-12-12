@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1449",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1449.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f7c002cdca3b249bc2afc03bc75315390f3f7731de44a49ec85a8746bba2bc45",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-25f13508-7792-43f0-98b8-acade697743e",
+  "source_generation_receipt": {
+    "id": "exec-25f13508-7792-43f0-98b8-acade697743e",
+    "source": "/workspace/generated_images/exec-25f13508-7792-43f0-98b8-acade697743e.png",
+    "sha256": "754c831620e21e7da297a6cb4d1de2bc1f220c795a0e02e6c9d408254fd5f792",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:57:37.087817+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 42,
+  "verification": "Visual pass: action base agent back occludes lower contact region, Kiyo closed sealed lids, no blade injury or blood; tight locked lattice crop."
+}

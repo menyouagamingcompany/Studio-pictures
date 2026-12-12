@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1449",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1449_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5eb732a70dccbc588fb4a8a3d250976f423c48609809b161a9685bd196ae93f4",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2949e6ee-5700-4cc4-9600-44e029444ecc",
+  "source_generation_receipt": {
+    "id": "exec-2949e6ee-5700-4cc4-9600-44e029444ecc",
+    "source": "/workspace/generated_images/exec-2949e6ee-5700-4cc4-9600-44e029444ecc.png",
+    "sha256": "ffdc8a1f9651dfd68d487ca30dd4d9b8d7d60c31560faf3f5d5bc02a5c144f8a",
+    "native_dimensions": [
+      1671,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:58:06.650264+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 43,
+  "verification": "Motion pass: same fixed Kiyo/lattice/light, agent back steps closer right, no weapon/contact shown or blood."
+}
