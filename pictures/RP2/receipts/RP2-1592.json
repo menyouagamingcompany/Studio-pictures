@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1592",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1592.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "484d2f7282eb0a3d2d090d12f93c95154fa5df8f879fceb0c73db66d25ef6a35",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-490d70f5-1651-4d08-bb5a-6b4d463397d2",
+  "source_generation_receipt": {
+    "id": "exec-490d70f5-1651-4d08-bb5a-6b4d463397d2",
+    "source": "/workspace/generated_images/exec-490d70f5-1651-4d08-bb5a-6b4d463397d2.png",
+    "sha256": "a0472c3c8a90e75b0292ee886e014d3b0ce7c0d1516dd3998afd2d21a75c0065",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:06:36.723290+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 38,
+  "verification": "Visual pass: silent mouth close-up, limited cheek/nose marks only, hidden pendant, no print."
+}

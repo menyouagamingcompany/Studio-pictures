@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1593",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1593.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "554c75986cb2fe8a1417e858c08e23cc4d9cb999a549f5bea344a69ccbe33db3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-2e7570c7-270e-4f91-b5cd-c54efc14519e",
+  "source_generation_receipt": {
+    "id": "exec-2e7570c7-270e-4f91-b5cd-c54efc14519e",
+    "source": "/workspace/generated_images/exec-2e7570c7-270e-4f91-b5cd-c54efc14519e.png",
+    "sha256": "ebc59b3f5f3a7075e3d0965935260b44d9716c6b29a4ab570955fc6cfcdce476",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:07:05.808344+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 39,
+  "verification": "Visual pass: Itachi glance toward old woman offscreen, still crouched correct outfit, no print."
+}

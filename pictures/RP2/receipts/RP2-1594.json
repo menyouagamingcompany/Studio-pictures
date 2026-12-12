@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1594",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1594.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "67a2f38a2a7ab3010c378aaa035f1e68dbffd75db3ed7fff3f44fae6176f2ff0",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-59109e21-1621-4d0a-9eb4-f5bf704cb6cd",
+  "source_generation_receipt": {
+    "id": "exec-59109e21-1621-4d0a-9eb4-f5bf704cb6cd",
+    "source": "/workspace/generated_images/exec-59109e21-1621-4d0a-9eb4-f5bf704cb6cd.png",
+    "sha256": "2527889e8bc41e4f3692720ee0d28def6933a885283bf8cc0df7e7af3ec0ece7",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:07:47.743645+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 40,
+  "verification": "Visual pass: quiet go-home speech, same clear gap, boy still low on stones and pendant hidden, no print."
+}
