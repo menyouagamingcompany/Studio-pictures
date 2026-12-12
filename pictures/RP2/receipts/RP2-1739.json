@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1739",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1739.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "c88598eb1934867eb58f0ed8b3a3cf209edf6018e9ef5aa277dce40f92358f41",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-c16278d1-5441-4c43-ba91-bf41dc5adf15",
+  "source_generation_receipt": {
+    "id": "exec-c16278d1-5441-4c43-ba91-bf41dc5adf15",
+    "source": "pictures/RP2/originals/R/exec-c16278d1-5441-4c43-ba91-bf41dc5adf15.png",
+    "sha256": "f85865e60dd374e8747bf30384a887a5cc7e8fbdd63c739397eaa965839e4029",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:52:41.768570+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 5,
+  "verification": "Visual pass: exhausted face, tucked pendant, empty Sage window, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1740",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1740.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "52cc2c28b0ff2f737a9ab218afed791143c61e4e081f18af0cd35717958f80d9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-ebf20f4b-a252-4eeb-b9d5-1af093778b7c",
+  "source_generation_receipt": {
+    "id": "exec-ebf20f4b-a252-4eeb-b9d5-1af093778b7c",
+    "source": "pictures/RP2/originals/R/exec-ebf20f4b-a252-4eeb-b9d5-1af093778b7c.png",
+    "sha256": "33f8cc0a250a0658c720a5fa6d4d48caa20bf5966bd8b349affa1b7e2cbcb2bd",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:52:41.930923+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 6,
+  "verification": "Visual pass: lit kitchen, half-buckled vest, last buckle held, doorway boy with cloth, no print."
+}

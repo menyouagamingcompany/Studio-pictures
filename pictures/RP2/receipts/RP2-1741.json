@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1741",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1741.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "839d8aefe0fbd3b1262c14707afa82c3369809a3f9797c1480a3ee7aaed56cf7",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-8f7daf84-4367-4506-a9ff-eebc7aabdfe6",
+  "source_generation_receipt": {
+    "id": "exec-8f7daf84-4367-4506-a9ff-eebc7aabdfe6",
+    "source": "pictures/RP2/originals/R/exec-8f7daf84-4367-4506-a9ff-eebc7aabdfe6.png",
+    "sha256": "ffffea8469f9bcf1fbd2ee24d119442178d3a55de9050b6ffec8010260d50272",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:54:11.254047+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 7,
+  "verification": "Visual pass: vest remains half buckled, doorway boy, tucked pendant, no print."
+}
