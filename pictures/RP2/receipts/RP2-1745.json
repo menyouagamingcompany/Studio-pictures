@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1745",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1745.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "0405b2d267a399216c75b86b24f12369ad80cf00bb17d0dfe57fa0cc6d396e7c",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-4abcd29a-9e95-4b4b-9379-60da584f1735",
+  "source_generation_receipt": {
+    "id": "exec-4abcd29a-9e95-4b4b-9379-60da584f1735",
+    "source": "pictures/RP2/originals/R/exec-4abcd29a-9e95-4b4b-9379-60da584f1735.png",
+    "sha256": "4e376fcf0bb17f97d1a70a5eb80e13ed51cf727f2ae7d767232df36d2cfbd4a5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:58:53.425191+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Visual pass: looks toward doorway boy, final buckle still open, no print."
+}

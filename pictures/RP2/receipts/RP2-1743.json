@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1743",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1743.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "05587538bcd762beed96dd71c90514adb654c1f9c1d742de1b11e3495d45d0a3",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-63ce1045-2358-4ffe-acc1-4ab31960b0c0",
+  "source_generation_receipt": {
+    "id": "exec-63ce1045-2358-4ffe-acc1-4ab31960b0c0",
+    "source": "pictures/RP2/originals/R/exec-63ce1045-2358-4ffe-acc1-4ab31960b0c0.png",
+    "sha256": "420daa45ff052cd0947f2ae87f32d1ed741ff4612d253cf0bc244a25ddaf1ba5",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:58:53.152500+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 13,
+  "verification": "Visual pass: empty tea cup predawn, awake Daisuke soft background, hands outside frame, no print."
+}
