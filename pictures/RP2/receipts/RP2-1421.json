@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1421",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1421.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "acc7120ba839197d498d5c1045a2ec83a7be1d2c9ae6524d2f4a6ea3b89ede8a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d83b3223-e17c-46a0-b473-3723aeb2f018",
+  "source_generation_receipt": {
+    "id": "exec-d83b3223-e17c-46a0-b473-3723aeb2f018",
+    "source": "/workspace/generated_images/exec-d83b3223-e17c-46a0-b473-3723aeb2f018.png",
+    "sha256": "95c81a234d8ae33edb05c74d7344f13e9f13b879c3b8bfe762222ab3c4271f98",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:37:33.071156+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 11,
+  "verification": "Visual pass: boy standing in gateway pine shadow, pure white hair blue eyes grey sleepwear, no false house beside gate, no print."
+}

@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1423",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1423.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "994bce9204154af62fcf2ae0c2599ed957a94294a53daf630728ae11b59a7379",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-0734f696-737e-437a-bdfa-31f7ce797147",
+  "source_generation_receipt": {
+    "id": "exec-0734f696-737e-437a-bdfa-31f7ce797147",
+    "source": "/workspace/generated_images/exec-0734f696-737e-437a-bdfa-31f7ce797147.png",
+    "sha256": "1783a1c1416ad119f13788e60af053dee3ed850139a59168125208140a810158",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:39:28.781961+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 14,
+  "verification": "Visual pass: four focused plain masks, Kiyo foreground low bun, stone wall only avoids false building geometry; no print."
+}
