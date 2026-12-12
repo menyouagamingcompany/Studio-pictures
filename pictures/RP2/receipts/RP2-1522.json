@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1522",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1522.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f66a3757157c201946d3c125883d5aee968dfceac5a79f2416792c2d6ca5cf5f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-89d5d128-9816-44c6-b648-a2456c5335ed",
+  "source_generation_receipt": {
+    "id": "exec-89d5d128-9816-44c6-b648-a2456c5335ed",
+    "source": "/workspace/generated_images/exec-89d5d128-9816-44c6-b648-a2456c5335ed.png",
+    "sha256": "14724ba36348258bfa85680bb6e9fe23909af71a75907890be57a07d4a72ef57",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:20:21.610412+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 70,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. MEDIUM shot of ONLY west masked adult caster recoiling/staggering as if slapped by unseen force; gloved hands breaking their seal, torso leaning back. Grey cloak and plain wooden mask. Pine trunk at left, dark paving and blurred west wall background ONLY; no child or other figures, no house facade. No contact or wound."
+}

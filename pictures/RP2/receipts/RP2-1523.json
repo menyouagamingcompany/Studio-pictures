@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1523",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1523.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "dd24a83496809008c52a9bf48ee9bbcb962a5ec63b608dabd38c217d297b6ad1",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-fb1b0a5b-ce08-4c05-a065-7431ec84d67c",
+  "source_generation_receipt": {
+    "id": "exec-fb1b0a5b-ce08-4c05-a065-7431ec84d67c",
+    "source": "/workspace/generated_images/exec-fb1b0a5b-ce08-4c05-a065-7431ec84d67c.png",
+    "sha256": "aa9e3e0e4a8ff1a0536a954cc6580a71ddc719d002c5b51450cbd9cbd741a174",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:22:09.822999+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 73,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Tight Rimuru face with thin RIGHT-eye cheek trace and now a SMALL trace below nose, exhausted strained expression; LEFT pale blue, RIGHT red hooked iris partly narrowed. ONE prominent EMPTY pale blue/gold glass window beside face. Only diffuse stone/pine-shadow backdrop, no other people or architecture."
+}

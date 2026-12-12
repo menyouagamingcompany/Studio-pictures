@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1522",
+  "slot": "k1",
+  "file": "pictures/RP2/RP2-1522_k1.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "b60f317379623d27cb77e2eaa74f57f1e929395fed87762d5c9ee8c2012b44c9",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-bcbcc8bb-05fd-4079-b7d2-0633cbd34c21",
+  "source_generation_receipt": {
+    "id": "exec-bcbcc8bb-05fd-4079-b7d2-0633cbd34c21",
+    "source": "/workspace/generated_images/exec-bcbcc8bb-05fd-4079-b7d2-0633cbd34c21.png",
+    "sha256": "d33de89acdaeada6fd6172a49579b91597fe73d847887bd0bc7280a20728d6fe",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:20:50.201753+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 71,
+  "verification": "Visual pass: exact voice/action phase; approved identity, print-free, non-graphic. Same locked camera as base, caster BEFORE recoil: fully UPRIGHT balanced posture, hands completing seal, no stagger yet."
+}
