@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1200",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1200.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "174d291fa9431f3e2b91c63c79bef8e901260be46f07220e12e40127350d26e6",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-99eb0020-6542-42a7-8e17-cdfbb0741fcf",
+  "source_generation_receipt": {
+    "id": "exec-99eb0020-6542-42a7-8e17-cdfbb0741fcf",
+    "source": "/workspace/generated_images/exec-99eb0020-6542-42a7-8e17-cdfbb0741fcf.png",
+    "sha256": "1fd15007fe085303d67b10565186eff25ac20133ad07c4a7aa4f1c7a7863bfa6",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:17:58.538815+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 99,
+  "verification": "Visual pass: Sachi invites at doorway with open hand, green top white apron exact identity, no print."
+}

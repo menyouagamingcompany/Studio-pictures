@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1201",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1201.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "ed83a381b9a8828e02a6446cbd7c1b271d201a96c9d57897de9a2ef0850f92fb",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-de4b547c-2002-4ade-a60d-38075247760b",
+  "source_generation_receipt": {
+    "id": "exec-de4b547c-2002-4ade-a60d-38075247760b",
+    "source": "/workspace/generated_images/exec-de4b547c-2002-4ade-a60d-38075247760b.png",
+    "sha256": "b8dbf35547844cd66522a0557efd4c082b7498babfbea0334a20560810f86956",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:18:32.972513+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 100,
+  "verification": "Visual pass: Sachi matter-of-fact strong-tea welcome at same doorstep warm/cool dusk, no outdoor tea prop or print."
+}

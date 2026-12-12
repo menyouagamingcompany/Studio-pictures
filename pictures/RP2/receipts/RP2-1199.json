@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1199",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1199.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "5c31b68ac5e230fb8dd91c256bc70a955183e5279a00976fa18333d7ebf834aa",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-d3aa8802-2b17-4e2c-8935-c139cde3ef68",
+  "source_generation_receipt": {
+    "id": "exec-d3aa8802-2b17-4e2c-8935-c139cde3ef68",
+    "source": "/workspace/generated_images/exec-d3aa8802-2b17-4e2c-8935-c139cde3ef68.png",
+    "sha256": "afcaf4669a2b2fb8e500fcf06e6dbcfaf4f43287121ebfce1416d9e0f0563b85",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T00:17:58.346393+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 98,
+  "verification": "Visual pass: present two women hold silent eye contact at same stone step, approved identities shawl white apron, no print."
+}
