@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1658",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1658.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "192dcbcb472280bbb9590affd5708f51ca44cd819add52ab4fdaab6feacfd95f",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-7c44647b-a9ae-4321-a312-a61fd2780ebc",
+  "source_generation_receipt": {
+    "id": "exec-7c44647b-a9ae-4321-a312-a61fd2780ebc",
+    "source": "/workspace/generated_images/exec-7c44647b-a9ae-4321-a312-a61fd2780ebc.png",
+    "sha256": "3392fb06f4f02c85ee7a5a58bbfbfd1d673ff6166b23e679fadbd940694d04b4",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:26:21.404153+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 22,
+  "verification": "Visual pass: Left pale-blue-eye profile running, burdened expression, no print or street blood."
+}

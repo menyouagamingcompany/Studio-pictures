@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1657",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1657.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "db2a96d2af1899ab0c10f731bb231573479a251b9abc952bddd0fc76ab94b52a",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-1497a6e6-201e-4374-849f-4fbe823debb2",
+  "source_generation_receipt": {
+    "id": "exec-1497a6e6-201e-4374-849f-4fbe823debb2",
+    "source": "/workspace/generated_images/exec-1497a6e6-201e-4374-849f-4fbe823debb2.png",
+    "sha256": "cbf37c13dc1d4141aaa44598e226f72af056cf22f053281176438902c174f90b",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:26:20.939432+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 21,
+  "verification": "Visual pass: Tense fist against dusty sleep shirt, debt internal, no print or street blood."
+}

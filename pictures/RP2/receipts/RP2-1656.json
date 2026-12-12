@@ -1,0 +1,27 @@
+{
+  "row": "RP2-1656",
+  "slot": "base",
+  "file": "pictures/RP2/RP2-1656.jpg",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "f574683cf32dffd39799ca5acfb8343004b4134d0dc6624f9cd89921fb33400e",
+  "generator": "included image_gen.imagegen",
+  "generation_receipt_id": "exec-6bdfbae7-6654-4dac-bf72-c08686a6636e",
+  "source_generation_receipt": {
+    "id": "exec-6bdfbae7-6654-4dac-bf72-c08686a6636e",
+    "source": "/workspace/generated_images/exec-6bdfbae7-6654-4dac-bf72-c08686a6636e.png",
+    "sha256": "e80f8f23bc08724036e6b5d0f3056051a500cad2d9680f71aed37cfcc17fc124",
+    "native_dimensions": [
+      1672,
+      941
+    ]
+  },
+  "saved_utc": "2026-12-12T01:26:20.453618+00:00",
+  "format": "JPEG quality 90",
+  "paid_fallback": false,
+  "credits_used": false,
+  "worker_generation_count": 20,
+  "verification": "Visual pass: Blank short ledger page in misty internal thought vignette beside boy, no print or street blood."
+}
